@@ -167,6 +167,10 @@ foreach ($m in $mm) {
   $n++; $bn = [IO.Path]::GetFileNameWithoutExtension($m).ToLower(); if ($have[$bn]) { continue }
   Say ("  model {0}/{1}  {2}" -f $n, $mm.Count, (Split-Path $m -Leaf)) DarkGray
   & $cgf $m -objectdir $data -gltf -pp -out $gl 2>&1 | ForEach-Object { Log "$_" }
+  if (-not (Get-ChildItem $gl -Recurse -Filter "$bn.gltf" -File -ErrorAction SilentlyContinue)) {   # some Greycat tools fail on their textures: retry without
+    Log "retry without textures: $m"
+    & $cgf $m -objectdir $data -gltf -pp -notex -out $gl 2>&1 | ForEach-Object { Log "$_" }
+  }
 }
 
 # ---- 7) build the web models
@@ -311,26 +315,58 @@ function boneMatrix(b) {   // column-major glTF matrix of a bone (game space -> 
   const R = mm(mm(C, q2m(b.q)), tr(C)), t = C.map(r => r[0] * b.t[0] + r[1] * b.t[1] + r[2] * b.t[2]);
   return [R[0][0], R[1][0], R[2][0], 0, R[0][1], R[1][1], R[2][1], 0, R[0][2], R[1][2], R[2][2], 0, t[0], t[1], t[2], 1];
 }
-function partsOf(M, PAL) {
-  const parts = [], missing = []; const wpal = PAL[M.palette] || null; const wmtl = mtlFor(M.geom);
-  const cdf = find(M.geom); let bones = {};
-  if (!cdf) return { parts, missing: ['model ' + M.geom] };
-  if (norm(M.geom).endsWith('.cdf')) {
-    const x = cryxml(cdf);
+function mul4(A, B) { const o = new Array(16).fill(0); for (let c = 0; c < 4; c++) for (let r = 0; r < 4; r++) for (let k = 0; k < 4; k++) o[c * 4 + r] += A[k * 4 + r] * B[c * 4 + k]; return o; }
+const compose = (A, B) => !A ? B : !B ? A : mul4(A, B);
+// DCB paths sometimes name another extension than the file in the archive (.cgf vs .cga vs .cdf)
+function findGeom(g) { const base = norm(g).replace(/\.[a-z0-9]+$/, ''); for (const e of [norm(g).match(/\.[a-z0-9]+$/)?.[0], '.cdf', '.cga', '.cgf', '.skin', '.chr']) { const f = e && IDX.get(base + e); if (f) return { file: f, rel: base + e }; }
+  return GLTF && GLTF.has(stem(g) + '.gltf') ? { file: null, rel: norm(g) } : null; }
+function boneLookup(bones, name) { if (!name) return null; if (bones[name]) return bones[name]; const k = Object.keys(bones).find(x => x.toLowerCase() === name.toLowerCase()); return k ? bones[k] : null; }
+// glTF node (helper) by name in already converted parts, world matrix in glTF space (for .cga models without skeleton)
+function gltfHelper(parts, name, gltfOf) {
+  if (!gltfOf || !name) return null;
+  for (const p of parts) {
+    const f = gltfOf(p.geom); if (!f) continue; let j; try { j = JSON.parse(fs.readFileSync(f)); } catch { continue; }
+    const nodes = j.nodes || []; const i = nodes.findIndex(n => (n.name || '').toLowerCase() === name.toLowerCase()); if (i < 0) continue;
+    const parent = {}; nodes.forEach((n, k) => (n.children || []).forEach(c => parent[c] = k));
+    const local = n => { if (n.matrix) return n.matrix; const [x, y, z, w] = n.rotation || [0, 0, 0, 1], t = n.translation || [0, 0, 0], s = n.scale || [1, 1, 1];
+      return [(1 - 2 * (y * y + z * z)) * s[0], (2 * (x * y + z * w)) * s[0], (2 * (x * z - y * w)) * s[0], 0, (2 * (x * y - z * w)) * s[1], (1 - 2 * (x * x + z * z)) * s[1], (2 * (y * z + x * w)) * s[1], 0, (2 * (x * z + y * w)) * s[2], (2 * (y * z - x * w)) * s[2], (1 - 2 * (x * x + y * y)) * s[2], 0, t[0], t[1], t[2], 1]; };
+    let m = local(nodes[i]), k = i; while (parent[k] !== undefined) { k = parent[k]; m = mul4(local(nodes[k]), m); }
+    return compose(p.matrix, m);
+  }
+  return null;
+}
+// one geometry (cdf/cga/cgf/skin) -> parts; returns the skeleton bones of a .cdf
+function expand(geom, pal, matrix, parts, missing, mtl, depth = 0) {
+  const g = findGeom(geom); if (!g) { missing.push('file ' + stem(geom)); return {}; }
+  let bones = {};
+  if (g.rel.endsWith('.cdf') && depth < 3) {
+    const x = cryxml(g.file); const cmtl = mtl || mtlFor(g.rel);
     const md = [...iter(x, 'Model')][0]; const chr = md && find(md.attrs.File);
     if (chr) try { bones = chrBones(chr); } catch (e) { missing.push('skeleton'); }
+    let n = 0;
     for (const a of iter(x, 'Attachment')) {
-      if (!a.attrs.Binding) continue;
-      const p = { geom: a.attrs.Binding, mtl: /\.(skin|chr)$/i.test(a.attrs.Binding) ? wmtl : (mtlFor(a.attrs.Binding) && !norm(a.attrs.Binding).startsWith(path.posix.dirname(norm(M.geom))) ? mtlFor(a.attrs.Binding) : wmtl), pal: wpal };
-      const b = a.attrs.Type === 'CA_BONE' && a.attrs.BoneName && bones[a.attrs.BoneName];
-      if (b && a.attrs.BoneName !== 'root') p.matrix = boneMatrix(b);
-      parts.push(p);
+      const bind = a.attrs.Binding; if (!bind) continue;
+      const b = a.attrs.Type === 'CA_BONE' && a.attrs.BoneName && a.attrs.BoneName !== 'root' ? boneLookup(bones, a.attrs.BoneName) : null;
+      const own = !/\.(skin|chr)$/i.test(bind) && !norm(bind).startsWith(path.posix.dirname(g.rel) + '/') ? mtlFor(bind) : null;
+      if (/\.cdf$/i.test(bind)) expand(bind, pal, compose(matrix, b ? boneMatrix(b) : null), parts, missing, null, depth + 1);
+      else parts.push({ geom: bind, mtl: own || cmtl, pal, matrix: compose(matrix, b ? boneMatrix(b) : null) });
+      n++;
     }
-    if (!parts.length && md) parts.push({ geom: md.attrs.File, mtl: wmtl, pal: wpal });
-  } else parts.push({ geom: M.geom, mtl: wmtl, pal: wpal });
+    if (md && md.attrs.File && !/\.chr$/i.test(md.attrs.File)) parts.push({ geom: md.attrs.File, mtl: cmtl, pal, matrix });   // rigid (.cga) weapons
+    else if (!n && md) parts.push({ geom: md.attrs.File, mtl: cmtl, pal, matrix });
+  } else parts.push({ geom: g.rel, mtl: mtl || mtlFor(g.rel), pal, matrix });
+  return bones;
+}
+function partsOf(M, PAL, gltfOf) {
+  const parts = [], missing = []; const wpal = PAL[M.palette] || null;
+  if (!findGeom(M.geom)) return { parts, missing: ['not in the game files: ' + M.geom], absent: true };
+  const bones = expand(M.geom, wpal, null, parts, missing);
+  const main = parts.slice();
   for (const a of M.attach || []) {
-    const b = bones[a.helper]; if (!b) { missing.push(a.port); continue; }
-    parts.push({ geom: a.geom, mtl: mtlFor(a.geom), pal: PAL[a.palette] || wpal, matrix: boneMatrix(b), port: a.port });
+    const b = boneLookup(bones, a.helper) || boneLookup(bones, a.port);
+    const m = b ? boneMatrix(b) : gltfHelper(main, a.helper, gltfOf) || gltfHelper(main, a.port, gltfOf);
+    if (!m) { if (gltfOf) missing.push(`${a.port} (helper ${a.helper}; bones: ${Object.keys(bones).slice(0, 60).join(' ')})`); else missing.push(a.port); continue; }
+    expand(a.geom, PAL[a.palette] || wpal, m, parts, missing);
   }
   return { parts, missing };
 }
@@ -344,7 +380,7 @@ if (cmd === 'plan') {
   for (const M of man.models) {
     const { parts } = partsOf(M, man.palettes);
     for (const p of parts) {
-      const f = find(p.geom); if (f) models.add(f);
+      const f = findGeom(p.geom); if (f && f.file) models.add(f.file);
       const MAT = loadMtl(p.mtl);
       for (const n of Object.keys(MAT)) { const d = matDesc(MAT, n, p.pal); if (d && d !== 'hide') for (const t of [d.tex, d.normal, d.ao]) if (t) tex.add(norm(t.rel).replace(/\.[a-z0-9]+$/, '.dds')); }
     }
@@ -401,12 +437,23 @@ function cleanPart(file, i, part, work) {
 }
 
 const work = path.join(OUT, '_work');
+// small pack of the source files of models that need a closer look (sent back to Claude in the zip)
+function debugPack(M, parts) {
+  try {
+    const d = path.join(OUT, '_debug', M.id); fs.mkdirSync(d, { recursive: true });
+    const g = findGeom(M.geom); if (g && g.file && g.rel.endsWith('.cdf')) fs.writeFileSync(path.join(d, 'cdf.json'), JSON.stringify(cryxml(g.file), null, 1));
+    for (const p of parts) { const f = gltfOf(p.geom); if (!f) continue; const j = JSON.parse(fs.readFileSync(f)); fs.copyFileSync(f, path.join(d, path.basename(f))); for (const b of j.buffers || []) try { fs.copyFileSync(path.join(path.dirname(f), decodeURIComponent(b.uri)), path.join(d, path.basename(b.uri))); } catch { } }
+    const chrs = []; if (g && g.file && g.rel.endsWith('.cdf')) for (const m of iter(cryxml(g.file), 'Model')) { const c = find(m.attrs.File); if (c) { fs.copyFileSync(c, path.join(d, path.basename(c))); chrs.push(Object.keys(chrBones(c))); } }
+    fs.writeFileSync(path.join(d, 'parts.json'), JSON.stringify({ parts, bones: chrs }, null, 1));
+  } catch (e) { }
+}
 let n = 0;
 for (const M of man.models) {
   n++; const id = M.id; process.stdout.write(`[${n}/${man.models.length}] ${M.name || id} ... `);
   try {
     fs.rmSync(work, { recursive: true, force: true }); fs.mkdirSync(work, { recursive: true });
-    const { parts, missing } = partsOf(M, man.palettes);
+    const { parts, missing, absent } = partsOf(M, man.palettes, gltfOf);
+    if (absent) throw new Error(missing[0]);
     const ok = parts.map(p => ({ ...p, gltf: gltfOf(p.geom) })).filter(p => { if (!p.gltf) missing.push('no glTF for ' + stem(p.geom)); return p.gltf; });
     if (!ok.length) throw new Error('nothing converted');
     const cleaned = ok.map((p, i) => cleanPart(p.gltf, i, p, work));
@@ -435,6 +482,7 @@ for (const M of man.models) {
     const of = path.join(OUT, id + '.glb'); await io.write(of, doc);
     const kb = Math.round(fs.statSync(of).size / 1024); console.log(`${kb} KB${missing.length ? '  (missing: ' + missing.join(', ') + ')' : ''}`);
     report.push({ id, name: M.name, classes: M.classes, kb, parts: ok.length, missing });
+    if (missing.some(x => !/^no glTF for ammo/.test(x)) || ok.some(p => /\.cga$/i.test(norm(p.geom)))) debugPack(M, ok);
   } catch (e) { console.log('FAILED: ' + e.message); report.push({ id, name: M.name, classes: M.classes, error: e.message }); }
 }
 fs.rmSync(work, { recursive: true, force: true });

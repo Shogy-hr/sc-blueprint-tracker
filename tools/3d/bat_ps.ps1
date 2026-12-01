@@ -159,6 +159,10 @@ foreach ($m in $mm) {
   $n++; $bn = [IO.Path]::GetFileNameWithoutExtension($m).ToLower(); if ($have[$bn]) { continue }
   Say ("  model {0}/{1}  {2}" -f $n, $mm.Count, (Split-Path $m -Leaf)) DarkGray
   & $cgf $m -objectdir $data -gltf -pp -out $gl 2>&1 | ForEach-Object { Log "$_" }
+  if (-not (Get-ChildItem $gl -Recurse -Filter "$bn.gltf" -File -ErrorAction SilentlyContinue)) {   # some Greycat tools fail on their textures: retry without
+    Log "retry without textures: $m"
+    & $cgf $m -objectdir $data -gltf -pp -notex -out $gl 2>&1 | ForEach-Object { Log "$_" }
+  }
 }
 
 # ---- 7) build the web models
