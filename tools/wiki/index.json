@@ -1895,6 +1895,13 @@
 "checked": 1795916397,
 "s": 1795916397
 },
+"Custodian \"Big Boss\" SMG": {
+"checked": 1796104150,
+"f": "adf4a663e8151db5",
+"file": "Custodian_\"Big_Boss\"_SMG.png",
+"page": "Custodian \"Big Boss\" SMG",
+"url": "https://media.starcitizen.tools/thumb/c/cd/Custodian_%22Big_Boss%22_SMG.png/640px-Custodian_%22Big_Boss%22_SMG.png.webp?oqr67"
+},
 "Custodian \"Boneyard\" SMG": {
 "checked": 1794185695,
 "f": "ca65123e5137df15",
@@ -2181,6 +2188,10 @@
 "Deterrent": {
 "checked": 1795872359,
 "s": 1795872359
+},
+"Devastator \"Brimstone\" Shotgun": {
+"checked": 1796104150,
+"s": 1796104150
 },
 "Devastator \"Desert Shadow\" Shotgun": {
 "checked": 1794185695,
@@ -4892,6 +4903,13 @@
 "checked": 1795916397,
 "s": 1795937956
 },
+"P4-AR \"Blacklist\" Rifle": {
+"checked": 1796104150,
+"f": "687beebb609762e4",
+"file": "P4-AR_Blacklist.png",
+"page": "P4-AR \"Blacklist\" Rifle",
+"url": "https://media.starcitizen.tools/thumb/a/a2/P4-AR_Blacklist.png/640px-P4-AR_Blacklist.png.webp?nkagr"
+},
 "P4-AR \"Desert Shadow\" Rifle": {
 "checked": 1794185695,
 "f": "a64c49d2f2d9f4d2",
@@ -5934,6 +5952,13 @@
 "file": "SW16BR3_Shredder_-_Shop_Display_Cutout.jpg",
 "page": "SW16BR3 \"Shredder\" Repeater",
 "url": "https://media.starcitizen.tools/thumb/d/df/SW16BR3_Shredder_-_Shop_Display_Cutout.jpg/600px-SW16BR3_Shredder_-_Shop_Display_Cutout.jpg.webp?7jljd"
+},
+"Salvo Esteban Frag Pistol": {
+"checked": 1796104150,
+"f": "977d0c40550c7344",
+"file": "Salvo_Esteban_-_InGame_Cutout_-_Mesh_BG.jpg",
+"page": "Salvo Esteban Frag Pistol",
+"url": "https://media.starcitizen.tools/thumb/0/03/Salvo_Esteban_-_InGame_Cutout_-_Mesh_BG.jpg/640px-Salvo_Esteban_-_InGame_Cutout_-_Mesh_BG.jpg.webp?elpxm"
 },
 "Salvo Frag Pistol": {
 "checked": 1796097715,
