@@ -278,6 +278,7 @@ function debugPack(M, parts) {
     for (const p of parts) { const f = gltfOf(p.geom); if (!f) continue; const j = JSON.parse(fs.readFileSync(f)); fs.copyFileSync(f, path.join(d, path.basename(f))); for (const b of j.buffers || []) try { fs.copyFileSync(path.join(path.dirname(f), decodeURIComponent(b.uri)), path.join(d, path.basename(b.uri))); } catch { } }
     const chrs = []; if (g && g.file && g.rel.endsWith('.cdf')) for (const m of iter(cryxml(g.file), 'Model')) { const c = find(m.attrs.File); if (c) { fs.copyFileSync(c, path.join(d, path.basename(c))); chrs.push(Object.keys(chrBones(c))); } }
     for (const p of parts) { const dd = path.posix.dirname(norm(p.geom)); for (const [r, f] of IDX) if (r.startsWith(dd + '/') && r.endsWith('.mtl') && r.split('/').length === dd.split('/').length + 1) try { fs.writeFileSync(path.join(d, path.basename(f) + '.json'), JSON.stringify(cryxml(f))); } catch { } }
+    for (const f of [M.mtl && find(M.mtl), ...parts.map(p => p.mtl)]) if (f) try { fs.writeFileSync(path.join(d, 'used_' + path.basename(f) + '.json'), JSON.stringify(cryxml(f))); } catch { }
     fs.writeFileSync(path.join(d, 'parts.json'), JSON.stringify({ parts, bones: chrs }, null, 1));
   } catch (e) { }
 }
@@ -363,7 +364,7 @@ for (const M of man.models) {
     if (Object.keys(V).length) fs.writeFileSync(path.join(GOUT, id + '.v.json'), JSON.stringify(V));
     const kb = Math.round(fs.statSync(of).size / 1024); console.log(`${kb} KB${missing.length ? '  (missing: ' + missing.join(', ') + ')' : ''}`);
     report.push({ id, name: M.name, kind: M.kind || 'weapon', classes: M.classes, kb, parts: ok.length, missing });
-    if (missing.some(x => !/^no glTF for ammo|^material file /.test(x))) debugPack(M, ok);
+    if (missing.some(x => !/^no glTF for ammo|^material file /.test(x)) || (man.debug || []).includes(id)) debugPack(M, ok);
   } catch (e) { console.log('FAILED: ' + e.message); report.push({ id, name: M.name, classes: M.classes, error: e.message }); }
 }
 fs.rmSync(work, { recursive: true, force: true });
