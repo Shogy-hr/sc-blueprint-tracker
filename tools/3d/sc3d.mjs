@@ -166,7 +166,7 @@ function expand(geom, pal, matrix, parts, missing, mtl, depth = 0) {
       const b = a.attrs.Type === 'CA_BONE' && a.attrs.BoneName && a.attrs.BoneName !== 'root' ? boneLookup(bones, a.attrs.BoneName) : null;
       const own = !/\.(skin|chr)$/i.test(bind) && !norm(bind).startsWith(path.posix.dirname(g.rel) + '/') ? mtlFor(bind) : null;
       if (/\.cdf$/i.test(bind)) expand(bind, pal, compose(matrix, b ? boneMatrix(b) : null), parts, missing, null, depth + 1);
-      else parts.push({ geom: bind, mtl: (a.attrs.Material && find(a.attrs.Material)) || own || cmtl, pal, matrix: compose(matrix, b ? boneMatrix(b) : null) });
+      else parts.push({ geom: bind, mtl: (own ? null : mtl) || (a.attrs.Material && find(a.attrs.Material)) || own || cmtl, pal, matrix: compose(matrix, b ? boneMatrix(b) : null) });   // the item's own material file (colour variant) wins for its own parts
       n++;
     }
     if (md && md.attrs.File && !/\.chr$/i.test(md.attrs.File)) parts.push({ geom: md.attrs.File, mtl: cmtl, pal, matrix });   // rigid (.cga) weapons
