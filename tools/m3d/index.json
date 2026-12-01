@@ -1404,5 +1404,36 @@
  },
  "Zenith \"Thunderstrike\" Laser Sniper Rifle": {
   "f": "esnp_fps_volt_zenith__volt_sniper_energy_01_tint03"
+ },
+ "Vendetta HMG": {
+  "f": "apar_hmg_ballistic_01"
+ },
+ "Vendetta \"Snow Camo\" HMG": {
+  "f": "apar_hmg_ballistic_01__apar_hmg_ballistic_01_collector01",
+  "tmp": 1
+ },
+ "Vendetta \"Siegebreaker\" HMG": {
+  "f": "apar_hmg_ballistic_01__apar_hmg_ballistic_01_mr01",
+  "tmp": 1
+ },
+ "Vendetta \"Stronghold\" HMG": {
+  "f": "apar_hmg_ballistic_01__apar_hmg_ballistic_01_mr02",
+  "tmp": 1
+ },
+ "Vendetta \"SteelTek\" HMG": {
+  "f": "apar_hmg_ballistic_01__apar_hmg_ballistic_01_store01",
+  "tmp": 1
+ },
+ "Vendetta \"Trencher\" HMG": {
+  "f": "apar_hmg_ballistic_01__apar_hmg_ballistic_01_tint01",
+  "tmp": 1
+ },
+ "Vendetta \"Darkstalker\" HMG": {
+  "f": "apar_hmg_ballistic_01__apar_hmg_ballistic_01_tint02",
+  "tmp": 1
+ },
+ "Vendetta \"Brightstar\" HMG": {
+  "f": "apar_hmg_ballistic_01__apar_hmg_ballistic_01_tint03",
+  "tmp": 1
  }
 }

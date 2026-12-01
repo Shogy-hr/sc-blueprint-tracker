@@ -290,7 +290,7 @@ function mtlFor(geom) {
 }
 // material description (plain object) for one sub-material name; textures = {rel, kind}
 function matDesc(MAT, name, pal) {
-  const m = MAT[name]; if (!m) return process.env.SC3D_GREY ? { name, color: [.5, .5, .5, 1], metal: 0, rough: .5 } : null;
+  const m = MAT[name]; name = (m && m.attrs.Name) || name; if (!m) return process.env.SC3D_GREY ? { name, color: [.5, .5, .5, 1], metal: 0, rough: .5 } : null;
   const sh = (m.attrs.Shader || '').toLowerCase(); const T = {}; for (const t of iter(m, 'Texture')) T[t.attrs.Map] = t.attrs.File;
   if (sh === 'nodraw' || name.toLowerCase() === 'proxy') return 'hide';
   if (sh === 'meshdecal') {
@@ -306,7 +306,13 @@ function matDesc(MAT, name, pal) {
   let d = f3(m.attrs.Diffuse, [.5, .5, .5]); if (sh === 'displayscreen') d = [.02, .05, .06];
   return { name, color: [...d, 1], metal: 0, rough: .5, tex: T.TexSlot1 ? { rel: T.TexSlot1, kind: 'color' } : null };
 }
-function loadMtl(p) { const MAT = {}; if (p) try { for (const m of iter(cryxml(p), 'Material')) if (m.attrs.Name) MAT[m.attrs.Name] = m; } catch { } return MAT; }
+function loadMtl(p) {
+  const MAT = {}; if (p) try {
+    const subs = []; for (const m of iter(cryxml(p), 'Material')) if (m.attrs.Name) { MAT[m.attrs.Name] = m; subs.push(m); }
+    // cgf-converter names the materials material0, material1… when it could not read the file: same order as the sub-materials
+    subs.forEach((m, i) => { if (!MAT['material' + i]) MAT['material' + i] = m; });
+  } catch { } return MAT;
+}
 
 // ---------- one model -> list of parts {geomRel, mtl, pal, matrix}
 const C = [[1, 0, 0], [0, 0, 1], [0, -1, 0]];   // game Z-up -> glTF Y-up
@@ -351,7 +357,7 @@ function expand(geom, pal, matrix, parts, missing, mtl, depth = 0) {
       const b = a.attrs.Type === 'CA_BONE' && a.attrs.BoneName && a.attrs.BoneName !== 'root' ? boneLookup(bones, a.attrs.BoneName) : null;
       const own = !/\.(skin|chr)$/i.test(bind) && !norm(bind).startsWith(path.posix.dirname(g.rel) + '/') ? mtlFor(bind) : null;
       if (/\.cdf$/i.test(bind)) expand(bind, pal, compose(matrix, b ? boneMatrix(b) : null), parts, missing, null, depth + 1);
-      else parts.push({ geom: bind, mtl: own || cmtl, pal, matrix: compose(matrix, b ? boneMatrix(b) : null) });
+      else parts.push({ geom: bind, mtl: (a.attrs.Material && find(a.attrs.Material)) || own || cmtl, pal, matrix: compose(matrix, b ? boneMatrix(b) : null) });
       n++;
     }
     if (md && md.attrs.File && !/\.chr$/i.test(md.attrs.File)) parts.push({ geom: md.attrs.File, mtl: cmtl, pal, matrix });   // rigid (.cga) weapons
