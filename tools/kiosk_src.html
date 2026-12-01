@@ -575,8 +575,9 @@ const POOLS=CAT.pools, MODS=CAT.mods, MATS=CAT.mats;
 const ITEMS=CAT.items.map((a,i)=>({i,n:a[0],c:a[1],s:a[2],z:a[3],g:a[4],t:a[5],r:a[6],p:a[7],def:!!a[8],x:a[9],xt:a[10],u:a[11]||"",gn:a[12]||"",nn:!!a[13],lc:a[0].toLowerCase()}));
 const IMG=JSON.parse($("#imgs").textContent);
 let SHOP={};try{SHOP=JSON.parse($("#shops").textContent)}catch(e){}   /* {name:[[terminal,location,system,price,date],...]} cheapest first; UEX community prices */
-let M3D={v:"",i:{}};try{M3D=JSON.parse($("#m3d").textContent)}catch(e){}   /* {item name:[model id, 1 = colour variant shown in base colours]}; models in 3d/*.glb */
+let M3D={v:"",i:{}};try{M3D=JSON.parse($("#m3d").textContent)}catch(e){}   /* {item name:[model id, 0 | variant class (colours from 3d/<id>.v.json) | 1 = variant shown in base colours]}; models in 3d/*.glb */
 let V3ON=true;try{V3ON=localStorage.getItem("scbp-3d")!=="0"}catch(e){}
+const VJ={};   /* colour variants per model: 3d/<id>.v.json {class:{n:name,m:{material:[r,g,b,metal,rough]}}} */
 let V3=null;   /* the open 3D viewer {n, box, api, ok}; kept while the same item stays open */
 function drop3d(){if(V3){try{V3.api&&V3.api.dispose()}catch(e){}V3.box.remove();V3=null}}
 function hero3d(it){const h=$("#hero"),m=it&&M3D.i[it.n];if(!h||!m){drop3d();return}
@@ -584,12 +585,13 @@ function hero3d(it){const h=$("#hero"),m=it&&M3D.i[it.n];if(!h||!m){drop3d();ret
   b.onclick=()=>{V3ON=!V3ON;try{localStorage.setItem("scbp-3d",V3ON?"1":"0")}catch(e){}if(!V3ON)drop3d();renderDetail()};h.appendChild(b);
   if(!V3ON){drop3d();return}
   h.classList.add("has3d");
-  if(m[1]){const v=document.createElement("span");v.className="m3v";v.textContent=T("m3dVar");h.appendChild(v)}
+  if(m[1]===1){const v=document.createElement("span");v.className="m3v";v.textContent=T("m3dVar");h.appendChild(v)}
   if(V3&&V3.n===it.n){h.appendChild(V3.box);if(V3.ok)h.classList.add("m3ok");return}
   drop3d();const box=document.createElement("div");box.className="m3d";box.title=T("m3dT");box.innerHTML=`<span class="m3msg">${T("m3dLoad")}</span>`;h.appendChild(box);
   const cur=V3={n:it.n,box,api:null,ok:0};const msg=t=>{const e=box.querySelector(".m3msg");if(e)e.textContent=t};
-  (window.__v3||(window.__v3=import("./vendor/viewer3d.js?v="+M3D.v))).then(mod=>{if(V3!==cur)return;
-    cur.api=mod.mount(box,"3d/"+m[0]+".glb?v="+M3D.v,{onProgress:p=>msg(T("m3dLoad")+" "+Math.round(p*100)+" %"),
+  const vj=typeof m[1]==="string"?(VJ[m[0]]||(VJ[m[0]]=fetch("3d/"+m[0]+".v.json?v="+M3D.v).then(r=>r.ok?r.json():{}).catch(()=>({})))):Promise.resolve(null);
+  Promise.all([window.__v3||(window.__v3=import("./vendor/viewer3d.js?v="+M3D.v)),vj]).then(([mod,vd])=>{if(V3!==cur)return;
+    cur.api=mod.mount(box,"3d/"+m[0]+".glb?v="+M3D.v,{patch:vd&&vd[m[1]]?vd[m[1]].m:null,onProgress:p=>msg(T("m3dLoad")+" "+Math.round(p*100)+" %"),
       onLoad:()=>{cur.ok=1;const e=box.querySelector(".m3msg");if(e)e.remove();const hh=$("#hero");if(hh&&V3===cur)hh.classList.add("m3ok")},
       onError:()=>{msg(T("m3dErr"));box.classList.add("err")}});
     box.addEventListener("dblclick",()=>cur.api&&cur.api.reset())}).catch(()=>{msg(T("m3dErr"));box.classList.add("err")})}

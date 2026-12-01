@@ -169,7 +169,8 @@ function expand(geom, pal, matrix, parts, missing, mtl, depth = 0) {
 function partsOf(M, PAL, gltfOf) {
   const parts = [], missing = []; const wpal = PAL[M.palette] || null;
   if (!findGeom(M.geom)) return { parts, missing: ['not in the game files: ' + M.geom], absent: true };
-  const bones = expand(M.geom, wpal, null, parts, missing);
+  const bones = expand(M.geom, wpal, null, parts, missing, M.mtl ? find(M.mtl) : null);
+  parts.forEach(p => p.body = true);
   const main = parts.slice();
   for (const a of M.attach || []) {
     const b = boneLookup(bones, a.helper) || boneLookup(bones, a.port);
@@ -285,9 +286,9 @@ for (const M of man.models) {
     for (const mesh of root.listMeshes()) for (const prim of mesh.listPrimitives()) {
       const old = prim.getMaterial(); const k = old && /^p(\d+)\|(\d+)$/.exec(old.getName()); const d = k ? descs[+k[1]][+k[2]] : null;
       if (!d || d === 'hide') { prim.dispose(); continue; }
-      const key = JSON.stringify(d); let mat = made.get(key);
+      const key = k[1] + '|' + JSON.stringify(d); let mat = made.get(key);
       if (!mat) {
-        mat = doc.createMaterial(d.name).setBaseColorFactor(d.color).setMetallicFactor(d.metal).setRoughnessFactor(d.rough);
+        mat = doc.createMaterial(`m${k[1]}_${d.name}`).setBaseColorFactor(d.color).setMetallicFactor(d.metal).setRoughnessFactor(d.rough);
         const ct = await texture(doc, tcache, d.tex); if (ct) mat.setBaseColorTexture(ct);
         const nt = await texture(doc, tcache, d.normal); if (nt) mat.setNormalTexture(nt);
         const at = await texture(doc, tcache, d.ao); if (at) mat.setOcclusionTexture(at);
@@ -300,6 +301,19 @@ for (const M of man.models) {
     await doc.transform(F.unpartition(), F.prune(), F.dedup(), F.weld(),
       F.textureCompress({ encoder: sharp, targetFormat: 'webp', resize: [1024, 1024], quality: 85 }), F.meshopt({ encoder: MeshoptEncoder, level: 'medium' }));
     const of = path.join(OUT, id + '.glb'); await io.write(of, doc);
+    // colour variants: same model, other material file and/or palette -> colour of every body material, by glTF material name
+    const V = {}, base = JSON.stringify([M.palette || '', norm(M.mtl || '')]);
+    for (const [cls, [vname, vpal, vmtl]] of Object.entries(M.classes || {})) {
+      if (!vname || JSON.stringify([vpal || '', norm(vmtl || '')]) === base) continue;
+      const pal = man.palettes[vpal] || null, patch = {};
+      ok.forEach((p, i) => {
+        if (!p.body) return;
+        const MAT = loadMtl((vmtl && find(vmtl)) || p.mtl);
+        cleaned[i].names.forEach(nm => { const d = matDesc(MAT, nm, pal); if (d && d !== 'hide' && !d.blend && !d.tex) patch[`m${i}_${nm}`] = [...d.color.slice(0, 3).map(x => +x.toFixed(4)), d.metal, +d.rough.toFixed(3)]; });
+      });
+      V[cls] = { n: vname, m: patch };
+    }
+    if (Object.keys(V).length) fs.writeFileSync(path.join(OUT, id + '.v.json'), JSON.stringify(V));
     const kb = Math.round(fs.statSync(of).size / 1024); console.log(`${kb} KB${missing.length ? '  (missing: ' + missing.join(', ') + ')' : ''}`);
     report.push({ id, name: M.name, classes: M.classes, kb, parts: ok.length, missing });
     if (missing.some(x => !/^no glTF for ammo/.test(x)) || ok.some(p => /\.cga$/i.test(norm(p.geom)))) debugPack(M, ok);

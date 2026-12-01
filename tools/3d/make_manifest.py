@@ -10,7 +10,7 @@ for geom,cls in sorted(g.items()):
         if pg and pg in P: pals[pg]={k:P[pg][k] for k in 'ABC'}
     models.append({'id':re.sub(r'\.[a-z0-9]+$','',geom.split('/')[-1]),'name':v['name'] if good(base) else None,'geom':geom,'palette':v['palette'],
       'attach':[{'port':a['port'],'geom':a['geom'],'palette':a['palette'],'helper':(a['helper'] or [None])[0]} for a in v['attach']],
-      'classes':{c:[w[c]['name'],w[c]['palette']] for c in sorted(cls)}})
+      'classes':{c:[w[c]['name'],w[c]['palette'],w[c].get('mtl','')] for c in sorted(cls)},'mtl':v.get('mtl',''),'kind':v.get('kind','weapon')})
 ids=[m['id'] for m in models]; assert len(ids)==len(set(ids))
 json.dump({'models':models,'palettes':pals},open('manifest.json','w'),separators=(',',':'))
 print(len(models),'models',len(pals),'palettes',len(open('manifest.json').read())//1024,'KB')

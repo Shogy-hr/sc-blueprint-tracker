@@ -18,12 +18,22 @@ def comps(r):
         if c and c[0] == 'ptr': out.setdefault(d.sname(c[1]), c)
     return out
 def full(c): return d.inst(c[1], c[2], 0, True)
-def geom(cs):
-    g = cs.get('SGeometryResourceParams')
-    if not g: return None, None
-    g = full(g)['Geometry']['Geometry']
+def _pal(g):
     pal = (g.get('Palette') or {}).get('RootRecord')
-    return g['Geometry']['path'], (pal[1] if isinstance(pal, (list, tuple)) and len(pal) > 1 else None)
+    return pal[1] if isinstance(pal, (list, tuple)) and len(pal) > 1 else None
+def geom(cs, tag=''):
+    """geometry path, palette, material override; a colour variant picks a SubGeometry by its weapon geometryTags"""
+    g = cs.get('SGeometryResourceParams')
+    if not g: return None, None, ''
+    node = full(g)['Geometry']; base = node['Geometry']
+    path, pal, mtl = base['Geometry']['path'], _pal(base), (base.get('Material') or {}).get('path') or ''
+    if tag:
+        for sg in node.get('SubGeometry') or []:
+            if (sg.get('Tags') or '').lower() == tag.lower():
+                d = sg['Geometry']; path = d['Geometry']['path'] or path
+                pal = _pal(d) or pal; mtl = (d.get('Material') or {}).get('path') or mtl
+                break
+    return path, pal, mtl
 def name_of(cs):
     a = cs.get('SAttachableComponentParams')
     if not a: return None, None
@@ -32,12 +42,16 @@ def name_of(cs):
     return names.get(nk), ad.get('Type')
 out = {}
 for cls, r in ents.items():
-    if '/fps_weapons/' not in r['file'].lower(): continue
+    if '/fps_weapons/' not in r['file'].lower() and '/weapons/magazines/' not in r['file'].lower(): continue
     cs = comps(r)
-    path, pal = geom(cs)
+    wc = cs.get('SCItemWeaponComponentParams')
+    tag = (full(wc).get('geometryTags') or '') if wc else ''
+    path, pal, mtl = geom(cs, tag)
     if not path or not path.lower().endswith(('.cdf', '.cga', '.cgf')): continue
     nm, typ = name_of(cs)
-    if typ != 'WeaponPersonal': continue
+    if typ not in ('WeaponPersonal', 'WeaponAttachment'): continue
+    if typ == 'WeaponAttachment':   # magazines etc. as their own models (no ports)
+        out[cls] = {'name': nm, 'geom': path, 'palette': pal, 'mtl': mtl, 'attach': [], 'kind': 'attachment'}; continue
     helpers = {}
     pc = cs.get('SItemPortContainerComponentParams')
     if pc:
@@ -52,8 +66,8 @@ for cls, r in ents.items():
             ec = (e.get('entityClassName') or '').lower(); ref = e.get('entityClassReference')
             rr = ents.get(ec) or (byguid.get(ref[1]) if isinstance(ref, (list, tuple)) else None)
             if not rr: continue
-            g2, pal2 = geom(comps(rr))
+            g2, pal2, _m2 = geom(comps(rr))
             if g2: att.append({'port': e['itemPortName'], 'cls': rr['name'].split('.', 1)[1], 'geom': g2, 'palette': pal2, 'helper': helpers.get(e['itemPortName'])})
-    out[cls] = {'name': nm, 'geom': path, 'palette': pal, 'attach': att}
+    out[cls] = {'name': nm, 'geom': path, 'palette': pal, 'mtl': mtl, 'tag': tag, 'attach': att}
 json.dump(out, open(sys.argv[3], 'w'), indent=1)
 print(len(out), 'weapons;', sum(1 for v in out.values() if v['attach']), 'with default attachments')

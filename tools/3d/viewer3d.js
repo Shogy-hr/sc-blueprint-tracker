@@ -7,7 +7,14 @@ import { MeshoptDecoder } from 'three/examples/jsm/libs/meshopt_decoder.module.j
 
 const cache = new Map();
 let loader = null;
-export function mount(el, url, { onProgress, onLoad, onError, autoRotate = true } = {}) {
+// patch: {glTF material name: [r, g, b, metalness, roughness]} = colours of a colour variant
+export function recolor(root, patch) {
+  if (!patch) return;
+  root.traverse(o => { if (!o.isMesh) return; const ms = Array.isArray(o.material) ? o.material : [o.material];
+    const out = ms.map(m => { const p = m && patch[m.name]; if (!p) return m; const c = m.clone(); c.color.setRGB(p[0], p[1], p[2]); c.metalness = p[3]; c.roughness = p[4]; return c; });
+    o.material = Array.isArray(o.material) ? out : out[0]; });
+}
+export function mount(el, url, { onProgress, onLoad, onError, autoRotate = true, patch = null } = {}) {
   const R = new WebGLRenderer({ antialias: true, alpha: true });
   R.setPixelRatio(Math.min(devicePixelRatio || 1, 2)); R.toneMapping = ACESFilmicToneMapping; R.outputColorSpace = SRGBColorSpace;
   R.domElement.className = 'm3dc'; el.appendChild(R.domElement);
@@ -26,7 +33,7 @@ export function mount(el, url, { onProgress, onLoad, onError, autoRotate = true 
   };
   const ro = new ResizeObserver(() => { size(); }); ro.observe(el); size();
   if (!loader) loader = new GLTFLoader().setMeshoptDecoder(MeshoptDecoder);
-  const got = scene => { if (dead) return; model = scene.clone(); S.add(model); fit(); onLoad && onLoad(); };
+  const got = scene => { if (dead) return; model = scene.clone(); recolor(model, patch); S.add(model); fit(); onLoad && onLoad(); };
   if (cache.has(url)) got(cache.get(url));
   else loader.load(url, g => { cache.set(url, g.scene); got(g.scene); }, e => { if (e.total && onProgress) onProgress(e.loaded / e.total); }, e => { if (!dead && onError) onError(e); });
   R.setAnimationLoop(() => { O.update(); R.render(S, C); });
