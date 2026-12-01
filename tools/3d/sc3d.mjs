@@ -280,6 +280,8 @@ for (const M of man.models) {
   n++; const id = M.id; process.stdout.write(`[${n}/${man.models.length}] ${M.name || id} ... `);
   try {
     fs.rmSync(work, { recursive: true, force: true }); fs.mkdirSync(work, { recursive: true });
+    // weapons (+ magazines) and everything else go into two folders = two zips; components get smaller textures
+    const SMALL = !['weapon', 'attachment'].includes(M.kind || 'weapon'), GOUT = path.join(OUT, SMALL ? 'components' : 'weapons'); fs.mkdirSync(GOUT, { recursive: true });
     const { parts, missing, absent } = partsOf(M, man.palettes, gltfOf);
     if (absent) throw new Error(missing[0]);
     const ok = parts.map(p => ({ ...p, gltf: gltfOf(p.geom) })).filter(p => { if (!p.gltf) missing.push('no glTF for ' + stem(p.geom)); return p.gltf; });
@@ -316,8 +318,8 @@ for (const M of man.models) {
     ok.forEach((p, i) => { if (p.body && !seen.has(i)) missing.push('nothing visible in ' + stem(p.geom)); });
     for (const nd of root.listNodes()) if (nd.getSkin()) { nd.setSkin(null); for (const pr of nd.getMesh().listPrimitives()) for (const a of ['JOINTS_0', 'WEIGHTS_0', 'JOINTS_1', 'WEIGHTS_1']) if (pr.getAttribute(a)) pr.setAttribute(a, null); }
     await doc.transform(F.unpartition(), F.prune(), F.dedup(), F.weld(),
-      F.textureCompress({ encoder: sharp, targetFormat: 'webp', resize: [1024, 1024], quality: 85 }), F.meshopt({ encoder: MeshoptEncoder, level: 'medium' }));
-    const of = path.join(OUT, id + '.glb'); await io.write(of, doc);
+      F.textureCompress({ encoder: sharp, targetFormat: 'webp', resize: SMALL ? [512, 512] : [1024, 1024], quality: SMALL ? 80 : 85 }), F.meshopt({ encoder: MeshoptEncoder, level: 'medium' }));
+    const of = path.join(GOUT, id + '.glb'); await io.write(of, doc);
     // colour variants: same model, other material file and/or palette -> colour of every body material, by glTF material name
     const V = {}, base = JSON.stringify([M.palette || '', norm(M.mtl || '')]);
     for (const [cls, [vname, vpal, vmtl]] of Object.entries(M.classes || {})) {
@@ -334,12 +336,14 @@ for (const M of man.models) {
       });
       V[cls] = pattern ? { n: vname, m: patch, p: 1 } : { n: vname, m: patch };
     }
-    if (Object.keys(V).length) fs.writeFileSync(path.join(OUT, id + '.v.json'), JSON.stringify(V));
+    if (Object.keys(V).length) fs.writeFileSync(path.join(GOUT, id + '.v.json'), JSON.stringify(V));
     const kb = Math.round(fs.statSync(of).size / 1024); console.log(`${kb} KB${missing.length ? '  (missing: ' + missing.join(', ') + ')' : ''}`);
-    report.push({ id, name: M.name, classes: M.classes, kb, parts: ok.length, missing });
-    if (missing.some(x => !/^no glTF for ammo/.test(x)) || ok.some(p => /\.cga$/i.test(norm(p.geom)))) debugPack(M, ok);
+    report.push({ id, name: M.name, kind: M.kind || 'weapon', classes: M.classes, kb, parts: ok.length, missing });
+    if (missing.some(x => !/^no glTF for ammo|^material file /.test(x))) debugPack(M, ok);
   } catch (e) { console.log('FAILED: ' + e.message); report.push({ id, name: M.name, classes: M.classes, error: e.message }); }
 }
 fs.rmSync(work, { recursive: true, force: true });
-fs.writeFileSync(path.join(OUT, 'index.json'), JSON.stringify({ made: new Date().toISOString(), models: report }, null, 1));
+const IDXJ = JSON.stringify({ made: new Date().toISOString(), models: report }, null, 1);
+fs.writeFileSync(path.join(OUT, 'index.json'), IDXJ);
+for (const g of ['weapons', 'components']) if (fs.existsSync(path.join(OUT, g))) fs.writeFileSync(path.join(OUT, g, 'index.json'), IDXJ);
 console.log(`done: ${report.filter(r => !r.error).length}/${report.length} models -> ${OUT}`);

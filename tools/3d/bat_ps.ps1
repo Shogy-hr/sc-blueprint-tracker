@@ -86,23 +86,27 @@ if (-not (Test-Path "$sc3d\node_modules\sharp")) {
   if (-not (Test-Path "$sc3d\node_modules\sharp")) { Say "Installing the libraries failed - see SC_3D_log.txt" Red; Read-Host "Enter to close"; exit 1 }
 }
 
-# ---- 3) take the weapon files out of Data.p4k (once per game patch)
+# ---- 3) take the needed folders out of Data.p4k (once per game patch; new folders are added to the cache)
 $stampF = Join-Path $cache "stamp.txt"; $gi = Get-Item $P4k; $stamp = "$($gi.Length) $($gi.LastWriteTimeUtc.Ticks)"
-$data = Join-Path $cache "Data"
-if (-not (Test-Path $stampF) -or (Get-Content $stampF -Raw).Trim() -ne $stamp -or -not (Test-Path $data)) {
+$data = Join-Path $cache "Data"; $doneF = Join-Path $cache "extracted.txt"
+if (-not (Test-Path $stampF) -or (Get-Content $stampF -Raw).Trim() -ne $stamp) {
   if (Test-Path $data) { Remove-Item $data -Recurse -Force }
   if (Test-Path "$cache\gltf") { Remove-Item "$cache\gltf" -Recurse -Force }
-  Push-Location $cache
-  foreach ($f in @("objects/fps_weapons/", "materials/layers/")) {
-    Say "Extracting $f from Data.p4k (the first time this takes a while) ..."
+  if (Test-Path $doneF) { Remove-Item $doneF -Force }
+  Set-Content $stampF $stamp
+}
+$done = @{}; if (Test-Path $doneF) { Get-Content $doneF | ForEach-Object { $done[$_] = 1 } }
+$filters = @("objects/fps_weapons/", "materials/layers/") + @((Get-Content "$sc3d\manifest.json" -Raw | ConvertFrom-Json).extract)
+$todo = @($filters | Where-Object { $_ -and -not $done[$_] })
+if ($todo.Count) {
+  Push-Location $cache; $n = 0
+  foreach ($f in $todo) {
+    $n++; Say ("Extracting {0}/{1}: {2} (the first time this takes a while) ..." -f $n, $todo.Count, $f)
     & $unp4k $P4k $f 2>&1 | ForEach-Object { Log "$_" }
-  }
-  if (-not (Test-Path $data)) {   # other slash style
-    foreach ($f in @("objects\fps_weapons\", "materials\layers\")) { & $unp4k $P4k $f 2>&1 | ForEach-Object { Log "$_" } }
+    Add-Content $doneF $f
   }
   Pop-Location
   if (-not (Test-Path $data)) { Say "Nothing was extracted - send Claude the file SC_3D_log.txt" Red; Read-Host; exit 1 }
-  Set-Content $stampF $stamp
 } else { Say "Game files already extracted for this patch (cache)." DarkGray }
 $dataSize = (Get-ChildItem $data -Recurse -File | Measure-Object Length -Sum).Sum / 1GB
 Say ("Extracted: {0:N1} GB in 'cache'" -f $dataSize)
@@ -137,6 +141,14 @@ function Shrink($png, $max) {
   } catch { Log "shrink failed $png $_" }
 }
 $files = @{}; Get-ChildItem $data -Recurse -Filter *.dds -File | ForEach-Object { $files[$_.FullName.Substring($data.Length + 1).Replace('\', '/').ToLower()] = $_.FullName }
+# textures that live in other folders (shared ship textures etc.): take those folders out too, once
+$tdirs = @($need.textures | Where-Object { -not $files[$_] -and $_ -notmatch '^\$' } | ForEach-Object { ($_ -replace '/[^/]+$', '') + '/' } | Sort-Object -Unique | Where-Object { -not $done[$_] } | Select-Object -First 60)
+if ($tdirs.Count) {
+  Push-Location $cache; $n = 0
+  foreach ($f in $tdirs) { $n++; Say ("Extracting textures {0}/{1}: {2}" -f $n, $tdirs.Count, $f) DarkGray; & $unp4k $P4k $f 2>&1 | ForEach-Object { Log "$_" }; Add-Content $doneF $f }
+  Pop-Location
+  $files = @{}; Get-ChildItem $data -Recurse -Filter *.dds -File | ForEach-Object { $files[$_.FullName.Substring($data.Length + 1).Replace('\', '/').ToLower()] = $_.FullName }
+}
 $n = 0; $made = 0; $tt = @($need.textures)
 foreach ($rel in $tt) {
   $n++; if ($n % 25 -eq 0) { Say ("  textures {0}/{1}" -f $n, $tt.Count) DarkGray }
@@ -172,12 +184,18 @@ if (Test-Path $web) { Remove-Item $web -Recurse -Force }
 Say "Building web models ..."
 & $node "$sc3d\sc3d.mjs" build $data $gl "$sc3d\manifest.json" $web 2>&1 | Tee-Object -FilePath (Join-Path $cache "build.txt")
 Get-Content (Join-Path $cache "build.txt") | ForEach-Object { Log "$_" }
-Copy-Item $log $web -ErrorAction SilentlyContinue
-$zip = Join-Path $here "SC_3D_web.zip"; if (Test-Path $zip) { Remove-Item $zip -Force }
-Compress-Archive -Path "$web\*" -DestinationPath $zip -CompressionLevel Optimal
 $mins = [int]((Get-Date) - $t0).TotalMinutes
-Say ("DONE in {0} min: {1}  ({2:N0} MB)" -f $mins, $zip, ((Get-Item $zip).Length / 1MB)) Green
-Say "Send SC_3D_web.zip to Claude. The 'cache' folder makes the next run fast; you may delete it." Green
+$zips = @()
+foreach ($g in @("weapons", "components")) {
+  $gd = Join-Path $web $g; if (-not (Test-Path $gd)) { continue }
+  Copy-Item $log $gd -ErrorAction SilentlyContinue
+  if ($g -eq "weapons" -and (Test-Path "$web\_debug")) { Copy-Item "$web\_debug" $gd -Recurse -Force }
+  $zip = Join-Path $here ("SC_3D_" + $g + ".zip"); if (Test-Path $zip) { Remove-Item $zip -Force }
+  Compress-Archive -Path "$gd\*" -DestinationPath $zip -CompressionLevel Optimal; $zips += $zip
+  Say ("{0}  ({1:N0} MB)" -f $zip, ((Get-Item $zip).Length / 1MB)) Green
+}
+Say ("DONE in {0} min. Send the zip file(s) above to Claude. The 'cache' folder makes the next run fast; you may delete it." -f $mins) Green
+$zip = $zips | Select-Object -Last 1
 Start-Process explorer.exe "/select,`"$zip`""
 Read-Host "Enter to close"
 exit
