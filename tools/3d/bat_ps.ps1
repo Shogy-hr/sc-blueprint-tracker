@@ -186,7 +186,7 @@ Say "Building web models ..."
 Get-Content (Join-Path $cache "build.txt") | ForEach-Object { Log "$_" }
 $mins = [int]((Get-Date) - $t0).TotalMinutes
 $zips = @()
-foreach ($g in @("weapons", "components")) {
+foreach ($g in @("weapons", "components", "armor")) {
   $gd = Join-Path $web $g; if (-not (Test-Path $gd)) { continue }
   Copy-Item $log $gd -ErrorAction SilentlyContinue
   if ($g -eq "weapons" -and (Test-Path "$web\_debug")) { Copy-Item "$web\_debug" $gd -Recurse -Force }

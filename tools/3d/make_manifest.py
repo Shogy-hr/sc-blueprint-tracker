@@ -1,5 +1,5 @@
 import json,collections,re
-w=json.load(open('weapons.json')); w.update(json.load(open('items.json'))); P=json.load(open('palettes.json'))
+w=json.load(open('weapons.json')); w.update(json.load(open('items.json'))); w.update(json.load(open('armor.json'))); P=json.load(open('palettes.json'))
 g=collections.defaultdict(list)
 for k,v in w.items(): g[v['geom'].replace('\\','/').lower()].append(k)
 models=[];pals={}
@@ -22,6 +22,9 @@ ext=set()
 for x in models:
     if x['kind'] in ('weapon','attachment'): continue
     p=x['geom'].replace(chr(92),'/').lower().split('/')
+    if x['kind'] in ('armor','clothing'):
+        if len(p)>5 and p[:3]==['objects','characters','human']: ext.add('/'.join(p[:5] if p[3]!='backpack' else p[:4])+'/')
+        continue
     if len(p)>3 and p[0]=='objects' and p[1]=='spaceships' and p[2] in COMP: ext.add('/'.join(p[:3])+'/')
     elif x['geom']: ext.add(re.sub(r'\.[a-z0-9]+$','',p[-1]))
 models=[x for x in models if x['geom']]

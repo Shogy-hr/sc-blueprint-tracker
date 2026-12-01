@@ -283,7 +283,7 @@ for (const M of man.models) {
   try {
     fs.rmSync(work, { recursive: true, force: true }); fs.mkdirSync(work, { recursive: true });
     // weapons (+ magazines) and everything else go into two folders = two zips; components get smaller textures
-    const SMALL = !['weapon', 'attachment'].includes(M.kind || 'weapon'), GOUT = path.join(OUT, SMALL ? 'components' : 'weapons'); fs.mkdirSync(GOUT, { recursive: true });
+    const SMALL = !['weapon', 'attachment'].includes(M.kind || 'weapon'), GOUT = path.join(OUT, !SMALL ? 'weapons' : ['armor', 'clothing'].includes(M.kind) ? 'armor' : 'components'); fs.mkdirSync(GOUT, { recursive: true });
     const { parts, missing, absent } = partsOf(M, man.palettes, gltfOf);
     if (absent) throw new Error(missing[0]);
     const ok = parts.map(p => ({ ...p, gltf: gltfOf(p.geom) })).filter(p => { if (!p.gltf) missing.push('no glTF for ' + stem(p.geom)); return p.gltf; });
@@ -362,5 +362,5 @@ for (const M of man.models) {
 fs.rmSync(work, { recursive: true, force: true });
 const IDXJ = JSON.stringify({ made: new Date().toISOString(), models: report }, null, 1);
 fs.writeFileSync(path.join(OUT, 'index.json'), IDXJ);
-for (const g of ['weapons', 'components']) if (fs.existsSync(path.join(OUT, g))) fs.writeFileSync(path.join(OUT, g, 'index.json'), IDXJ);
+for (const g of ['weapons', 'components', 'armor']) if (fs.existsSync(path.join(OUT, g))) fs.writeFileSync(path.join(OUT, g, 'index.json'), IDXJ);
 console.log(`done: ${report.filter(r => !r.error).length}/${report.length} models -> ${OUT}`);
