@@ -308,14 +308,22 @@ for (const M of man.models) {
         if (best !== p.mtl) { p.mtl = best; missing.push('material file ' + path.basename(best)); }
       }
     });
-    const descs = ok.map((p, i) => { const MAT = loadMtl(p.mtl); return cleaned[i].names.map(nm => matDesc(MAT, nm, p.pal)); });
+    // a name missing in the model's material file: look for it in the other material files around the model,
+    // else show it in a neutral colour (hiding it left holes, e.g. mining lasers and some ship weapons)
+    const near = p => { const out = []; let d = path.posix.dirname(norm(p.geom)); for (let up = 0; up < 3 && d && d !== '.'; up++, d = path.posix.dirname(d)) for (const [r, f] of IDX) if (r.startsWith(d + '/') && r.endsWith('.mtl') && !r.includes('/cosmetics/')) out.push(f); return [...new Set(out)]; };
+    const descs = ok.map((p, i) => { const MAT = loadMtl(p.mtl); let cand = null;
+      return cleaned[i].names.map(nm => {
+        const d = matDesc(MAT, nm, p.pal); if (d || /proxy|nodraw|shadow|occlu|collision/i.test(nm)) return d;
+        cand = cand || near(p); for (const f of cand) { const M2 = loadMtl(f); if (M2[nm]) return matDesc(M2, nm, p.pal); }
+        return { name: nm, color: [.45, .46, .48, 1], metal: .6, rough: .45 };
+      }); });
     const made = new Map(), tcache = new Map(), seen = new Set();
     for (const mesh of root.listMeshes()) for (const prim of mesh.listPrimitives()) {
       const old = prim.getMaterial(); const k = old && /^p(\d+)\|(\d+)$/.exec(old.getName()); const d = k ? descs[+k[1]][+k[2]] : null;
       if (!d || d === 'hide') { prim.dispose(); continue; }
       const key = k[1] + '|' + JSON.stringify(d); let mat = made.get(key);
       if (!mat) {
-        mat = doc.createMaterial(`m${k[1]}_${d.name}`).setBaseColorFactor(d.color).setMetallicFactor(d.metal).setRoughnessFactor(d.rough);
+        mat = doc.createMaterial(`m${k[1]}_${d.name}`).setBaseColorFactor(d.color).setMetallicFactor(d.metal).setRoughnessFactor(d.rough).setDoubleSided(true);   // many SC panels are single-sided
         const ct = await texture(doc, tcache, d.tex); if (ct) mat.setBaseColorTexture(ct);
         const nt = await texture(doc, tcache, d.normal); if (nt) mat.setNormalTexture(nt);
         const at = await texture(doc, tcache, d.ao); if (at) mat.setOcclusionTexture(at);
