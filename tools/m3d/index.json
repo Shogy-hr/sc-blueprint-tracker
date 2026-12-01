@@ -11,6 +11,9 @@
  "Vendetta HMG Magazine (1000 Cap)": {
   "f": "mgzn_s05_apar_01"
  },
+ "Scourge Railgun Magazine (5 cap)": {
+  "f": "mgzn_s05_apar_20sb_01_full"
+ },
  "Animus Missile Launcher Magazine (3 cap)": {
   "f": "mgzn_s05_apar_50mb"
  },
@@ -159,7 +162,8 @@
   "f": "gdgt_fps_behr_bncl"
  },
  "XDL \"Mark I\" Monocular Rangefinder": {
-  "f": "gdgt_fps_behr_bncl__behr_binoculars_01_collector01"
+  "f": "gdgt_fps_behr_bncl__behr_binoculars_01_collector01",
+  "tmp": 1
  },
  "XDL \"Snowfall\" Monocular Rangefinder": {
   "f": "gdgt_fps_behr_bncl__behr_binoculars_01_tint01"
@@ -249,10 +253,12 @@
   "f": "gdgt_fps_grin_salvage"
  },
  "Cambio \"Piconalia\" SRT": {
-  "f": "gdgt_fps_grin_salvage__grin_salvage_repair_01_lumi01"
+  "f": "gdgt_fps_grin_salvage__grin_salvage_repair_01_lumi01",
+  "tmp": 1
  },
  "Cambio \"Heartthrob\" SRT": {
-  "f": "gdgt_fps_grin_salvage__grin_salvage_repair_01_store01"
+  "f": "gdgt_fps_grin_salvage__grin_salvage_repair_01_store01",
+  "tmp": 1
  },
  "Cambio-II \"Glacier\" SRT": {
   "f": "gdgt_fps_grin_salvage__grin_salvage_repair_iasi"
@@ -261,7 +267,8 @@
   "f": "gdgt_fps_grin_tractor"
  },
  "MaxLift-II \"Keelback\" Tractor Beam": {
-  "f": "gdgt_fps_grin_tractor__grin_tractor_01_iasi"
+  "f": "gdgt_fps_grin_tractor__grin_tractor_01_iasi",
+  "tmp": 1
  },
  "MaxLift AA Transport Tractor Beam": {
   "f": "gdgt_fps_grin_tractor__grin_tractor_01_msn_rwd01"
@@ -279,16 +286,19 @@
   "f": "bmsl_fps_apar_animus"
  },
  "Animus \"Quite Useful\" Missile Launcher": {
-  "f": "bmsl_fps_apar_animus__apar_special_ballistic_02_mat01"
+  "f": "bmsl_fps_apar_animus__apar_special_ballistic_02_mat01",
+  "tmp": 1
  },
  "Scourge Railgun": {
   "f": "bspc_fps_apar_scourge"
  },
  "Scourge \"Nightstalker\" Railgun": {
-  "f": "bspc_fps_apar_scourge__apar_special_ballistic_01_black02"
+  "f": "bspc_fps_apar_scourge__apar_special_ballistic_01_black02",
+  "tmp": 1
  },
  "Scourge \"Quite Useful\" Railgun": {
-  "f": "bspc_fps_apar_scourge__apar_special_ballistic_01_mat01"
+  "f": "bspc_fps_apar_scourge__apar_special_ballistic_01_mat01",
+  "tmp": 1
  },
  "Scourge \"Desert Shadow\" Railgun": {
   "f": "bspc_fps_apar_scourge__apar_special_ballistic_01_tan01"
@@ -312,10 +322,12 @@
   "f": "bpst_fps_behr_s38"
  },
  "S-38 \"Scorched\" Pistol": {
-  "f": "bpst_fps_behr_s38__behr_pistol_ballistic_01_firerats01"
+  "f": "bpst_fps_behr_s38__behr_pistol_ballistic_01_firerats01",
+  "tmp": 1
  },
  "S-38 \"SecondWind\" Pistol": {
-  "f": "bpst_fps_behr_s38__behr_pistol_ballistic_01_mr01"
+  "f": "bpst_fps_behr_s38__behr_pistol_ballistic_01_mr01",
+  "tmp": 1
  },
  "S-38 \"One Empire\" Pistol": {
   "f": "bpst_fps_behr_s38_300"
@@ -324,10 +336,12 @@
   "f": "behr_rifle_ballistic_03"
  },
  "CQ7 \"Skullcap\" Rifle": {
-  "f": "behr_rifle_ballistic_03__behr_rifle_ballistic_03_sf01"
+  "f": "behr_rifle_ballistic_03__behr_rifle_ballistic_03_sf01",
+  "tmp": 1
  },
  "CQ7 \"Goldsmith\" Rifle": {
-  "f": "behr_rifle_ballistic_03__behr_rifle_ballistic_03_store01"
+  "f": "behr_rifle_ballistic_03__behr_rifle_ballistic_03_store01",
+  "tmp": 1
  },
  "CQ7 \"Blacklist\" Rifle": {
   "f": "behr_rifle_ballistic_03__behr_rifle_ballistic_03_tint01"
@@ -342,13 +356,20 @@
   "f": "brfl_fps_behr_p4ar"
  },
  "P4-AR \"Nightstalker\" Rifle": {
-  "f": "brfl_fps_behr_p4ar__behr_rifle_ballistic_01_black02"
+  "f": "brfl_fps_behr_p4ar__behr_rifle_ballistic_01_black02",
+  "tmp": 1
  },
  "P4-AR \"Warhawk\" Rifle": {
-  "f": "brfl_fps_behr_p4ar__behr_rifle_ballistic_01_green01"
+  "f": "brfl_fps_behr_p4ar__behr_rifle_ballistic_01_green01",
+  "tmp": 1
  },
  "P4-AR \"SecondWind\" Rifle": {
-  "f": "brfl_fps_behr_p4ar__behr_rifle_ballistic_01_mr01"
+  "f": "brfl_fps_behr_p4ar__behr_rifle_ballistic_01_mr01",
+  "tmp": 1
+ },
+ "P4-AR \"Star Kitten\" Rifle": {
+  "f": "brfl_fps_behr_p4ar__behr_rifle_ballistic_01_sf01",
+  "tmp": 1
  },
  "P4-AR \"Fortuna\" Rifle": {
   "f": "brfl_fps_behr_p4ar__behr_rifle_ballistic_01_store01"
@@ -372,13 +393,16 @@
   "f": "brfl_fps_behr_p8ar__behr_rifle_ballistic_02_civilian_black01"
  },
  "P8-AR \"Metro Camo\" Rifle": {
-  "f": "brfl_fps_behr_p8ar__behr_rifle_ballistic_02_civilian_digi01"
+  "f": "brfl_fps_behr_p8ar__behr_rifle_ballistic_02_civilian_digi01",
+  "tmp": 1
  },
  "P8-AR \"Dominion Camo\" Rifle": {
-  "f": "brfl_fps_behr_p8ar__behr_rifle_ballistic_02_civilian_store01"
+  "f": "brfl_fps_behr_p8ar__behr_rifle_ballistic_02_civilian_store01",
+  "tmp": 1
  },
  "P8AR Akuma Rifle": {
-  "f": "brfl_fps_behr_p8ar__behr_rifle_ballistic_02_civilian_store02"
+  "f": "brfl_fps_behr_p8ar__behr_rifle_ballistic_02_civilian_store02",
+  "tmp": 1
  },
  "P8-AR \"CitizenCon 2954\" Rifle": {
   "f": "brfl_fps_behr_p8ar_citcon"
@@ -390,7 +414,8 @@
   "f": "bsgn_fps_behr_br2__behr_shotgun_ballistic_01_blue_white01"
  },
  "BR-2 \"Purgatory Camo\" Shotgun": {
-  "f": "bsgn_fps_behr_br2__behr_shotgun_ballistic_01_mr01"
+  "f": "bsgn_fps_behr_br2__behr_shotgun_ballistic_01_mr01",
+  "tmp": 1
  },
  "BR-2 \"Blacklist\" Shotgun": {
   "f": "bsgn_fps_behr_br2__behr_shotgun_ballistic_01_tint01"
@@ -402,28 +427,35 @@
   "f": "bsmg_fps_behr_p8sc__behr_smg_ballistic_01_black01"
  },
  "P8-SC \"Nightstalker\" SMG": {
-  "f": "bsmg_fps_behr_p8sc__behr_smg_ballistic_01_black02"
+  "f": "bsmg_fps_behr_p8sc__behr_smg_ballistic_01_black02",
+  "tmp": 1
  },
  "P8-SC \"Executive Edition\" SMG": {
-  "f": "bsmg_fps_behr_p8sc__behr_smg_ballistic_01_gold01"
+  "f": "bsmg_fps_behr_p8sc__behr_smg_ballistic_01_gold01",
+  "tmp": 1
  },
  "P8-SC \"Warhawk\" SMG": {
-  "f": "bsmg_fps_behr_p8sc__behr_smg_ballistic_01_green01"
+  "f": "bsmg_fps_behr_p8sc__behr_smg_ballistic_01_green01",
+  "tmp": 1
  },
  "P8-SC \"Red Alert\" SMG": {
-  "f": "bsmg_fps_behr_p8sc__behr_smg_ballistic_01_iae2201"
+  "f": "bsmg_fps_behr_p8sc__behr_smg_ballistic_01_iae2201",
+  "tmp": 1
  },
  "P8-SC \"Echo\" SMG": {
-  "f": "bsmg_fps_behr_p8sc__behr_smg_ballistic_01_iasi"
+  "f": "bsmg_fps_behr_p8sc__behr_smg_ballistic_01_iasi",
+  "tmp": 1
  },
  "P8-SC \"Desert Shadow\" SMG": {
   "f": "bsmg_fps_behr_p8sc__behr_smg_ballistic_01_tan01"
  },
  "P8-SC \"Stormfall\" SMG": {
-  "f": "bsmg_fps_behr_p8sc__behr_smg_ballistic_01_white01"
+  "f": "bsmg_fps_behr_p8sc__behr_smg_ballistic_01_white01",
+  "tmp": 1
  },
  "P8-SC \"Boneyard\" SMG": {
-  "f": "bsmg_fps_behr_p8sc__behr_smg_ballistic_01_white02_tow"
+  "f": "bsmg_fps_behr_p8sc__behr_smg_ballistic_01_white02_tow",
+  "tmp": 1
  },
  "P8-SC \"Epoque\" SMG": {
   "f": "bsmg_fps_behr_p8sc_store_01"
@@ -432,13 +464,16 @@
   "f": "bsnp_fps_behr_p6lr"
  },
  "P6-LR \"Rime\" Sniper Rifle": {
-  "f": "bsnp_fps_behr_p6lr__behr_sniper_ballistic_01_arctic01"
+  "f": "bsnp_fps_behr_p6lr__behr_sniper_ballistic_01_arctic01",
+  "tmp": 1
  },
  "P6-LR \"Archangel\" Sniper Rifle": {
-  "f": "bsnp_fps_behr_p6lr__behr_sniper_ballistic_01_black01"
+  "f": "bsnp_fps_behr_p6lr__behr_sniper_ballistic_01_black01",
+  "tmp": 1
  },
  "P6-LR \"Gideon\" Sniper Rifle": {
-  "f": "bsnp_fps_behr_p6lr__behr_sniper_ballistic_01_store01"
+  "f": "bsnp_fps_behr_p6lr__behr_sniper_ballistic_01_store01",
+  "tmp": 1
  },
  "P6-LR \"Blacklist\" Sniper Rifle": {
   "f": "bsnp_fps_behr_p6lr__behr_sniper_ballistic_01_tint01"
@@ -453,10 +488,12 @@
   "f": "bspc_fps_behr_gp33__behr_glauncher_ballistic_01_cen01"
  },
  "GP-33 MOD \"Copperhead\" Grenade Launcher": {
-  "f": "bspc_fps_behr_gp33__behr_glauncher_ballistic_01_imp01"
+  "f": "bspc_fps_behr_gp33__behr_glauncher_ballistic_01_imp01",
+  "tmp": 1
  },
  "GP-33 MOD \"Quite Useful\" Grenade Launcher": {
-  "f": "bspc_fps_behr_gp33__behr_glauncher_ballistic_01_mat01"
+  "f": "bspc_fps_behr_gp33__behr_glauncher_ballistic_01_mat01",
+  "tmp": 1
  },
  "GP-33 MOD \"Umber\" Grenade Launcher": {
   "f": "bspc_fps_behr_gp33__behr_glauncher_ballistic_01_shin01"
@@ -471,10 +508,12 @@
   "f": "blmg_fps_gmni_f55__gmni_lmg_ballistic_01_collector01"
  },
  "F55 \"Shadowflux\" LMG": {
-  "f": "blmg_fps_gmni_f55__gmni_lmg_ballistic_01_collector02"
+  "f": "blmg_fps_gmni_f55__gmni_lmg_ballistic_01_collector02",
+  "tmp": 1
  },
  "F55 \"Scorched\" LMG": {
-  "f": "blmg_fps_gmni_f55__gmni_lmg_ballistic_01_firerats01"
+  "f": "blmg_fps_gmni_f55__gmni_lmg_ballistic_01_firerats01",
+  "tmp": 1
  },
  "F55 \"Alpine Sunset\" LMG": {
   "f": "blmg_fps_gmni_f55__gmni_lmg_ballistic_01_green_red01"
@@ -489,7 +528,8 @@
   "f": "bpst_fps_gmni_lh86"
  },
  "LH86 \"Nightstalker\" Pistol": {
-  "f": "bpst_fps_gmni_lh86__gmni_pistol_ballistic_01_black02"
+  "f": "bpst_fps_gmni_lh86__gmni_pistol_ballistic_01_black02",
+  "tmp": 1
  },
  "LH86 \"Permafrost\" Pistol": {
   "f": "bpst_fps_gmni_lh86__gmni_pistol_ballistic_01_blue_white01"
@@ -498,13 +538,15 @@
   "f": "bpst_fps_gmni_lh86__gmni_pistol_ballistic_01_cen01"
  },
  "LH86 \"Scorched\" Pistol": {
-  "f": "bpst_fps_gmni_lh86__gmni_pistol_ballistic_01_firerats01"
+  "f": "bpst_fps_gmni_lh86__gmni_pistol_ballistic_01_firerats01",
+  "tmp": 1
  },
  "LH86 \"Executive Edition\" Pistol": {
   "f": "bpst_fps_gmni_lh86__gmni_pistol_ballistic_01_gold01"
  },
  "LH86 \"Warhawk\" Pistol": {
-  "f": "bpst_fps_gmni_lh86__gmni_pistol_ballistic_01_green01"
+  "f": "bpst_fps_gmni_lh86__gmni_pistol_ballistic_01_green01",
+  "tmp": 1
  },
  "LH86 \"Luckbringer\" Pistol": {
   "f": "bpst_fps_gmni_lh86__gmni_pistol_ballistic_01_green_grey01"
@@ -519,13 +561,15 @@
   "f": "bpst_fps_gmni_lh86__gmni_pistol_ballistic_01_red_black01"
  },
  "LH86 Akuma Pistol": {
-  "f": "bpst_fps_gmni_lh86__gmni_pistol_ballistic_01_store01"
+  "f": "bpst_fps_gmni_lh86__gmni_pistol_ballistic_01_store01",
+  "tmp": 1
  },
  "LH86 \"Desert Shadow\" Pistol": {
   "f": "bpst_fps_gmni_lh86__gmni_pistol_ballistic_01_tan01"
  },
  "LH86 \"Stormfall\" Pistol": {
-  "f": "bpst_fps_gmni_lh86__gmni_pistol_ballistic_01_white01"
+  "f": "bpst_fps_gmni_lh86__gmni_pistol_ballistic_01_white01",
+  "tmp": 1
  },
  "LH86 \"Boneyard\" Pistol": {
   "f": "bpst_fps_gmni_lh86__gmni_pistol_ballistic_01_white02"
@@ -534,13 +578,15 @@
   "f": "brfl_fps_gmni_s71"
  },
  "S71 \"Hemlock Camo\" Rifle": {
-  "f": "brfl_fps_gmni_s71__gmni_rifle_ballistic_01_collector01"
+  "f": "brfl_fps_gmni_s71__gmni_rifle_ballistic_01_collector01",
+  "tmp": 1
  },
  "S71 \"Bullseye\" Rifle": {
   "f": "brfl_fps_gmni_s71__gmni_rifle_ballistic_01_firerats01"
  },
  "S71 \"Scorched\" Rifle": {
-  "f": "brfl_fps_gmni_s71__gmni_rifle_ballistic_01_firerats02"
+  "f": "brfl_fps_gmni_s71__gmni_rifle_ballistic_01_firerats02",
+  "tmp": 1
  },
  "S71 \"Justified\" Rifle": {
   "f": "brfl_fps_gmni_s71__gmni_rifle_ballistic_01_grey_red01"
@@ -549,7 +595,8 @@
   "f": "brfl_fps_gmni_s71__gmni_rifle_ballistic_01_iae2023"
  },
  "S71 \"Purgatory Camo\" Rifle": {
-  "f": "brfl_fps_gmni_s71__gmni_rifle_ballistic_01_mr01"
+  "f": "brfl_fps_gmni_s71__gmni_rifle_ballistic_01_mr01",
+  "tmp": 1
  },
  "S71 \"Infrared\" Rifle": {
   "f": "brfl_fps_gmni_s71__gmni_rifle_ballistic_01_store01"
@@ -561,7 +608,8 @@
   "f": "bsgn_fps_gmni_r97"
  },
  "R97 \"Scorched\" Shotgun": {
-  "f": "bsgn_fps_gmni_r97__gmni_shotgun_ballistic_01_firerats01"
+  "f": "bsgn_fps_gmni_r97__gmni_shotgun_ballistic_01_firerats01",
+  "tmp": 1
  },
  "R97 \"Kismet\" Shotgun": {
   "f": "bsgn_fps_gmni_r97__gmni_shotgun_ballistic_01_pink_red01"
@@ -570,19 +618,23 @@
   "f": "bsgn_fps_gmni_r97__gmni_shotgun_ballistic_01_red_black01"
  },
  "R97 \"Crimson Camo\" Shotgun": {
-  "f": "bsgn_fps_gmni_r97__gmni_shotgun_ballistic_01_reward01"
+  "f": "bsgn_fps_gmni_r97__gmni_shotgun_ballistic_01_reward01",
+  "tmp": 1
  },
  "R97 \"Runic\" Shotgun": {
-  "f": "bsgn_fps_gmni_r97__gmni_shotgun_ballistic_01_store01"
+  "f": "bsgn_fps_gmni_r97__gmni_shotgun_ballistic_01_store01",
+  "tmp": 1
  },
  "C54 SMG": {
-  "f": "bsmg_fps_gmni_c54__gmni_smg_ballistic_01_contestedzonereward"
+  "f": "bsmg_fps_gmni_c54__gmni_smg_ballistic_01_contestedzonereward",
+  "tmp": 1
  },
  "C54 \"Origin Racing\" SMG": {
   "f": "bsmg_fps_gmni_c54__gmni_smg_ballistic_01_blue_white01"
  },
  "C54 \"Scorched\" SMG": {
-  "f": "bsmg_fps_gmni_c54__gmni_smg_ballistic_01_firerats01"
+  "f": "bsmg_fps_gmni_c54__gmni_smg_ballistic_01_firerats01",
+  "tmp": 1
  },
  "C54 \"Luckbringer\" SMG": {
   "f": "bsmg_fps_gmni_c54__gmni_smg_ballistic_01_green_grey01"
@@ -609,7 +661,8 @@
   "f": "bsnp_fps_gmni_a03__gmni_sniper_ballistic_01_arctic01"
  },
  "A03 \"Scorched\" Sniper Rifle": {
-  "f": "bsnp_fps_gmni_a03__gmni_sniper_ballistic_01_firerats01"
+  "f": "bsnp_fps_gmni_a03__gmni_sniper_ballistic_01_firerats01",
+  "tmp": 1
  },
  "A03 \"Luckbringer\" Sniper Rifle": {
   "f": "bsnp_fps_gmni_a03__gmni_sniper_ballistic_01_green_grey01"
@@ -618,16 +671,20 @@
   "f": "bsnp_fps_gmni_a03__gmni_sniper_ballistic_01_iae2201"
  },
  "A03 \"Wildwood\" Sniper Rifle": {
-  "f": "bsnp_fps_gmni_a03__gmni_sniper_ballistic_01_imp01"
+  "f": "bsnp_fps_gmni_a03__gmni_sniper_ballistic_01_imp01",
+  "tmp": 1
  },
  "A03 \"HighSec\" Sniper Rifle": {
-  "f": "bsnp_fps_gmni_a03__gmni_sniper_ballistic_01_store01"
+  "f": "bsnp_fps_gmni_a03__gmni_sniper_ballistic_01_store01",
+  "tmp": 1
  },
  "A03 Akuma Sniper Rifle": {
-  "f": "bsnp_fps_gmni_a03__gmni_sniper_ballistic_01_store02"
+  "f": "bsnp_fps_gmni_a03__gmni_sniper_ballistic_01_store02",
+  "tmp": 1
  },
  "A03 \"Lodestone\" Sniper Rifle": {
-  "f": "bsnp_fps_gmni_a03__gmni_sniper_ballistic_01_urban01"
+  "f": "bsnp_fps_gmni_a03__gmni_sniper_ballistic_01_urban01",
+  "tmp": 1
  },
  "Salvo Frag Pistol": {
   "f": "bpst_fps_hdgw_salvo"
@@ -640,6 +697,9 @@
  },
  "Arlington Rifle": {
   "f": "hdgw_rifle_ballistic_01"
+ },
+ "Arlington \"Everglade\" Rifle": {
+  "f": "hdgw_rifle_ballistic_01__hdgw_rifle_ballistic_01_store01"
  },
  "Arlington \"Gamekeeper\" Rifle": {
   "f": "hdgw_rifle_ballistic_01__hdgw_rifle_ballistic_01_tint01"
@@ -663,7 +723,8 @@
   "f": "llmg_fps_klwe_demeco__klwe_lmg_energy_01_purple_blue01"
  },
  "Demeco \"Streamline\" LMG": {
-  "f": "llmg_fps_klwe_demeco__klwe_lmg_energy_01_store01"
+  "f": "llmg_fps_klwe_demeco__klwe_lmg_energy_01_store01",
+  "tmp": 1
  },
  "Arclight Pistol": {
   "f": "lpst_fps_klwe_arclight"
@@ -672,7 +733,8 @@
   "f": "lpst_fps_klwe_arclight__klwe_pistol_energy_01_black01"
  },
  "Arclight \"Nightstalker\" Pistol": {
-  "f": "lpst_fps_klwe_arclight__klwe_pistol_energy_01_black02"
+  "f": "lpst_fps_klwe_arclight__klwe_pistol_energy_01_black02",
+  "tmp": 1
  },
  "Arclight \"Glimmer\" Pistol": {
   "f": "lpst_fps_klwe_arclight__klwe_pistol_energy_01_chromic01"
@@ -681,16 +743,19 @@
   "f": "lpst_fps_klwe_arclight__klwe_pistol_energy_01_engraved01"
  },
  "Arclight \"Executive Edition\" Pistol": {
-  "f": "lpst_fps_klwe_arclight__klwe_pistol_energy_01_gold01"
+  "f": "lpst_fps_klwe_arclight__klwe_pistol_energy_01_gold01",
+  "tmp": 1
  },
  "Arclight \"Warhawk\" Pistol": {
-  "f": "lpst_fps_klwe_arclight__klwe_pistol_energy_01_green01"
+  "f": "lpst_fps_klwe_arclight__klwe_pistol_energy_01_green01",
+  "tmp": 1
  },
  "Arclight \"Desert Shadow\" Pistol": {
   "f": "lpst_fps_klwe_arclight__klwe_pistol_energy_01_tan01"
  },
  "Arclight \"Stormfall\" Pistol": {
-  "f": "lpst_fps_klwe_arclight__klwe_pistol_energy_01_white01"
+  "f": "lpst_fps_klwe_arclight__klwe_pistol_energy_01_white01",
+  "tmp": 1
  },
  "Arclight \"Boneyard\" Pistol": {
   "f": "lpst_fps_klwe_arclight__klwe_pistol_energy_01_white02"
@@ -702,13 +767,16 @@
   "f": "lrfl_fps_klwe_gallant__klwe_rifle_energy_01_black01"
  },
  "Gallant \"Nightstalker\" Rifle": {
-  "f": "lrfl_fps_klwe_gallant__klwe_rifle_energy_01_black02"
+  "f": "lrfl_fps_klwe_gallant__klwe_rifle_energy_01_black02",
+  "tmp": 1
  },
  "Gallant \"Executive Edition\" Rifle": {
-  "f": "lrfl_fps_klwe_gallant__klwe_rifle_energy_01_gold01"
+  "f": "lrfl_fps_klwe_gallant__klwe_rifle_energy_01_gold01",
+  "tmp": 1
  },
  "Gallant \"Warhawk\" Rifle": {
-  "f": "lrfl_fps_klwe_gallant__klwe_rifle_energy_01_green01"
+  "f": "lrfl_fps_klwe_gallant__klwe_rifle_energy_01_green01",
+  "tmp": 1
  },
  "Gallant \"Red Alert\" Rifle": {
   "f": "lrfl_fps_klwe_gallant__klwe_rifle_energy_01_iae2201"
@@ -717,13 +785,15 @@
   "f": "lrfl_fps_klwe_gallant__klwe_rifle_energy_01_sf01"
  },
  "Gallant \"Redline\" Rifle": {
-  "f": "lrfl_fps_klwe_gallant__klwe_rifle_energy_01_store01"
+  "f": "lrfl_fps_klwe_gallant__klwe_rifle_energy_01_store01",
+  "tmp": 1
  },
  "Gallant \"Desert Shadow\" Rifle": {
   "f": "lrfl_fps_klwe_gallant__klwe_rifle_energy_01_tan01"
  },
  "Gallant \"Stormfall\" Rifle": {
-  "f": "lrfl_fps_klwe_gallant__klwe_rifle_energy_01_white01"
+  "f": "lrfl_fps_klwe_gallant__klwe_rifle_energy_01_white01",
+  "tmp": 1
  },
  "Gallant \"Boneyard\" Rifle": {
   "f": "lrfl_fps_klwe_gallant__klwe_rifle_energy_01_white02_tow"
@@ -735,10 +805,12 @@
   "f": "lsmg_fps_klwe_lumin__klwe_smg_energy_01_blue_gold"
  },
  "Lumin V \"Piconalia\" SMG": {
-  "f": "lsmg_fps_klwe_lumin__klwe_smg_energy_01_lumi01"
+  "f": "lsmg_fps_klwe_lumin__klwe_smg_energy_01_lumi01",
+  "tmp": 1
  },
  "Lumin V \"SecondWind\" SMG": {
-  "f": "lsmg_fps_klwe_lumin__klwe_smg_energy_01_mr01"
+  "f": "lsmg_fps_klwe_lumin__klwe_smg_energy_01_mr01",
+  "tmp": 1
  },
  "Arrowhead Sniper Rifle": {
   "f": "lsnp_fps_klwe_arrowhead"
@@ -747,16 +819,19 @@
   "f": "lsnp_fps_klwe_arrowhead__klwe_sniper_energy_01_black01"
  },
  "Arrowhead \"Nightstalker\" Sniper Rifle": {
-  "f": "lsnp_fps_klwe_arrowhead__klwe_sniper_energy_01_black02"
+  "f": "lsnp_fps_klwe_arrowhead__klwe_sniper_energy_01_black02",
+  "tmp": 1
  },
  "Arrowhead \"Voyager\" Sniper Rifle": {
   "f": "lsnp_fps_klwe_arrowhead__klwe_sniper_energy_01_cen01"
  },
  "Arrowhead \"Executive\" Sniper Rifle": {
-  "f": "lsnp_fps_klwe_arrowhead__klwe_sniper_energy_01_gold01"
+  "f": "lsnp_fps_klwe_arrowhead__klwe_sniper_energy_01_gold01",
+  "tmp": 1
  },
  "Arrowhead \"Warhawk\" Sniper Rifle": {
-  "f": "lsnp_fps_klwe_arrowhead__klwe_sniper_energy_01_green01"
+  "f": "lsnp_fps_klwe_arrowhead__klwe_sniper_energy_01_green01",
+  "tmp": 1
  },
  "Arrowhead \"Pathfinder\" Sniper Rifle": {
   "f": "lsnp_fps_klwe_arrowhead__klwe_sniper_energy_01_imp01"
@@ -768,7 +843,8 @@
   "f": "lsnp_fps_klwe_arrowhead__klwe_sniper_energy_01_tan01"
  },
  "Arrowhead \"Stormfall\" Sniper Rifle": {
-  "f": "lsnp_fps_klwe_arrowhead__klwe_sniper_energy_01_white01"
+  "f": "lsnp_fps_klwe_arrowhead__klwe_sniper_energy_01_white01",
+  "tmp": 1
  },
  "Arrowhead \"Boneyard\" Sniper Rifle": {
   "f": "lsnp_fps_klwe_arrowhead__klwe_sniper_energy_01_white02"
@@ -789,7 +865,8 @@
   "f": "bpst_fps_ksar_coda__ksar_pistol_ballistic_01_iae2023"
  },
  "Coda \"Piconalia\" Pistol": {
-  "f": "bpst_fps_ksar_coda__ksar_pistol_ballistic_01_lumi01"
+  "f": "bpst_fps_ksar_coda__ksar_pistol_ballistic_01_lumi01",
+  "tmp": 1
  },
  "Coda \"Ultraviolet\" Pistol": {
   "f": "bpst_fps_ksar_coda__ksar_pistol_ballistic_01_purple_pink01"
@@ -807,7 +884,8 @@
   "f": "prfl_fps_ksar_karna__ksar_rifle_energy_01_cian_black01"
  },
  "Karna \"Scorched\" Rifle": {
-  "f": "prfl_fps_ksar_karna__ksar_rifle_energy_01_firerats01"
+  "f": "prfl_fps_ksar_karna__ksar_rifle_energy_01_firerats01",
+  "tmp": 1
  },
  "Karna \"Ascension\" Rifle": {
   "f": "prfl_fps_ksar_karna__ksar_rifle_energy_01_iae2023"
@@ -822,7 +900,8 @@
   "f": "prfl_fps_ksar_karna__ksar_rifle_energy_01_red_green01"
  },
  "Karna \"Dominion Camo\" Rifle": {
-  "f": "prfl_fps_ksar_karna__ksar_rifle_energy_01_store01"
+  "f": "prfl_fps_ksar_karna__ksar_rifle_energy_01_store01",
+  "tmp": 1
  },
  "Devastator Shotgun": {
   "f": "psgn_fps_ksar_devastator"
@@ -831,7 +910,8 @@
   "f": "psgn_fps_ksar_devastator__ksar_shotgun_energy_01_black01"
  },
  "Devastator \"Nightstalker\" Shotgun": {
-  "f": "psgn_fps_ksar_devastator__ksar_shotgun_energy_01_black02"
+  "f": "psgn_fps_ksar_devastator__ksar_shotgun_energy_01_black02",
+  "tmp": 1
  },
  "Devastator \"Rager\" Shotgun": {
   "f": "psgn_fps_ksar_devastator__ksar_shotgun_energy_01_black_purple01"
@@ -843,13 +923,16 @@
   "f": "psgn_fps_ksar_devastator__ksar_shotgun_energy_01_cen01"
  },
  "Devastator \"Executive Edition\" Shotgun": {
-  "f": "psgn_fps_ksar_devastator__ksar_shotgun_energy_01_gold01"
+  "f": "psgn_fps_ksar_devastator__ksar_shotgun_energy_01_gold01",
+  "tmp": 1
  },
  "Devastator \"Warhawk\" Shotgun": {
-  "f": "psgn_fps_ksar_devastator__ksar_shotgun_energy_01_green01"
+  "f": "psgn_fps_ksar_devastator__ksar_shotgun_energy_01_green01",
+  "tmp": 1
  },
  "Devastator \"Pathfinder\" Shotgun": {
-  "f": "psgn_fps_ksar_devastator__ksar_shotgun_energy_01_imp01"
+  "f": "psgn_fps_ksar_devastator__ksar_shotgun_energy_01_imp01",
+  "tmp": 1
  },
  "Devastator \"Starchaser\" Shotgun": {
   "f": "psgn_fps_ksar_devastator__ksar_shotgun_energy_01_purple01"
@@ -867,7 +950,8 @@
   "f": "bsgn_fps_ksar_ravager"
  },
  "Ravager-212 \"Scorched\" Twin Shotgun": {
-  "f": "bsgn_fps_ksar_ravager__ksar_shotgun_ballistic_01_firerats01"
+  "f": "bsgn_fps_ksar_ravager__ksar_shotgun_ballistic_01_firerats01",
+  "tmp": 1
  },
  "Ravager-212 \"Red Alert\" Twin Shotgun": {
   "f": "bsgn_fps_ksar_ravager__ksar_shotgun_ballistic_01_iae2201"
@@ -885,31 +969,38 @@
   "f": "lsmg_fps_ksar_custodian"
  },
  "Custodian \"Midnight\" SMG": {
-  "f": "lsmg_fps_ksar_custodian__ksar_smg_energy_01_black01"
+  "f": "lsmg_fps_ksar_custodian__ksar_smg_energy_01_black01",
+  "tmp": 1
  },
  "Custodian \"Nightstalker\" SMG": {
-  "f": "lsmg_fps_ksar_custodian__ksar_smg_energy_01_black02_tow"
+  "f": "lsmg_fps_ksar_custodian__ksar_smg_energy_01_black02_tow",
+  "tmp": 1
  },
  "Custodian \"Big Boss\" SMG": {
   "f": "lsmg_fps_ksar_custodian__ksar_smg_energy_01_black_green01"
  },
  "Custodian \"Scorched\" SMG": {
-  "f": "lsmg_fps_ksar_custodian__ksar_smg_energy_01_firerats01"
+  "f": "lsmg_fps_ksar_custodian__ksar_smg_energy_01_firerats01",
+  "tmp": 1
  },
  "Custodian \"Executive Edition\" SMG": {
-  "f": "lsmg_fps_ksar_custodian__ksar_smg_energy_01_gold01"
+  "f": "lsmg_fps_ksar_custodian__ksar_smg_energy_01_gold01",
+  "tmp": 1
  },
  "Custodian \"Warhawk\" SMG": {
-  "f": "lsmg_fps_ksar_custodian__ksar_smg_energy_01_green01"
+  "f": "lsmg_fps_ksar_custodian__ksar_smg_energy_01_green01",
+  "tmp": 1
  },
  "Custodian \"Brimstone\" SMG": {
   "f": "lsmg_fps_ksar_custodian__ksar_smg_energy_01_red01"
  },
  "Custodian \"Desert Shadow\" SMG": {
-  "f": "lsmg_fps_ksar_custodian__ksar_smg_energy_01_tan01"
+  "f": "lsmg_fps_ksar_custodian__ksar_smg_energy_01_tan01",
+  "tmp": 1
  },
  "Custodian \"Boneyard\" SMG": {
-  "f": "lsmg_fps_ksar_custodian__ksar_smg_energy_01_white02"
+  "f": "lsmg_fps_ksar_custodian__ksar_smg_energy_01_white02",
+  "tmp": 1
  },
  "Custodian \"CitizenCon 2947\" SMG": {
   "f": "lsmg_fps_ksar_custodian_cc17"
@@ -936,7 +1027,8 @@
   "f": "epst_fps_lbco_yubarev__lbco_pistol_energy_01_chromic01"
  },
  "Yubarev \"Igniter\" Pistol": {
-  "f": "epst_fps_lbco_yubarev__lbco_pistol_energy_01_sunset01"
+  "f": "epst_fps_lbco_yubarev__lbco_pistol_energy_01_sunset01",
+  "tmp": 1
  },
  "Skarnov Rifle": {
   "f": "lbco_rifle_energy_01"
@@ -957,19 +1049,23 @@
   "f": "esnp_fps_lbco_atzkav"
  },
  "Atzkav \"Venom\" Sniper Rifle": {
-  "f": "esnp_fps_lbco_atzkav__lbco_sniper_energy_01_acid01"
+  "f": "esnp_fps_lbco_atzkav__lbco_sniper_energy_01_acid01",
+  "tmp": 1
  },
  "Atzkav \"Mirage\" Sniper Rifle": {
-  "f": "esnp_fps_lbco_atzkav__lbco_sniper_energy_01_chromic01"
+  "f": "esnp_fps_lbco_atzkav__lbco_sniper_energy_01_chromic01",
+  "tmp": 1
  },
  "Atzkav \"Starwalker\" Sniper Rifle": {
   "f": "esnp_fps_lbco_atzkav__lbco_sniper_energy_01_store01"
  },
  "Atzkav \"Igniter\" Sniper Rifle": {
-  "f": "esnp_fps_lbco_atzkav__lbco_sniper_energy_01_sunset01"
+  "f": "esnp_fps_lbco_atzkav__lbco_sniper_energy_01_sunset01",
+  "tmp": 1
  },
  "Atzkav \"Deadeye\" Sniper Rifle": {
-  "f": "esnp_fps_lbco_atzkav__lbco_sniper_energy_imp01"
+  "f": "esnp_fps_lbco_atzkav__lbco_sniper_energy_imp01",
+  "tmp": 1
  },
  "Boomtube Rocket Launcher": {
   "f": "bmsl_fps_none_modified"
@@ -999,16 +1095,19 @@
   "f": "none_lmg_ballistic_01__none_lmg_ballistic_01_tint03"
  },
  "Pulverizer \"Zigzag\" LMG": {
-  "f": "none_lmg_ballistic_01__none_lmg_ballistic_01_tint04"
+  "f": "none_lmg_ballistic_01__none_lmg_ballistic_01_tint04",
+  "tmp": 1
  },
  "Pulverizer \"Hemlock Camo\" LMG": {
-  "f": "none_lmg_ballistic_01__none_lmg_ballistic_01_tint05"
+  "f": "none_lmg_ballistic_01__none_lmg_ballistic_01_tint05",
+  "tmp": 1
  },
  "Tripledown Pistol": {
   "f": "none_pistol_ballistic_01"
  },
  "Tripledown \"Heatwave\" Pistol": {
-  "f": "none_pistol_ballistic_01__none_pistol_ballistic_01_collector01"
+  "f": "none_pistol_ballistic_01__none_pistol_ballistic_01_collector01",
+  "tmp": 1
  },
  "Tripledown \"Dark\" Pistol": {
   "f": "none_pistol_ballistic_01__none_pistol_ballistic_01_tint01"
@@ -1026,7 +1125,8 @@
   "f": "none_rifle_multi_01"
  },
  "Killshot \"Dominion Camo\" Rifle": {
-  "f": "none_rifle_multi_01__none_rifle_multi_01_collector01"
+  "f": "none_rifle_multi_01__none_rifle_multi_01_collector01",
+  "tmp": 1
  },
  "Killshot \"Bleach\" Rifle": {
   "f": "none_rifle_multi_01__none_rifle_multi_01_tint01"
@@ -1053,22 +1153,43 @@
   "f": "esmg_fps_none_modified__none_smg_energy_01_tint01"
  },
  "WowBlast Desperado Toy Pistol Red": {
-  "f": "bpst_fps_sasu_toy_pistol__sasu_pistol_toy_01_ea_elim"
+  "f": "bpst_fps_sasu_toy_pistol__sasu_pistol_toy_01_ea_elim",
+  "tmp": 1
  },
  "WowBlast Desperado Toy Pistol Teal": {
-  "f": "bpst_fps_sasu_toy_pistol__sasu_pistol_toy_01_blue_pink01"
+  "f": "bpst_fps_sasu_toy_pistol__sasu_pistol_toy_01_blue_pink01",
+  "tmp": 1
  },
  "WowBlast Desperado Toy Pistol Blue": {
-  "f": "bpst_fps_sasu_toy_pistol__sasu_pistol_toy_01_blue_yellow01"
+  "f": "bpst_fps_sasu_toy_pistol__sasu_pistol_toy_01_blue_yellow01",
+  "tmp": 1
  },
  "WowBlast Desperado Toy Pistol Orange": {
-  "f": "bpst_fps_sasu_toy_pistol__sasu_pistol_toy_01_orange_purple01"
+  "f": "bpst_fps_sasu_toy_pistol__sasu_pistol_toy_01_orange_purple01",
+  "tmp": 1
+ },
+ "WowBlast Desperado Toy Pistol F7C": {
+  "f": "bpst_fps_sasu_toy_pistol__sasu_pistol_toy_01_sf01",
+  "tmp": 1
  },
  "Novian Crossbow": {
   "f": "bcrb_fps_utfl_novia"
  },
  "Novian \"Shroud\" Crossbow": {
-  "f": "bcrb_fps_utfl_novia__utfl_crossbow_ballistic_01_sota01"
+  "f": "bcrb_fps_utfl_novia__utfl_crossbow_ballistic_01_sota01",
+  "tmp": 1
+ },
+ "Novian \"Xy'kara\" Crossbow": {
+  "f": "bcrb_fps_utfl_novia__utfl_crossbow_ballistic_01_store01"
+ },
+ "Novian \"Nighthunter\" Crossbow": {
+  "f": "bcrb_fps_utfl_novia__utfl_crossbow_ballistic_01_tint01"
+ },
+ "Novian \"Ghostmaker\" Crossbow": {
+  "f": "bcrb_fps_utfl_novia__utfl_crossbow_ballistic_01_tint02"
+ },
+ "Novian \"Wildshot\" Crossbow": {
+  "f": "bcrb_fps_utfl_novia__utfl_crossbow_ballistic_01_tint03"
  },
  "Fresnel \"Elysium\" Energy LMG": {
   "f": "elmg_fps_volt_fresnel_store_01"
@@ -1083,7 +1204,8 @@
   "f": "elmg_fps_volt_fresnel__volt_lmg_energy_01_collector01"
  },
  "Fresnel \"Shadow Gild\" Energy LMG": {
-  "f": "elmg_fps_volt_fresnel__volt_lmg_energy_01_store02"
+  "f": "elmg_fps_volt_fresnel__volt_lmg_energy_01_store02",
+  "tmp": 1
  },
  "Fresnel \"Molten\" Energy LMG": {
   "f": "elmg_fps_volt_fresnel__volt_lmg_energy_01_tint01"
@@ -1107,7 +1229,8 @@
   "f": "epst_fps_volt_pulse__volt_pistol_energy_01_grey01"
  },
  "Pulse \"Piconalia\" Laser Pistol": {
-  "f": "epst_fps_volt_pulse__volt_pistol_energy_01_lumi01"
+  "f": "epst_fps_volt_pulse__volt_pistol_energy_01_lumi01",
+  "tmp": 1
  },
  "Pulse \"ArcCorp\" Laser Pistol": {
   "f": "epst_fps_volt_pulse__volt_pistol_energy_01_red01"
@@ -1155,7 +1278,8 @@
   "f": "erfl_fps_volt_parallax__volt_rifle_energy_01_camo01"
  },
  "Parallax \"Piconalia\" Energy Assault Rifle": {
-  "f": "erfl_fps_volt_parallax__volt_rifle_energy_01_lumi01"
+  "f": "erfl_fps_volt_parallax__volt_rifle_energy_01_lumi01",
+  "tmp": 1
  },
  "Parallax \"ArcCorp\" Energy Assault Rifle": {
   "f": "erfl_fps_volt_parallax__volt_rifle_energy_01_red01"
@@ -1167,7 +1291,8 @@
   "f": "erfl_fps_volt_parallax__volt_rifle_energy_01_tint02"
  },
  "Parallax \"GCD-Army\" Rifle": {
-  "f": "erfl_fps_volt_parallax__volt_rifle_energy_01_uee01"
+  "f": "erfl_fps_volt_parallax__volt_rifle_energy_01_uee01",
+  "tmp": 1
  },
  "Parallax \"microTech\" Energy Assault Rifle": {
   "f": "erfl_fps_volt_parallax__volt_rifle_energy_01_white01"
@@ -1182,16 +1307,19 @@
   "f": "esgn_fps_volt_prism__volt_shotgun_energy_01_blue01"
  },
  "Prism \"Irradiated\" Laser Shotgun": {
-  "f": "esgn_fps_volt_prism__volt_shotgun_energy_01_collector01"
+  "f": "esgn_fps_volt_prism__volt_shotgun_energy_01_collector01",
+  "tmp": 1
  },
  "Prism \"ArcCorp\" Laser Shotgun": {
   "f": "esgn_fps_volt_prism__volt_shotgun_energy_01_red01"
  },
  "Prism \"Hazard\" Laser Shotgun": {
-  "f": "esgn_fps_volt_prism__volt_shotgun_energy_01_store01"
+  "f": "esgn_fps_volt_prism__volt_shotgun_energy_01_store01",
+  "tmp": 1
  },
  "Prism \"Disrupt Camo\" Laser Shotgun": {
-  "f": "esgn_fps_volt_prism__volt_shotgun_energy_01_store02"
+  "f": "esgn_fps_volt_prism__volt_shotgun_energy_01_store02",
+  "tmp": 1
  },
  "Prism \"Bonedust\" Laser Shotgun": {
   "f": "esgn_fps_volt_prism__volt_shotgun_energy_01_tint01"
@@ -1208,6 +1336,9 @@
  "Quartz Energy SMG": {
   "f": "esmg_fps_volt_quartz"
  },
+ "Quartz \"Hurston\" Energy SMG": {
+  "f": "esmg_fps_volt_quartz__volt_smg_energy_01_black01"
+ },
  "Quartz \"Crusader\" Energy SMG": {
   "f": "esmg_fps_volt_quartz__volt_smg_energy_01_blue01"
  },
@@ -1221,19 +1352,23 @@
   "f": "esmg_fps_volt_quartz__volt_smg_energy_01_collector03"
  },
  "Quartz \"Piconalia\" Energy SMG": {
-  "f": "esmg_fps_volt_quartz__volt_smg_energy_01_lumi01"
+  "f": "esmg_fps_volt_quartz__volt_smg_energy_01_lumi01",
+  "tmp": 1
  },
  "Quartz \"ArcCorp\" Energy SMG": {
   "f": "esmg_fps_volt_quartz__volt_smg_energy_01_red01"
  },
  "Quartz \"True Valor\" Energy SMG": {
-  "f": "esmg_fps_volt_quartz__volt_smg_energy_01_store01"
+  "f": "esmg_fps_volt_quartz__volt_smg_energy_01_store01",
+  "tmp": 1
  },
  "Quartz \"Clawed Steel\" Energy SMG": {
-  "f": "esmg_fps_volt_quartz__volt_smg_energy_01_store02"
+  "f": "esmg_fps_volt_quartz__volt_smg_energy_01_store02",
+  "tmp": 1
  },
  "Quartz \"New Dawn\" Energy SMG": {
-  "f": "esmg_fps_volt_quartz__volt_smg_energy_01_store03"
+  "f": "esmg_fps_volt_quartz__volt_smg_energy_01_store03",
+  "tmp": 1
  },
  "Quartz \"Deadfall\" Energy SMG": {
   "f": "esmg_fps_volt_quartz__volt_smg_energy_01_tint01_optic_001"
@@ -1245,7 +1380,8 @@
   "f": "esmg_fps_volt_quartz__volt_smg_energy_01_tint03_optic_001"
  },
  "Quartz \"GCD-Army\" SMG": {
-  "f": "esmg_fps_volt_quartz__volt_smg_energy_01_uee01"
+  "f": "esmg_fps_volt_quartz__volt_smg_energy_01_uee01",
+  "tmp": 1
  },
  "Quartz \"microTech\" Energy SMG": {
   "f": "esmg_fps_volt_quartz__volt_smg_energy_01_white01"
@@ -1257,7 +1393,8 @@
   "f": "esnp_fps_volt_zenith__volt_sniper_energy_01_collector01"
  },
  "Zenith \"Golden Blossom\" Laser Sniper Rifle": {
-  "f": "esnp_fps_volt_zenith__volt_sniper_energy_01_store01"
+  "f": "esnp_fps_volt_zenith__volt_sniper_energy_01_store01",
+  "tmp": 1
  },
  "Zenith \"Darkwave\" Laser Sniper Rifle": {
   "f": "esnp_fps_volt_zenith__volt_sniper_energy_01_tint01"
