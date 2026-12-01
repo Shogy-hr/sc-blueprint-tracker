@@ -458,6 +458,7 @@ function debugPack(M, parts) {
     const g = findGeom(M.geom); if (g && g.file && g.rel.endsWith('.cdf')) fs.writeFileSync(path.join(d, 'cdf.json'), JSON.stringify(cryxml(g.file), null, 1));
     for (const p of parts) { const f = gltfOf(p.geom); if (!f) continue; const j = JSON.parse(fs.readFileSync(f)); fs.copyFileSync(f, path.join(d, path.basename(f))); for (const b of j.buffers || []) try { fs.copyFileSync(path.join(path.dirname(f), decodeURIComponent(b.uri)), path.join(d, path.basename(b.uri))); } catch { } }
     const chrs = []; if (g && g.file && g.rel.endsWith('.cdf')) for (const m of iter(cryxml(g.file), 'Model')) { const c = find(m.attrs.File); if (c) { fs.copyFileSync(c, path.join(d, path.basename(c))); chrs.push(Object.keys(chrBones(c))); } }
+    for (const p of parts) { const dd = path.posix.dirname(norm(p.geom)); for (const [r, f] of IDX) if (r.startsWith(dd + '/') && r.endsWith('.mtl') && r.split('/').length === dd.split('/').length + 1) try { fs.writeFileSync(path.join(d, path.basename(f) + '.json'), JSON.stringify(cryxml(f))); } catch { } }
     fs.writeFileSync(path.join(d, 'parts.json'), JSON.stringify({ parts, bones: chrs }, null, 1));
   } catch (e) { }
 }
@@ -484,7 +485,7 @@ for (const M of man.models) {
       }
     });
     const descs = ok.map((p, i) => { const MAT = loadMtl(p.mtl); return cleaned[i].names.map(nm => matDesc(MAT, nm, p.pal)); });
-    const made = new Map(), tcache = new Map();
+    const made = new Map(), tcache = new Map(), seen = new Set();
     for (const mesh of root.listMeshes()) for (const prim of mesh.listPrimitives()) {
       const old = prim.getMaterial(); const k = old && /^p(\d+)\|(\d+)$/.exec(old.getName()); const d = k ? descs[+k[1]][+k[2]] : null;
       if (!d || d === 'hide') { prim.dispose(); continue; }
@@ -497,8 +498,9 @@ for (const M of man.models) {
         if (d.blend) mat.setAlphaMode('BLEND');
         made.set(key, mat);
       }
-      prim.setMaterial(mat);
+      prim.setMaterial(mat); seen.add(+k[1]);
     }
+    ok.forEach((p, i) => { if (p.body && !seen.has(i)) missing.push('nothing visible in ' + stem(p.geom)); });
     for (const nd of root.listNodes()) if (nd.getSkin()) { nd.setSkin(null); for (const pr of nd.getMesh().listPrimitives()) for (const a of ['JOINTS_0', 'WEIGHTS_0', 'JOINTS_1', 'WEIGHTS_1']) if (pr.getAttribute(a)) pr.setAttribute(a, null); }
     await doc.transform(F.unpartition(), F.prune(), F.dedup(), F.weld(),
       F.textureCompress({ encoder: sharp, targetFormat: 'webp', resize: [1024, 1024], quality: 85 }), F.meshopt({ encoder: MeshoptEncoder, level: 'medium' }));
