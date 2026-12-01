@@ -1448,6 +1448,15 @@
  "Torrent III Module": {
   "f": "mining_consumable_pl03_chargerate_a"
  },
+ "Argo Ore Pod": {
+  "f": "cargo_mining_pod"
+ },
+ "MISC Enhanced Ore Pod": {
+  "f": "cargo_mining_pod"
+ },
+ "MISC Ore Pod": {
+  "f": "cargo_mining_pod__Cargo_ShipMining_Pod_Prospector"
+ },
  "Blizzard": {
   "f": "cool_aegs_s03_pl01"
  },
@@ -1979,6 +1988,30 @@
  "Crossfield": {
   "f": "qdrv_wetk_s02_pl03"
  },
+ "FoxFire": {
+  "f": "qdrv_acas_s01_pl02"
+ },
+ "LightFire": {
+  "f": "qdrv_acas_s01_pl03"
+ },
+ "Burst": {
+  "f": "qdrv_arcc_s01_pl02"
+ },
+ "Rush": {
+  "f": "qdrv_arcc_s01_pl03"
+ },
+ "Flood": {
+  "f": "qdrv_arcc_s01_pl04"
+ },
+ "Colossus": {
+  "f": "qdrv_just_s01_pl02"
+ },
+ "Goliath": {
+  "f": "qdrv_just_s01_pl03"
+ },
+ "Vulcan": {
+  "f": "qdrv_just_s01_pl04"
+ },
  "Spectre": {
   "f": "qdrv_raco_s01_pl01"
  },
@@ -1988,6 +2021,24 @@
  "Drift": {
   "f": "qdrv_raco_s01_pl03"
  },
+ "Atlas": {
+  "f": "qdrv_rsi_s01_pl01"
+ },
+ "Hyperion": {
+  "f": "qdrv_rsi_s01_pl02"
+ },
+ "Eos": {
+  "f": "qdrv_rsi_s01_pl03"
+ },
+ "Expedition": {
+  "f": "qdrv_tars_s01_pl03"
+ },
+ "Voyage": {
+  "f": "qdrv_tars_s01_pl03"
+ },
+ "Wayfare": {
+  "f": "qdrv_tars_s01_pl04"
+ },
  "VK-00": {
   "f": "qdrv_wetk_s01_pl01"
  },
@@ -1996,6 +2047,42 @@
  },
  "Beacon": {
   "f": "qdrv_wetk_s01_pl03"
+ },
+ "BroadSpec (S3)": {
+  "f": "radr_grnp_s03_pl01"
+ },
+ "FullSpec-Max": {
+  "f": "radr_grnp_s03_pl01"
+ },
+ "Observer-Max": {
+  "f": "radr_grnp_s03_pl01"
+ },
+ "Surveyor-Max": {
+  "f": "radr_grnp_s03_pl01"
+ },
+ "Devoue": {
+  "f": "radr_grnp_s03_pl01"
+ },
+ "Fidele": {
+  "f": "radr_grnp_s03_pl01"
+ },
+ "Resolu": {
+  "f": "radr_grnp_s03_pl01"
+ },
+ "V880": {
+  "f": "radr_grnp_s03_pl01"
+ },
+ "Anysta": {
+  "f": "radr_grnp_s03_pl01"
+ },
+ "Capsulo": {
+  "f": "radr_grnp_s03_pl01"
+ },
+ "Lephari": {
+  "f": "radr_grnp_s03_pl01"
+ },
+ "Socoria": {
+  "f": "radr_grnp_s03_pl01"
  },
  "Cassandra": {
   "f": "radr_grnp_s02_pl01"
@@ -2306,6 +2393,66 @@
  "PIN": {
   "f": "shld_seco_v01_pl03"
  },
+ "Exotherm": {
+  "f": "er_midceiling"
+ },
+ "Frontline": {
+  "f": "hangar_wall_component"
+ },
+ "Holdstrong": {
+  "f": "hangar_wall_component"
+ },
+ "Drake Ore Pod": {
+  "f": "drak_golem_cargo"
+ },
+ "GOLEM MC-4 Ore Pod": {
+  "f": "drak_golem_cargo"
+ },
+ "Pitman Mining Laser": {
+  "f": "drak_golem_mining_arm_head"
+ },
+ "Norfield": {
+  "f": "misc_starlite_fuel_nozzle"
+ },
+ "Marlin": {
+  "f": "misc_starlite_fuel_nozzle"
+ },
+ "Lindstrom": {
+  "f": "misc_starlite_fuel_nozzle"
+ },
+ "Harkin": {
+  "f": "misc_starlite_fuel_nozzle"
+ },
+ "RN-7s": {
+  "f": "misc_starlite_fuel_nozzle"
+ },
+ "Bendix": {
+  "f": "misc_starlite_fuel_nozzle"
+ },
+ "Torrez": {
+  "f": "misc_starlite_fuel_nozzle"
+ },
+ "Ezra": {
+  "f": "misc_starlite_fuel_nozzle"
+ },
+ "Main Powerplant (Idris)": {
+  "f": "rsi_polaris_power_plant"
+ },
+ "Main Powerplant (Reclaimer)": {
+  "f": "rsi_polaris_power_plant"
+ },
+ "Stellate (Polaris)": {
+  "f": "rsi_polaris_power_plant"
+ },
+ "Serac (Polaris)": {
+  "f": "rsi_polaris_capital_components_cooler"
+ },
+ "Deterrent": {
+  "f": "rsi_polaris_capital_components_shield_generator"
+ },
+ "RADR_RSI_S04_Polaris": {
+  "f": "rsi_polaris_rear_eng_data_collector"
+ },
  "Trawler Scraper Module": {
   "f": "subi_como_wlop_s01_pl01"
  },
@@ -2320,6 +2467,15 @@
  },
  "Cinch Scraper Module": {
   "f": "subi_como_wlop_s01_pl01"
+ },
+ "Algid": {
+  "f": "coolers_capital"
+ },
+ "BroadSpec-Max": {
+  "f": "radars_capital"
+ },
+ "RS-Barrier": {
+  "f": "shield_generators_capital"
  },
  "SureGrip S1 Tractor Beam": {
   "f": "grin_tractor_beam_s1"
@@ -2384,6 +2540,9 @@
  "Draugar Gatling": {
   "f": "apar_ballisticgatling_s4"
  },
+ "Strife Mass Driver Cannon": {
+  "f": "apar_massdriver_s2"
+ },
  "Havoc Scattergun": {
   "f": "apar_bal_sca_s1_l1"
  },
@@ -2410,6 +2569,15 @@
  },
  "Singe Cannon (S3)": {
   "f": "banu_tac_can_s3_bas"
+ },
+ "AD4B Ballistic Gatling": {
+  "f": "behr_bal_gat_s4_bas"
+ },
+ "AD5B Ballistic Gatling": {
+  "f": "behr_bal_gat_s5_bas"
+ },
+ "AD6B Ballistic Gatling": {
+  "f": "behr_bal_gat_s6_bas"
  },
  "SW16BR1 “Buzzsaw” Repeater": {
   "f": "behr_bal_rep_s1_bas"
@@ -2459,6 +2627,33 @@
  "Deadbolt III Cannon": {
   "f": "espr_bal_can_s3_bas"
  },
+ "Deadbolt IV Cannon": {
+  "f": "espr_bal_can_s4_bas"
+ },
+ "Deadbolt V Cannon": {
+  "f": "espr_bal_can_s5_bas"
+ },
+ "Deadbolt VI Cannon": {
+  "f": "espr_bal_can_s6_bas"
+ },
+ "Lightstrike I Cannon": {
+  "f": "espr_las_can_s1_bas"
+ },
+ "Lightstrike II Cannon": {
+  "f": "espr_las_can_s2_bas"
+ },
+ "Lightstrike III Cannon": {
+  "f": "espr_las_can_s3_bas"
+ },
+ "Lightstrike IV Cannon": {
+  "f": "espr_las_can_s4_bas"
+ },
+ "Lightstrike V Cannon": {
+  "f": "espr_las_can_s5_bas"
+ },
+ "Lightstrike VI Cannon": {
+  "f": "espr_las_can_s6_bas"
+ },
  "Tarantula GT-870 Mark 1 Cannon": {
   "f": "gats_bal_can_s1_bas"
  },
@@ -2467,6 +2662,15 @@
  },
  "Tarantula GT-870 Mark 3 Cannon": {
   "f": "gats_bal_can_s3_bas"
+ },
+ "YellowJacket GT-210 Gatling": {
+  "f": "gats_bal_gat_s1_bas"
+ },
+ "Scorpion GT-215 Gatling": {
+  "f": "gats_bal_gat_s2_bas"
+ },
+ "Mantis GT-220 Gatling": {
+  "f": "gats_bal_gat_s3_bas"
  },
  "Arbor MHV Mining Laser": {
   "f": "grin_min_hed_s0_1"
@@ -2537,6 +2741,15 @@
  "11-Series Broadsword Cannon": {
   "f": "kbar_bal_can_s3_l1"
  },
+ "Sledge I Mass Driver Cannon": {
+  "f": "klwe_bal_mas_s1_bas"
+ },
+ "Sledge II Mass Driver Cannon": {
+  "f": "klwe_bal_mas_s2_bas"
+ },
+ "Sledge III Mass Driver Cannon": {
+  "f": "klwe_bal_mas_s3_bas"
+ },
  "CF-117 Bulldog Repeater": {
   "f": "klwe_las_rep_s1_l1"
  },
@@ -2563,6 +2776,9 @@
  },
  "CF-667 Mammoth Repeater": {
   "f": "klwe_las_rep_s6_l1"
+ },
+ "Tigerstrike T-19P": {
+  "f": "krig_ballisticgatling_s2"
  },
  "Quarreler Cannon": {
   "f": "krig_lasercannon_s3"
@@ -2618,6 +2834,9 @@
  "Helix II Mining Laser": {
   "f": "thcn_min_hed_s1_2"
  },
+ "Thlilye Laser Gatling": {
+  "f": "toag_las_gat_bas"
+ },
  "CVSA Cannon": {
   "f": "behr_bal_can_s2"
  },
@@ -2635,5 +2854,8 @@
  },
  "GVSR Repeater": {
   "f": "behr_las_rep_s2"
+ },
+ "Reign-3 Repeater": {
+  "f": "hrst_storm_las_rep_s3_bas"
  }
 }
