@@ -113,12 +113,14 @@ function matDesc(MAT, name, pal) {
   let d = f3(m.attrs.Diffuse, [.5, .5, .5]); if (sh === 'displayscreen') d = [.02, .05, .06];
   return { name, color: [...d, 1], metal: 0, rough: .5, tex: T.TexSlot1 ? { rel: T.TexSlot1, kind: 'color' } : null };
 }
+const MTLC = new Map();
 function loadMtl(p) {
+  if (p && MTLC.has(p)) return MTLC.get(p);
   const MAT = {}; if (p) try {
     const subs = []; for (const m of iter(cryxml(p), 'Material')) if (m.attrs.Name) { MAT[m.attrs.Name] = m; subs.push(m); }
     // cgf-converter names the materials material0, material1… when it could not read the file: same order as the sub-materials
     subs.forEach((m, i) => { if (!MAT['material' + i]) MAT['material' + i] = m; });
-  } catch { } return MAT;
+  } catch { } if (p) MTLC.set(p, MAT); return MAT;
 }
 
 // ---------- one model -> list of parts {geomRel, mtl, pal, matrix}
@@ -294,8 +296,15 @@ for (const M of man.models) {
     ok.forEach((p, i) => {
       const names = cleaned[i].names, hit = f => { const M = loadMtl(f); return names.filter(n => M[n]).length; };
       if (names.length && hit(p.mtl) < names.length / 2) {
-        const d = path.posix.dirname(norm(p.geom)); let best = p.mtl, bh = hit(p.mtl);
-        for (const [r, f] of IDX) if (r.startsWith(d + '/') && r.endsWith('.mtl') && !r.includes('/cosmetics/')) { const h = hit(f); if (h > bh) { bh = h; best = f; } }
+        // look in the model's folder and up to two folders above (component materials often sit higher up),
+        // score = names found, then words shared with the model's file name (qdrv_acas_s01_pl02 ~ qdrv_acas_smal_pl02)
+        const g = norm(p.geom), words = new Set(stem(g).split('_'));
+        const sim = f => path.basename(f).toLowerCase().replace(/\.mtl$/, '').split('_').filter(w => words.has(w)).length;
+        let d = path.posix.dirname(g), best = p.mtl, bh = hit(p.mtl) * 100;
+        for (let up = 0; up < 3 && d && d !== '.'; up++, d = path.posix.dirname(d)) {
+          for (const [r, f] of IDX) if (r.startsWith(d + '/') && r.endsWith('.mtl') && !r.includes('/cosmetics/')) { const h = hit(f) * 100 + sim(r); if (h > bh) { bh = h; best = f; } }
+          if (bh >= names.length * 50) break;
+        }
         if (best !== p.mtl) { p.mtl = best; missing.push('material file ' + path.basename(best)); }
       }
     });
