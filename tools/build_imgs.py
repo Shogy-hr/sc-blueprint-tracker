@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Pick an image for every blueprint and write tools/imgdata.json + ../blueprints/img/l-*.json.
 Sources, best first:
+  m  render of the 3D model from the game files (tools/3d pipeline, pictures in tools/m3d/; transparent, no cut-out needed)
   f  Fabrication Kiosk preview picture (screenshots by ShoGy, import_fab_images.py into tools/fab/)
   d  Datapad (jpcoombes-byte/Datapad): renders from the game files, matched by item UUID or exact name
   g  material + category icons from the game UI (tools/game_icons, see make.py)
@@ -57,6 +58,7 @@ def _load(sub, pre):
             if os.path.exists(fs): R[nk(name)] = (pre + e['f'], fs, fl if os.path.exists(fl) else fs, e.get('ai'))
     return R
 F = _load('fab', 'f:')
+M = _load('m3d', 'm:')
 S = {}
 _si = os.path.join(HERE, 'shop', 'index.json')
 if os.path.exists(_si):
@@ -77,6 +79,8 @@ info = {i[0]: {'u': i[11], 'gn': i[12] if len(i) > 12 else '', 'cat': (i[1], i[2
 
 def exact(name):
     e = info[name]
+    for cand in (name, e['gn']):
+        if cand and nk(cand) in M: return (M[nk(cand)][0], 'm')
     for cand in (name, e['gn']):
         if cand and nk(cand) in F: return (F[nk(cand)][0], 'a' if F[nk(cand)][3] else 'f')
     if e['u'] and e['u'] in D12: return ('d:' + D12[e['u']], 'd')
@@ -128,6 +132,7 @@ def data_uri(path):
 
 
 def small(key):
+    if key.startswith('m:'): return data_uri(next(v[1] for v in M.values() if v[0] == key))
     if key.startswith('d:'): return DS[key[2:]]
     if key.startswith('s:'): return data_uri(next(v[1] for v in S.values() if v[0] == key))
     if key.startswith('f:'): return data_uri(next(v[1] for v in F.values() if v[0] == key))
@@ -135,6 +140,7 @@ def small(key):
 
 
 def large(key):
+    if key.startswith('m:'): return data_uri(next(v[2] for v in M.values() if v[0] == key))
     if key.startswith('d:'): return DL.get(key[2:])
     if key.startswith('s:'): return data_uri(next(v[2] for v in S.values() if v[0] == key))
     if key.startswith('f:'): return data_uri(next(v[2] for v in F.values() if v[0] == key))
@@ -167,6 +173,7 @@ pending, cut = {}, {}            # cut: kidx -> (small uri, large uri)
 LARGE = {k: large(k) for k in keys}
 for k in keys:
     if k not in item_keys: continue
+    if k.startswith('m:'): cut[kidx[k]] = (thumbs[kidx[k]], LARGE[k]); continue   # 3D renders are already transparent
     src = LARGE[k] or thumbs[kidx[k]]
     h = hashlib.sha1(src.encode()).hexdigest()[:16]
     st_ = cidx.get(h)
@@ -204,7 +211,7 @@ lv = hashlib.sha1(json.dumps([keys, loc, sorted(cut)], sort_keys=True).encode())
 data = add_game_icons(HERE, {'thumbs': thumbs, 'img': img, 'mats': mats, 'wsig': wiki_sig(HERE), 'lv': lv, 'cut': sorted(cut)}, cat.get('mats', {}))
 mats = data['mats']
 json.dump(data, open(os.path.join(HERE, 'imgdata.json'), 'w'), separators=(',', ':'))
-st = {'fabricator': sum(1 for v in res.values() if v[2] in 'fa' and not v[1]), 'ai': sum(1 for v in res.values() if v[2] == 'a'), 'datapad': sum(1 for v in res.values() if v[2] == 'd' and not v[1]), 'wiki': sum(1 for v in res.values() if v[2] == 'w' and not v[1]),
+st = {'3d': sum(1 for v in res.values() if v[2] == 'm' and not v[1]), 'fabricator': sum(1 for v in res.values() if v[2] in 'fa' and not v[1]), 'ai': sum(1 for v in res.values() if v[2] == 'a'), 'datapad': sum(1 for v in res.values() if v[2] == 'd' and not v[1]), 'wiki': sum(1 for v in res.values() if v[2] == 'w' and not v[1]),
       'shop': sum(1 for v in res.values() if v[2] == 's' and not v[1]),
       'variant': sum(1 for v in res.values() if v[1]), 'none': len(info) - len(res)}
 st['materials'] = len(mats)

@@ -17,5 +17,21 @@ if os.path.exists(sp):
         last=max(last,e.get('checked') or 0)
     shops['d']=time.strftime('%Y-%m-%d',time.gmtime(last)) if last else ''
 sh=json.dumps(shops,ensure_ascii=False,separators=(',',':')).replace('<','\\u003c')
-open(out,'w',encoding='utf-8').write(src.replace('__CATALOG__',cat).replace('__IMGS__',im).replace('__SHOPS__',sh))
-print('OK ->',os.path.abspath(out))
+# 3D models (tools/3d pipeline -> ../blueprints/3d/<id>.glb): item name -> [model id, 1 = colour variant shown in the base colours]
+import re,hashlib
+m3={'v':'','i':{}};mp=os.path.join(here,'3d','models.json')
+if os.path.exists(mp):
+    md=json.load(open(mp,encoding='utf-8'));nk=lambda x:re.sub(r'\s+',' ',(x or '').lower().replace('“','"').replace('”','"')).strip()
+    byname={}
+    for mid,e in md.items():
+        if not os.path.exists(os.path.join(here,'..','blueprints','3d',mid+'.glb')):continue
+        for cls,(n,p) in e['classes'].items():
+            if n: byname.setdefault(nk(n),[mid,0 if n==e.get('name') else 1])
+        if e.get('name'): byname[nk(e['name'])]=[mid,0]
+    for i in json.loads(cat.replace('\\u003c','<'))['items']:
+        h=byname.get(nk(i[0])) or (byname.get(nk(i[12])) if len(i)>12 and i[12] else None)
+        if h: m3['i'][i[0]]=h
+    m3['v']=hashlib.sha1(json.dumps(md,sort_keys=True).encode()).hexdigest()[:8]
+m3s=json.dumps(m3,ensure_ascii=False,separators=(',',':')).replace('<','\\u003c')
+open(out,'w',encoding='utf-8').write(src.replace('__M3D__',m3s).replace('__CATALOG__',cat).replace('__IMGS__',im).replace('__SHOPS__',sh))
+print('OK ->',os.path.abspath(out),'| 3D models for',len(m3['i']),'items')

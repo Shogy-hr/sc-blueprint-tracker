@@ -133,6 +133,16 @@ img.cut.bg-dark{background:#0b1517}
 .hero img{max-width:92%;max-height:260px;object-fit:contain;filter:drop-shadow(0 8px 14px #000b)}
 .hero .imgw{position:relative;display:inline-block;max-width:92%}
 .hero .imgw img{max-width:100%;display:block;margin:auto}
+.hero.has3d{min-height:300px}
+.hero .m3d{position:absolute;inset:0;z-index:1}
+.hero .m3d canvas{width:100%;height:100%;display:block;cursor:grab;touch-action:none}
+.hero .m3d .m3msg{position:absolute;left:50%;bottom:10px;transform:translateX(-50%);font-size:12px;color:#bfe;background:#0009;padding:2px 8px;pointer-events:none}
+.hero .m3d.err{pointer-events:none}
+.hero.m3ok .imgw,.hero.m3ok>.gic,.hero.m3ok>svg{visibility:hidden}
+.hero .m3b{position:absolute;right:8px;top:8px;z-index:2;font:600 12px var(--ff);letter-spacing:.06em;color:#cfe;background:#0b1f1dcc;border:1px solid #2a5a55;padding:4px 10px;cursor:pointer}
+.hero .m3b:hover{border-color:var(--amber);color:#fff}
+.hero .m3v{position:absolute;left:8px;bottom:8px;z-index:2;font-size:11px;color:#ffd593;background:#2a1c08cc;border:1px solid #7a5a20;padding:1px 6px;pointer-events:none}
+.hero .stt{z-index:2}
 .hero .aib{position:absolute;right:4px;bottom:4px;font-size:11px;letter-spacing:.08em;padding:1px 6px;border:1px solid rgba(255,255,255,.35);background:rgba(0,0,0,.55);color:#cfe;cursor:help}
 .hero .vr{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) rotate(-8deg);white-space:nowrap;font:700 15px var(--ff);letter-spacing:.08em;color:#ffd593;background:#2a1c08e0;border:1px solid var(--amber);padding:5px 12px;box-shadow:0 4px 12px #000a;pointer-events:none}
 .tile .tmp{position:absolute;left:0;right:0;top:50px;font:700 9.5px/1.2 var(--ff);letter-spacing:.06em;color:#ffd593;background:#2a1c08d8;border-top:1px solid #ffb24a88;border-bottom:1px solid #ffb24a88;padding:1px 0;pointer-events:none}
@@ -554,6 +564,7 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
 <script type="application/json" id="catalog">__CATALOG__</script>
 <script type="application/json" id="imgs">__IMGS__</script>
 <script type="application/json" id="shops">__SHOPS__</script>
+<script type="application/json" id="m3d">__M3D__</script>
 <script>
 (function(){
 "use strict";
@@ -564,6 +575,24 @@ const POOLS=CAT.pools, MODS=CAT.mods, MATS=CAT.mats;
 const ITEMS=CAT.items.map((a,i)=>({i,n:a[0],c:a[1],s:a[2],z:a[3],g:a[4],t:a[5],r:a[6],p:a[7],def:!!a[8],x:a[9],xt:a[10],u:a[11]||"",gn:a[12]||"",nn:!!a[13],lc:a[0].toLowerCase()}));
 const IMG=JSON.parse($("#imgs").textContent);
 let SHOP={};try{SHOP=JSON.parse($("#shops").textContent)}catch(e){}   /* {name:[[terminal,location,system,price,date],...]} cheapest first; UEX community prices */
+let M3D={v:"",i:{}};try{M3D=JSON.parse($("#m3d").textContent)}catch(e){}   /* {item name:[model id, 1 = colour variant shown in base colours]}; models in 3d/*.glb */
+let V3ON=true;try{V3ON=localStorage.getItem("scbp-3d")!=="0"}catch(e){}
+let V3=null;   /* the open 3D viewer {n, box, api, ok}; kept while the same item stays open */
+function drop3d(){if(V3){try{V3.api&&V3.api.dispose()}catch(e){}V3.box.remove();V3=null}}
+function hero3d(it){const h=$("#hero"),m=it&&M3D.i[it.n];if(!h||!m){drop3d();return}
+  const b=document.createElement("button");b.className="m3b";b.type="button";b.textContent=V3ON?T("m3dImg"):"3D";b.title=V3ON?T("m3dImgT"):T("m3dT");
+  b.onclick=()=>{V3ON=!V3ON;try{localStorage.setItem("scbp-3d",V3ON?"1":"0")}catch(e){}if(!V3ON)drop3d();renderDetail()};h.appendChild(b);
+  if(!V3ON){drop3d();return}
+  h.classList.add("has3d");
+  if(m[1]){const v=document.createElement("span");v.className="m3v";v.textContent=T("m3dVar");h.appendChild(v)}
+  if(V3&&V3.n===it.n){h.appendChild(V3.box);if(V3.ok)h.classList.add("m3ok");return}
+  drop3d();const box=document.createElement("div");box.className="m3d";box.title=T("m3dT");box.innerHTML=`<span class="m3msg">${T("m3dLoad")}</span>`;h.appendChild(box);
+  const cur=V3={n:it.n,box,api:null,ok:0};const msg=t=>{const e=box.querySelector(".m3msg");if(e)e.textContent=t};
+  (window.__v3||(window.__v3=import("./vendor/viewer3d.js?v="+M3D.v))).then(mod=>{if(V3!==cur)return;
+    cur.api=mod.mount(box,"3d/"+m[0]+".glb?v="+M3D.v,{onProgress:p=>msg(T("m3dLoad")+" "+Math.round(p*100)+" %"),
+      onLoad:()=>{cur.ok=1;const e=box.querySelector(".m3msg");if(e)e.remove();const hh=$("#hero");if(hh&&V3===cur)hh.classList.add("m3ok")},
+      onError:()=>{msg(T("m3dErr"));box.classList.add("err")}});
+    box.addEventListener("dblclick",()=>cur.api&&cur.api.reset())}).catch(()=>{msg(T("m3dErr"));box.classList.add("err")})}
 const aUEC=n=>Number(n).toLocaleString(LOC())+" aUEC";
 function shopSec(it){const L=SHOP.i&&SHOP.i[it.n];if(!L||!L.length)return "";const mx=6,more=L.length-mx;
   return `<div class="sec"><h5>${T("shopH")} <span class="shp">${T("fromP",aUEC(L[0][3]))}</span></h5><table class="sumt shopt">${L.slice(0,mx).map(r=>`<tr><td>${esc(r[1])}<span class="hint"> · ${esc(r[0])}${r[2]&&r[2]!=="Stanton"?" · "+esc(r[2]):""}</span></td><td>${aUEC(r[3])}</td></tr>`).join("")}</table>${more>0?`<div class="hint">${T("shopMore",more)}</div>`:""}<div class="hint">${T("shopSrc",SHOP.d||"")}</div></div>`}
@@ -758,6 +787,12 @@ noMatch:["No blueprints match these filters.","Nema blueprinta za ove filtere.",
 countLine:["{0} blueprints · you own {1}","{0} blueprinta · imaš {1}","{0} Blueprints · im Besitz {1}","{0} blueprintów · masz {1}","{0} blueprints · possédés {1}","{0} blueprints · tienes {1}"],
 credit:["Images: Datapad (jpcoombes-byte) and the Star Citizen Wiki, from the game files","Slike: Datapad (jpcoombes-byte) i Star Citizen Wiki, iz datoteka igre","Bilder: Datapad (jpcoombes-byte) und Star Citizen Wiki, aus den Spieldateien","Obrazy: Datapad (jpcoombes-byte) i Star Citizen Wiki, z plików gry","Images : Datapad (jpcoombes-byte) et Star Citizen Wiki, issues des fichiers du jeu","Imágenes: Datapad (jpcoombes-byte) y Star Citizen Wiki, de los archivos del juego"],
 tmpShort:["TEMPORARY IMAGE","PRIVREMENA SLIKA","VORLÄUFIGES BILD","OBRAZ TYMCZASOWY","IMAGE PROVISOIRE","IMAGEN TEMPORAL"],
+m3dImg:["Picture","Slika","Bild","Obraz","Image","Imagen"],
+m3dImgT:["Show the picture instead of the 3D model","Prikaži sliku umjesto 3D modela","Bild statt 3D-Modell zeigen","Pokaż obraz zamiast modelu 3D","Afficher l'image au lieu du modèle 3D","Mostrar la imagen en lugar del modelo 3D"],
+m3dT:["3D model from the game files – drag to turn, wheel or pinch to zoom, double-click to reset","3D model iz datoteka igre – povuci za okretanje, kotačić ili prsti za zoom, dvoklik za početni pogled","3D-Modell aus den Spieldateien – ziehen zum Drehen, Mausrad oder zwei Finger zum Zoomen, Doppelklick setzt zurück","Model 3D z plików gry – przeciągnij, aby obrócić, kółko lub dwa palce do przybliżenia, dwuklik resetuje","Modèle 3D tiré des fichiers du jeu – glisser pour tourner, molette ou pincement pour zoomer, double-clic pour réinitialiser","Modelo 3D de los archivos del juego: arrastra para girar, rueda o pellizco para el zoom, doble clic para restablecer"],
+m3dLoad:["Loading 3D…","Učitavam 3D…","3D wird geladen…","Wczytywanie 3D…","Chargement 3D…","Cargando 3D…"],
+m3dErr:["3D model could not be loaded","3D model se nije učitao","3D-Modell konnte nicht geladen werden","Nie udało się wczytać modelu 3D","Le modèle 3D n'a pas pu être chargé","No se pudo cargar el modelo 3D"],
+m3dVar:["3D: base model colours","3D: boje osnovnog modela","3D: Farben des Grundmodells","3D: kolory modelu bazowego","3D : couleurs du modèle de base","3D: colores del modelo base"],
 aiTitle:["AI-upscaled from a tiny in-game render – details may differ from the game","AI povećana slika iz vrlo sitnog prikaza u igri – detalji se mogu razlikovati od igre","Mit KI vergrößert aus einer winzigen Spielansicht – Details können abweichen","Powiększone przez AI z bardzo małego podglądu w grze – szczegóły mogą się różnić","Agrandie par IA à partir d'un minuscule rendu du jeu – les détails peuvent différer","Ampliada con IA a partir de una vista diminuta del juego: los detalles pueden diferir"],
 tmpTitle:["Temporary image – base model shown","Privremena slika – prikazan je osnovni model","Vorläufiges Bild – Basismodell gezeigt","Obraz tymczasowy – pokazany model bazowy","Image provisoire – modèle de base affiché","Imagen temporal: se muestra el modelo base"],
 tmpLong:["TEMPORARY IMAGE FOR VARIANT","PRIVREMENA SLIKA ZA VARIJANTU","VORLÄUFIGES BILD FÜR VARIANTE","OBRAZ TYMCZASOWY DLA WARIANTU","IMAGE PROVISOIRE POUR LA VARIANTE","IMAGEN TEMPORAL PARA LA VARIANTE"],
@@ -1650,7 +1685,7 @@ function renderDetail(){
   const it=U.sel!=null?ITEMS[U.sel]:null;
   const mob=isSheet()&&!!it;
   if(mob&&!R.classList.contains("sheet")){R.classList.add("sheet");document.body.style.overflow="hidden";R.scrollTop=0;try{history.pushState({sheet:1},"")}catch(e){}}
-  if(!it){R.classList.remove("sheet");document.body.style.overflow=""}
+  if(!it){R.classList.remove("sheet");document.body.style.overflow="";drop3d()}
   if(!it){R.innerHTML=`<div class="empty"><div>${ic("compass")}<div class="msg">${T("pickTitle")}</div><p class="hint" style="margin-top:14px">${T("pickHint")}</p></div></div>`;return}
   const own=isOwned(it),q=U.qty;
   const slots=it.r.map((g,gi)=>{
@@ -1701,6 +1736,7 @@ function renderDetail(){
     </div>
    </div></div>`;
   $(".mback span").textContent=it.n;$("#mB").onclick=()=>{try{if(history.state&&history.state.sheet){history.back();return}}catch(e){}closeSheet()};
+  hero3d(it);
   const im=imgOf(it);if(im&&(im[2]>=0||isOrig(im[0]))){const sel=U.sel;largeOf(im).then(d=>{const h=$("#heroImg");if(d&&h&&U.sel===sel&&d[im[0]])h.src=d[im[0]]})}
   $$("#right .opt").forEach(x=>x.onclick=()=>{const g=+x.dataset.g,o=+x.dataset.o;const s=stockOf(it.r[g][2][o][0]);U.fill[g]={o,q:U.fill[g]?.q??(s&&s.q?+s.q:500)};renderDetail()});
   $$("#right .box").forEach(x=>x.onclick=()=>{const g=+x.dataset.g;if(U.fill[g]){delete U.fill[g];renderDetail()}else{const s=it.r[g][2].findIndex(o=>stockOf(o[0]));const o=s>=0?s:0;const st=stockOf(it.r[g][2][o][0]);U.fill[g]={o,q:st&&st.q?+st.q:500};renderDetail()}});

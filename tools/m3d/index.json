@@ -1,0 +1,185 @@
+{
+ "XDL Monocular Rangefinder": {
+  "f": "gdgt_fps_behr_bncl"
+ },
+ "ParaMed Medical Device": {
+  "f": "gdgt_fps_crlf_medical_gun"
+ },
+ "Pyro RYT Multi-Tool": {
+  "f": "gdgt_fps_grin_multitool"
+ },
+ "Cambio SRT": {
+  "f": "gdgt_fps_grin_salvage"
+ },
+ "MaxLift Tractor Beam": {
+  "f": "gdgt_fps_grin_tractor"
+ },
+ "APX Fire Extinguisher": {
+  "f": "gdgt_fps_kegr_fire_extinguisher"
+ },
+ "Animus Missile Launcher": {
+  "f": "bmsl_fps_apar_animus"
+ },
+ "Scourge Railgun": {
+  "f": "bspc_fps_apar_scourge"
+ },
+ "FS-9 LMG": {
+  "f": "blmg_fps_behr_fs9"
+ },
+ "S-38 Pistol": {
+  "f": "bpst_fps_behr_s38"
+ },
+ "S-38 \"One Empire\" Pistol": {
+  "f": "bpst_fps_behr_s38_300"
+ },
+ "CQ7 Rifle": {
+  "f": "behr_rifle_ballistic_03"
+ },
+ "P4-AR Rifle": {
+  "f": "brfl_fps_behr_p4ar"
+ },
+ "P8-AR Rifle": {
+  "f": "brfl_fps_behr_p8ar"
+ },
+ "P8-AR \"CitizenCon 2954\" Rifle": {
+  "f": "brfl_fps_behr_p8ar_citcon"
+ },
+ "BR-2 Shotgun": {
+  "f": "bsgn_fps_behr_br2"
+ },
+ "P8-SC SMG": {
+  "f": "bsmg_fps_behr_p8sc"
+ },
+ "P6-LR Sniper Rifle": {
+  "f": "bsnp_fps_behr_p6lr"
+ },
+ "GP-33 MOD Grenade Launcher": {
+  "f": "bspc_fps_behr_gp33"
+ },
+ "F55 LMG": {
+  "f": "blmg_fps_gmni_f55"
+ },
+ "LH86 Pistol": {
+  "f": "bpst_fps_gmni_lh86"
+ },
+ "S71 Rifle": {
+  "f": "brfl_fps_gmni_s71"
+ },
+ "R97 Shotgun": {
+  "f": "bsgn_fps_gmni_r97"
+ },
+ "C54 SMG": {
+  "f": "bsmg_fps_gmni_c54"
+ },
+ "A03 Sniper Rifle": {
+  "f": "bsnp_fps_gmni_a03"
+ },
+ "Salvo Frag Pistol": {
+  "f": "bpst_fps_hdgw_salvo"
+ },
+ "Arlington Rifle": {
+  "f": "hdgw_rifle_ballistic_01"
+ },
+ "Demeco LMG": {
+  "f": "llmg_fps_klwe_demeco"
+ },
+ "Arclight Pistol": {
+  "f": "lpst_fps_klwe_arclight"
+ },
+ "Gallant Rifle": {
+  "f": "lrfl_fps_klwe_gallant"
+ },
+ "Lumin V SMG": {
+  "f": "lsmg_fps_klwe_lumin"
+ },
+ "Arrowhead Sniper Rifle": {
+  "f": "lsnp_fps_klwe_arrowhead"
+ },
+ "Verdict \"Derivation\" LMG": {
+  "f": "ksar_lmg_energy_01"
+ },
+ "Coda Pistol": {
+  "f": "bpst_fps_ksar_coda"
+ },
+ "Karna Rifle": {
+  "f": "prfl_fps_ksar_karna"
+ },
+ "Devastator Shotgun": {
+  "f": "psgn_fps_ksar_devastator"
+ },
+ "Ravager-212 Twin Shotgun": {
+  "f": "bsgn_fps_ksar_ravager"
+ },
+ "Ravager-212 \"Outcast\" Twin Shotgun": {
+  "f": "bsgn_fps_ksar_ravager_none"
+ },
+ "Custodian SMG": {
+  "f": "lsmg_fps_ksar_custodian"
+ },
+ "Custodian \"CitizenCon 2947\" SMG": {
+  "f": "lsmg_fps_ksar_custodian_cc17"
+ },
+ "Custodian \"Foundry's Fire\" SMG": {
+  "f": "lsmg_fps_ksar_custodian_cc17_a"
+ },
+ "Custodian \"Citizen's Pride\" SMG": {
+  "f": "lsmg_fps_ksar_custodian_cc17_b"
+ },
+ "Scalpel Sniper Rifle": {
+  "f": "bsnp_fps_ksar_scalpel"
+ },
+ "Yubarev Pistol": {
+  "f": "epst_fps_lbco_yubarev"
+ },
+ "Skarnov Rifle": {
+  "f": "lbco_rifle_energy_01"
+ },
+ "Atzkav Sniper Rifle": {
+  "f": "esnp_fps_lbco_atzkav"
+ },
+ "Boomtube Rocket Launcher": {
+  "f": "bmsl_fps_none_modified"
+ },
+ "Boomtube \"Clanguard\" Rocket Launcher": {
+  "f": "bmsl_fps_none_modified_collector_01"
+ },
+ "Pulverizer LMG": {
+  "f": "none_lmg_ballistic_01"
+ },
+ "Tripledown Pistol": {
+  "f": "none_pistol_ballistic_01"
+ },
+ "Killshot Rifle": {
+  "f": "none_rifle_multi_01"
+ },
+ "Deadrig Shotgun": {
+  "f": "bsgn_fps_none_modified"
+ },
+ "Ripper \"Sunblock\" SMG": {
+  "f": "esmg_fps_none_modified"
+ },
+ "WowBlast Desperado Toy Pistol Red": {
+  "f": "bpst_fps_sasu_toy_pistol"
+ },
+ "Novian Crossbow": {
+  "f": "bcrb_fps_utfl_novia"
+ },
+ "Fresnel Energy LMG": {
+  "f": "elmg_fps_volt_fresnel"
+ },
+ "Pulse Laser Pistol": {
+  "f": "epst_fps_volt_pulse"
+ },
+ "Parallax Energy Assault Rifle": {
+  "f": "erfl_fps_volt_parallax"
+ },
+ "Prism Laser Shotgun": {
+  "f": "esgn_fps_volt_prism"
+ },
+ "Quartz Energy SMG": {
+  "f": "esmg_fps_volt_quartz"
+ },
+ "Zenith Laser Sniper Rifle": {
+  "f": "esnp_fps_volt_zenith"
+ }
+}

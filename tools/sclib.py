@@ -194,9 +194,12 @@ def wiki_sig(here):
     s = json.load(open(sp, encoding='utf-8')) if os.path.exists(sp) else {}   # in-game shop pictures count too
     fp = os.path.join(here, 'fab', 'index.json')
     fb = json.load(open(fp, encoding='utf-8')) if os.path.exists(fp) else {}   # and fabricator pictures
-    if not d and not s and not fb: return ''
+    mp = os.path.join(here, 'm3d', 'index.json')
+    mb = json.load(open(mp, encoding='utf-8')) if os.path.exists(mp) else {}   # and 3D renders
+    if not d and not s and not fb and not mb: return ''
     sig = {k: v.get('f') for k, v in d.items()}; sig.update({'shop:' + k: (v.get('f'), v.get('sharp')) for k, v in s.items()})
     sig.update({'fab:' + k: (v.get('f'), v.get('sharp'), v.get('ai'), v.get('src')) for k, v in fb.items()})
+    sig.update({'m3d:' + k: v.get('f') for k, v in mb.items()})
     return hashlib.sha1(json.dumps(sig, sort_keys=True).encode()).hexdigest()[:12]
 
 
