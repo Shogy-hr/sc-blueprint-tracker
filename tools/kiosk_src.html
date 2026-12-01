@@ -585,7 +585,7 @@ function hero3d(it){const h=$("#hero"),m=it&&M3D.i[it.n];if(!h||!m){drop3d();ret
   b.onclick=()=>{V3ON=!V3ON;try{localStorage.setItem("scbp-3d",V3ON?"1":"0")}catch(e){}if(!V3ON)drop3d();renderDetail()};h.appendChild(b);
   if(!V3ON){drop3d();return}
   h.classList.add("has3d");
-  if(m[1]===1){const v=document.createElement("span");v.className="m3v";v.textContent=T("m3dVar");h.appendChild(v)}
+  if(m[1]===1||m[2]){const v=document.createElement("span");v.className="m3v";v.textContent=T(m[2]?"m3dTmp":"m3dVar");h.appendChild(v)}
   if(V3&&V3.n===it.n){h.appendChild(V3.box);if(V3.ok)h.classList.add("m3ok");return}
   drop3d();const box=document.createElement("div");box.className="m3d";box.title=T("m3dT");box.innerHTML=`<span class="m3msg">${T("m3dLoad")}</span>`;h.appendChild(box);
   const cur=V3={n:it.n,box,api:null,ok:0};const msg=t=>{const e=box.querySelector(".m3msg");if(e)e.textContent=t};
@@ -794,6 +794,7 @@ m3dImgT:["Show the picture instead of the 3D model","Prikaži sliku umjesto 3D m
 m3dT:["3D model from the game files – drag to turn, wheel or pinch to zoom, double-click to reset","3D model iz datoteka igre – povuci za okretanje, kotačić ili prsti za zoom, dvoklik za početni pogled","3D-Modell aus den Spieldateien – ziehen zum Drehen, Mausrad oder zwei Finger zum Zoomen, Doppelklick setzt zurück","Model 3D z plików gry – przeciągnij, aby obrócić, kółko lub dwa palce do przybliżenia, dwuklik resetuje","Modèle 3D tiré des fichiers du jeu – glisser pour tourner, molette ou pincement pour zoomer, double-clic pour réinitialiser","Modelo 3D de los archivos del juego: arrastra para girar, rueda o pellizco para el zoom, doble clic para restablecer"],
 m3dLoad:["Loading 3D…","Učitavam 3D…","3D wird geladen…","Wczytywanie 3D…","Chargement 3D…","Cargando 3D…"],
 m3dErr:["3D model could not be loaded","3D model se nije učitao","3D-Modell konnte nicht geladen werden","Nie udało się wczytać modelu 3D","Le modèle 3D n'a pas pu être chargé","No se pudo cargar el modelo 3D"],
+m3dTmp:["TEMPORARY: colours of this edition, its pattern is not in 3D yet","PRIVREMENO: boje ove verzije, uzorak još nije u 3D-u","VORLÄUFIG: Farben dieser Edition, Muster noch nicht in 3D","TYMCZASOWE: kolory tej edycji, wzoru jeszcze nie ma w 3D","PROVISOIRE : couleurs de cette édition, motif pas encore en 3D","TEMPORAL: colores de esta edición, el patrón aún no está en 3D"],
 m3dVar:["3D: base model colours","3D: boje osnovnog modela","3D: Farben des Grundmodells","3D: kolory modelu bazowego","3D : couleurs du modèle de base","3D: colores del modelo base"],
 aiTitle:["AI-upscaled from a tiny in-game render – details may differ from the game","AI povećana slika iz vrlo sitnog prikaza u igri – detalji se mogu razlikovati od igre","Mit KI vergrößert aus einer winzigen Spielansicht – Details können abweichen","Powiększone przez AI z bardzo małego podglądu w grze – szczegóły mogą się różnić","Agrandie par IA à partir d'un minuscule rendu du jeu – les détails peuvent différer","Ampliada con IA a partir de una vista diminuta del juego: los detalles pueden diferir"],
 tmpTitle:["Temporary image – base model shown","Privremena slika – prikazan je osnovni model","Vorläufiges Bild – Basismodell gezeigt","Obraz tymczasowy – pokazany model bazowy","Image provisoire – modèle de base affiché","Imagen temporal: se muestra el modelo base"],

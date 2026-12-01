@@ -59,6 +59,8 @@ def _load(sub, pre):
     return R
 F = _load('fab', 'f:')
 M = _load('m3d', 'm:')
+_mi = os.path.join(HERE, 'm3d', 'index.json')
+MTMP = {nk(n) for n, e in (json.load(open(_mi, encoding='utf-8')).items() if os.path.exists(_mi) else []) if e.get('tmp')}   # variant colours only, pattern missing
 S = {}
 _si = os.path.join(HERE, 'shop', 'index.json')
 if os.path.exists(_si):
@@ -110,7 +112,7 @@ res = {}
 ex = {n: exact(n) for n in info}
 by_nk = {nk(n): n for n in info}
 for n, e in info.items():
-    if ex[n]: res[n] = (ex[n][0], 0, ex[n][1]); continue
+    if ex[n]: res[n] = (ex[n][0], 1 if ex[n][1] == 'm' and (nk(n) in MTMP or nk(e['gn'] or '') in MTMP) else 0, ex[n][1]); continue
     for b in bases(e['gn'] or n):
         bn = by_nk.get(nk(b))
         if bn and ex.get(bn) and info[bn]['cat'] == e['cat']:

@@ -1,13 +1,14 @@
 """FPS weapons from Game2.dcb: geometry, default loadout (magazine etc.) and where each port attaches.
 python3 dcb_weapons.py Game2.dcb global.ini out.json"""
-import sys, json
+import sys, json, re
 sys.path.insert(0, '/home/claude/sc-blueprint-tracker/tools')
 from dcb import DCB
 d = DCB(sys.argv[1])
 names = {}
 for line in open(sys.argv[2], encoding='utf-8-sig', errors='replace'):
     k, _, v = line.rstrip('\r\n').partition('=')
-    names[k.lower()] = v.strip()
+    if ',' in k: names.setdefault(k.lower().split(',')[0], v.strip())
+    else: names[k.lower()] = v.strip()
 ents = {}; byguid = {}
 for r in d.records():
     if d.sname(r['si']) != 'EntityClassDefinition': continue
@@ -38,8 +39,15 @@ def name_of(cs):
     a = cs.get('SAttachableComponentParams')
     if not a: return None, None
     ad = full(a).get('AttachDef') or {}
-    nk = ((ad.get('Localization') or {}).get('Name') or '').lstrip('@').lower()
-    return names.get(nk), ad.get('Type')
+    loc = ad.get('Localization') or {}
+    nk = (loc.get('Name') or '').lstrip('@').lower(); nm = names.get(nk)
+    if not nm:   # some colour variants have no name string; their description says "The <X> edition ..."
+        dk = (loc.get('Description') or '').lstrip('@').lower(); bk = re.sub(r'_[a-z]+\d+$', '', nk)
+        m = re.search(r"The ([A-Z][\w'-]*(?: [A-Z][\w'-]*)?) edition", names.get(dk, '').replace('\\n', ' '))
+        base = names.get(bk)
+        if m and base and dk != re.sub('^item_name', 'item_desc', bk):
+            w = base.split(' ', 1); nm = f'{w[0]} "{m.group(1)}" {w[1]}' if len(w) > 1 else base
+    return nm, ad.get('Type')
 out = {}
 for cls, r in ents.items():
     if '/fps_weapons/' not in r['file'].lower() and '/weapons/magazines/' not in r['file'].lower(): continue

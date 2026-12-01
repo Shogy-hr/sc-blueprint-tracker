@@ -281,6 +281,15 @@ for (const M of man.models) {
     const doc = await io.read(cleaned[0].file); doc.setLogger(QUIET);
     for (let i = 1; i < cleaned.length; i++) F.mergeDocuments(doc, (await io.read(cleaned[i].file)).setLogger(QUIET));
     const root = doc.getRoot(); const scs = root.listScenes(); for (const s of scs.slice(1)) { for (const c of s.listChildren()) scs[0].addChild(c); s.dispose(); } root.setDefaultScene(scs[0]);
+    // material file: the expected one, or (when most names are missing in it) the .mtl next to the model that knows most of them
+    ok.forEach((p, i) => {
+      const names = cleaned[i].names, hit = f => { const M = loadMtl(f); return names.filter(n => M[n]).length; };
+      if (names.length && hit(p.mtl) < names.length / 2) {
+        const d = path.posix.dirname(norm(p.geom)); let best = p.mtl, bh = hit(p.mtl);
+        for (const [r, f] of IDX) if (r.startsWith(d + '/') && r.endsWith('.mtl') && !r.includes('/cosmetics/')) { const h = hit(f); if (h > bh) { bh = h; best = f; } }
+        if (best !== p.mtl) { p.mtl = best; missing.push('material file ' + path.basename(best)); }
+      }
+    });
     const descs = ok.map((p, i) => { const MAT = loadMtl(p.mtl); return cleaned[i].names.map(nm => matDesc(MAT, nm, p.pal)); });
     const made = new Map(), tcache = new Map();
     for (const mesh of root.listMeshes()) for (const prim of mesh.listPrimitives()) {
@@ -305,13 +314,17 @@ for (const M of man.models) {
     const V = {}, base = JSON.stringify([M.palette || '', norm(M.mtl || '')]);
     for (const [cls, [vname, vpal, vmtl]] of Object.entries(M.classes || {})) {
       if (!vname || JSON.stringify([vpal || '', norm(vmtl || '')]) === base) continue;
-      const pal = man.palettes[vpal] || null, patch = {};
+      const pal = man.palettes[vpal] || null, patch = {}; let pattern = 0;
       ok.forEach((p, i) => {
         if (!p.body) return;
         const MAT = loadMtl((vmtl && find(vmtl)) || p.mtl);
+        if (vmtl && find(vmtl)) {   // variant brings its own textures (camo, print): colours only here -> marked as temporary
+          const tx = M => new Set(Object.values(M).flatMap(m => [...iter(m, 'Texture')].map(t => norm(t.attrs.File))));
+          const bt = tx(loadMtl(p.mtl)); for (const t of tx(MAT)) if (!bt.has(t) && !/_ddna?\.|_hal\.|_wear\.|_blend|grime|\$/.test(t)) pattern = 1;
+        }
         cleaned[i].names.forEach(nm => { const d = matDesc(MAT, nm, pal); if (d && d !== 'hide' && !d.blend && !d.tex) patch[`m${i}_${nm}`] = [...d.color.slice(0, 3).map(x => +x.toFixed(4)), d.metal, +d.rough.toFixed(3)]; });
       });
-      V[cls] = { n: vname, m: patch };
+      V[cls] = pattern ? { n: vname, m: patch, p: 1 } : { n: vname, m: patch };
     }
     if (Object.keys(V).length) fs.writeFileSync(path.join(OUT, id + '.v.json'), JSON.stringify(V));
     const kb = Math.round(fs.statSync(of).size / 1024); console.log(`${kb} KB${missing.length ? '  (missing: ' + missing.join(', ') + ')' : ''}`);

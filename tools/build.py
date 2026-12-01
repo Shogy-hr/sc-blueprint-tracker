@@ -28,7 +28,7 @@ if os.path.exists(mp):
         vp=os.path.join(here,'..','blueprints','3d',mid+'.v.json');VV=json.load(open(vp,encoding='utf-8')) if os.path.exists(vp) else {}
         for cls,c in e['classes'].items():
             n=c[0]
-            if n: byname.setdefault(nk(n),[mid,0 if n==e.get('name') else (cls if cls in VV else 1)])
+            if n: byname.setdefault(nk(n),[mid,0 if n==e.get('name') else (cls if cls in VV else 1)]+([1] if cls in VV and VV[cls].get('p') else []))
         if e.get('name'): byname[nk(e['name'])]=[mid,0]
     for i in json.loads(cat.replace('\\u003c','<'))['items']:
         h=byname.get(nk(i[0])) or (byname.get(nk(i[12])) if len(i)>12 and i[12] else None)
