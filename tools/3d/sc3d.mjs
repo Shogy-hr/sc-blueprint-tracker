@@ -107,7 +107,10 @@ function matDesc(MAT, name, pal) {
   if (sh.includes('layerblend') || sh === 'hardsurface') {
     const L = [...iter(m, 'Layer')]; const bl = L.find(l => l.attrs.Name === 'BaseLayer1') || L[0];
     const c = bl ? layerColor(bl, pal) : { col: [.5, .5, .5], metal: 0, rough: .5 };
-    return { name, color: [...c.col, 1], metal: c.metal, rough: c.rough, normal: T.TexSlot3 ? { rel: T.TexSlot3, kind: 'normal' } : null, ao: T.TexSlot13 ? { rel: T.TexSlot13, kind: 'ao' } : null };
+    // up to 4 base layers mixed by the blend map (TexSlot12, see MIXORDER)
+    const BL = [1, 2, 3, 4].map(n => L.find(l => l.attrs.Name === 'BaseLayer' + n)).map(l => l ? layerColor(l, pal) : null);
+    const mix = T.TexSlot12 && BL.slice(1).some(Boolean) ? { rel: T.TexSlot12, layers: BL.map(x => x ? [...x.col.map(v => +v.toFixed(4)), x.metal, +x.rough.toFixed(3)] : null) } : null;
+    return { name, color: [...c.col, 1], metal: c.metal, rough: c.rough, mix, normal: T.TexSlot3 ? { rel: T.TexSlot3, kind: 'normal' } : null, ao: T.TexSlot13 ? { rel: T.TexSlot13, kind: 'ao' } : null };
   }
   if (sh === 'glass') return { name, color: [.6, .7, .8, .25], metal: 0, rough: .05, blend: true };
   let d = f3(m.attrs.Diffuse, [.5, .5, .5]); if (sh === 'displayscreen') d = [.02, .05, .06];
@@ -211,7 +214,7 @@ if (cmd === 'plan') {
     for (const p of parts) {
       const f = findGeom(p.geom); if (f && f.file) models.add(f.file);
       const MAT = loadMtl(p.mtl);
-      for (const n of Object.keys(MAT)) { const d = matDesc(MAT, n, p.pal); if (d && d !== 'hide') for (const t of [d.tex, d.normal, d.ao]) if (t) tex.add(norm(t.rel).replace(/\.[a-z0-9]+$/, '.dds')); }
+      for (const n of Object.keys(MAT)) { const d = matDesc(MAT, n, p.pal); if (d && d !== 'hide') for (const t of [d.tex, d.normal, d.ao, d.mix]) if (t) tex.add(norm(t.rel).replace(/\.[a-z0-9]+$/, '.dds')); }
     }
   }
   fs.writeFileSync(OUTF, JSON.stringify({ models: [...models], textures: [...tex] }, null, 1));
@@ -231,6 +234,40 @@ const gltfOf = g => GLTF.get(stem(g) + '.gltf');
 fs.mkdirSync(OUT, { recursive: true });
 const man = JSON.parse(fs.readFileSync(MAN)); const report = [];
 
+const lin2s = v => Math.round(255 * (v <= 0.0031308 ? v * 12.92 : 1.055 * Math.pow(v, 1 / 2.4) - 0.055));
+const BLENDC = new Map();
+async function blendMap(rel) {   // raw RGBA of the blend map (max 512 px) + mean of R, G, B
+  const k = norm(rel); if (BLENDC.has(k)) return BLENDC.get(k);
+  const src = find(rel, '.png'); let v = null;
+  if (src) try { const { data, info } = await sharp(src).resize(512, 512, { fit: 'inside', withoutEnlargement: true }).ensureAlpha().raw().toBuffer({ resolveWithObject: true });
+    const m = [0, 0, 0]; for (let i = 0; i < data.length; i += 4) for (let c = 0; c < 3; c++) m[c] += data[i + c]; const n = data.length / 4;
+    v = { data, w: info.width, h: info.height, mean: m.map(x => x / n / 255) }; } catch { }
+  BLENDC.set(k, v); return v;
+}
+// blend map channels -> layers, found by comparing with in-game pictures (CBH-3 Orange, Balor HCH Orange):
+// where no channel is set the surface shows BaseLayer3; B -> BaseLayer4, G -> BaseLayer2, R -> BaseLayer1 (applied in that order)
+const MIXORDER = [[2, 3], [1, 1], [0, 0]];
+function mixAvg(mix, mean) {   // one colour for the whole material: the layers weighted by how much of the map they cover
+  let c = mix.layers[2] || mix.layers[0] || [.5, .5, .5, 0, .5];
+  for (const [ch, l] of MIXORDER) { const L = mix.layers[l]; if (!L) continue; const w = mean[ch]; c = c.map((x, j) => x * (1 - w) + L[j] * w); }
+  return c;
+}
+async function mixTextures(doc, cache, mix) {
+  const key = 'mix|' + JSON.stringify(mix); if (cache.has(key)) return cache.get(key);
+  const b = await blendMap(mix.rel); let out = null;
+  if (b) {
+    const n = b.w * b.h, A = Buffer.alloc(n * 3), MR = Buffer.alloc(n * 3);
+    for (let p = 0; p < n; p++) {
+      let c = mix.layers[2] || mix.layers[0] || [.5, .5, .5, 0, .5];
+      for (const [ch, l] of MIXORDER) { const L = mix.layers[l]; if (!L) continue; const w = b.data[p * 4 + ch] / 255; if (w > 0) c = c.map((x, j) => x * (1 - w) + L[j] * w); }
+      A[p * 3] = lin2s(c[0]); A[p * 3 + 1] = lin2s(c[1]); A[p * 3 + 2] = lin2s(c[2]);
+      MR[p * 3] = 255; MR[p * 3 + 1] = Math.round(c[4] * 255); MR[p * 3 + 2] = Math.round(c[3] * 255);
+    }
+    const png = async buf => sharp(buf, { raw: { width: b.w, height: b.h, channels: 3 } }).png().toBuffer();
+    out = { albedo: doc.createTexture('albedo').setImage(await png(A)).setMimeType('image/png'), mr: doc.createTexture('mr').setImage(await png(MR)).setMimeType('image/png') };
+  }
+  cache.set(key, out); return out;
+}
 async function texture(doc, cache, t) {
   if (!t) return null; const key = norm(t.rel) + '|' + t.kind; if (cache.has(key)) return cache.get(key);
   const src = find(t.rel, '.png'); let img = null, cut = false;
@@ -280,6 +317,9 @@ function debugPack(M, parts) {
     for (const p of parts) { const dd = path.posix.dirname(norm(p.geom)); for (const [r, f] of IDX) if (r.startsWith(dd + '/') && r.endsWith('.mtl') && r.split('/').length === dd.split('/').length + 1) try { fs.writeFileSync(path.join(d, path.basename(f) + '.json'), JSON.stringify(cryxml(f))); } catch { } }
     for (const f of [M.mtl && find(M.mtl), ...parts.map(p => p.mtl)]) if (f) try { fs.writeFileSync(path.join(d, 'used_' + path.basename(f) + '.json'), JSON.stringify(cryxml(f))); } catch { }
     fs.writeFileSync(path.join(d, 'parts.json'), JSON.stringify({ parts, bones: chrs }, null, 1));
+    const td = path.join(d, 'tex'); fs.mkdirSync(td, { recursive: true });   // the textures those materials use (blend maps first of all)
+    for (const f of [M.mtl && find(M.mtl), ...parts.map(p => p.mtl)]) if (f) try { for (const t of iter(cryxml(f), 'Texture')) if (/_blend|_decal/i.test(t.attrs.File || ''))
+      for (const ext of ['.png', '.dds']) { const x = find(t.attrs.File, ext); if (x) fs.copyFileSync(x, path.join(td, path.basename(x))); } } catch { }
   } catch (e) { }
 }
 let n = 0;
@@ -333,6 +373,7 @@ for (const M of man.models) {
         const ct = await texture(doc, tcache, d.tex); if (ct) mat.setBaseColorTexture(ct);
         else if (d.blend && d.tex) { made.set(key, null); prim.dispose(); continue; }
         if (ct && !d.blend && ct.getExtras().cut) mat.setAlphaMode('MASK').setAlphaCutoff(.5);   // decal whose texture is missing: would be a solid grey plate
+        if (d.mix) { const mt = await mixTextures(doc, tcache, d.mix); if (mt) mat.setBaseColorFactor([1, 1, 1, 1]).setBaseColorTexture(mt.albedo).setMetallicRoughnessTexture(mt.mr).setMetallicFactor(1).setRoughnessFactor(1); }
         const nt = await texture(doc, tcache, d.normal); if (nt) mat.setNormalTexture(nt);
         const at = await texture(doc, tcache, d.ao); if (at) mat.setOcclusionTexture(at);
         if (d.blend) mat.setAlphaMode('BLEND');
@@ -350,15 +391,18 @@ for (const M of man.models) {
     for (const [cls, [vname, vpal, vmtl]] of Object.entries(M.classes || {})) {
       if (!vname || JSON.stringify([vpal || '', norm(vmtl || '')]) === base) continue;
       const pal = man.palettes[vpal] || null, patch = {}; let pattern = 0;
-      ok.forEach((p, i) => {
-        if (!p.body) return;
+      for (const [i, p] of ok.entries()) {
+        if (!p.body) continue;
         const MAT = loadMtl((vmtl && find(vmtl)) || p.mtl);
         if (vmtl && find(vmtl)) {   // variant brings its own textures (camo, print): colours only here -> marked as temporary
           const tx = M => new Set(Object.values(M).flatMap(m => [...iter(m, 'Texture')].map(t => norm(t.attrs.File))));
           const bt = tx(loadMtl(p.mtl)); for (const t of tx(MAT)) if (!bt.has(t) && !/_ddna?\.|_hal\.|_wear\.|_blend|grime|\$/.test(t)) pattern = 1;
         }
-        cleaned[i].names.forEach(nm => { const d = matDesc(MAT, nm, pal); if (d && d !== 'hide' && !d.blend && !d.tex) patch[`m${i}_${nm}`] = [...d.color.slice(0, 3).map(x => +x.toFixed(4)), d.metal, +d.rough.toFixed(3)]; });
-      });
+        for (const nm of cleaned[i].names) { const d = matDesc(MAT, nm, pal); if (!d || d === 'hide' || d.blend || d.tex) continue;
+          const bm = d.mix && await blendMap(d.mix.rel);
+          if (bm) { const c = mixAvg(d.mix, bm.mean); patch[`m${i}_${nm}`] = [...c.slice(0, 3).map(x => +x.toFixed(4)), +c[3].toFixed(2), +c[4].toFixed(3), 1]; }
+          else patch[`m${i}_${nm}`] = [...d.color.slice(0, 3).map(x => +x.toFixed(4)), d.metal, +d.rough.toFixed(3)]; }
+      }
       V[cls] = pattern ? { n: vname, m: patch, p: 1 } : { n: vname, m: patch };
     }
     if (Object.keys(V).length) fs.writeFileSync(path.join(GOUT, id + '.v.json'), JSON.stringify(V));

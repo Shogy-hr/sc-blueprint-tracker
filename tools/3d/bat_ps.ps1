@@ -14,6 +14,17 @@ $cache = Join-Path $here "cache"; New-Item -ItemType Directory $cache -Force | O
 $web = Join-Path $here "SC_3D_web"
 $log = Join-Path $here "SC_3D_log.txt"; Set-Content $log "ShoGy-HR SC 3D $(Get-Date -Format s)" -Encoding UTF8
 function Log($t) { Add-Content -Path $log -Value $t -Encoding UTF8 }
+$status = Join-Path $here "SC3D_STATUS.txt"   # Claude watches this file: RUNNING -> DONE / FAILED
+function Status($t) { Set-Content $status "$t $(Get-Date -Format s)" -Encoding UTF8 }
+Status "RUNNING"
+function Finish($ok) {   # big banner for 30 s, then the window closes by itself (Claude watches SC3D_STATUS.txt)
+  if ($ok) { Status "DONE"; $c = "Green"; $b = @(" ____   ___  _   _ _____ ", "|  _ \ / _ \| \ | | ____|", "| | | | | | |  \| |  _|  ", "| |_| | |_| | |\  | |___ ", "|____/ \___/|_| \_|_____|") }
+  else { Status "FAILED"; $c = "Red"; $b = @(" _____ _    ___ _     _____ ____  ", "|  ___/ \  |_ _| |   | ____|  _ \ ", "| |_ / _ \  | || |   |  _| | | | |", "|  _/ ___ \ | || |___| |___| |_| |", "|_|/_/   \_\___|_____|_____|____/ ") }
+  Write-Host ""; foreach ($l in $b) { Write-Host "    $l" -ForegroundColor $c }; Write-Host ""
+  for ($i = 30; $i -gt 0; $i--) { Write-Host -NoNewline ("`r    Closing in {0,2} s ...  " -f $i) -ForegroundColor $c; Start-Sleep 1 }
+  exit ([int](-not $ok))
+}
+trap { Log "FATAL: $_"; Say "Error: $_" Red; Finish $false }
 $t0 = Get-Date
 Say "=== ShoGy-HR: Star Citizen weapons -> 3D for the web ===" Green
 
@@ -71,7 +82,7 @@ if (-not (Test-Path "$nodeDir\node.exe")) {
 }
 $node = "$nodeDir\node.exe"
 $miss = @(); foreach ($p in @(@('unp4k.exe', $unp4k), @('cgf-converter.exe', $cgf), @('texconv.exe', $tex), @('node.exe', $(if (Test-Path $node) { $node })))) { if (-not $p[1]) { $miss += $p[0] } }
-if ($miss.Count) { Say ("Missing: " + ($miss -join ", ") + ". Check the internet connection and run again.") Red; Read-Host "Enter to close"; exit 1 }
+if ($miss.Count) { Say ("Missing: " + ($miss -join ", ") + ". Check the internet connection and run again.") Red; Finish $false }
 $env:Path = "$nodeDir;$env:Path"
 
 # the converter script + list of weapons travel inside this .bat file
@@ -83,7 +94,7 @@ function Block($name) { $m = [regex]::Match($self, "<#__$($name)__\r?\n([\s\S]*?
 if (-not (Test-Path "$sc3d\node_modules\sharp")) {
   Say "Installing the 3D libraries (once) ..." Yellow
   Push-Location $sc3d; & "$nodeDir\npm.cmd" install --no-audit --no-fund --loglevel=error 2>&1 | ForEach-Object { Log "$_" }; Pop-Location
-  if (-not (Test-Path "$sc3d\node_modules\sharp")) { Say "Installing the libraries failed - see SC_3D_log.txt" Red; Read-Host "Enter to close"; exit 1 }
+  if (-not (Test-Path "$sc3d\node_modules\sharp")) { Say "Installing the libraries failed - see SC_3D_log.txt" Red; Finish $false }
 }
 
 # ---- 3) take the needed folders out of Data.p4k (once per game patch; new folders are added to the cache)
@@ -106,7 +117,7 @@ if ($todo.Count) {
     Add-Content $doneF $f
   }
   Pop-Location
-  if (-not (Test-Path $data)) { Say "Nothing was extracted - send Claude the file SC_3D_log.txt" Red; Read-Host; exit 1 }
+  if (-not (Test-Path $data)) { Say "Nothing was extracted - send Claude the file SC_3D_log.txt" Red; Finish $false }
 } else { Say "Game files already extracted for this patch (cache)." DarkGray }
 $dataSize = (Get-ChildItem $data -Recurse -File | Measure-Object Length -Sum).Sum / 1GB
 Say ("Extracted: {0:N1} GB in 'cache'" -f $dataSize)
@@ -194,8 +205,6 @@ foreach ($g in @("weapons", "components", "armor")) {
   Compress-Archive -Path "$gd\*" -DestinationPath $zip -CompressionLevel Optimal; $zips += $zip
   Say ("{0}  ({1:N0} MB)" -f $zip, ((Get-Item $zip).Length / 1MB)) Green
 }
-Say ("DONE in {0} min. Send the zip file(s) above to Claude. The 'cache' folder makes the next run fast; you may delete it." -f $mins) Green
+Say ("DONE in {0} min. Claude picks the results up by itself. The 'cache' folder makes the next run fast; you may delete it." -f $mins) Green
 $zip = $zips | Select-Object -Last 1
-Start-Process explorer.exe "/select,`"$zip`""
-Read-Host "Enter to close"
-exit
+Finish $true

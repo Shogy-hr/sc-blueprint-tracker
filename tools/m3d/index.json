@@ -554,6 +554,18 @@
  "Arlington Rifle": {
   "f": "hdgw_rifle_ballistic_01"
  },
+ "Arlington \"Everglade\" Rifle": {
+  "f": "hdgw_rifle_ballistic_01__hdgw_rifle_ballistic_01_store01"
+ },
+ "Arlington \"Gamekeeper\" Rifle": {
+  "f": "hdgw_rifle_ballistic_01__hdgw_rifle_ballistic_01_tint01"
+ },
+ "Arlington \"Widowmaker\" Rifle": {
+  "f": "hdgw_rifle_ballistic_01__hdgw_rifle_ballistic_01_tint02"
+ },
+ "Arlington \"Watchpoint\" Rifle": {
+  "f": "hdgw_rifle_ballistic_01__hdgw_rifle_ballistic_01_tint03"
+ },
  "Demeco LMG": {
   "f": "llmg_fps_klwe_demeco"
  },
@@ -814,6 +826,15 @@
  "Skarnov \"Raider Camo\" Rifle": {
   "f": "lbco_rifle_energy_01__lbco_rifle_energy_01_mr01"
  },
+ "Skarnov \"Ferrite\" Rifle": {
+  "f": "lbco_rifle_energy_01__lbco_rifle_energy_01_tint01"
+ },
+ "Skarnov \"Relay\" Rifle": {
+  "f": "lbco_rifle_energy_01__lbco_rifle_energy_01_tint02"
+ },
+ "Skarnov \"Sparkplug\" Rifle": {
+  "f": "lbco_rifle_energy_01__lbco_rifle_energy_01_tint03"
+ },
  "Atzkav Sniper Rifle": {
   "f": "esnp_fps_lbco_atzkav"
  },
@@ -824,6 +845,9 @@
  "Atzkav \"Mirage\" Sniper Rifle": {
   "f": "esnp_fps_lbco_atzkav__lbco_sniper_energy_01_chromic01",
   "tmp": 1
+ },
+ "Atzkav \"Starwalker\" Sniper Rifle": {
+  "f": "esnp_fps_lbco_atzkav__lbco_sniper_energy_01_store01"
  },
  "Atzkav \"Igniter\" Sniper Rifle": {
   "f": "esnp_fps_lbco_atzkav__lbco_sniper_energy_01_sunset01",
@@ -851,8 +875,38 @@
  "Pulverizer LMG": {
   "f": "none_lmg_ballistic_01"
  },
+ "Pulverizer \"Bloody\" LMG": {
+  "f": "none_lmg_ballistic_01__none_lmg_ballistic_01_tint01"
+ },
+ "Pulverizer \"Mustard\" LMG": {
+  "f": "none_lmg_ballistic_01__none_lmg_ballistic_01_tint02"
+ },
+ "Pulverizer \"Bleach\" LMG": {
+  "f": "none_lmg_ballistic_01__none_lmg_ballistic_01_tint03"
+ },
+ "Pulverizer \"Zigzag\" LMG": {
+  "f": "none_lmg_ballistic_01__none_lmg_ballistic_01_tint04",
+  "tmp": 1
+ },
+ "Pulverizer \"Hemlock Camo\" LMG": {
+  "f": "none_lmg_ballistic_01__none_lmg_ballistic_01_tint05",
+  "tmp": 1
+ },
  "Tripledown Pistol": {
   "f": "none_pistol_ballistic_01"
+ },
+ "Tripledown \"Heatwave\" Pistol": {
+  "f": "none_pistol_ballistic_01__none_pistol_ballistic_01_collector01",
+  "tmp": 1
+ },
+ "Tripledown \"Dark\" Pistol": {
+  "f": "none_pistol_ballistic_01__none_pistol_ballistic_01_tint01"
+ },
+ "Tripledown \"Heavy Metal\" Pistol": {
+  "f": "none_pistol_ballistic_01__none_pistol_ballistic_01_tint02"
+ },
+ "Tripledown \"Ridgeback\" Pistol": {
+  "f": "none_pistol_ballistic_01__none_pistol_ballistic_01_tint03"
  },
  "Killshot \"Payback\" Rifle": {
   "f": "none_rifle_multi_01_store_01"
@@ -864,11 +918,29 @@
   "f": "none_rifle_multi_01__none_rifle_multi_01_collector01",
   "tmp": 1
  },
+ "Killshot \"Bleach\" Rifle": {
+  "f": "none_rifle_multi_01__none_rifle_multi_01_tint01"
+ },
+ "Killshot \"Goodnight\" Rifle": {
+  "f": "none_rifle_multi_01__none_rifle_multi_01_tint02"
+ },
+ "Killshot \"Bloody\" Rifle": {
+  "f": "none_rifle_multi_01__none_rifle_multi_01_tint03"
+ },
  "Deadrig Shotgun": {
   "f": "bsgn_fps_none_modified"
  },
+ "Deadrig 'Noxious' Shotgun": {
+  "f": "bsgn_fps_none_modified__none_shotgun_ballistic_01_green01"
+ },
+ "Deadrig \"Smudge\" Shotgun": {
+  "f": "bsgn_fps_none_modified__none_shotgun_ballistic_01_tint01"
+ },
  "Ripper \"Sunblock\" SMG": {
   "f": "esmg_fps_none_modified"
+ },
+ "Ripper SMG": {
+  "f": "esmg_fps_none_modified__none_smg_energy_01_tint01"
  },
  "WowBlast Desperado Toy Pistol Red": {
   "f": "bpst_fps_sasu_toy_pistol__sasu_pistol_toy_01_ea_elim",
@@ -2632,179 +2704,136 @@
   "f": "cds_legacy_armor_heavy_helmet_01_01_hd_sec"
  },
  "CBH-3 Helmet Base": {
-  "f": "cds_legacy_armor_light_helmet_01_01_01",
-  "tmp": 1
+  "f": "cds_legacy_armor_light_helmet_01_01_01"
  },
  "CBH-3 Helmet Red": {
-  "f": "cds_legacy_armor_light_helmet_01_01_02",
-  "tmp": 1
+  "f": "cds_legacy_armor_light_helmet_01_01_02"
  },
  "CBH-3 Helmet Orange": {
-  "f": "cds_legacy_armor_light_helmet_01_01_03",
-  "tmp": 1
+  "f": "cds_legacy_armor_light_helmet_01_01_03"
  },
  "CBH-3 Helmet Yellow": {
-  "f": "cds_legacy_armor_light_helmet_01_01_04",
-  "tmp": 1
+  "f": "cds_legacy_armor_light_helmet_01_01_04"
  },
  "CBH-3 Helmet Green": {
-  "f": "cds_legacy_armor_light_helmet_01_01_05",
-  "tmp": 1
+  "f": "cds_legacy_armor_light_helmet_01_01_05"
  },
  "CBH-3 Helmet Seagreen": {
-  "f": "cds_legacy_armor_light_helmet_01_01_06",
-  "tmp": 1
+  "f": "cds_legacy_armor_light_helmet_01_01_06"
  },
  "CBH-3 Helmet Blue": {
-  "f": "cds_legacy_armor_light_helmet_01_01_07",
-  "tmp": 1
+  "f": "cds_legacy_armor_light_helmet_01_01_07"
  },
  "CBH-3 Helmet Purple": {
-  "f": "cds_legacy_armor_light_helmet_01_01_08",
-  "tmp": 1
+  "f": "cds_legacy_armor_light_helmet_01_01_08"
  },
  "CBH-3 Helmet Violet": {
-  "f": "cds_legacy_armor_light_helmet_01_01_09",
-  "tmp": 1
+  "f": "cds_legacy_armor_light_helmet_01_01_09"
  },
  "CBH-3 Helmet White": {
-  "f": "cds_legacy_armor_light_helmet_01_01_10",
-  "tmp": 1
+  "f": "cds_legacy_armor_light_helmet_01_01_10"
  },
  "CBH-3 Helmet Grey": {
-  "f": "cds_legacy_armor_light_helmet_01_01_11",
-  "tmp": 1
+  "f": "cds_legacy_armor_light_helmet_01_01_11"
  },
  "CBH-3 Helmet Black": {
-  "f": "cds_legacy_armor_light_helmet_01_01_12",
-  "tmp": 1
+  "f": "cds_legacy_armor_light_helmet_01_01_12"
  },
  "CBH-3 Helmet Dark Red": {
-  "f": "cds_legacy_armor_light_helmet_01_01_13",
-  "tmp": 1
+  "f": "cds_legacy_armor_light_helmet_01_01_13"
  },
  "CBH-3 Helmet Sienna": {
-  "f": "cds_legacy_armor_light_helmet_01_01_14",
-  "tmp": 1
+  "f": "cds_legacy_armor_light_helmet_01_01_14"
  },
  "CBH-3 Helmet Tan": {
-  "f": "cds_legacy_armor_light_helmet_01_01_15",
-  "tmp": 1
+  "f": "cds_legacy_armor_light_helmet_01_01_15"
  },
  "CBH-3 Helmet Dark Green": {
-  "f": "cds_legacy_armor_light_helmet_01_01_16",
-  "tmp": 1
+  "f": "cds_legacy_armor_light_helmet_01_01_16"
  },
  "CBH-3 Helmet Aqua": {
-  "f": "cds_legacy_armor_light_helmet_01_01_17",
-  "tmp": 1
+  "f": "cds_legacy_armor_light_helmet_01_01_17"
  },
  "CBH-3 Helmet Twilight": {
-  "f": "cds_legacy_armor_light_helmet_01_01_18",
-  "tmp": 1
+  "f": "cds_legacy_armor_light_helmet_01_01_18"
  },
  "CBH-3 Helmet Imperial": {
-  "f": "cds_legacy_armor_light_helmet_01_01_19",
-  "tmp": 1
+  "f": "cds_legacy_armor_light_helmet_01_01_19"
  },
  "CBH-3 Helmet Olive": {
-  "f": "cds_legacy_armor_light_helmet_01_01_20",
-  "tmp": 1
+  "f": "cds_legacy_armor_light_helmet_01_01_20"
  },
  "G-2 Helmet Woodland": {
-  "f": "cds_legacy_armor_medium_helmet_01_01_01",
-  "tmp": 1
+  "f": "cds_legacy_armor_medium_helmet_01_01_01"
  },
  "G-2 Helmet Covalex Edition": {
   "f": "cds_legacy_armor_medium_helmet_01_01_01__cds_legacy_armor_medium_helmet_01_01_covalex"
  },
  "G-2 Helmet Red": {
-  "f": "cds_legacy_armor_medium_helmet_01_01_02",
-  "tmp": 1
+  "f": "cds_legacy_armor_medium_helmet_01_01_02"
  },
  "G-2 Helmet Orange": {
-  "f": "cds_legacy_armor_medium_helmet_01_01_03",
-  "tmp": 1
+  "f": "cds_legacy_armor_medium_helmet_01_01_03"
  },
  "G-2 Helmet Yellow": {
-  "f": "cds_legacy_armor_medium_helmet_01_01_04",
-  "tmp": 1
+  "f": "cds_legacy_armor_medium_helmet_01_01_04"
  },
  "G-2 Helmet Green": {
-  "f": "cds_legacy_armor_medium_helmet_01_01_05",
-  "tmp": 1
+  "f": "cds_legacy_armor_medium_helmet_01_01_05"
  },
  "G-2 Helmet Seagreen": {
-  "f": "cds_legacy_armor_medium_helmet_01_01_06",
-  "tmp": 1
+  "f": "cds_legacy_armor_medium_helmet_01_01_06"
  },
  "G-2 Helmet Blue": {
-  "f": "cds_legacy_armor_medium_helmet_01_01_07",
-  "tmp": 1
+  "f": "cds_legacy_armor_medium_helmet_01_01_07"
  },
  "G-2 Helmet Purple": {
-  "f": "cds_legacy_armor_medium_helmet_01_01_08",
-  "tmp": 1
+  "f": "cds_legacy_armor_medium_helmet_01_01_08"
  },
  "G-2 Helmet Violet": {
-  "f": "cds_legacy_armor_medium_helmet_01_01_09",
-  "tmp": 1
+  "f": "cds_legacy_armor_medium_helmet_01_01_09"
  },
  "G-2 Helmet White": {
-  "f": "cds_legacy_armor_medium_helmet_01_01_10",
-  "tmp": 1
+  "f": "cds_legacy_armor_medium_helmet_01_01_10"
  },
  "G-2 Helmet Grey": {
-  "f": "cds_legacy_armor_medium_helmet_01_01_11",
-  "tmp": 1
+  "f": "cds_legacy_armor_medium_helmet_01_01_11"
  },
  "G-2 Helmet Black": {
-  "f": "cds_legacy_armor_medium_helmet_01_01_12",
-  "tmp": 1
+  "f": "cds_legacy_armor_medium_helmet_01_01_12"
  },
  "G-2 Helmet Dark Red": {
-  "f": "cds_legacy_armor_medium_helmet_01_01_13",
-  "tmp": 1
+  "f": "cds_legacy_armor_medium_helmet_01_01_13"
  },
  "G-2 Helmet Sienna": {
-  "f": "cds_legacy_armor_medium_helmet_01_01_14",
-  "tmp": 1
+  "f": "cds_legacy_armor_medium_helmet_01_01_14"
  },
  "G-2 Helmet Tan": {
-  "f": "cds_legacy_armor_medium_helmet_01_01_15",
-  "tmp": 1
+  "f": "cds_legacy_armor_medium_helmet_01_01_15"
  },
  "G-2 Helmet Dark Green": {
-  "f": "cds_legacy_armor_medium_helmet_01_01_16",
-  "tmp": 1
+  "f": "cds_legacy_armor_medium_helmet_01_01_16"
  },
  "G-2 Helmet Aqua": {
-  "f": "cds_legacy_armor_medium_helmet_01_01_17",
-  "tmp": 1
+  "f": "cds_legacy_armor_medium_helmet_01_01_17"
  },
  "G-2 Helmet Twilight": {
-  "f": "cds_legacy_armor_medium_helmet_01_01_18",
-  "tmp": 1
+  "f": "cds_legacy_armor_medium_helmet_01_01_18"
  },
  "G-2 Helmet Imperial": {
-  "f": "cds_legacy_armor_medium_helmet_01_01_19",
-  "tmp": 1
+  "f": "cds_legacy_armor_medium_helmet_01_01_19"
  },
  "G-2 Helmet Desert": {
-  "f": "cds_legacy_armor_medium_helmet_01_01_20",
-  "tmp": 1
+  "f": "cds_legacy_armor_medium_helmet_01_01_20"
  },
  "G-2 Helmet Cry-Astro Edition": {
-  "f": "cds_legacy_armor_medium_helmet_01_01_cryastro",
-  "tmp": 1
+  "f": "cds_legacy_armor_medium_helmet_01_01_cryastro"
  },
  "G-2 Helmet Greycat Edition": {
-  "f": "cds_legacy_armor_medium_helmet_01_01_greycat",
-  "tmp": 1
+  "f": "cds_legacy_armor_medium_helmet_01_01_greycat"
  },
  "G-2 Helmet Crusader Edition": {
-  "f": "cds_legacy_armor_medium_helmet_01_crus01_01",
-  "tmp": 1
+  "f": "cds_legacy_armor_medium_helmet_01_crus01_01"
  },
  "ORC-mkX Helmet Woodland": {
   "f": "m_cds_combat_medium_helmet_01"

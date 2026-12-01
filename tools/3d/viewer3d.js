@@ -11,7 +11,7 @@ let loader = null;
 export function recolor(root, patch) {
   if (!patch) return;
   root.traverse(o => { if (!o.isMesh) return; const ms = Array.isArray(o.material) ? o.material : [o.material];
-    const out = ms.map(m => { const p = m && patch[m.name]; if (!p) return m; const c = m.clone(); c.color.setRGB(p[0], p[1], p[2]); c.metalness = p[3]; c.roughness = p[4]; return c; });
+    const out = ms.map(m => { const p = m && patch[m.name]; if (!p) return m; const c = m.clone(); c.color.setRGB(p[0], p[1], p[2]); c.metalness = p[3]; c.roughness = p[4]; if (p[5]) { c.map = null; c.metalnessMap = null; c.roughnessMap = null; c.needsUpdate = true; } return c; });
     o.material = Array.isArray(o.material) ? out : out[0]; });
 }
 export function mount(el, url, { onProgress, onLoad, onError, autoRotate = true, patch = null } = {}) {
