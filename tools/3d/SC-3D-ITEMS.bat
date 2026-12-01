@@ -310,7 +310,7 @@ function mtlFor(geom) {
 function matDesc(MAT, name, pal) {
   const m = MAT[name]; name = (m && m.attrs.Name) || name; if (!m) return process.env.SC3D_GREY ? { name, color: [.5, .5, .5, 1], metal: 0, rough: .5 } : null;
   const sh = (m.attrs.Shader || '').toLowerCase(); const T = {}; for (const t of iter(m, 'Texture')) T[t.attrs.Map] = t.attrs.File;
-  if (sh === 'nodraw' || name.toLowerCase() === 'proxy') return 'hide';
+  if (sh === 'nodraw' || name.toLowerCase() === 'proxy' || /holo|particle|sprite|uiplane|^ui|fog|volume|beam|lensflare|flare|shield/.test(sh)) return 'hide';
   if (sh === 'meshdecal') {
     if (!T.TexSlot1) return 'hide';
     return { name, color: [.35, .35, .35, 1], tex: { rel: T.TexSlot1, kind: 'decal' }, normal: T.TexSlot3 ? { rel: T.TexSlot3, kind: 'normal' } : null, metal: 0, rough: .6, blend: true };
@@ -444,7 +444,7 @@ const man = JSON.parse(fs.readFileSync(MAN)); const report = [];
 
 async function texture(doc, cache, t) {
   if (!t) return null; const key = norm(t.rel) + '|' + t.kind; if (cache.has(key)) return cache.get(key);
-  const src = find(t.rel, '.png'); let img = null;
+  const src = find(t.rel, '.png'); let img = null, cut = false;
   if (src) try {
     let s = sharp(src);
     if (t.kind === 'normal') {
@@ -453,9 +453,13 @@ async function texture(doc, cache, t) {
       img = await sharp(o, { raw: { width: info.width, height: info.height, channels: 3 } }).png().toBuffer();
     } else if (t.kind === 'ao') img = await s.ensureAlpha().extractChannel(1).toColourspace('b-w').png().toBuffer();
     else if (t.kind === 'decal') img = await s.ensureAlpha().png().toBuffer();
-    else img = await s.removeAlpha().png().toBuffer();
+    else {   // colour map: keep its alpha when it really cuts shapes out (plates with a round hole etc.)
+      const st = await sharp(src).stats(); cut = st.channels.length > 3 && st.channels[3].min < 128;
+      img = cut ? await s.ensureAlpha().png().toBuffer() : await s.removeAlpha().png().toBuffer();
+    }
   } catch (e) { img = null; }
   const tx = img ? doc.createTexture(path.basename(src)).setImage(img).setMimeType('image/png') : null;
+  if (tx && cut) tx.setExtras({ cut: 1 });
   cache.set(key, tx); return tx;
 }
 
@@ -533,9 +537,12 @@ for (const M of man.models) {
       const old = prim.getMaterial(); const k = old && /^p(\d+)\|(\d+)$/.exec(old.getName()); const d = k ? descs[+k[1]][+k[2]] : null;
       if (!d || d === 'hide') { prim.dispose(); continue; }
       const key = k[1] + '|' + JSON.stringify(d); let mat = made.get(key);
+      if (mat === null) { prim.dispose(); continue; }
       if (!mat) {
         mat = doc.createMaterial(`m${k[1]}_${d.name}`).setBaseColorFactor(d.color).setMetallicFactor(d.metal).setRoughnessFactor(d.rough).setDoubleSided(true);   // many SC panels are single-sided
         const ct = await texture(doc, tcache, d.tex); if (ct) mat.setBaseColorTexture(ct);
+        else if (d.blend && d.tex) { made.set(key, null); prim.dispose(); continue; }
+        if (ct && !d.blend && ct.getExtras().cut) mat.setAlphaMode('MASK').setAlphaCutoff(.5);   // decal whose texture is missing: would be a solid grey plate
         const nt = await texture(doc, tcache, d.normal); if (nt) mat.setNormalTexture(nt);
         const at = await texture(doc, tcache, d.ao); if (at) mat.setOcclusionTexture(at);
         if (d.blend) mat.setAlphaMode('BLEND');
