@@ -39,6 +39,13 @@
 "page": "A03 \"Scorched\" Sniper Rifle",
 "url": "https://media.starcitizen.tools/thumb/4/43/A03_scorched.png/600px-A03_scorched.png.webp?i7vz7"
 },
+"A03 Sniper Rifle": {
+"checked": 1796097715,
+"f": "27c0a5c6eadfba60",
+"file": "Gemini_A03_Sniper_Rifle.jpg",
+"page": "A03 Sniper Rifle",
+"url": "https://media.starcitizen.tools/thumb/6/64/Gemini_A03_Sniper_Rifle.jpg/640px-Gemini_A03_Sniper_Rifle.jpg.webp?pf6mt"
+},
 "A03 Sniper Rifle Magazine (15 cap)": {
 "checked": 1794185695,
 "f": "82fa07bfc6f015a4",
@@ -938,6 +945,13 @@
 "page": "Arrowhead \"Warhawk\" Sniper Rifle",
 "url": "https://media.starcitizen.tools/thumb/b/bb/Arrowhead_-_Warhawk_-_InGame_Cutout_-_Mesh_BG.jpg/600px-Arrowhead_-_Warhawk_-_InGame_Cutout_-_Mesh_BG.jpg.webp?rxjp8"
 },
+"Arrowhead Sniper Rifle": {
+"checked": 1796097715,
+"f": "0baf9334af6da7e1",
+"file": "Arrowhead_-_Against_grey_background_-_Rightside.jpg",
+"page": "Arrowhead Sniper Rifle",
+"url": "https://media.starcitizen.tools/thumb/b/bd/Arrowhead_-_Against_grey_background_-_Rightside.jpg/640px-Arrowhead_-_Against_grey_background_-_Rightside.jpg.webp?q20g5"
+},
 "Arrowhead Sniper Rifle Battery (16 cap)": {
 "checked": 1794185695,
 "f": "c4a7d95a11ad09f7",
@@ -1175,6 +1189,13 @@
 "page": "Atzkav \"Venom\" Sniper Rifle",
 "url": "https://media.starcitizen.tools/thumb/3/3c/Atzkav_-_Venom_-_InGame_Cutout_-_Mesh_BG.jpg/600px-Atzkav_-_Venom_-_InGame_Cutout_-_Mesh_BG.jpg.webp?0ze0a"
 },
+"Atzkav Sniper Rifle": {
+"checked": 1796097715,
+"f": "00db2a729f808f31",
+"file": "Atzkav_-_Flat_with_Ammo_x_3.jpg",
+"page": "Atzkav Sniper Rifle",
+"url": "https://media.starcitizen.tools/thumb/5/57/Atzkav_-_Flat_with_Ammo_x_3.jpg/640px-Atzkav_-_Flat_with_Ammo_x_3.jpg.webp?oakn0"
+},
 "Atzkav Sniper Rifle Battery (8 cap)": {
 "checked": 1794185695,
 "f": "e72db3a495482db0",
@@ -1406,6 +1427,13 @@
 "file": "C54_Scorched_SMG.png",
 "page": "C54 \"Scorched\" SMG",
 "url": "https://media.starcitizen.tools/thumb/1/11/C54_Scorched_SMG.png/600px-C54_Scorched_SMG.png.webp?czr84"
+},
+"C54 SMG": {
+"checked": 1796097715,
+"f": "f4e1fab7b87599ab",
+"file": "Gemini_-_C54.jpg",
+"page": "C54 SMG",
+"url": "https://media.starcitizen.tools/thumb/7/75/Gemini_-_C54.jpg/640px-Gemini_-_C54.jpg.webp?klh4t"
 },
 "C54 SMG Magazine (50 cap)": {
 "checked": 1794185695,
@@ -1692,6 +1720,13 @@
 "page": "Coda \"Ultraviolet\" Pistol",
 "url": "https://media.starcitizen.tools/thumb/f/f7/24_06_Coda_Ultraviolet_showcase.png/600px-24_06_Coda_Ultraviolet_showcase.png.webp?fdikv"
 },
+"Coda Pistol": {
+"checked": 1796097715,
+"f": "bb5cf458cfa65461",
+"file": "Coda_-_Flat_on_white_surface.png",
+"page": "Coda Pistol",
+"url": "https://media.starcitizen.tools/thumb/e/e9/Coda_-_Flat_on_white_surface.png/640px-Coda_-_Flat_on_white_surface.png.webp?r9qc5"
+},
 "Coda Pistol (Modified)": {
 "checked": 1795916397,
 "s": 1795916397
@@ -1916,6 +1951,13 @@
 "page": "Custodian \"Warhawk\" SMG",
 "url": "https://media.starcitizen.tools/thumb/e/e6/Custodian_-_Warhawk_-_CutOut_-_Mesh_BG.jpg/600px-Custodian_-_Warhawk_-_CutOut_-_Mesh_BG.jpg.webp?olyx2"
 },
+"Custodian SMG": {
+"checked": 1796097715,
+"f": "b8ad5aa7749cdc74",
+"file": "Custodian_-_with_x4_clips_-_Flat.jpg",
+"page": "Custodian SMG",
+"url": "https://media.starcitizen.tools/thumb/a/a8/Custodian_-_with_x4_clips_-_Flat.jpg/640px-Custodian_-_with_x4_clips_-_Flat.jpg.webp?6tqmc"
+},
 "Custodian SMG Magazine (60 cap)": {
 "checked": 1794185695,
 "f": "b8a950cef47cd2bd",
@@ -1942,6 +1984,13 @@
 "Deadbolt VI Cannon": {
 "checked": 1795916397,
 "s": 1795916397
+},
+"Deadrig Shotgun": {
+"checked": 1796097715,
+"f": "e7fce2d63904ec8e",
+"file": "Deadrig_Shotgun_-_Contrast_adjusted_and_Cropped.jpg",
+"page": "Deadrig Shotgun",
+"url": "https://media.starcitizen.tools/thumb/8/80/Deadrig_Shotgun_-_Contrast_adjusted_and_Cropped.jpg/640px-Deadrig_Shotgun_-_Contrast_adjusted_and_Cropped.jpg.webp?sowfh"
 },
 "Deadrig Shotgun Magazine (8 cap)": {
 "checked": 1795916397,
@@ -2115,6 +2164,13 @@
 "checked": 1795916397,
 "s": 1795916397
 },
+"Demeco LMG": {
+"checked": 1796097715,
+"f": "9402daeba8cd7b7e",
+"file": "Demeco_-_on_grey_background_-_Left.jpg",
+"page": "Demeco LMG",
+"url": "https://media.starcitizen.tools/thumb/0/02/Demeco_-_on_grey_background_-_Left.jpg/640px-Demeco_-_on_grey_background_-_Left.jpg.webp?qyghy"
+},
 "Demeco LMG Battery (100 cap)": {
 "checked": 1794185695,
 "f": "014a5cfb89a2a230",
@@ -2181,6 +2237,13 @@
 "file": "Devastator_-_Warhawk_-_CutOut_-_Mesh_BG.jpg",
 "page": "Devastator \"Warhawk\" Shotgun",
 "url": "https://media.starcitizen.tools/thumb/a/a4/Devastator_-_Warhawk_-_CutOut_-_Mesh_BG.jpg/600px-Devastator_-_Warhawk_-_CutOut_-_Mesh_BG.jpg.webp?tc96k"
+},
+"Devastator Shotgun": {
+"checked": 1796097715,
+"f": "092e588258e0c7c1",
+"file": "Devastator_-_with_2_clips_-_Flat.jpg",
+"page": "Devastator Shotgun",
+"url": "https://media.starcitizen.tools/thumb/7/73/Devastator_-_with_2_clips_-_Flat.jpg/640px-Devastator_-_with_2_clips_-_Flat.jpg.webp?l48cf"
 },
 "Devastator Shotgun Battery (12 cap)": {
 "checked": 1794185695,
@@ -2497,6 +2560,13 @@
 "file": "FresnelRockfall.jpg",
 "page": "Fresnel \"Rockfall\" Energy LMG",
 "url": "https://media.starcitizen.tools/thumb/4/42/FresnelRockfall.jpg/600px-FresnelRockfall.jpg.webp?cxeks"
+},
+"Fresnel Energy LMG": {
+"checked": 1796097715,
+"f": "ba5b01c2d05dfa98",
+"file": "VOLT_Fresnel_LMG_laying_flat_on_grey_surface_with_spare_magazine.jpg",
+"page": "Fresnel Energy LMG",
+"url": "https://media.starcitizen.tools/thumb/9/94/VOLT_Fresnel_LMG_laying_flat_on_grey_surface_with_spare_magazine.jpg/640px-VOLT_Fresnel_LMG_laying_flat_on_grey_surface_with_spare_magazine.jpg.webp?t2gmt"
 },
 "Fresnel Energy LMG Battery (165 Cap)": {
 "checked": 1795916397,
@@ -3429,6 +3499,13 @@
 "page": "Karna \"Valor\" Rifle",
 "url": "https://media.starcitizen.tools/thumb/b/b7/Karna_Valor.jpg/600px-Karna_Valor.jpg.webp?e1zc5"
 },
+"Karna Rifle": {
+"checked": 1796097715,
+"f": "8c209de1b98ce46b",
+"file": "Karna_-_On_dark_background_-_Front_Left.jpg",
+"page": "Karna Rifle",
+"url": "https://media.starcitizen.tools/thumb/c/cf/Karna_-_On_dark_background_-_Front_Left.jpg/640px-Karna_-_On_dark_background_-_Front_Left.jpg.webp?o3t0j"
+},
 "Karna Rifle Battery (35 cap)": {
 "checked": 1794185695,
 "f": "d5e3e32171b31f65",
@@ -3439,6 +3516,13 @@
 "Killshot \"Dominion Camo\" Rifle": {
 "checked": 1795916397,
 "s": 1795916397
+},
+"Killshot Rifle": {
+"checked": 1796097715,
+"f": "0c495720de262369",
+"file": "KillshotRifle1.png",
+"page": "Killshot Rifle",
+"url": "https://media.starcitizen.tools/thumb/8/8d/KillshotRifle1.png/640px-KillshotRifle1.png.webp?861bk"
 },
 "Killshot Rifle Magazine (45 Cap)": {
 "checked": 1795916397,
@@ -3562,6 +3646,13 @@
 "file": "Lumen_V_Valor_-_In-game_cutout_-_Colour_and_contrast_adjusted.jpg",
 "page": "Lumin V \"Valor\" SMG",
 "url": "https://media.starcitizen.tools/thumb/0/0a/Lumen_V_Valor_-_In-game_cutout_-_Colour_and_contrast_adjusted.jpg/600px-Lumen_V_Valor_-_In-game_cutout_-_Colour_and_contrast_adjusted.jpg.webp?pg7ht"
+},
+"Lumin V SMG": {
+"checked": 1796097715,
+"f": "35fb9cac080fd15f",
+"file": "Lumin_V_-_with_clip_on_grey_background_-_Flat.jpg",
+"page": "Lumin V SMG",
+"url": "https://media.starcitizen.tools/thumb/f/f6/Lumin_V_-_with_clip_on_grey_background_-_Flat.jpg/640px-Lumin_V_-_with_clip_on_grey_background_-_Flat.jpg.webp?f2f6f"
 },
 "Lumin V SMG Battery (45 cap)": {
 "checked": 1794185695,
@@ -4058,6 +4149,13 @@
 "file": "Widshot-examine.png",
 "page": "Novian \"Wildshot\" Crossbow",
 "url": "https://media.starcitizen.tools/thumb/6/63/Widshot-examine.png/600px-Widshot-examine.png.webp?a8szn"
+},
+"Novian Crossbow": {
+"checked": 1796097715,
+"f": "b20947044e95e2e8",
+"file": "UltiFlex_Novian_Crossbow_with_reloads_and_bolt.jpg",
+"page": "Novian Crossbow",
+"url": "https://media.starcitizen.tools/thumb/d/de/UltiFlex_Novian_Crossbow_with_reloads_and_bolt.jpg/640px-UltiFlex_Novian_Crossbow_with_reloads_and_bolt.jpg.webp?3fzyq"
 },
 "Novikov Backpack Mire": {
 "checked": 1794185695,
@@ -4861,6 +4959,20 @@
 "page": "P6-LR Magazine (8 cap)",
 "url": "https://media.starcitizen.tools/thumb/1/12/P6_LR_magazine_800x400.png/600px-P6_LR_magazine_800x400.png.webp?mujdg"
 },
+"P6-LR Sniper Rifle": {
+"checked": 1796097715,
+"f": "47752026b6f1042d",
+"file": "SniperShot_002_16_Dec_19-Min.jpg",
+"page": "P6-LR Sniper Rifle",
+"url": "https://media.starcitizen.tools/thumb/6/65/SniperShot_002_16_Dec_19-Min.jpg/640px-SniperShot_002_16_Dec_19-Min.jpg.webp?m8o28"
+},
+"P8-AR Rifle": {
+"checked": 1796097715,
+"f": "9950462524d024cd",
+"file": "P8-AR_Rifle.png",
+"page": "P8-AR Rifle",
+"url": "https://media.starcitizen.tools/thumb/3/3d/P8-AR_Rifle.png/640px-P8-AR_Rifle.png.webp?fmjii"
+},
 "P8-AR Rifle Magazine (15 Cap)": {
 "checked": 1794185695,
 "f": "ebd6e1ce9e3e7754",
@@ -4916,6 +5028,13 @@
 "file": "P8SC_-_Warhawk_-_InGame_Cutout_-_Mesh_BG.jpg",
 "page": "P8-SC \"Warhawk\" SMG",
 "url": "https://media.starcitizen.tools/thumb/1/1b/P8SC_-_Warhawk_-_InGame_Cutout_-_Mesh_BG.jpg/600px-P8SC_-_Warhawk_-_InGame_Cutout_-_Mesh_BG.jpg.webp?l3d0k"
+},
+"P8-SC SMG": {
+"checked": 1796097715,
+"f": "1046e3e693fc15c5",
+"file": "StarCitizen-Preview_BEHR_P8SC_01-pcgh.jpg",
+"page": "P8-SC SMG",
+"url": "https://media.starcitizen.tools/thumb/f/fe/StarCitizen-Preview_BEHR_P8SC_01-pcgh.jpg/640px-StarCitizen-Preview_BEHR_P8SC_01-pcgh.jpg.webp?th6mg"
 },
 "P8-SC SMG Magazine (45 cap)": {
 "checked": 1794185695,
@@ -5455,6 +5574,13 @@
 "page": "Parallax \"Sunstone\" Energy Assault Rifle",
 "url": "https://media.starcitizen.tools/thumb/0/03/Parallax_Sunstone_Energy_Assault_Rifle.png/600px-Parallax_Sunstone_Energy_Assault_Rifle.png.webp?2d6b4"
 },
+"Parallax Energy Assault Rifle": {
+"checked": 1796097715,
+"f": "42f1b249696cf7ab",
+"file": "Parallax_AR_-_Inspecting_weapon.jpg",
+"page": "Parallax Energy Assault Rifle",
+"url": "https://media.starcitizen.tools/thumb/f/f5/Parallax_AR_-_Inspecting_weapon.jpg/640px-Parallax_AR_-_Inspecting_weapon.jpg.webp?0mtmj"
+},
 "Parallax Rifle Battery (80 Cap)": {
 "checked": 1795916397,
 "s": 1795937956
@@ -5504,6 +5630,13 @@
 "page": "Prism \"Firesteel\" Laser Shotgun",
 "url": "https://media.starcitizen.tools/thumb/4/4d/Volt_prism_shotgun_firesteel.png/600px-Volt_prism_shotgun_firesteel.png.webp?46wcu"
 },
+"Prism Laser Shotgun": {
+"checked": 1796097715,
+"f": "896245adda0d4770",
+"file": "VOLT_Prism_on_side_on_top_of_boxes.png",
+"page": "Prism Laser Shotgun",
+"url": "https://media.starcitizen.tools/thumb/7/7c/VOLT_Prism_on_side_on_top_of_boxes.png/640px-VOLT_Prism_on_side_on_top_of_boxes.png.webp?roqwj"
+},
 "Prism Laser Shotgun Battery (20 cap)": {
 "checked": 1795916397,
 "s": 1795937956
@@ -5524,9 +5657,23 @@
 "checked": 1795916397,
 "s": 1795937956
 },
+"Pulse Laser Pistol": {
+"checked": 1796097715,
+"f": "798eb552eed7e036",
+"file": "VOLT-pulse-pistol-sneak-peek.jpg",
+"page": "Pulse Laser Pistol",
+"url": "https://media.starcitizen.tools/thumb/f/ff/VOLT-pulse-pistol-sneak-peek.jpg/640px-VOLT-pulse-pistol-sneak-peek.jpg.webp?o5cup"
+},
 "Pulse Laser Pistol Battery (60 Cap)": {
 "checked": 1795916397,
 "s": 1795937956
+},
+"Pulverizer LMG": {
+"checked": 1796097715,
+"f": "42dd96eae701f78c",
+"file": "PulverizerLMG1.png",
+"page": "Pulverizer LMG",
+"url": "https://media.starcitizen.tools/thumb/8/8f/PulverizerLMG1.png/640px-PulverizerLMG1.png.webp?2vnej"
 },
 "Pulverizer LMG Magazine (120 Cap)": {
 "checked": 1795916397,
@@ -5565,6 +5712,13 @@
 "page": "Quartz \"Lumen\" Energy SMG",
 "url": "https://media.starcitizen.tools/thumb/2/26/Quartz_Lumen_Energy_SMG.png/600px-Quartz_Lumen_Energy_SMG.png.webp?pg3hs"
 },
+"Quartz Energy SMG": {
+"checked": 1796097715,
+"f": "1ed236f23852907f",
+"file": "Quartz_Energy_SMG.png",
+"page": "Quartz Energy SMG",
+"url": "https://media.starcitizen.tools/thumb/7/79/Quartz_Energy_SMG.png/640px-Quartz_Energy_SMG.png.webp?fzc59"
+},
 "Quartz Energy SMG Battery (45 cap)": {
 "checked": 1794185695,
 "f": "0094596e566d2b5a",
@@ -5590,6 +5744,13 @@
 "file": "R97_Scorched_Shotgun.png",
 "page": "R97 \"Scorched\" Shotgun",
 "url": "https://media.starcitizen.tools/thumb/1/12/R97_Scorched_Shotgun.png/600px-R97_Scorched_Shotgun.png.webp?m964u"
+},
+"R97 Shotgun": {
+"checked": 1796097715,
+"f": "1a9721e69b1aebf9",
+"file": "R97_-_x2_with_2_clips_-_Flat.jpg",
+"page": "R97 Shotgun",
+"url": "https://media.starcitizen.tools/thumb/b/b0/R97_-_x2_with_2_clips_-_Flat.jpg/640px-R97_-_x2_with_2_clips_-_Flat.jpg.webp?cy5p8"
 },
 "R97 Shotgun Magazine (18 cap)": {
 "checked": 1794185695,
@@ -5636,6 +5797,13 @@
 "file": "StarCitizen_Supply_Or_Die_Outcast_Shotgun.png",
 "page": "Ravager-212 \"Outcast\" Twin Shotgun",
 "url": "https://media.starcitizen.tools/thumb/d/d7/StarCitizen_Supply_Or_Die_Outcast_Shotgun.png/600px-StarCitizen_Supply_Or_Die_Outcast_Shotgun.png.webp?kdcui"
+},
+"Ravager-212 Twin Shotgun": {
+"checked": 1796097715,
+"f": "daf194dfa60fd256",
+"file": "Ravager_-_On_dark_background_-_Leftside.png",
+"page": "Ravager-212 Twin Shotgun",
+"url": "https://media.starcitizen.tools/thumb/d/d0/Ravager_-_On_dark_background_-_Leftside.png/640px-Ravager_-_On_dark_background_-_Leftside.png.webp?s05oh"
 },
 "Ravager-212 Twin Shotgun Magazine (16 cap)": {
 "checked": 1794185695,
@@ -5714,6 +5882,13 @@
 "checked": 1795916397,
 "s": 1795937956
 },
+"S71 Rifle": {
+"checked": 1796097715,
+"f": "15215584f44bb6c2",
+"file": "Gmni-st71.png",
+"page": "S71 Rifle",
+"url": "https://media.starcitizen.tools/thumb/2/2c/Gmni-st71.png/640px-Gmni-st71.png.webp?qxnxg"
+},
 "S71 Rifle Magazine (30 cap)": {
 "checked": 1794185695,
 "f": "9b754da2cc3e1672",
@@ -5760,6 +5935,13 @@
 "page": "SW16BR3 \"Shredder\" Repeater",
 "url": "https://media.starcitizen.tools/thumb/d/df/SW16BR3_Shredder_-_Shop_Display_Cutout.jpg/600px-SW16BR3_Shredder_-_Shop_Display_Cutout.jpg.webp?7jljd"
 },
+"Salvo Frag Pistol": {
+"checked": 1796097715,
+"f": "021ddfb7c92632cd",
+"file": "Salvo_Frag_-_Lying_flat_with_clip.jpg",
+"page": "Salvo Frag Pistol",
+"url": "https://media.starcitizen.tools/thumb/b/b5/Salvo_Frag_-_Lying_flat_with_clip.jpg/640px-Salvo_Frag_-_Lying_flat_with_clip.jpg.webp?8msxx"
+},
 "Savoir": {
 "checked": 1795916397,
 "s": 1795937956
@@ -5770,6 +5952,13 @@
 "file": "Scalpel_Permafrost_-_InGame_Cutout_-_Mesh_BG.jpg",
 "page": "Scalpel \"Permafrost\" Sniper Rifle",
 "url": "https://media.starcitizen.tools/thumb/6/6b/Scalpel_Permafrost_-_InGame_Cutout_-_Mesh_BG.jpg/600px-Scalpel_Permafrost_-_InGame_Cutout_-_Mesh_BG.jpg.webp?7rxee"
+},
+"Scalpel Sniper Rifle": {
+"checked": 1796097715,
+"f": "0d34a5d9a2cfe7c8",
+"file": "Scalpel_-_On_gun_crate_-_Back_Right.jpg",
+"page": "Scalpel Sniper Rifle",
+"url": "https://media.starcitizen.tools/thumb/7/7b/Scalpel_-_On_gun_crate_-_Back_Right.jpg/640px-Scalpel_-_On_gun_crate_-_Back_Right.jpg.webp?f21ss"
 },
 "Scalpel Sniper Rifle Magazine (12 cap)": {
 "checked": 1794185695,
@@ -6442,6 +6631,13 @@
 "checked": 1795916397,
 "s": 1795937956
 },
+"Tripledown Pistol": {
+"checked": 1796097715,
+"f": "4f90998ace71c7cf",
+"file": "Shotgun-Pistol.png",
+"page": "Tripledown Pistol",
+"url": "https://media.starcitizen.tools/thumb/0/0a/Shotgun-Pistol.png/640px-Shotgun-Pistol.png.webp?0hgej"
+},
 "Tripledown Pistol Magazine (12 Cap)": {
 "checked": 1795916397,
 "s": 1795937956
@@ -6848,6 +7044,13 @@
 "page": "Yubarev \"Venom\" Pistol",
 "url": "https://media.starcitizen.tools/thumb/2/28/Yubarev_-_Venom_-_InGame_Cutout_-_Mesh_BG.jpg/600px-Yubarev_-_Venom_-_InGame_Cutout_-_Mesh_BG.jpg.webp?2th35"
 },
+"Yubarev Pistol": {
+"checked": 1796097715,
+"f": "e92c34059ce13869",
+"file": "Lbco-Pistol-03.jpg",
+"page": "Yubarev Pistol",
+"url": "https://media.starcitizen.tools/thumb/5/5c/Lbco-Pistol-03.jpg/640px-Lbco-Pistol-03.jpg.webp?gzrf6"
+},
 "Yubarev Pistol Battery (10 cap)": {
 "checked": 1794185695,
 "f": "4ee3e6bcf4429214",
@@ -6882,6 +7085,13 @@
 "file": "ZenithThunderstrike.png",
 "page": "Zenith \"Thunderstrike\" Laser Sniper Rifle",
 "url": "https://media.starcitizen.tools/thumb/a/af/ZenithThunderstrike.png/600px-ZenithThunderstrike.png.webp?awoo9"
+},
+"Zenith Laser Sniper Rifle": {
+"checked": 1796097715,
+"f": "9def75cd3d0bf07a",
+"file": "VOLT-Laser-Sniper-Zenith_roadmap_preview.png",
+"page": "Zenith Laser Sniper Rifle",
+"url": "https://media.starcitizen.tools/thumb/6/6a/VOLT-Laser-Sniper-Zenith_roadmap_preview.png/640px-VOLT-Laser-Sniper-Zenith_roadmap_preview.png.webp?dmdwu"
 },
 "Zenith Laser Sniper Rifle Battery (22 Cap)": {
 "checked": 1794185695,
