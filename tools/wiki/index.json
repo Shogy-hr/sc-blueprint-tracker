@@ -1239,6 +1239,13 @@
 "checked": 1796139197,
 "s": 1796139197
 },
+"Atlas": {
+"checked": 1796140218,
+"f": "00432c9ebbb9a775",
+"file": "QuantumDrive-RSI-Atlas.jpg",
+"page": "Atlas",
+"url": "https://media.starcitizen.tools/4/44/QuantumDrive-RSI-Atlas.jpg?tpwat"
+},
 "Attrition-1 Repeater": {
 "checked": 1796139197,
 "f": "1fb1410ca33fb460",
@@ -1571,6 +1578,10 @@
 "Bulwark": {
 "checked": 1796139197,
 "s": 1796139197
+},
+"Burst": {
+"checked": 1796140218,
+"s": 1796140218
 },
 "C-788 Cannon": {
 "checked": 1796139197,
@@ -1977,6 +1988,13 @@
 "checked": 1795916397,
 "s": 1795916397
 },
+"Colossus": {
+"checked": 1796140218,
+"f": "74ba3a054fb4780b",
+"file": "Juno_Starwerk_-_Colossus_-_Grey_background.png",
+"page": "Colossus",
+"url": "https://media.starcitizen.tools/thumb/e/e1/Juno_Starwerk_-_Colossus_-_Grey_background.png/640px-Juno_Starwerk_-_Colossus_-_Grey_background.png.webp?67a4t"
+},
 "Comer Scraper Module": {
 "checked": 1795916397,
 "s": 1795916397
@@ -2261,6 +2279,13 @@
 "Deadbolt III Cannon": {
 "checked": 1795916397,
 "s": 1795916397
+},
+"Deadbolt IV Cannon": {
+"checked": 1796140218,
+"f": "dca9efbb6c84683e",
+"file": "Deadbolt_IV_PU_-_Cutout.jpg",
+"page": "Deadbolt IV Cannon",
+"url": "https://media.starcitizen.tools/thumb/0/0f/Deadbolt_IV_PU_-_Cutout.jpg/640px-Deadbolt_IV_PU_-_Cutout.jpg.webp?qsnnt"
 },
 "Deadbolt V Cannon": {
 "checked": 1795916397,
@@ -2721,6 +2746,13 @@
 "checked": 1796139197,
 "s": 1796139197
 },
+"Eos": {
+"checked": 1796140218,
+"f": "83b2356971589241",
+"file": "RSI_-_Eos_-_Grey_background.png",
+"page": "Eos",
+"url": "https://media.starcitizen.tools/thumb/c/cc/RSI_-_Eos_-_Grey_background.png/640px-RSI_-_Eos_-_Grey_background.png.webp?fusws"
+},
 "Epier": {
 "checked": 1795916397,
 "s": 1795916397
@@ -2739,6 +2771,10 @@
 "Exotherm": {
 "checked": 1795916397,
 "s": 1795916397
+},
+"Expedition": {
+"checked": 1796140218,
+"s": 1796140218
 },
 "Ezra": {
 "checked": 1795916397,
@@ -2943,6 +2979,10 @@
 "Fleming": {
 "checked": 1795916397,
 "s": 1795916397
+},
+"Flood": {
+"checked": 1796140218,
+"s": 1796140218
 },
 "ForceFlex Undersuit Black/Gold": {
 "checked": 1794185695,
@@ -3478,6 +3518,13 @@
 "checked": 1795916397,
 "s": 1795916397
 },
+"Goliath": {
+"checked": 1796140218,
+"f": "fe63156b81629002",
+"file": "Juno_Starwerk_-_Goliath_-_Grey_background.png",
+"page": "Goliath",
+"url": "https://media.starcitizen.tools/thumb/3/34/Juno_Starwerk_-_Goliath_-_Grey_background.png/640px-Juno_Starwerk_-_Goliath_-_Grey_background.png.webp?p3ci8"
+},
 "Graupel": {
 "checked": 1795916397,
 "s": 1795916397
@@ -3602,6 +3649,13 @@
 "HyperGen": {
 "checked": 1796139197,
 "s": 1796139197
+},
+"Hyperion": {
+"checked": 1796140218,
+"f": "0d48b87a66143cb3",
+"file": "ForaIIIEclipse.png",
+"page": "Hyperion",
+"url": "https://media.starcitizen.tools/thumb/e/e8/ForaIIIEclipse.png/640px-ForaIIIEclipse.png.webp?49ans"
 },
 "INK": {
 "checked": 1796139197,
@@ -4293,6 +4347,31 @@
 "checked": 1796139197,
 "s": 1796139197
 },
+"LightFire": {
+"checked": 1796140218,
+"s": 1796140218
+},
+"Lightstrike I Cannon": {
+"checked": 1796140218,
+"f": "aeaa771b4ac74cd7",
+"file": "Lightstrike_III_PU_=_Cutout.jpg",
+"page": "Lightstrike I Cannon",
+"url": "https://media.starcitizen.tools/thumb/3/3c/Lightstrike_III_PU_%3D_Cutout.jpg/640px-Lightstrike_III_PU_%3D_Cutout.jpg.webp?7u255"
+},
+"Lightstrike II Cannon": {
+"checked": 1796140218,
+"f": "aeaa771b4ac74cd7",
+"file": "Lightstrike_III_PU_=_Cutout.jpg",
+"page": "Lightstrike II Cannon",
+"url": "https://media.starcitizen.tools/thumb/3/3c/Lightstrike_III_PU_%3D_Cutout.jpg/640px-Lightstrike_III_PU_%3D_Cutout.jpg.webp?7u255"
+},
+"Lightstrike III Cannon": {
+"checked": 1796140218,
+"f": "aeaa771b4ac74cd7",
+"file": "Lightstrike_III_PU_=_Cutout.jpg",
+"page": "Lightstrike III Cannon",
+"url": "https://media.starcitizen.tools/thumb/3/3c/Lightstrike_III_PU_%3D_Cutout.jpg/640px-Lightstrike_III_PU_%3D_Cutout.jpg.webp?7u255"
+},
 "Lightstrike IV Cannon": {
 "checked": 1795916397,
 "s": 1795916397
@@ -4468,6 +4547,13 @@
 "Main Powerplant": {
 "checked": 1795916397,
 "s": 1795916397
+},
+"Mantis GT-220 Gatling": {
+"checked": 1796140218,
+"f": "a3db574cad9b3e29",
+"file": "GATS_GT-220_Mantis.png",
+"page": "Mantis GT-220 Gatling",
+"url": "https://media.starcitizen.tools/thumb/c/c1/GATS_GT-220_Mantis.png/640px-GATS_GT-220_Mantis.png.webp?0jhqb"
 },
 "Marlin": {
 "checked": 1795916397,
@@ -6743,6 +6829,10 @@
 "checked": 1796139197,
 "s": 1796139197
 },
+"Rush": {
+"checked": 1796140218,
+"s": 1796140218
+},
 "S-38 \"Scorched\" Pistol": {
 "checked": 1794185695,
 "f": "259de82022507306",
@@ -6893,6 +6983,13 @@
 "page": "Scalpel Sniper Rifle Magazine (12 cap)",
 "url": "https://media.starcitizen.tools/thumb/2/2a/Scalpel_magazine_800x400.png/600px-Scalpel_magazine_800x400.png.webp?m9zyf"
 },
+"Scorpion GT-215 Gatling": {
+"checked": 1796140218,
+"f": "a225d59076bf9433",
+"file": "GT-215_-_Shop_display.png",
+"page": "Scorpion GT-215 Gatling",
+"url": "https://media.starcitizen.tools/thumb/b/bd/GT-215_-_Shop_display.png/640px-GT-215_-_Shop_display.png.webp?ql9qk"
+},
 "SecureHyde": {
 "checked": 1796139197,
 "s": 1796139197
@@ -6967,6 +7064,27 @@
 "Skarnov Rifle Battery (30 cap)": {
 "checked": 1795872359,
 "s": 1795872359
+},
+"Sledge I Mass Driver Cannon": {
+"checked": 1796140218,
+"f": "45b8b79e57f72974",
+"file": "Sledge_Mass_Driver_Cannon_-_Sizes_1-3.jpg",
+"page": "Sledge I Mass Driver Cannon",
+"url": "https://media.starcitizen.tools/thumb/8/8e/Sledge_Mass_Driver_Cannon_-_Sizes_1-3.jpg/640px-Sledge_Mass_Driver_Cannon_-_Sizes_1-3.jpg.webp?ehvpx"
+},
+"Sledge II Mass Driver Cannon": {
+"checked": 1796140218,
+"f": "45b8b79e57f72974",
+"file": "Sledge_Mass_Driver_Cannon_-_Sizes_1-3.jpg",
+"page": "Sledge II Mass Driver Cannon",
+"url": "https://media.starcitizen.tools/thumb/8/8e/Sledge_Mass_Driver_Cannon_-_Sizes_1-3.jpg/640px-Sledge_Mass_Driver_Cannon_-_Sizes_1-3.jpg.webp?ehvpx"
+},
+"Sledge III Mass Driver Cannon": {
+"checked": 1796140218,
+"f": "45b8b79e57f72974",
+"file": "Sledge_Mass_Driver_Cannon_-_Sizes_1-3.jpg",
+"page": "Sledge III Mass Driver Cannon",
+"url": "https://media.starcitizen.tools/thumb/8/8e/Sledge_Mass_Driver_Cannon_-_Sizes_1-3.jpg/640px-Sledge_Mass_Driver_Cannon_-_Sizes_1-3.jpg.webp?ehvpx"
 },
 "Slipstream": {
 "checked": 1796139197,
@@ -7254,6 +7372,13 @@
 "file": "StrataSetShire.png",
 "page": "Strata Legs Shire",
 "url": "https://media.starcitizen.tools/thumb/f/fa/StrataSetShire.png/600px-StrataSetShire.png.webp?qz7q5"
+},
+"Strife Mass Driver Cannon": {
+"checked": 1796140218,
+"f": "67a3adba2a92a002",
+"file": "AA_Strife_Mass_Driver.jpg",
+"page": "Strife Mass Driver Cannon",
+"url": "https://media.starcitizen.tools/thumb/a/a3/AA_Strife_Mass_Driver.jpg/640px-AA_Strife_Mass_Driver.jpg.webp?p4qby"
 },
 "Stronghold": {
 "checked": 1796139197,
@@ -7701,6 +7826,13 @@
 "checked": 1795916397,
 "s": 1795937956
 },
+"Tigerstrike T-19P": {
+"checked": 1796140218,
+"f": "f8f7aa5856d42032",
+"file": "Tigerstrike_T-19P_-_Above_P-52_Highlited.jpg",
+"page": "Tigerstrike T-19P",
+"url": "https://media.starcitizen.tools/thumb/6/6a/Tigerstrike_T-19P_-_Above_P-52_Highlited.jpg/640px-Tigerstrike_T-19P_-_Above_P-52_Highlited.jpg.webp?b4cao"
+},
 "Torrent": {
 "checked": 1795916397,
 "s": 1795937956
@@ -8110,6 +8242,17 @@
 "checked": 1795916397,
 "s": 1795937956
 },
+"Voyage": {
+"checked": 1796140218,
+"s": 1796140218
+},
+"Vulcan": {
+"checked": 1796140218,
+"f": "0c796af9a1c59122",
+"file": "Vulcan_-_Flying_repairing_Eclipse_with_drones.jpg",
+"page": "Vulcan",
+"url": "https://media.starcitizen.tools/thumb/c/c3/Vulcan_-_Flying_repairing_Eclipse_with_drones.jpg/640px-Vulcan_-_Flying_repairing_Eclipse_with_drones.jpg.webp?3skbn"
+},
 "WEB": {
 "checked": 1796139197,
 "s": 1796139197
@@ -8182,6 +8325,13 @@
 "Yeager": {
 "checked": 1795916397,
 "s": 1795937956
+},
+"YellowJacket GT-210 Gatling": {
+"checked": 1796140218,
+"f": "6624863a9174fe79",
+"file": "GT-210_-_Shop_display.png",
+"page": "YellowJacket GT-210 Gatling",
+"url": "https://media.starcitizen.tools/thumb/d/d8/GT-210_-_Shop_display.png/640px-GT-210_-_Shop_display.png.webp?nisuk"
 },
 "Yubarev \"Igniter\" Pistol": {
 "checked": 1794185695,
