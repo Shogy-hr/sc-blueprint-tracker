@@ -160,8 +160,10 @@ foreach ($m in $mm) {
   Say ("  model {0}/{1}  {2}" -f $n, $mm.Count, (Split-Path $m -Leaf)) DarkGray
   & $cgf $m -objectdir $data -gltf -pp -out $gl 2>&1 | ForEach-Object { Log "$_" }
   if (-not (Get-ChildItem $gl -Recurse -Filter "$bn.gltf" -File -ErrorAction SilentlyContinue)) {   # some Greycat tools fail on their textures: retry without
-    Log "retry without textures: $m"
+    Log "retry with plain materials: $m"
+    & $node "$sc3d\sc3d.mjs" notex $data $m
     & $cgf $m -objectdir $data -gltf -pp -notex -out $gl 2>&1 | ForEach-Object { Log "$_" }
+    & $node "$sc3d\sc3d.mjs" restore $data $m
   }
 }
 

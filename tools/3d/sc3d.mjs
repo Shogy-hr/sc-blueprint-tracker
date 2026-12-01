@@ -97,7 +97,7 @@ function mtlFor(geom) {
 }
 // material description (plain object) for one sub-material name; textures = {rel, kind}
 function matDesc(MAT, name, pal) {
-  const m = MAT[name]; if (!m) return null;
+  const m = MAT[name]; if (!m) return process.env.SC3D_GREY ? { name, color: [.5, .5, .5, 1], metal: 0, rough: .5 } : null;
   const sh = (m.attrs.Shader || '').toLowerCase(); const T = {}; for (const t of iter(m, 'Texture')) T[t.attrs.Map] = t.attrs.File;
   if (sh === 'nodraw' || name.toLowerCase() === 'proxy') return 'hide';
   if (sh === 'meshdecal') {
@@ -174,7 +174,8 @@ function partsOf(M, PAL, gltfOf) {
   for (const a of M.attach || []) {
     const b = boneLookup(bones, a.helper) || boneLookup(bones, a.port);
     const m = b ? boneMatrix(b) : gltfHelper(main, a.helper, gltfOf) || gltfHelper(main, a.port, gltfOf);
-    if (!m) { if (gltfOf) missing.push(`${a.port} (helper ${a.helper}; bones: ${Object.keys(bones).slice(0, 60).join(' ')})`); else missing.push(a.port); continue; }
+    if (!m && !gltfOf) { expand(a.geom, null, null, parts, missing); continue; }   // plan: still convert it
+    if (!m) { missing.push(`${a.port} (helper ${a.helper}; bones: ${Object.keys(bones).slice(0, 60).join(' ')})`); continue; }
     expand(a.geom, PAL[a.palette] || wpal, m, parts, missing);
   }
   return { parts, missing };
@@ -182,8 +183,18 @@ function partsOf(M, PAL, gltfOf) {
 
 const [cmd, DATA, ...rest] = process.argv.slice(2);
 if (!cmd || !DATA) { console.log('usage: plan <data> <manifest> <needed.json> | build <data> <gltf dir> <manifest> <out>'); process.exit(1); }
-indexData(DATA);
+if (cmd !== 'notex' && cmd !== 'restore') indexData(DATA);
 
+if (cmd === 'notex' || cmd === 'restore') {   // node sc3d.mjs notex <data> <model file>: its folder's .mtl files without <Textures> (backup .mtl.sc3dbak)
+  const dir = path.dirname(rest[0]); const esc = v => String(v).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
+  const xml = n => `<${n.tag}${Object.entries(n.attrs).map(([k, v]) => ` ${k}="${esc(v)}"`).join('')}>${n.children.filter(c => c.tag !== 'Textures').map(xml).join('')}</${n.tag}>`;
+  for (const f of fs.readdirSync(dir)) {
+    const p = path.join(dir, f);
+    if (cmd === 'notex' && /\.mtl$/i.test(f) && !fs.existsSync(p + '.sc3dbak')) { fs.copyFileSync(p, p + '.sc3dbak'); fs.writeFileSync(p, xml(cryxml(p + '.sc3dbak'))); }
+    if (cmd === 'restore' && f.endsWith('.sc3dbak')) fs.renameSync(p, p.slice(0, -8));
+  }
+  process.exit(0);
+}
 if (cmd === 'plan') {
   const [MAN, OUTF] = rest; const man = JSON.parse(fs.readFileSync(MAN)); const models = new Set(), tex = new Set();
   for (const M of man.models) {
@@ -233,7 +244,7 @@ function cleanPart(file, i, part, work) {
   for (const m of j.materials || []) { const p = m.pbrMetallicRoughness || {}; delete p.baseColorTexture; delete p.metallicRoughnessTexture; delete m.normalTexture; delete m.occlusionTexture; delete m.emissiveTexture; delete m.extensions; }
   j.extensionsUsed = (j.extensionsUsed || []).filter(e => !e.startsWith('KHR_materials') && e !== 'KHR_texture_transform'); if (!j.extensionsUsed.length) delete j.extensionsUsed; delete j.extensionsRequired;
   // cgf-converter adds the bounding-box centre of #ivo skins twice -> move skinned meshes back by half the centre
-  for (const n of j.nodes || []) if (n.skin !== undefined && n.mesh !== undefined) {
+  if (/\.skin$/i.test(norm(part.geom))) for (const n of j.nodes || []) if (n.skin !== undefined && n.mesh !== undefined) {
     const lo = [1e9, 1e9, 1e9], hi = [-1e9, -1e9, -1e9];
     for (const p of j.meshes[n.mesh].primitives) { const a = j.accessors[p.attributes.POSITION]; for (let k = 0; k < 3; k++) { lo[k] = Math.min(lo[k], a.min[k]); hi[k] = Math.max(hi[k], a.max[k]); } }
     n.translation = [0, 1, 2].map(k => -(lo[k] + hi[k]) / 4);
