@@ -117,6 +117,10 @@
 "checked": 1795916397,
 "s": 1795916397
 },
+"ADP Arms (Modified)": {
+"checked": 1796153570,
+"s": 1796153570
+},
 "ADP Arms Aqua": {
 "checked": 1794185695,
 "f": "3c6634b2302069fb",
@@ -365,6 +369,13 @@
 "ADP Core Yellow": {
 "checked": 1795916397,
 "s": 1795916397
+},
+"ADP Legs Aqua": {
+"checked": 1796153570,
+"f": "4d0f9f5684dea844",
+"file": "ADPSetAqua.png",
+"page": "ADP Legs Aqua",
+"url": "https://media.starcitizen.tools/9/9c/ADPSetAqua.png?2a3dz"
 },
 "ADP Legs Black": {
 "checked": 1794185695,
@@ -841,12 +852,54 @@
 "checked": 1796139197,
 "s": 1796139197
 },
+"Arden-CL Backpack": {
+"checked": 1796153570,
+"f": "9ae923f16ad4a71c",
+"file": "Arden_Backpack.jpg",
+"page": "Arden-CL Backpack",
+"url": "https://media.starcitizen.tools/thumb/8/8c/Arden_Backpack.jpg/640px-Arden_Backpack.jpg.webp?0fudy"
+},
+"Arden-SL Arms": {
+"checked": 1796153570,
+"f": "0e052e31cceb34fc",
+"file": "ArdenSetBase.png",
+"page": "Arden-SL Arms",
+"url": "https://media.starcitizen.tools/b/b3/ArdenSetBase.png?4kkae"
+},
+"Arden-SL Core": {
+"checked": 1796153570,
+"f": "eefc5a531363721e",
+"file": "Arden-SL_Core.png",
+"page": "Arden-SL Core",
+"url": "https://media.starcitizen.tools/0/0c/Arden-SL_Core.png?te00k"
+},
+"Arden-SL Helmet": {
+"checked": 1796153570,
+"f": "4493bf2b474d017f",
+"file": "Arden-SL_Archangel_Helmet_-_Sunset_BG.jpg",
+"page": "Arden-SL Helmet",
+"url": "https://media.starcitizen.tools/thumb/a/a3/Arden-SL_Archangel_Helmet_-_Sunset_BG.jpg/640px-Arden-SL_Archangel_Helmet_-_Sunset_BG.jpg.webp?3gxx9"
+},
+"Arden-SL Legs": {
+"checked": 1796153570,
+"f": "0e052e31cceb34fc",
+"file": "ArdenSetBase.png",
+"page": "Arden-SL Legs",
+"url": "https://media.starcitizen.tools/b/b3/ArdenSetBase.png?4kkae"
+},
 "Argo Ore Pod": {
 "checked": 1794185695,
 "f": "0c520e441cddf36d",
 "file": "Argo_Ore_Pod.jpg",
 "page": "Argo Ore Pod",
 "url": "https://media.starcitizen.tools/thumb/2/21/Argo_Ore_Pod.jpg/600px-Argo_Ore_Pod.jpg.webp?anjrz"
+},
+"Argus Helmet": {
+"checked": 1796153570,
+"f": "8fea96b15c20c5e0",
+"file": "Argus_Helmet_-_Dark_Red_BG-min.png",
+"page": "Argus Helmet",
+"url": "https://media.starcitizen.tools/thumb/b/bd/Argus_Helmet_-_Dark_Red_BG-min.png/640px-Argus_Helmet_-_Dark_Red_BG-min.png.webp?614qq"
 },
 "Argus Helmet Aqua/Black": {
 "checked": 1795916397,
@@ -933,6 +986,13 @@
 "file": "ArilSetBase.png",
 "page": "Aril Arms",
 "url": "https://media.starcitizen.tools/thumb/2/25/ArilSetBase.png/600px-ArilSetBase.png.webp?pe153"
+},
+"Aril Backpack": {
+"checked": 1796153570,
+"f": "423eeec90af49b7e",
+"file": "ArilBase.png",
+"page": "Aril Backpack",
+"url": "https://media.starcitizen.tools/thumb/f/f8/ArilBase.png/640px-ArilBase.png.webp?00sw9"
 },
 "Aril Core": {
 "checked": 1796003265,
@@ -1033,6 +1093,13 @@
 "page": "Arrowhead Sniper Rifle Battery (16 cap)",
 "url": "https://media.starcitizen.tools/thumb/2/29/Arrowhead_Sniper_Rifle_Magazine_800x400.png/600px-Arrowhead_Sniper_Rifle_Magazine_800x400.png.webp?4mm8d"
 },
+"Artimex Arms": {
+"checked": 1796153570,
+"f": "703277bd0ff35282",
+"file": "ArtimexSetBase.png",
+"page": "Artimex Arms",
+"url": "https://media.starcitizen.tools/b/bf/ArtimexSetBase.png?mq71e"
+},
 "Artimex Arms (Modified)": {
 "checked": 1795916397,
 "s": 1795916397
@@ -1093,6 +1160,13 @@
 "page": "Artimex Arms Wildwood",
 "url": "https://media.starcitizen.tools/thumb/d/dd/Artimex_Arms_Wildwood_-_Store_image.jpg/600px-Artimex_Arms_Wildwood_-_Store_image.jpg.webp?1n3e5"
 },
+"Artimex Core": {
+"checked": 1796153570,
+"f": "703277bd0ff35282",
+"file": "ArtimexSetBase.png",
+"page": "Artimex Core",
+"url": "https://media.starcitizen.tools/b/bf/ArtimexSetBase.png?mq71e"
+},
 "Artimex Core (Modified)": {
 "checked": 1795916397,
 "s": 1795916397
@@ -1138,6 +1212,13 @@
 "checked": 1795916397,
 "s": 1795916397
 },
+"Artimex Helmet": {
+"checked": 1796153570,
+"f": "2095f0e3b689ce3e",
+"file": "ArtimexHelmetBase.png",
+"page": "Artimex Helmet",
+"url": "https://media.starcitizen.tools/thumb/d/d8/ArtimexHelmetBase.png/640px-ArtimexHelmetBase.png.webp?jr0we"
+},
 "Artimex Helmet Canuto": {
 "checked": 1795916397,
 "s": 1795916397
@@ -1178,6 +1259,13 @@
 "Artimex Helmet Wildwood": {
 "checked": 1795916397,
 "s": 1795916397
+},
+"Artimex Legs": {
+"checked": 1796153570,
+"f": "703277bd0ff35282",
+"file": "ArtimexSetBase.png",
+"page": "Artimex Legs",
+"url": "https://media.starcitizen.tools/b/bf/ArtimexSetBase.png?mq71e"
 },
 "Artimex Legs Canuto": {
 "checked": 1794185695,
@@ -1338,6 +1426,144 @@
 "checked": 1796139197,
 "s": 1796139197
 },
+"Aves Arms": {
+"checked": 1796153570,
+"f": "57f71e66ba3ed02d",
+"file": "AvesSetBase.png",
+"page": "Aves Arms",
+"url": "https://media.starcitizen.tools/4/4c/AvesSetBase.png?8mtbp"
+},
+"Aves Core": {
+"checked": 1796153570,
+"s": 1796153570
+},
+"Aves Helmet": {
+"checked": 1796153570,
+"f": "f11971023da50114",
+"file": "Aves_Helmet_-_Dark_BG-min.png",
+"page": "Aves Helmet",
+"url": "https://media.starcitizen.tools/thumb/8/83/Aves_Helmet_-_Dark_BG-min.png/640px-Aves_Helmet_-_Dark_BG-min.png.webp?58jjp"
+},
+"Aves Legs": {
+"checked": 1796153570,
+"f": "57f71e66ba3ed02d",
+"file": "AvesSetBase.png",
+"page": "Aves Legs",
+"url": "https://media.starcitizen.tools/4/4c/AvesSetBase.png?8mtbp"
+},
+"Aves Shrike Arms": {
+"checked": 1796153570,
+"f": "96db3a417a0402cc",
+"file": "AvesSetShrike.png",
+"page": "Aves Shrike Arms",
+"url": "https://media.starcitizen.tools/0/02/AvesSetShrike.png?e2i57"
+},
+"Aves Shrike Core": {
+"checked": 1796153570,
+"s": 1796153570
+},
+"Aves Shrike Helmet": {
+"checked": 1796153570,
+"s": 1796153570
+},
+"Aves Shrike Legs": {
+"checked": 1796153570,
+"f": "96db3a417a0402cc",
+"file": "AvesSetShrike.png",
+"page": "Aves Shrike Legs",
+"url": "https://media.starcitizen.tools/0/02/AvesSetShrike.png?e2i57"
+},
+"Aves Talon Arms": {
+"checked": 1796153570,
+"f": "d6d887915e9d94ce",
+"file": "AvesSetTalon.png",
+"page": "Aves Talon Arms",
+"url": "https://media.starcitizen.tools/5/59/AvesSetTalon.png?cromi"
+},
+"Aves Talon Core": {
+"checked": 1796153570,
+"s": 1796153570
+},
+"Aves Talon Helmet": {
+"checked": 1796153570,
+"s": 1796153570
+},
+"Aves Talon Legs": {
+"checked": 1796153570,
+"f": "d6d887915e9d94ce",
+"file": "AvesSetTalon.png",
+"page": "Aves Talon Legs",
+"url": "https://media.starcitizen.tools/5/59/AvesSetTalon.png?cromi"
+},
+"Aztalan Arms": {
+"checked": 1796153570,
+"f": "0fd2d93ac94590cb",
+"file": "Tehachapi_Light_Armor_Arm_Base.jpg",
+"page": "Aztalan Arms",
+"url": "https://media.starcitizen.tools/thumb/7/7a/Tehachapi_Light_Armor_Arm_Base.jpg/640px-Tehachapi_Light_Armor_Arm_Base.jpg.webp?l1ren"
+},
+"Aztalan Core": {
+"checked": 1796153570,
+"s": 1796153570
+},
+"Aztalan Galena Arms": {
+"checked": 1796153570,
+"f": "c60f7e4cecdf39b2",
+"file": "Tehachapi_Light_Armor_Arm_Grey.jpg",
+"page": "Aztalan Galena Arms",
+"url": "https://media.starcitizen.tools/thumb/b/b3/Tehachapi_Light_Armor_Arm_Grey.jpg/640px-Tehachapi_Light_Armor_Arm_Grey.jpg.webp?fngdw"
+},
+"Aztalan Galena Core": {
+"checked": 1796153570,
+"s": 1796153570
+},
+"Aztalan Galena Helmet": {
+"checked": 1796153570,
+"s": 1796153570
+},
+"Aztalan Galena Legs": {
+"checked": 1796153570,
+"f": "e9667bec50621c36",
+"file": "Tehachapi_Light_Armor_Legs_Grey.jpg",
+"page": "Aztalan Galena Legs",
+"url": "https://media.starcitizen.tools/thumb/4/4e/Tehachapi_Light_Armor_Legs_Grey.jpg/640px-Tehachapi_Light_Armor_Legs_Grey.jpg.webp?kg9um"
+},
+"Aztalan Helmet": {
+"checked": 1796153570,
+"f": "e6b2824da48838f1",
+"file": "Aztalan_Tamarack_Helmet_-_Orange_light_-_Dark_BG-min.png",
+"page": "Aztalan Helmet",
+"url": "https://media.starcitizen.tools/thumb/9/97/Aztalan_Tamarack_Helmet_-_Orange_light_-_Dark_BG-min.png/640px-Aztalan_Tamarack_Helmet_-_Orange_light_-_Dark_BG-min.png.webp?2qffb"
+},
+"Aztalan Legs": {
+"checked": 1796153570,
+"f": "6d13fe939c6bd60c",
+"file": "Tehachapi_Light_Armor_Legs_Base.jpg",
+"page": "Aztalan Legs",
+"url": "https://media.starcitizen.tools/thumb/9/9d/Tehachapi_Light_Armor_Legs_Base.jpg/640px-Tehachapi_Light_Armor_Legs_Base.jpg.webp?o3xix"
+},
+"Aztalan Tamarack Arms": {
+"checked": 1796153570,
+"f": "3a1610c3f9bc3fe8",
+"file": "Tehachapi_Light_Armor_Arm_Orange.jpg",
+"page": "Aztalan Tamarack Arms",
+"url": "https://media.starcitizen.tools/thumb/5/59/Tehachapi_Light_Armor_Arm_Orange.jpg/640px-Tehachapi_Light_Armor_Arm_Orange.jpg.webp?03rti"
+},
+"Aztalan Tamarack Core": {
+"checked": 1796153570,
+"s": 1796153570
+},
+"Aztalan Tamarack Helmet": {
+"checked": 1796153570,
+"s": 1796153570
+},
+"Aztalan Tamarack Legs": {
+"checked": 1796153570,
+"f": "1cddd64e93dee15d",
+"file": "Tehachapi_Light_Armor_Legs_Orange.jpg",
+"page": "Aztalan Tamarack Legs",
+"url": "https://media.starcitizen.tools/thumb/4/4f/Tehachapi_Light_Armor_Legs_Orange.jpg/640px-Tehachapi_Light_Armor_Legs_Orange.jpg.webp?9vkbv"
+},
 "BLOC": {
 "checked": 1795916397,
 "s": 1795916397
@@ -1374,6 +1600,27 @@
 "page": "BRVS Repeater",
 "url": "https://media.starcitizen.tools/thumb/7/75/BRVS_Repeater_-_Cutout_Shop_Terminal.jpg/640px-BRVS_Repeater_-_Cutout_Shop_Terminal.jpg.webp?i8biz"
 },
+"BUL-H4 Armor": {
+"checked": 1796153570,
+"f": "5dd2be5b6f44e4eb",
+"file": "BULH4ArmorFull.png",
+"page": "BUL-H4 Armor",
+"url": "https://media.starcitizen.tools/thumb/c/ce/BULH4ArmorFull.png/640px-BULH4ArmorFull.png.webp?or3qr"
+},
+"BUL-H4 Armor Snow Camo": {
+"checked": 1796153570,
+"f": "9cd5b8269f5006d7",
+"file": "BULH4ArmorSnowCamoFull.png",
+"page": "BUL-H4 Armor Snow Camo",
+"url": "https://media.starcitizen.tools/thumb/9/9e/BULH4ArmorSnowCamoFull.png/640px-BULH4ArmorSnowCamoFull.png.webp?rp41d"
+},
+"BUL-H4 Helmet": {
+"checked": 1796153570,
+"f": "d229dc2203a839a3",
+"file": "BULH4Helmet.png",
+"page": "BUL-H4 Helmet",
+"url": "https://media.starcitizen.tools/thumb/5/53/BULH4Helmet.png/640px-BULH4Helmet.png.webp?rjt8r"
+},
 "BUL-H4 Helmet Snow Camo": {
 "checked": 1794185695,
 "f": "3e6ba4052fdb987a",
@@ -1384,6 +1631,13 @@
 "Backlund": {
 "checked": 1795916397,
 "s": 1795916397
+},
+"Badami Helmet": {
+"checked": 1796153570,
+"f": "013e36ff8befa0bb",
+"file": "BadamiHelmetBase.png",
+"page": "Badami Helmet",
+"url": "https://media.starcitizen.tools/thumb/7/7d/BadamiHelmetBase.png/640px-BadamiHelmetBase.png.webp?rdkmu"
 },
 "Balandin": {
 "checked": 1795916397,
@@ -1495,6 +1749,13 @@
 "Beacon": {
 "checked": 1795916397,
 "s": 1795916397
+},
+"Beacon Undersuit": {
+"checked": 1796153570,
+"f": "5e211fd348387315",
+"file": "Beacon_US_Base_-_SCT_BG.jpg",
+"page": "Beacon Undersuit",
+"url": "https://media.starcitizen.tools/thumb/1/16/Beacon_US_Base_-_SCT_BG.jpg/640px-Beacon_US_Base_-_SCT_BG.jpg.webp?plev2"
 },
 "Bellator Jacket": {
 "checked": 1794185695,
@@ -1624,6 +1885,10 @@
 "file": "C54_smg_magazine_800x400.png",
 "page": "C54 SMG Magazine (50 cap)",
 "url": "https://media.starcitizen.tools/thumb/1/13/C54_smg_magazine_800x400.png/600px-C54_smg_magazine_800x400.png.webp?lxfn7"
+},
+"CBH-3 Helmet Aqua": {
+"checked": 1796153570,
+"s": 1796153570
 },
 "CBH-3 Helmet Base": {
 "checked": 1794185695,
@@ -1756,6 +2021,27 @@
 "page": "CQ7 Rifle",
 "url": "https://media.starcitizen.tools/thumb/8/85/Behring_%22CQ7%22_Bullpup_-_Roadmap_Roundup.jpg/600px-Behring_%22CQ7%22_Bullpup_-_Roadmap_Roundup.jpg.webp?n0otl"
 },
+"CSP-68H Backpack": {
+"checked": 1796153570,
+"f": "72f6b0a23a8f914a",
+"file": "CSP-68H_Backpack.png",
+"page": "CSP-68H Backpack",
+"url": "https://media.starcitizen.tools/thumb/c/cc/CSP-68H_Backpack.png/640px-CSP-68H_Backpack.png.webp?5fzh4"
+},
+"CSP-68L Backpack": {
+"checked": 1796153570,
+"f": "3f18a4b607c5d866",
+"file": "CSP-68L_Backpack.png",
+"page": "CSP-68L Backpack",
+"url": "https://media.starcitizen.tools/thumb/e/e3/CSP-68L_Backpack.png/640px-CSP-68L_Backpack.png.webp?b6ent"
+},
+"CSP-68M Backpack": {
+"checked": 1796153570,
+"f": "ed3d732269b823c8",
+"file": "CSP-68M_Backpack.png",
+"page": "CSP-68M Backpack",
+"url": "https://media.starcitizen.tools/thumb/8/87/CSP-68M_Backpack.png/640px-CSP-68M_Backpack.png.webp?rj639"
+},
 "CVSA Cannon": {
 "checked": 1796139197,
 "f": "e6f784110a17a8a5",
@@ -1763,12 +2049,23 @@
 "page": "CVSA Cannon",
 "url": "https://media.starcitizen.tools/thumb/a/a6/CVSA_Cannon_-_Cutout_Shop_Terminal.jpg/640px-CVSA_Cannon_-_Cutout_Shop_Terminal.jpg.webp?sug29"
 },
+"Calico Arms Desert": {
+"checked": 1796153570,
+"f": "6e11360a8a806140",
+"file": "CalicoSetDesert.png",
+"page": "Calico Arms Desert",
+"url": "https://media.starcitizen.tools/8/8d/CalicoSetDesert.png?tjola"
+},
 "Calico Arms Tactical": {
 "checked": 1794185695,
 "f": "32bcb4863048c9b1",
 "file": "CalicoSetTactical.png",
 "page": "Calico Arms Tactical",
 "url": "https://media.starcitizen.tools/thumb/7/7f/CalicoSetTactical.png/600px-CalicoSetTactical.png.webp?4fv6k"
+},
+"Calico Core Desert": {
+"checked": 1796153570,
+"s": 1796153570
 },
 "Calico Core Tactical": {
 "checked": 1795916397,
@@ -1808,6 +2105,20 @@
 "checked": 1795916397,
 "s": 1795916397
 },
+"Carnifex Armor Core": {
+"checked": 1796153570,
+"f": "abc7af697018e39c",
+"file": "Carnifex_armor_core_front.png",
+"page": "Carnifex Armor Core",
+"url": "https://media.starcitizen.tools/thumb/1/16/Carnifex_armor_core_front.png/640px-Carnifex_armor_core_front.png.webp?hvd07"
+},
+"Carnifex Armor Legs": {
+"checked": 1796153570,
+"f": "b6f96dbaf0860faf",
+"file": "Carnifex_armor_legs.png",
+"page": "Carnifex Armor Legs",
+"url": "https://media.starcitizen.tools/thumb/8/8f/Carnifex_armor_legs.png/640px-Carnifex_armor_legs.png.webp?37uxu"
+},
 "Cascade": {
 "checked": 1796139197,
 "s": 1796139197
@@ -1843,6 +2154,13 @@
 "checked": 1795916397,
 "s": 1795916397
 },
+"Chiron Arms": {
+"checked": 1796153570,
+"f": "e4c028f0094a6c7c",
+"file": "ChironSetBase.png",
+"page": "Chiron Arms",
+"url": "https://media.starcitizen.tools/0/0c/ChironSetBase.png?rq5ds"
+},
 "Chiron Arms Purgatory Camo": {
 "checked": 1794185695,
 "f": "ebc1debe7a148f2e",
@@ -1857,6 +2175,13 @@
 "page": "Chiron Backpack Purgatory Camo",
 "url": "https://media.starcitizen.tools/thumb/f/f1/Chiron_Backpack_Purgatory_Camo.png/600px-Chiron_Backpack_Purgatory_Camo.png.webp?kjly4"
 },
+"Chiron Core": {
+"checked": 1796153570,
+"f": "e4c028f0094a6c7c",
+"file": "ChironSetBase.png",
+"page": "Chiron Core",
+"url": "https://media.starcitizen.tools/0/0c/ChironSetBase.png?rq5ds"
+},
 "Chiron Core Purgatory Camo": {
 "checked": 1794185695,
 "f": "ebc1debe7a148f2e",
@@ -1864,12 +2189,26 @@
 "page": "Chiron Core Purgatory Camo",
 "url": "https://media.starcitizen.tools/thumb/6/67/ChironSetPurgatoryCamo.png/600px-ChironSetPurgatoryCamo.png.webp?2skmv"
 },
+"Chiron Helmet": {
+"checked": 1796153570,
+"f": "e0a980b4f554fd4b",
+"file": "ChironHelmetBase.png",
+"page": "Chiron Helmet",
+"url": "https://media.starcitizen.tools/thumb/f/f3/ChironHelmetBase.png/640px-ChironHelmetBase.png.webp?c2pv4"
+},
 "Chiron Helmet Purgatory Camo": {
 "checked": 1794185695,
 "f": "077c266677924eaa",
 "file": "ChironHelmetPurgatoryCamo.png",
 "page": "Chiron Helmet Purgatory Camo",
 "url": "https://media.starcitizen.tools/thumb/4/49/ChironHelmetPurgatoryCamo.png/600px-ChironHelmetPurgatoryCamo.png.webp?4bllv"
+},
+"Chiron Legs": {
+"checked": 1796153570,
+"f": "e4c028f0094a6c7c",
+"file": "ChironSetBase.png",
+"page": "Chiron Legs",
+"url": "https://media.starcitizen.tools/0/0c/ChironSetBase.png?rq5ds"
 },
 "Chiron Legs Purgatory Camo": {
 "checked": 1794185695,
@@ -1928,6 +2267,13 @@
 "file": "CitadelSetDarkRed.png",
 "page": "Citadel Core Dark Red",
 "url": "https://media.starcitizen.tools/thumb/4/4f/CitadelSetDarkRed.png/600px-CitadelSetDarkRed.png.webp?8qfuh"
+},
+"Citadel Legs Base": {
+"checked": 1796153570,
+"f": "040468117002ac15",
+"file": "Citadel_armor_set_-_Legs_close_up.jpg",
+"page": "Citadel Legs Base",
+"url": "https://media.starcitizen.tools/thumb/a/a9/Citadel_armor_set_-_Legs_close_up.jpg/640px-Citadel_armor_set_-_Legs_close_up.jpg.webp?k8z89"
 },
 "Citadel Legs Dark Red": {
 "checked": 1794185695,
@@ -2003,6 +2349,13 @@
 "checked": 1796139197,
 "s": 1796139197
 },
+"Corbel Arms Crush": {
+"checked": 1796153570,
+"f": "402c6760bfa9b1ab",
+"file": "CorbelSetCrush.png",
+"page": "Corbel Arms Crush",
+"url": "https://media.starcitizen.tools/b/be/CorbelSetCrush.png?6pjon"
+},
 "Corbel Arms Halcyon": {
 "checked": 1794185695,
 "f": "97770a80f1099949",
@@ -2037,6 +2390,13 @@
 "file": "Corbel_arms_smolder.png",
 "page": "Corbel Arms Smolder",
 "url": "https://media.starcitizen.tools/thumb/5/59/Corbel_arms_smolder.png/600px-Corbel_arms_smolder.png.webp?8jiqk"
+},
+"Corbel Core Crush": {
+"checked": 1796153570,
+"f": "402c6760bfa9b1ab",
+"file": "CorbelSetCrush.png",
+"page": "Corbel Core Crush",
+"url": "https://media.starcitizen.tools/b/be/CorbelSetCrush.png?6pjon"
 },
 "Corbel Core Halcyon": {
 "checked": 1794185695,
@@ -2073,6 +2433,20 @@
 "page": "Corbel Core Smolder",
 "url": "https://media.starcitizen.tools/thumb/a/a3/Corbel_core_smolder.png/600px-Corbel_core_smolder.png.webp?juoau"
 },
+"Corbel Helmet Crush": {
+"checked": 1796153570,
+"f": "40416f29f17b396c",
+"file": "CorbelHelmetCrush.png",
+"page": "Corbel Helmet Crush",
+"url": "https://media.starcitizen.tools/thumb/a/a2/CorbelHelmetCrush.png/640px-CorbelHelmetCrush.png.webp?d5lra"
+},
+"Corbel Helmet Halcyon": {
+"checked": 1796153570,
+"f": "0ea9da189fc1afb3",
+"file": "Corbel_helmet_halcyon.png",
+"page": "Corbel Helmet Halcyon",
+"url": "https://media.starcitizen.tools/thumb/3/38/Corbel_helmet_halcyon.png/640px-Corbel_helmet_halcyon.png.webp?a4fog"
+},
 "Corbel Helmet Mire": {
 "checked": 1794185695,
 "f": "80dfe8e11cc12670",
@@ -2100,6 +2474,13 @@
 "file": "Corbel_'Smolder'_Helmet.jpg",
 "page": "Corbel Helmet Smolder",
 "url": "https://media.starcitizen.tools/thumb/4/4e/Corbel_%27Smolder%27_Helmet.jpg/600px-Corbel_%27Smolder%27_Helmet.jpg.webp?eaiah"
+},
+"Corbel Legs Crush": {
+"checked": 1796153570,
+"f": "402c6760bfa9b1ab",
+"file": "CorbelSetCrush.png",
+"page": "Corbel Legs Crush",
+"url": "https://media.starcitizen.tools/b/be/CorbelSetCrush.png?6pjon"
 },
 "Corbel Legs Halcyon": {
 "checked": 1794185695,
@@ -2306,6 +2687,13 @@
 "checked": 1795916397,
 "s": 1795916397
 },
+"Deep-Space Undersuit": {
+"checked": 1796153570,
+"f": "3d828b45f71fffe9",
+"file": "Deep-space_undersuit.png",
+"page": "Deep-Space Undersuit",
+"url": "https://media.starcitizen.tools/3/3a/Deep-space_undersuit.png?d1okh"
+},
 "Defiance Arms (Modified)": {
 "checked": 1795916397,
 "s": 1795916397
@@ -2351,6 +2739,10 @@
 "file": "DefianceSetTactical.png",
 "page": "Defiance Arms Tactical",
 "url": "https://media.starcitizen.tools/thumb/c/cb/DefianceSetTactical.png/600px-DefianceSetTactical.png.webp?3rccp"
+},
+"Defiance Core (Modified)": {
+"checked": 1796153570,
+"s": 1796153570
 },
 "Defiance Core Charcoal": {
 "checked": 1795916397,
@@ -2419,6 +2811,10 @@
 "Defiance Helmet Tactical": {
 "checked": 1795916397,
 "s": 1795916397
+},
+"Defiance Legs (Modified)": {
+"checked": 1796153570,
+"s": 1796153570
 },
 "Defiance Legs Charcoal": {
 "checked": 1794185695,
@@ -2644,6 +3040,34 @@
 "checked": 1795916397,
 "s": 1795916397
 },
+"Dust Devil Armor Arms": {
+"checked": 1796153570,
+"f": "486f806fb00204be",
+"file": "Dust_devil_armor_arms.png",
+"page": "Dust Devil Armor Arms",
+"url": "https://media.starcitizen.tools/thumb/f/f6/Dust_devil_armor_arms.png/640px-Dust_devil_armor_arms.png.webp?o3lpz"
+},
+"Dust Devil Armor Core": {
+"checked": 1796153570,
+"f": "6d121cec9368b581",
+"file": "Dust_devil_armor_core.png",
+"page": "Dust Devil Armor Core",
+"url": "https://media.starcitizen.tools/thumb/e/ea/Dust_devil_armor_core.png/640px-Dust_devil_armor_core.png.webp?hyuhd"
+},
+"Dust Devil Armor Legs": {
+"checked": 1796153570,
+"f": "14cb82cde92845c5",
+"file": "Dust_devil_armor_legs.png",
+"page": "Dust Devil Armor Legs",
+"url": "https://media.starcitizen.tools/thumb/d/dd/Dust_devil_armor_legs.png/640px-Dust_devil_armor_legs.png.webp?cb0cp"
+},
+"DustUp Arms Desert": {
+"checked": 1796153570,
+"f": "4daac9b6b5b7a1da",
+"file": "DustUpSetDesert.png",
+"page": "DustUp Arms Desert",
+"url": "https://media.starcitizen.tools/d/d2/DustUpSetDesert.png?kpvf4"
+},
 "DustUp Arms Firestarter": {
 "checked": 1794185695,
 "f": "38a0be1d18eec8b9",
@@ -2672,6 +3096,10 @@
 "DustUp Core Tactical": {
 "checked": 1795916397,
 "s": 1795916397
+},
+"DustUp Helmet Desert": {
+"checked": 1796153570,
+"s": 1796153570
 },
 "DustUp Helmet Firestarter": {
 "checked": 1794185695,
@@ -2995,6 +3423,13 @@
 "checked": 1796139197,
 "s": 1796139197
 },
+"Fortifier Helmet Base": {
+"checked": 1796153570,
+"f": "51d5a1868adc11e1",
+"file": "Fortifier_Helmet_-_Base.jpg",
+"page": "Fortifier Helmet Base",
+"url": "https://media.starcitizen.tools/4/40/Fortifier_Helmet_-_Base.jpg?lytmh"
+},
 "Fortifier Helmet Dark Red": {
 "checked": 1794185695,
 "f": "8a6136cf98a51149",
@@ -3127,6 +3562,10 @@
 "FullStop": {
 "checked": 1796139197,
 "s": 1796139197
+},
+"G-2 Helmet Aqua": {
+"checked": 1796153570,
+"s": 1796153570
 },
 "G-2 Helmet Black": {
 "checked": 1795916397,
@@ -3324,6 +3763,13 @@
 "page": "GammaMax",
 "url": "https://media.starcitizen.tools/thumb/8/8e/GammaMax.png/640px-GammaMax.png.webp?8esi0"
 },
+"Geist Armor Arms": {
+"checked": 1796153570,
+"f": "28ca94f8cca41f2a",
+"file": "GeistSetBase.png",
+"page": "Geist Armor Arms",
+"url": "https://media.starcitizen.tools/9/9c/GeistSetBase.png?s1f48"
+},
 "Geist Armor Arms ASD Edition": {
 "checked": 1794185695,
 "f": "09cac3ada437cc06",
@@ -3365,6 +3811,13 @@
 "file": "GeistSetWhiteout.png",
 "page": "Geist Armor Arms Whiteout",
 "url": "https://media.starcitizen.tools/thumb/7/78/GeistSetWhiteout.png/600px-GeistSetWhiteout.png.webp?olqr5"
+},
+"Geist Armor Core": {
+"checked": 1796153570,
+"f": "28ca94f8cca41f2a",
+"file": "GeistSetBase.png",
+"page": "Geist Armor Core",
+"url": "https://media.starcitizen.tools/9/9c/GeistSetBase.png?s1f48"
 },
 "Geist Armor Core ASD Edition": {
 "checked": 1794185695,
@@ -3408,6 +3861,13 @@
 "page": "Geist Armor Core Whiteout",
 "url": "https://media.starcitizen.tools/thumb/7/78/GeistSetWhiteout.png/600px-GeistSetWhiteout.png.webp?olqr5"
 },
+"Geist Armor Helmet": {
+"checked": 1796153570,
+"f": "32d15859c5640545",
+"file": "GeistHelmetBase.png",
+"page": "Geist Armor Helmet",
+"url": "https://media.starcitizen.tools/thumb/f/f1/GeistHelmetBase.png/640px-GeistHelmetBase.png.webp?a2zdr"
+},
 "Geist Armor Helmet ASD Edition": {
 "checked": 1794185695,
 "f": "1e062a06f8295127",
@@ -3449,6 +3909,13 @@
 "file": "GeistHelmetWhiteout.png",
 "page": "Geist Armor Helmet Whiteout",
 "url": "https://media.starcitizen.tools/thumb/1/11/GeistHelmetWhiteout.png/600px-GeistHelmetWhiteout.png.webp?poyeh"
+},
+"Geist Armor Legs": {
+"checked": 1796153570,
+"f": "28ca94f8cca41f2a",
+"file": "GeistSetBase.png",
+"page": "Geist Armor Legs",
+"url": "https://media.starcitizen.tools/9/9c/GeistSetBase.png?s1f48"
 },
 "Geist Armor Legs ASD Edition": {
 "checked": 1794185695,
@@ -3536,6 +4003,20 @@
 "page": "Guardian",
 "url": "https://media.starcitizen.tools/thumb/0/02/Guardian_landed_in_ArcCorp_with_pilot_walking_towards_it_-_cropped_and_adjusted.jpg/600px-Guardian_landed_in_ArcCorp_with_pilot_walking_towards_it_-_cropped_and_adjusted.jpg.webp?81dus"
 },
+"H4-PBF Ammo Carrier": {
+"checked": 1796153570,
+"f": "8ed25700f35b5c2d",
+"file": "BULH4CarrierBase.png",
+"page": "H4-PBF Ammo Carrier",
+"url": "https://media.starcitizen.tools/5/5d/BULH4CarrierBase.png?rm4xo"
+},
+"H4-PBF Ammo Carrier Snow Camo": {
+"checked": 1796153570,
+"f": "85f59fe9911127bc",
+"file": "BULH4CarrierSnowCamo.png",
+"page": "H4-PBF Ammo Carrier Snow Camo",
+"url": "https://media.starcitizen.tools/e/e5/BULH4CarrierSnowCamo.png?dpfja"
+},
 "HAVEN": {
 "checked": 1795916397,
 "s": 1795916397
@@ -3620,6 +4101,13 @@
 "checked": 1795916397,
 "s": 1795916397
 },
+"Horizon Helmet": {
+"checked": 1796153570,
+"f": "4c778e0b1cb35546",
+"file": "Horizon_Helmet_-_Dark_Orange_BG_2.png",
+"page": "Horizon Helmet",
+"url": "https://media.starcitizen.tools/thumb/2/2e/Horizon_Helmet_-_Dark_Orange_BG_2.png/640px-Horizon_Helmet_-_Dark_Orange_BG_2.png.webp?65253"
+},
 "Hunter": {
 "checked": 1796139197,
 "f": "34e0cdb6f5ca3d51",
@@ -3697,6 +4185,13 @@
 "Impulse": {
 "checked": 1795916397,
 "s": 1795916397
+},
+"Inquisitor Arms Aqua": {
+"checked": 1796153570,
+"f": "b27e2a71615890c9",
+"file": "InquisitorSetAqua.png",
+"page": "Inquisitor Arms Aqua",
+"url": "https://media.starcitizen.tools/e/ed/InquisitorSetAqua.png?obzuw"
 },
 "Inquisitor Arms Base": {
 "checked": 1794185695,
@@ -3830,6 +4325,13 @@
 "file": "InquisitorSetYellow.png",
 "page": "Inquisitor Arms Yellow",
 "url": "https://media.starcitizen.tools/thumb/3/32/InquisitorSetYellow.png/600px-InquisitorSetYellow.png.webp?7pgqt"
+},
+"Inquisitor Core": {
+"checked": 1796153570,
+"f": "5f033195495abdd0",
+"file": "Inquisitor_Core.png",
+"page": "Inquisitor Core",
+"url": "https://media.starcitizen.tools/5/5f/Inquisitor_Core.png?i64rz"
 },
 "Inquisitor Core Aqua": {
 "checked": 1794185695,
@@ -4321,6 +4823,13 @@
 "page": "LH86 Pistol Magazine (25 cap)",
 "url": "https://media.starcitizen.tools/thumb/c/c9/LH86_magazine_800x400.png/600px-LH86_magazine_800x400.png.webp?kplxs"
 },
+"Lamont Undersuit": {
+"checked": 1796153570,
+"f": "3a417bddc165abce",
+"file": "Lamont_Undersuit_-_SCT_Mesh_BG.png",
+"page": "Lamont Undersuit",
+"url": "https://media.starcitizen.tools/thumb/0/09/Lamont_Undersuit_-_SCT_Mesh_BG.png/640px-Lamont_Undersuit_-_SCT_Mesh_BG.png.webp?lw7kg"
+},
 "Lancet MH1 Mining Laser": {
 "checked": 1796139197,
 "f": "7149dd0bb8ec8d81",
@@ -4342,6 +4851,13 @@
 "Lephari": {
 "checked": 1795872359,
 "s": 1795872359
+},
+"Levin Undersuit (Refurbished)": {
+"checked": 1796153570,
+"f": "0903715d130dc82a",
+"file": "Levin_undersuit_base.png",
+"page": "Levin Undersuit (Refurbished)",
+"url": "https://media.starcitizen.tools/f/f6/Levin_undersuit_base.png?husjx"
 },
 "LightBlossom": {
 "checked": 1796139197,
@@ -4536,6 +5052,31 @@
 "page": "MVSA Cannon",
 "url": "https://media.starcitizen.tools/thumb/e/e1/MVSA_Cannons_-_3.10_Vanguard_CloseUp_Highlighted.jpg/640px-MVSA_Cannons_-_3.10_Vanguard_CloseUp_Highlighted.jpg.webp?f7859"
 },
+"MacFlex \"Rucksack\" Backpack": {
+"checked": 1796153570,
+"f": "dc381cd9a4d47637",
+"file": "MacFlex_Backback_-_Rucksack.png",
+"page": "MacFlex \"Rucksack\" Backpack",
+"url": "https://media.starcitizen.tools/thumb/1/11/MacFlex_Backback_-_Rucksack.png/640px-MacFlex_Backback_-_Rucksack.png.webp?fatfi"
+},
+"MacFlex Arms": {
+"checked": 1796153570,
+"f": "50707bd66f9417f3",
+"file": "MacFlexSetBase.png",
+"page": "MacFlex Arms",
+"url": "https://media.starcitizen.tools/8/84/MacFlexSetBase.png?4ptaa"
+},
+"MacFlex Core": {
+"checked": 1796153570,
+"s": 1796153570
+},
+"MacFlex Legs": {
+"checked": 1796153570,
+"f": "50707bd66f9417f3",
+"file": "MacFlexSetBase.png",
+"page": "MacFlex Legs",
+"url": "https://media.starcitizen.tools/8/84/MacFlexSetBase.png?4ptaa"
+},
 "Maelstrom": {
 "checked": 1796139197,
 "s": 1796139197
@@ -4548,12 +5089,26 @@
 "checked": 1795916397,
 "s": 1795916397
 },
+"Manticore Helmet": {
+"checked": 1796153570,
+"f": "40dfc12b0fccc129",
+"file": "Manticore_helmet.png",
+"page": "Manticore Helmet",
+"url": "https://media.starcitizen.tools/thumb/0/0a/Manticore_helmet.png/640px-Manticore_helmet.png.webp?fh773"
+},
 "Mantis GT-220 Gatling": {
 "checked": 1796140218,
 "f": "a3db574cad9b3e29",
 "file": "GATS_GT-220_Mantis.png",
 "page": "Mantis GT-220 Gatling",
 "url": "https://media.starcitizen.tools/thumb/c/c1/GATS_GT-220_Mantis.png/640px-GATS_GT-220_Mantis.png.webp?0jhqb"
+},
+"Markanda Undersuit (Refurbished)": {
+"checked": 1796153570,
+"f": "3d91dd5a5e7086e0",
+"file": "Markanda_undersuit_base.png",
+"page": "Markanda Undersuit (Refurbished)",
+"url": "https://media.starcitizen.tools/f/f3/Markanda_undersuit_base.png?jx1kd"
 },
 "Marlin": {
 "checked": 1795916397,
@@ -4582,9 +5137,51 @@
 "checked": 1795916397,
 "s": 1795916397
 },
+"Microid Battle Suit Arms": {
+"checked": 1796153570,
+"f": "acd52ce1b810b163",
+"file": "MicroidBattleSuitBase.png",
+"page": "Microid Battle Suit Arms",
+"url": "https://media.starcitizen.tools/0/07/MicroidBattleSuitBase.png?gnx4d"
+},
+"Microid Battle Suit Core": {
+"checked": 1796153570,
+"f": "acd52ce1b810b163",
+"file": "MicroidBattleSuitBase.png",
+"page": "Microid Battle Suit Core",
+"url": "https://media.starcitizen.tools/0/07/MicroidBattleSuitBase.png?gnx4d"
+},
+"Microid Battle Suit Helmet": {
+"checked": 1796153570,
+"f": "f8ce6c8e163445ea",
+"file": "Microid_Battle_Suit_Helmet_-_Base.jpg",
+"page": "Microid Battle Suit Helmet",
+"url": "https://media.starcitizen.tools/b/b0/Microid_Battle_Suit_Helmet_-_Base.jpg?bznl9"
+},
+"Microid Battle Suit Legs": {
+"checked": 1796153570,
+"f": "acd52ce1b810b163",
+"file": "MicroidBattleSuitBase.png",
+"page": "Microid Battle Suit Legs",
+"url": "https://media.starcitizen.tools/0/07/MicroidBattleSuitBase.png?gnx4d"
+},
 "Mirage": {
 "checked": 1796139197,
 "s": 1796139197
+},
+"Monde Arms": {
+"checked": 1796153570,
+"f": "846e601e4eadf575",
+"file": "MondeSetBase.png",
+"page": "Monde Arms",
+"url": "https://media.starcitizen.tools/e/e6/MondeSetBase.png?cq6am"
+},
+"Monde Arms Crimson Camo": {
+"checked": 1796153570,
+"f": "4a5946a93853ab7a",
+"file": "MondeSetCrimsonCamo.png",
+"page": "Monde Arms Crimson Camo",
+"url": "https://media.starcitizen.tools/4/4f/MondeSetCrimsonCamo.png?2eyss"
 },
 "Monde Arms Daimyo": {
 "checked": 1794185695,
@@ -4620,6 +5217,13 @@
 "file": "MondeSetPurgatoryCamo.png",
 "page": "Monde Arms Purgatory Camo",
 "url": "https://media.starcitizen.tools/thumb/8/83/MondeSetPurgatoryCamo.png/600px-MondeSetPurgatoryCamo.png.webp?lep0j"
+},
+"Monde Core": {
+"checked": 1796153570,
+"f": "846e601e4eadf575",
+"file": "MondeSetBase.png",
+"page": "Monde Core",
+"url": "https://media.starcitizen.tools/e/e6/MondeSetBase.png?cq6am"
 },
 "Monde Core Crimson Camo": {
 "checked": 1794185695,
@@ -4663,6 +5267,13 @@
 "page": "Monde Core Purgatory Camo",
 "url": "https://media.starcitizen.tools/thumb/8/83/MondeSetPurgatoryCamo.png/600px-MondeSetPurgatoryCamo.png.webp?lep0j"
 },
+"Monde Helmet": {
+"checked": 1796153570,
+"f": "2bcf9ddb6416a8d9",
+"file": "MondeHelmetBase.png",
+"page": "Monde Helmet",
+"url": "https://media.starcitizen.tools/thumb/4/41/MondeHelmetBase.png/640px-MondeHelmetBase.png.webp?485es"
+},
 "Monde Helmet Crimson Camo": {
 "checked": 1794185695,
 "f": "d5876407a0a04c48",
@@ -4705,6 +5316,20 @@
 "page": "Monde Helmet Purgatory Camo",
 "url": "https://media.starcitizen.tools/thumb/3/3d/MondeHelmetPurgatoryCamo.png/600px-MondeHelmetPurgatoryCamo.png.webp?8bxi3"
 },
+"Monde Legs": {
+"checked": 1796153570,
+"f": "846e601e4eadf575",
+"file": "MondeSetBase.png",
+"page": "Monde Legs",
+"url": "https://media.starcitizen.tools/e/e6/MondeSetBase.png?cq6am"
+},
+"Monde Legs Crimson Camo": {
+"checked": 1796153570,
+"f": "4a5946a93853ab7a",
+"file": "MondeSetCrimsonCamo.png",
+"page": "Monde Legs Crimson Camo",
+"url": "https://media.starcitizen.tools/4/4f/MondeSetCrimsonCamo.png?2eyss"
+},
 "Monde Legs Daimyo": {
 "checked": 1794185695,
 "f": "4e098e2dfee80a8b",
@@ -4740,12 +5365,26 @@
 "page": "Monde Legs Purgatory Camo",
 "url": "https://media.starcitizen.tools/thumb/8/83/MondeSetPurgatoryCamo.png/600px-MondeSetPurgatoryCamo.png.webp?lep0j"
 },
+"Monolith Armor Arms": {
+"checked": 1796153570,
+"f": "d22e113ffad1a93a",
+"file": "Monolith_Armor_Core_-_infobox.png",
+"page": "Monolith Armor Arms",
+"url": "https://media.starcitizen.tools/3/3f/Monolith_Armor_Core_-_infobox.png?ts34t"
+},
 "Monolith Armor Arms Shadowflux": {
 "checked": 1794185695,
 "f": "ec7f9b5761c999c3",
 "file": "Monolith_Armor_Core_Shadowflux_-_infobox.png",
 "page": "Monolith Armor Arms Shadowflux",
 "url": "https://media.starcitizen.tools/thumb/d/d1/Monolith_Armor_Core_Shadowflux_-_infobox.png/600px-Monolith_Armor_Core_Shadowflux_-_infobox.png.webp?mowil"
+},
+"Monolith Armor Core": {
+"checked": 1796153570,
+"f": "d22e113ffad1a93a",
+"file": "Monolith_Armor_Core_-_infobox.png",
+"page": "Monolith Armor Core",
+"url": "https://media.starcitizen.tools/3/3f/Monolith_Armor_Core_-_infobox.png?ts34t"
 },
 "Monolith Armor Core Shadowflux": {
 "checked": 1794185695,
@@ -4754,6 +5393,13 @@
 "page": "Monolith Armor Core Shadowflux",
 "url": "https://media.starcitizen.tools/thumb/d/d1/Monolith_Armor_Core_Shadowflux_-_infobox.png/600px-Monolith_Armor_Core_Shadowflux_-_infobox.png.webp?mowil"
 },
+"Monolith Armor Legs": {
+"checked": 1796153570,
+"f": "d22e113ffad1a93a",
+"file": "Monolith_Armor_Core_-_infobox.png",
+"page": "Monolith Armor Legs",
+"url": "https://media.starcitizen.tools/3/3f/Monolith_Armor_Core_-_infobox.png?ts34t"
+},
 "Monolith Armor Legs Shadowflux": {
 "checked": 1794185695,
 "f": "ec7f9b5761c999c3",
@@ -4761,12 +5407,26 @@
 "page": "Monolith Armor Legs Shadowflux",
 "url": "https://media.starcitizen.tools/thumb/d/d1/Monolith_Armor_Core_Shadowflux_-_infobox.png/600px-Monolith_Armor_Core_Shadowflux_-_infobox.png.webp?mowil"
 },
+"Monolith Backpack": {
+"checked": 1796153570,
+"f": "5184f30e3f204810",
+"file": "Monolith_Backpack_-_infobox.png",
+"page": "Monolith Backpack",
+"url": "https://media.starcitizen.tools/thumb/b/ba/Monolith_Backpack_-_infobox.png/640px-Monolith_Backpack_-_infobox.png.webp?7hrao"
+},
 "Monolith Backpack Shadowflux": {
 "checked": 1794185695,
 "f": "6663812b205b2fd3",
 "file": "Monolith_Backpack_Shadowflux_-_infobox.png",
 "page": "Monolith Backpack Shadowflux",
 "url": "https://media.starcitizen.tools/thumb/3/38/Monolith_Backpack_Shadowflux_-_infobox.png/600px-Monolith_Backpack_Shadowflux_-_infobox.png.webp?tvs13"
+},
+"Monolith Helmet": {
+"checked": 1796153570,
+"f": "c00359294f41569d",
+"file": "Monolith_Helmet_-_infobox.png",
+"page": "Monolith Helmet",
+"url": "https://media.starcitizen.tools/thumb/5/5e/Monolith_Helmet_-_infobox.png/640px-Monolith_Helmet_-_infobox.png.webp?e57o6"
 },
 "Monolith Helmet Shadowflux": {
 "checked": 1794185695,
@@ -4781,6 +5441,20 @@
 "file": "MorningstarHelmetIcefall.png",
 "page": "Morningstar Helmet Icefall",
 "url": "https://media.starcitizen.tools/thumb/1/1a/MorningstarHelmetIcefall.png/600px-MorningstarHelmetIcefall.png.webp?5zaye"
+},
+"Morozov-CH Backpack": {
+"checked": 1796153570,
+"f": "eff8f5cd83b0d304",
+"file": "Morozov-CHBase.png",
+"page": "Morozov-CH Backpack",
+"url": "https://media.starcitizen.tools/thumb/f/f7/Morozov-CHBase.png/640px-Morozov-CHBase.png.webp?ij6z2"
+},
+"Morozov-SH Arms": {
+"checked": 1796153570,
+"f": "7929804ca4de21dc",
+"file": "Morozov-SHSetBase.png",
+"page": "Morozov-SH Arms",
+"url": "https://media.starcitizen.tools/1/1d/Morozov-SHSetBase.png?j1htu"
 },
 "Morozov-SH Arms (Modified)": {
 "checked": 1795916397,
@@ -4814,6 +5488,13 @@
 "page": "Morozov-SH Arms Thule",
 "url": "https://media.starcitizen.tools/thumb/2/2d/Morozov-SH_Arms_Thule_-_Store_image.jpg/600px-Morozov-SH_Arms_Thule_-_Store_image.jpg.webp?gpmmw"
 },
+"Morozov-SH Core": {
+"checked": 1796153570,
+"f": "b6e663b0158a9243",
+"file": "Scdr-default-webgpu-20261004-202342.png",
+"page": "Morozov-SH Core",
+"url": "https://media.starcitizen.tools/thumb/4/4d/Scdr-default-webgpu-20261004-202342.png/640px-Scdr-default-webgpu-20261004-202342.png.webp?5upt1"
+},
 "Morozov-SH Core (Modified)": {
 "checked": 1795916397,
 "s": 1795916397
@@ -4833,6 +5514,13 @@
 "Morozov-SH Core Thule": {
 "checked": 1795916397,
 "s": 1795916397
+},
+"Morozov-SH Helmet": {
+"checked": 1796153570,
+"f": "dbd3a65f7385bdda",
+"file": "Morozov_SH_Helmet_-_Blue_BG-min.png",
+"page": "Morozov-SH Helmet",
+"url": "https://media.starcitizen.tools/thumb/5/57/Morozov_SH_Helmet_-_Blue_BG-min.png/640px-Morozov_SH_Helmet_-_Blue_BG-min.png.webp?djj1a"
 },
 "Morozov-SH Helmet Aftershock": {
 "checked": 1795916397,
@@ -4863,6 +5551,13 @@
 "Morozov-SH Helmet Thule": {
 "checked": 1795916397,
 "s": 1795916397
+},
+"Morozov-SH Legs": {
+"checked": 1796153570,
+"f": "7929804ca4de21dc",
+"file": "Morozov-SHSetBase.png",
+"page": "Morozov-SH Legs",
+"url": "https://media.starcitizen.tools/1/1d/Morozov-SHSetBase.png?j1htu"
 },
 "Morozov-SH Legs (Modified)": {
 "checked": 1795916397,
@@ -5015,6 +5710,13 @@
 "page": "Novian Crossbow",
 "url": "https://media.starcitizen.tools/thumb/d/de/UltiFlex_Novian_Crossbow_with_reloads_and_bolt.jpg/640px-UltiFlex_Novian_Crossbow_with_reloads_and_bolt.jpg.webp?3fzyq"
 },
+"Novikov Backpack Halcyon": {
+"checked": 1796153570,
+"f": "6bed2e1d08230130",
+"file": "NovikovHalcyon.png",
+"page": "Novikov Backpack Halcyon",
+"url": "https://media.starcitizen.tools/thumb/c/c8/NovikovHalcyon.png/640px-NovikovHalcyon.png.webp?tq13u"
+},
 "Novikov Backpack Mire": {
 "checked": 1794185695,
 "f": "a2e043bf9562ccdf",
@@ -5035,6 +5737,24 @@
 "file": "StarCitizen_SrXjAwIdpi.jpg",
 "page": "Novikov Backpack Smolder",
 "url": "https://media.starcitizen.tools/thumb/d/d1/StarCitizen_SrXjAwIdpi.jpg/600px-StarCitizen_SrXjAwIdpi.jpg.webp?mp3yl"
+},
+"Novikov Exploration Suit": {
+"checked": 1796153570,
+"f": "342b6ad53b531553",
+"file": "Novikov_armor_rsi.jpg",
+"page": "Novikov Exploration Suit",
+"url": "https://media.starcitizen.tools/thumb/4/48/Novikov_armor_rsi.jpg/640px-Novikov_armor_rsi.jpg.webp?rkhjc"
+},
+"Novikov Helmet": {
+"checked": 1796153570,
+"s": 1796153570
+},
+"ORC-mkV Arms": {
+"checked": 1796153570,
+"f": "cc086abe9cbf2ce2",
+"file": "ORC-mkVSetBase.png",
+"page": "ORC-mkV Arms",
+"url": "https://media.starcitizen.tools/e/e4/ORC-mkVSetBase.png?qz1v6"
 },
 "ORC-mkV Arms Aqua": {
 "checked": 1794185695,
@@ -5203,6 +5923,13 @@
 "file": "ORC-mkVSetYellow.png",
 "page": "ORC-mkV Arms Yellow",
 "url": "https://media.starcitizen.tools/thumb/4/42/ORC-mkVSetYellow.png/600px-ORC-mkVSetYellow.png.webp?kou60"
+},
+"ORC-mkV Core": {
+"checked": 1796153570,
+"f": "cc086abe9cbf2ce2",
+"file": "ORC-mkVSetBase.png",
+"page": "ORC-mkV Core",
+"url": "https://media.starcitizen.tools/e/e4/ORC-mkVSetBase.png?qz1v6"
 },
 "ORC-mkV Core (Modified)": {
 "checked": 1795916397,
@@ -5382,6 +6109,13 @@
 "file": "ORC-mkVSetMicrotech.png",
 "page": "ORC-mkV Core microTech Edition",
 "url": "https://media.starcitizen.tools/thumb/5/53/ORC-mkVSetMicrotech.png/600px-ORC-mkVSetMicrotech.png.webp?iomy3"
+},
+"ORC-mkV Legs": {
+"checked": 1796153570,
+"f": "cc086abe9cbf2ce2",
+"file": "ORC-mkVSetBase.png",
+"page": "ORC-mkV Legs",
+"url": "https://media.starcitizen.tools/e/e4/ORC-mkVSetBase.png?qz1v6"
 },
 "ORC-mkV Legs (Modified)": {
 "checked": 1795916397,
@@ -5628,6 +6362,10 @@
 "checked": 1795916397,
 "s": 1795937956
 },
+"ORC-mkX Helmet Arctic": {
+"checked": 1796153570,
+"s": 1796153570
+},
 "ORC-mkX Helmet Autumn": {
 "checked": 1795916397,
 "s": 1795937956
@@ -5719,6 +6457,20 @@
 "file": "MISC_Odyssey_Promo_flying_away_from_planet.jpg",
 "page": "Odyssey",
 "url": "https://media.starcitizen.tools/thumb/8/82/MISC_Odyssey_Promo_flying_away_from_planet.jpg/640px-MISC_Odyssey_Promo_flying_away_from_planet.jpg.webp?0ahe2"
+},
+"Odyssey II Racing Helmet Alpha": {
+"checked": 1796153570,
+"f": "c1851e4aa34c4d5b",
+"file": "Odyssey_II_Racing_Helmet_Alpha_-_infobox.png",
+"page": "Odyssey II Racing Helmet Alpha",
+"url": "https://media.starcitizen.tools/thumb/3/35/Odyssey_II_Racing_Helmet_Alpha_-_infobox.png/640px-Odyssey_II_Racing_Helmet_Alpha_-_infobox.png.webp?59iaf"
+},
+"Odyssey II Undersuit Alpha": {
+"checked": 1796153570,
+"f": "60bb62f8a3fe1bc2",
+"file": "Undersuit-RSI-OdysseyII-Alpha.jpg",
+"page": "Odyssey II Undersuit Alpha",
+"url": "https://media.starcitizen.tools/5/5e/Undersuit-RSI-OdysseyII-Alpha.jpg?rbv03"
 },
 "Omnisky III Cannon": {
 "checked": 1796139197,
@@ -5964,6 +6716,13 @@
 "page": "P8-SC SMG Magazine (45 cap)",
 "url": "https://media.starcitizen.tools/thumb/1/1c/P8-SC_SMG_Magazine.jpg/600px-P8-SC_SMG_Magazine.jpg.webp?qvk7l"
 },
+"PAB-1 Arms": {
+"checked": 1796153570,
+"f": "2e291807fd317143",
+"file": "PAB-1SetBase.png",
+"page": "PAB-1 Arms",
+"url": "https://media.starcitizen.tools/8/82/PAB-1SetBase.png?khxti"
+},
 "PAB-1 Arms Aqua": {
 "checked": 1794185695,
 "f": "9d692da1edf23197",
@@ -6097,6 +6856,10 @@
 "page": "PAB-1 Arms Yellow",
 "url": "https://media.starcitizen.tools/thumb/0/09/PAB-1SetYellow.png/600px-PAB-1SetYellow.png.webp?r8o0y"
 },
+"PAB-1 Core": {
+"checked": 1796153570,
+"s": 1796153570
+},
 "PAB-1 Core Aqua": {
 "checked": 1795916397,
 "s": 1795937956
@@ -6172,6 +6935,13 @@
 "PAB-1 Core Yellow": {
 "checked": 1795916397,
 "s": 1795937956
+},
+"PAB-1 Legs": {
+"checked": 1796153570,
+"f": "2e291807fd317143",
+"file": "PAB-1SetBase.png",
+"page": "PAB-1 Legs",
+"url": "https://media.starcitizen.tools/8/82/PAB-1SetBase.png?khxti"
 },
 "PAB-1 Legs Aqua": {
 "checked": 1794185695,
@@ -6310,6 +7080,13 @@
 "checked": 1796139197,
 "s": 1796139197
 },
+"Palatino Arms": {
+"checked": 1796153570,
+"f": "5b03ef1178baa4c0",
+"file": "Base_Arms.jpg",
+"page": "Palatino Arms",
+"url": "https://media.starcitizen.tools/c/cd/Base_Arms.jpg?3rt9f"
+},
 "Palatino Arms Daystar": {
 "checked": 1794185695,
 "f": "54b3ca4b48441da3",
@@ -6359,6 +7136,13 @@
 "page": "Palatino Backpack Raider Camo",
 "url": "https://media.starcitizen.tools/thumb/e/ef/Palatino_Backpack_Raider_Camo_-_infobox.png/600px-Palatino_Backpack_Raider_Camo_-_infobox.png.webp?hep3c"
 },
+"Palatino Core": {
+"checked": 1796153570,
+"f": "8c0892dd2617d31a",
+"file": "ScreenShot-2026-04-30_08-52-46-57B.jpg",
+"page": "Palatino Core",
+"url": "https://media.starcitizen.tools/5/5f/ScreenShot-2026-04-30_08-52-46-57B.jpg?izi2r"
+},
 "Palatino Core Daystar": {
 "checked": 1794185695,
 "f": "d64ab80f05720f0a",
@@ -6401,6 +7185,13 @@
 "page": "Palatino Core Sunstone",
 "url": "https://media.starcitizen.tools/thumb/a/a2/ScreenShot-2026-04-30_02-10-49-341.jpg/600px-ScreenShot-2026-04-30_02-10-49-341.jpg.webp?36rqd"
 },
+"Palatino Helmet": {
+"checked": 1796153570,
+"f": "014056c9d19b8070",
+"file": "ScreenShot-2026-04-30_02-59-58-60C.jpg",
+"page": "Palatino Helmet",
+"url": "https://media.starcitizen.tools/2/2e/ScreenShot-2026-04-30_02-59-58-60C.jpg?lfb5w"
+},
 "Palatino Helmet Daystar": {
 "checked": 1794185695,
 "f": "9e3bcc249961a1a1",
@@ -6435,6 +7226,13 @@
 "file": "ScreenShot-2026-04-30_02-14-54-215.jpg",
 "page": "Palatino Helmet Sunstone",
 "url": "https://media.starcitizen.tools/thumb/8/80/ScreenShot-2026-04-30_02-14-54-215.jpg/600px-ScreenShot-2026-04-30_02-14-54-215.jpg.webp?7paoq"
+},
+"Palatino Legs": {
+"checked": 1796153570,
+"f": "649615969b621117",
+"file": "Base_Legs.jpg",
+"page": "Palatino Legs",
+"url": "https://media.starcitizen.tools/b/b2/Base_Legs.jpg?3nrac"
 },
 "Palatino Legs Daystar": {
 "checked": 1794185695,
@@ -6522,9 +7320,48 @@
 "checked": 1795916397,
 "s": 1795937956
 },
+"Pembroke Backpack": {
+"checked": 1796153570,
+"f": "3cb55c07f7f41446",
+"file": "Pembroke_-_Backback.png",
+"page": "Pembroke Backpack",
+"url": "https://media.starcitizen.tools/thumb/d/d0/Pembroke_-_Backback.png/640px-Pembroke_-_Backback.png.webp?dxgxw"
+},
+"Pembroke Exploration Suit": {
+"checked": 1796153570,
+"f": "2e89a983b714bbf9",
+"file": "Pembroke_Armor.jpg",
+"page": "Pembroke Exploration Suit",
+"url": "https://media.starcitizen.tools/thumb/8/8b/Pembroke_Armor.jpg/640px-Pembroke_Armor.jpg.webp?0rfin"
+},
+"Pembroke Helmet": {
+"checked": 1796153570,
+"s": 1796153570
+},
 "Permafrost": {
 "checked": 1795916397,
 "s": 1795937956
+},
+"Piecemeal Armor Arms": {
+"checked": 1796153570,
+"f": "0d819cfb4b3ce8b0",
+"file": "Piecemeal_Arms.png",
+"page": "Piecemeal Armor Arms",
+"url": "https://media.starcitizen.tools/2/2a/Piecemeal_Arms.png?iki60"
+},
+"Piecemeal Armor Core": {
+"checked": 1796153570,
+"f": "3133ab6f0939354d",
+"file": "Piecemeal_Core.png",
+"page": "Piecemeal Armor Core",
+"url": "https://media.starcitizen.tools/6/65/Piecemeal_Core.png?4wa5v"
+},
+"Piecemeal Armor Legs": {
+"checked": 1796153570,
+"f": "b2c73c9dc5f03ab1",
+"file": "Piecemeal_Legs.png",
+"page": "Piecemeal Armor Legs",
+"url": "https://media.starcitizen.tools/d/d1/Piecemeal_Legs.png?38x37"
 },
 "Pitman Mining Laser": {
 "checked": 1795916397,
@@ -6944,6 +7781,13 @@
 "page": "SW16BR3 \"Shredder\" Repeater",
 "url": "https://media.starcitizen.tools/thumb/d/df/SW16BR3_Shredder_-_Shop_Display_Cutout.jpg/600px-SW16BR3_Shredder_-_Shop_Display_Cutout.jpg.webp?7jljd"
 },
+"Sabine Undersuit": {
+"checked": 1796153570,
+"f": "97f3addd50a63db8",
+"file": "Sabine-flight-suit-Calva-helmet-02.jpg",
+"page": "Sabine Undersuit",
+"url": "https://media.starcitizen.tools/thumb/b/b4/Sabine-flight-suit-Calva-helmet-02.jpg/640px-Sabine-flight-suit-Calva-helmet-02.jpg.webp?m942u"
+},
 "Salvo Esteban Frag Pistol": {
 "checked": 1796104150,
 "f": "977d0c40550c7344",
@@ -6961,6 +7805,13 @@
 "Savoir": {
 "checked": 1795916397,
 "s": 1795937956
+},
+"Scaleweave Undersuit": {
+"checked": 1796153570,
+"f": "aff160e3036c3d9b",
+"file": "Scaleweave_undersuit_base.png",
+"page": "Scaleweave Undersuit",
+"url": "https://media.starcitizen.tools/c/cd/Scaleweave_undersuit_base.png?e4v3x"
 },
 "Scalpel \"Permafrost\" Sniper Rifle": {
 "checked": 1794185695,
@@ -6989,6 +7840,13 @@
 "file": "GT-215_-_Shop_display.png",
 "page": "Scorpion GT-215 Gatling",
 "url": "https://media.starcitizen.tools/thumb/b/bd/GT-215_-_Shop_display.png/640px-GT-215_-_Shop_display.png.webp?ql9qk"
+},
+"Second Life Undersuit": {
+"checked": 1796153570,
+"f": "4f016667e43a288e",
+"file": "Second_Life_suit_with_Why_Not_helmet.jpg",
+"page": "Second Life Undersuit",
+"url": "https://media.starcitizen.tools/thumb/b/b0/Second_Life_suit_with_Why_Not_helmet.jpg/640px-Second_Life_suit_with_Why_Not_helmet.jpg.webp?ihlm8"
 },
 "SecureHyde": {
 "checked": 1796139197,
@@ -7032,6 +7890,13 @@
 "checked": 1795916397,
 "s": 1795937956
 },
+"Siebe Helmet": {
+"checked": 1796153570,
+"f": "4c9c847d1d5008f5",
+"file": "Siebe_helmet_base.png",
+"page": "Siebe Helmet",
+"url": "https://media.starcitizen.tools/thumb/3/30/Siebe_helmet_base.png/640px-Siebe_helmet_base.png.webp?tw0w8"
+},
 "Singe Cannon (S1)": {
 "checked": 1796139197,
 "f": "ea3ac74302cfd732",
@@ -7052,6 +7917,13 @@
 "file": "Banu_Singe.jpg",
 "page": "Singe Cannon (S3)",
 "url": "https://media.starcitizen.tools/thumb/9/91/Banu_Singe.jpg/640px-Banu_Singe.jpg.webp?66uc8"
+},
+"Sinkhole Backpack": {
+"checked": 1796153570,
+"f": "d763c17201ea424e",
+"file": "Sinkhole_Backpack.png",
+"page": "Sinkhole Backpack",
+"url": "https://media.starcitizen.tools/thumb/8/86/Sinkhole_Backpack.png/640px-Sinkhole_Backpack.png.webp?7pdpd"
 },
 "Siren": {
 "checked": 1796139197,
@@ -7186,6 +8058,27 @@
 "checked": 1796139197,
 "s": 1796139197
 },
+"Stirling Exploration Backpack": {
+"checked": 1796153570,
+"f": "bc610843bedc338c",
+"file": "StirlingBackpackBase.png",
+"page": "Stirling Exploration Backpack",
+"url": "https://media.starcitizen.tools/thumb/6/6c/StirlingBackpackBase.png/640px-StirlingBackpackBase.png.webp?4ayyy"
+},
+"Stirling Exploration Helmet": {
+"checked": 1796153570,
+"f": "6abe9a754f70506e",
+"file": "Stirling_Exploration_Suit_-_infobox.png",
+"page": "Stirling Exploration Helmet",
+"url": "https://media.starcitizen.tools/4/48/Stirling_Exploration_Suit_-_infobox.png?grgwu"
+},
+"Stirling Exploration Suit": {
+"checked": 1796153570,
+"f": "6abe9a754f70506e",
+"file": "Stirling_Exploration_Suit_-_infobox.png",
+"page": "Stirling Exploration Suit",
+"url": "https://media.starcitizen.tools/4/48/Stirling_Exploration_Suit_-_infobox.png?grgwu"
+},
 "Strata Arms": {
 "checked": 1794666206,
 "f": "5e53bb06a40440de",
@@ -7227,6 +8120,13 @@
 "file": "StrataSetShire.png",
 "page": "Strata Arms Shire",
 "url": "https://media.starcitizen.tools/thumb/f/fa/StrataSetShire.png/600px-StrataSetShire.png.webp?qz7q5"
+},
+"Strata Backpack": {
+"checked": 1796153570,
+"f": "bae932f49e5ac45c",
+"file": "StrataBPBase.png",
+"page": "Strata Backpack",
+"url": "https://media.starcitizen.tools/thumb/b/b2/StrataBPBase.png/640px-StrataBPBase.png.webp?6fp5i"
 },
 "Strata Backpack Levski Edition": {
 "checked": 1794185695,
@@ -7276,6 +8176,13 @@
 "file": "StrataSetShire.png",
 "page": "Strata Core Shire",
 "url": "https://media.starcitizen.tools/thumb/f/fa/StrataSetShire.png/600px-StrataSetShire.png.webp?qz7q5"
+},
+"Strata Helmet": {
+"checked": 1796153570,
+"f": "7e951912f69381fa",
+"file": "StrataHelmetBase.png",
+"page": "Strata Helmet",
+"url": "https://media.starcitizen.tools/thumb/2/25/StrataHelmetBase.png/640px-StrataHelmetBase.png.webp?0884b"
 },
 "Strata Helmet Amber": {
 "checked": 1794185695,
@@ -7482,6 +8389,13 @@
 "checked": 1795916397,
 "s": 1795937956
 },
+"TCS-4 Undersuit": {
+"checked": 1796153570,
+"f": "754935b04e765bea",
+"file": "Undersuit-CDS-TCS4-Base.jpg",
+"page": "TCS-4 Undersuit",
+"url": "https://media.starcitizen.tools/e/eb/Undersuit-CDS-TCS4-Base.jpg?jrk7a"
+},
 "TH-01 Propulsor": {
 "checked": 1795916397,
 "s": 1795937956
@@ -7560,6 +8474,13 @@
 "page": "Tailwind Flight Helmet Thunderstruck",
 "url": "https://media.starcitizen.tools/thumb/6/66/Tailwind_Flight_Helmet_Thunderstruck.png/600px-Tailwind_Flight_Helmet_Thunderstruck.png.webp?fn54o"
 },
+"Tailwind Flight Suit": {
+"checked": 1796153570,
+"f": "800ff1cadbbd9acd",
+"file": "Tailwind_Flight_Suit.png",
+"page": "Tailwind Flight Suit",
+"url": "https://media.starcitizen.tools/thumb/3/3c/Tailwind_Flight_Suit.png/640px-Tailwind_Flight_Suit.png.webp?mc04q"
+},
 "Tailwind Flight Suit Dominion Camo": {
 "checked": 1794185695,
 "f": "b16ad0955d3a1b53",
@@ -7614,6 +8535,13 @@
 "checked": 1796139197,
 "s": 1796139197
 },
+"Testudo Arms": {
+"checked": 1796153570,
+"f": "92add2e9a1a77f50",
+"file": "TestudoSetBase.png",
+"page": "Testudo Arms",
+"url": "https://media.starcitizen.tools/4/43/TestudoSetBase.png?bgyvs"
+},
 "Testudo Arms Clanguard": {
 "checked": 1794185695,
 "f": "ee0639f1386a55df",
@@ -7656,6 +8584,13 @@
 "page": "Testudo Arms Turfwar",
 "url": "https://media.starcitizen.tools/thumb/b/b6/Testudo_arms_turfwar.png/600px-Testudo_arms_turfwar.png.webp?6kl7l"
 },
+"Testudo Backpack": {
+"checked": 1796153570,
+"f": "a085b6a5e2b5e613",
+"file": "TestudoBase.png",
+"page": "Testudo Backpack",
+"url": "https://media.starcitizen.tools/thumb/e/e0/TestudoBase.png/640px-TestudoBase.png.webp?ss8xg"
+},
 "Testudo Backpack Combustion": {
 "checked": 1794185695,
 "f": "88ef9ba744b7d9cb",
@@ -7690,6 +8625,13 @@
 "file": "TestudoTurfwar.png",
 "page": "Testudo Backpack Turfwar",
 "url": "https://media.starcitizen.tools/thumb/0/04/TestudoTurfwar.png/600px-TestudoTurfwar.png.webp?q16bg"
+},
+"Testudo Core": {
+"checked": 1796153570,
+"f": "09cd30d43cec3d22",
+"file": "Testudo_Core.png",
+"page": "Testudo Core",
+"url": "https://media.starcitizen.tools/c/c7/Testudo_Core.png?l065m"
 },
 "Testudo Core Clanguard": {
 "checked": 1794185695,
@@ -7733,6 +8675,20 @@
 "page": "Testudo Core Turfwar",
 "url": "https://media.starcitizen.tools/thumb/f/f8/Testudo_core_turfwar.png/600px-Testudo_core_turfwar.png.webp?js8al"
 },
+"Testudo Helmet": {
+"checked": 1796153570,
+"f": "26f6ac3ff0d557a5",
+"file": "TestudoHelmetBase.png",
+"page": "Testudo Helmet",
+"url": "https://media.starcitizen.tools/thumb/b/b6/TestudoHelmetBase.png/640px-TestudoHelmetBase.png.webp?c8bh3"
+},
+"Testudo Helmet Clanguard": {
+"checked": 1796153570,
+"f": "74ea121c402d1fbc",
+"file": "Testudo_helmet_clanguard.png",
+"page": "Testudo Helmet Clanguard",
+"url": "https://media.starcitizen.tools/thumb/3/31/Testudo_helmet_clanguard.png/640px-Testudo_helmet_clanguard.png.webp?ci1lu"
+},
 "Testudo Helmet Combustion": {
 "checked": 1794185695,
 "f": "338af29d9d768415",
@@ -7768,6 +8724,13 @@
 "page": "Testudo Helmet Turfwar",
 "url": "https://media.starcitizen.tools/thumb/7/7c/Testudo_helmet_turfwar.png/600px-Testudo_helmet_turfwar.png.webp?bmrmi"
 },
+"Testudo Legs": {
+"checked": 1796153570,
+"f": "92add2e9a1a77f50",
+"file": "TestudoSetBase.png",
+"page": "Testudo Legs",
+"url": "https://media.starcitizen.tools/4/43/TestudoSetBase.png?bgyvs"
+},
 "Testudo Legs Clanguard": {
 "checked": 1794185695,
 "f": "dc5fec4a64b09ea7",
@@ -7789,6 +8752,13 @@
 "page": "Testudo Legs Earthshake",
 "url": "https://media.starcitizen.tools/thumb/7/7e/TestudoSetEarthshake.png/600px-TestudoSetEarthshake.png.webp?qc1tv"
 },
+"Testudo Legs Nightveil": {
+"checked": 1796153570,
+"f": "f0980eb62fb107af",
+"file": "TestudoSetNightveil.png",
+"page": "Testudo Legs Nightveil",
+"url": "https://media.starcitizen.tools/b/bb/TestudoSetNightveil.png?f55do"
+},
 "Testudo Legs Purgatory Camo": {
 "checked": 1794185695,
 "f": "daeeebc10a8f7b1f",
@@ -7802,6 +8772,10 @@
 "file": "Testudo_legs_turfwar.png",
 "page": "Testudo Legs Turfwar",
 "url": "https://media.starcitizen.tools/thumb/c/c1/Testudo_legs_turfwar.png/600px-Testudo_legs_turfwar.png.webp?cltne"
+},
+"The Butcher Helmet": {
+"checked": 1796153570,
+"s": 1796153570
 },
 "ThermalCore": {
 "checked": 1795916397,
@@ -7870,6 +8844,13 @@
 "Trommel": {
 "checked": 1796139197,
 "s": 1796139197
+},
+"TrueDef-Pro Arms": {
+"checked": 1796153570,
+"f": "75c8e4d3092752dc",
+"file": "TruDef-ProSet_Base.png",
+"page": "TrueDef-Pro Arms",
+"url": "https://media.starcitizen.tools/d/d5/TruDef-ProSet_Base.png?qjoke"
 },
 "TrueDef-Pro Arms Aqua/Black": {
 "checked": 1794185695,
@@ -7976,6 +8957,13 @@
 "page": "TrueDef-Pro Arms Silver/Gold/Grey",
 "url": "https://media.starcitizen.tools/thumb/c/ce/TruDef-ProSet_Silver-Gold-Grey.png/600px-TruDef-ProSet_Silver-Gold-Grey.png.webp?9xs53"
 },
+"TrueDef-Pro Arms White/Silver/Grey": {
+"checked": 1796153570,
+"f": "f5ad41fbe1934892",
+"file": "TruDef-ProSet_White-Silver-Grey.png",
+"page": "TrueDef-Pro Arms White/Silver/Grey",
+"url": "https://media.starcitizen.tools/a/a2/TruDef-ProSet_White-Silver-Grey.png?93psw"
+},
 "TrueDef-Pro Arms Yellow/Black": {
 "checked": 1794185695,
 "f": "2229f8ac78c49d37",
@@ -8062,6 +9050,10 @@
 "checked": 1795916397,
 "s": 1795937956
 },
+"TrueDef-Pro Legs": {
+"checked": 1796153570,
+"s": 1796153570
+},
 "TrueDef-Pro Legs Aqua/Black": {
 "checked": 1795916397,
 "s": 1795937956
@@ -8121,6 +9113,10 @@
 "TrueDef-Pro Legs Silver/Gold/Grey": {
 "checked": 1795916397,
 "s": 1795937956
+},
+"TrueDef-Pro Legs White/Silver/Grey": {
+"checked": 1796153570,
+"s": 1796153570
 },
 "TrueDef-Pro Legs Yellow/Black": {
 "checked": 1795916397,
@@ -8199,9 +9195,24 @@
 "page": "Vendetta HMG",
 "url": "https://media.starcitizen.tools/thumb/a/ae/Vendetta_HMG_-_infobox.jpg/640px-Vendetta_HMG_-_infobox.jpg.webp?p2xnj"
 },
+"Venture Arms": {
+"checked": 1796153570,
+"f": "dc1a54469ac7164a",
+"file": "VentureSetBase.png",
+"page": "Venture Arms",
+"url": "https://media.starcitizen.tools/e/e1/VentureSetBase.png?khczu"
+},
+"Venture Core": {
+"checked": 1796153570,
+"s": 1796153570
+},
 "Venture Helmet White": {
 "checked": 1795916397,
 "s": 1795937956
+},
+"Venture Legs": {
+"checked": 1796153570,
+"s": 1796153570
 },
 "Venture Undersuit Base": {
 "checked": 1794185695,
@@ -8317,6 +9328,13 @@
 "Xanthule Flight Helmet": {
 "checked": 1795916397,
 "s": 1795937956
+},
+"Xanthule Flight Suit": {
+"checked": 1796153570,
+"f": "6021507058609a40",
+"file": "Undersuit-SYFB-Xanthule-Promo.jpg",
+"page": "Xanthule Flight Suit",
+"url": "https://media.starcitizen.tools/thumb/b/b5/Undersuit-SYFB-Xanthule-Promo.jpg/640px-Undersuit-SYFB-Xanthule-Promo.jpg.webp?tu3yf"
 },
 "Yaluk": {
 "checked": 1795916397,
