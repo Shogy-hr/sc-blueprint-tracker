@@ -161,45 +161,8 @@
  "XDL Monocular Rangefinder": {
   "f": "gdgt_fps_behr_bncl"
  },
- "XDL \"Mark I\" Monocular Rangefinder": {
-  "f": "gdgt_fps_behr_bncl__behr_binoculars_01_collector01",
-  "tmp": 1
- },
- "XDL \"Snowfall\" Monocular Rangefinder": {
-  "f": "gdgt_fps_behr_bncl__behr_binoculars_01_tint01"
- },
- "XDL \"Tactical\" Monocular Rangefinder": {
-  "f": "gdgt_fps_behr_bncl__behr_binoculars_01_tint02"
- },
- "XDL \"Forest\" Monocular Rangefinder": {
-  "f": "gdgt_fps_behr_bncl__behr_binoculars_01_tint03"
- },
  "ParaMed Medical Device": {
   "f": "gdgt_fps_crlf_medical_gun"
- },
- "ParaMed \"Amalgam\" Medical Device": {
-  "f": "gdgt_fps_crlf_medical_gun__crlf_medgun_01_grey01"
- },
- "ParaMed \"AA Transport\" Medical Device": {
-  "f": "gdgt_fps_crlf_medical_gun__crlf_medgun_01_msn_rwd01"
- },
- "ParaMed \"AA Support\" Medical Device": {
-  "f": "gdgt_fps_crlf_medical_gun__crlf_medgun_01_msn_rwd02"
- },
- "ParaMed \"AA Defense\" Medical Device": {
-  "f": "gdgt_fps_crlf_medical_gun__crlf_medgun_01_msn_rwd03"
- },
- "ParaMed \"Venule\" Medical Device": {
-  "f": "gdgt_fps_crlf_medical_gun__crlf_medgun_01_purple01"
- },
- "ParaMed \"Oxide\" Medical Device": {
-  "f": "gdgt_fps_crlf_medical_gun__crlf_medgun_01_red01"
- },
- "ParaMed \"Cyanosis\" Medical Device": {
-  "f": "gdgt_fps_crlf_medical_gun__crlf_medgun_01_store01"
- },
- "ParaMed \"Xanthic\" Medical Device": {
-  "f": "gdgt_fps_crlf_medical_gun__crlf_medgun_01_yellow01"
  },
  "ParaMed Refill": {
   "f": "crlf_medical_vial_01"
@@ -213,71 +176,14 @@
  "Pyro RYT Multi-Tool": {
   "f": "gdgt_fps_grin_multitool"
  },
- "Pyro RYT \"Black Cherry\" Multi-Tool": {
-  "f": "gdgt_fps_grin_multitool__grin_multitool_01_black01"
- },
- "Pyro RYT \"Crusader\" Multi-Tool": {
-  "f": "gdgt_fps_grin_multitool__grin_multitool_01_blue_white01"
- },
- "Pyro RYT \"Mirage\" Multi-Tool": {
-  "f": "gdgt_fps_grin_multitool__grin_multitool_01_brown01"
- },
- "Pyro RYT \"Hurston\" Multi-Tool": {
-  "f": "gdgt_fps_grin_multitool__grin_multitool_01_grey_yellow01"
- },
- "Pyro RYT \"Harvester\" Multi-Tool": {
-  "f": "gdgt_fps_grin_multitool__grin_multitool_01_orange01"
- },
- "Pyro RYT \"Bloodline\" Multi-Tool": {
-  "f": "gdgt_fps_grin_multitool__grin_multitool_01_red01"
- },
- "Pyro RYT \"ArcCorp\" Multi-Tool": {
-  "f": "gdgt_fps_grin_multitool__grin_multitool_01_red_orange01"
- },
- "Pyro RYT \"QV\" Multi-Tool": {
-  "f": "gdgt_fps_grin_multitool__grin_multitool_01_reward01"
- },
- "Pyro RYT \"Quicksilver\" Multi-Tool": {
-  "f": "gdgt_fps_grin_multitool__grin_multitool_01_silver01"
- },
- "Pyro RYT \"Ghost\" Multi-Tool": {
-  "f": "gdgt_fps_grin_multitool__grin_multitool_01_white01"
- },
- "Pyro RYT \"microTech\" Multi-Tool": {
-  "f": "gdgt_fps_grin_multitool__grin_multitool_01_white_blue01"
- },
  "Pyro RYT Multi-Tool Battery": {
   "f": "gdgt_fps_grin_multitool_battery"
  },
  "Cambio SRT": {
   "f": "gdgt_fps_grin_salvage"
  },
- "Cambio \"Piconalia\" SRT": {
-  "f": "gdgt_fps_grin_salvage__grin_salvage_repair_01_lumi01",
-  "tmp": 1
- },
- "Cambio \"Heartthrob\" SRT": {
-  "f": "gdgt_fps_grin_salvage__grin_salvage_repair_01_store01",
-  "tmp": 1
- },
- "Cambio-II \"Glacier\" SRT": {
-  "f": "gdgt_fps_grin_salvage__grin_salvage_repair_iasi"
- },
  "MaxLift Tractor Beam": {
   "f": "gdgt_fps_grin_tractor"
- },
- "MaxLift-II \"Keelback\" Tractor Beam": {
-  "f": "gdgt_fps_grin_tractor__grin_tractor_01_iasi",
-  "tmp": 1
- },
- "MaxLift AA Transport Tractor Beam": {
-  "f": "gdgt_fps_grin_tractor__grin_tractor_01_msn_rwd01"
- },
- "MaxLift AA Support Tractor Beam": {
-  "f": "gdgt_fps_grin_tractor__grin_tractor_01_msn_rwd02"
- },
- "MaxLift Keystone Tractor Beam": {
-  "f": "gdgt_fps_grin_tractor__grin_tractor_01_store01"
  },
  "APX Fire Extinguisher": {
   "f": "gdgt_fps_kegr_fire_extinguisher"
@@ -319,17 +225,6 @@
  },
  "Scourge Railgun": {
   "f": "bspc_fps_apar_scourge"
- },
- "Scourge \"Nightstalker\" Railgun": {
-  "f": "bspc_fps_apar_scourge__apar_special_ballistic_01_black02",
-  "tmp": 1
- },
- "Scourge \"Quite Useful\" Railgun": {
-  "f": "bspc_fps_apar_scourge__apar_special_ballistic_01_mat01",
-  "tmp": 1
- },
- "Scourge \"Desert Shadow\" Railgun": {
-  "f": "bspc_fps_apar_scourge__apar_special_ballistic_01_tan01"
  },
  "FS-9 LMG": {
   "f": "blmg_fps_behr_fs9"
@@ -412,7 +307,7 @@
   "f": "brfl_fps_behr_p4ar__behr_rifle_ballistic_01_white02_tow"
  },
  "<= PLACEHOLDER =>": {
-  "f": "esmg_fps_volt_quartz__yormandi_weapon"
+  "f": "brfl_fps_behr_p4ar__vlk_spewgun_ballistic_irradiated_juvi"
  },
  "P8-AR Rifle": {
   "f": "brfl_fps_behr_p8ar"
@@ -445,9 +340,6 @@
   "f": "bsgn_fps_behr_br2__behr_shotgun_ballistic_01_mr01",
   "tmp": 1
  },
- "BR-2 \"Blacklist\" Shotgun": {
-  "f": "bsgn_fps_behr_br2__behr_shotgun_ballistic_01_tint01"
- },
  "P8-SC SMG": {
   "f": "bsmg_fps_behr_p8sc"
  },
@@ -464,14 +356,6 @@
  },
  "P8-SC \"Warhawk\" SMG": {
   "f": "bsmg_fps_behr_p8sc__behr_smg_ballistic_01_green01",
-  "tmp": 1
- },
- "P8-SC \"Red Alert\" SMG": {
-  "f": "bsmg_fps_behr_p8sc__behr_smg_ballistic_01_iae2201",
-  "tmp": 1
- },
- "P8-SC \"Echo\" SMG": {
-  "f": "bsmg_fps_behr_p8sc__behr_smg_ballistic_01_iasi",
   "tmp": 1
  },
  "P8-SC \"Desert Shadow\" SMG": {
@@ -499,32 +383,11 @@
   "f": "bsnp_fps_behr_p6lr__behr_sniper_ballistic_01_black01",
   "tmp": 1
  },
- "P6-LR \"Gideon\" Sniper Rifle": {
-  "f": "bsnp_fps_behr_p6lr__behr_sniper_ballistic_01_store01",
-  "tmp": 1
- },
  "P6-LR \"Blacklist\" Sniper Rifle": {
   "f": "bsnp_fps_behr_p6lr__behr_sniper_ballistic_01_tint01"
  },
  "GP-33 MOD Grenade Launcher": {
   "f": "bspc_fps_behr_gp33"
- },
- "GP-33 MOD \"Thunderclap\" Grenade Launcher": {
-  "f": "bspc_fps_behr_gp33__behr_glauncher_ballistic_01_black01"
- },
- "GP-33 MOD \"Ashfall\" Grenade Launcher": {
-  "f": "bspc_fps_behr_gp33__behr_glauncher_ballistic_01_cen01"
- },
- "GP-33 MOD \"Copperhead\" Grenade Launcher": {
-  "f": "bspc_fps_behr_gp33__behr_glauncher_ballistic_01_imp01",
-  "tmp": 1
- },
- "GP-33 MOD \"Quite Useful\" Grenade Launcher": {
-  "f": "bspc_fps_behr_gp33__behr_glauncher_ballistic_01_mat01",
-  "tmp": 1
- },
- "GP-33 MOD \"Umber\" Grenade Launcher": {
-  "f": "bspc_fps_behr_gp33__behr_glauncher_ballistic_01_shin01"
  },
  "F55 LMG": {
   "f": "blmg_fps_gmni_f55"
@@ -645,20 +508,9 @@
  "R97 \"Righteous\" Shotgun": {
   "f": "bsgn_fps_gmni_r97__gmni_shotgun_ballistic_01_red_black01"
  },
- "R97 \"Crimson Camo\" Shotgun": {
-  "f": "bsgn_fps_gmni_r97__gmni_shotgun_ballistic_01_reward01",
-  "tmp": 1
- },
- "R97 \"Runic\" Shotgun": {
-  "f": "bsgn_fps_gmni_r97__gmni_shotgun_ballistic_01_store01",
-  "tmp": 1
- },
  "C54 SMG": {
   "f": "bsmg_fps_gmni_c54__gmni_smg_ballistic_01_contestedzonereward",
   "tmp": 1
- },
- "C54 \"Origin Racing\" SMG": {
-  "f": "bsmg_fps_gmni_c54__gmni_smg_ballistic_01_blue_white01"
  },
  "C54 \"Scorched\" SMG": {
   "f": "bsmg_fps_gmni_c54__gmni_smg_ballistic_01_firerats01",
@@ -669,15 +521,6 @@
  },
  "C54 \"Justified\" SMG": {
   "f": "bsmg_fps_gmni_c54__gmni_smg_ballistic_01_grey_red01"
- },
- "C54 \"Luminalia\" SMG": {
-  "f": "bsmg_fps_gmni_c54__gmni_smg_ballistic_01_luminalia"
- },
- "C54 \"Starchaser\" SMG": {
-  "f": "bsmg_fps_gmni_c54__gmni_smg_ballistic_01_purple01"
- },
- "C54 \"Ochelo\" SMG": {
-  "f": "bsmg_fps_gmni_c54__gmni_smg_ballistic_01_sf01"
  },
  "C54 \"Epoque\" SMG": {
   "f": "bsmg_fps_gmni_c54_store01"
@@ -695,21 +538,6 @@
  "A03 \"Luckbringer\" Sniper Rifle": {
   "f": "bsnp_fps_gmni_a03__gmni_sniper_ballistic_01_green_grey01"
  },
- "A03 \"Red Alert\" Sniper Rifle": {
-  "f": "bsnp_fps_gmni_a03__gmni_sniper_ballistic_01_iae2201"
- },
- "A03 \"Wildwood\" Sniper Rifle": {
-  "f": "bsnp_fps_gmni_a03__gmni_sniper_ballistic_01_imp01",
-  "tmp": 1
- },
- "A03 \"HighSec\" Sniper Rifle": {
-  "f": "bsnp_fps_gmni_a03__gmni_sniper_ballistic_01_store01",
-  "tmp": 1
- },
- "A03 Akuma Sniper Rifle": {
-  "f": "bsnp_fps_gmni_a03__gmni_sniper_ballistic_01_store02",
-  "tmp": 1
- },
  "A03 \"Lodestone\" Sniper Rifle": {
   "f": "bsnp_fps_gmni_a03__gmni_sniper_ballistic_01_urban01",
   "tmp": 1
@@ -726,33 +554,11 @@
  "Arlington Rifle": {
   "f": "hdgw_rifle_ballistic_01"
  },
- "Arlington \"Everglade\" Rifle": {
-  "f": "hdgw_rifle_ballistic_01__hdgw_rifle_ballistic_01_store01"
- },
- "Arlington \"Gamekeeper\" Rifle": {
-  "f": "hdgw_rifle_ballistic_01__hdgw_rifle_ballistic_01_tint01"
- },
- "Arlington \"Widowmaker\" Rifle": {
-  "f": "hdgw_rifle_ballistic_01__hdgw_rifle_ballistic_01_tint02"
- },
- "Arlington \"Watchpoint\" Rifle": {
-  "f": "hdgw_rifle_ballistic_01__hdgw_rifle_ballistic_01_tint03"
- },
  "Demeco LMG": {
   "f": "llmg_fps_klwe_demeco"
  },
- "Demeco \"Red Alert\" LMG": {
-  "f": "llmg_fps_klwe_demeco__klwe_lmg_energy_01_iae2201"
- },
  "Demeco \"Purgatory Camo\" LMG": {
   "f": "llmg_fps_klwe_demeco__klwe_lmg_energy_01_mr01"
- },
- "Demeco \"Ultraviolet\" LMG": {
-  "f": "llmg_fps_klwe_demeco__klwe_lmg_energy_01_purple_blue01"
- },
- "Demeco \"Streamline\" LMG": {
-  "f": "llmg_fps_klwe_demeco__klwe_lmg_energy_01_store01",
-  "tmp": 1
  },
  "Arclight Pistol": {
   "f": "lpst_fps_klwe_arclight"
@@ -763,9 +569,6 @@
  "Arclight \"Nightstalker\" Pistol": {
   "f": "lpst_fps_klwe_arclight__klwe_pistol_energy_01_black02",
   "tmp": 1
- },
- "Arclight \"Glimmer\" Pistol": {
-  "f": "lpst_fps_klwe_arclight__klwe_pistol_energy_01_chromic01"
  },
  "Arclight \"Herrero\" Pistol": {
   "f": "lpst_fps_klwe_arclight__klwe_pistol_energy_01_engraved01"
@@ -785,9 +588,6 @@
   "f": "lpst_fps_klwe_arclight__klwe_pistol_energy_01_white01",
   "tmp": 1
  },
- "Arclight \"Boneyard\" Pistol": {
-  "f": "lpst_fps_klwe_arclight__klwe_pistol_energy_01_white02"
- },
  "Gallant Rifle": {
   "f": "lrfl_fps_klwe_gallant"
  },
@@ -806,16 +606,6 @@
   "f": "lrfl_fps_klwe_gallant__klwe_rifle_energy_01_green01",
   "tmp": 1
  },
- "Gallant \"Red Alert\" Rifle": {
-  "f": "lrfl_fps_klwe_gallant__klwe_rifle_energy_01_iae2201"
- },
- "Gallant \"Conviction Camo\" Rifle": {
-  "f": "lrfl_fps_klwe_gallant__klwe_rifle_energy_01_sf01"
- },
- "Gallant \"Redline\" Rifle": {
-  "f": "lrfl_fps_klwe_gallant__klwe_rifle_energy_01_store01",
-  "tmp": 1
- },
  "Gallant \"Desert Shadow\" Rifle": {
   "f": "lrfl_fps_klwe_gallant__klwe_rifle_energy_01_tan01"
  },
@@ -831,10 +621,6 @@
  },
  "Lumin V \"Valor\" SMG": {
   "f": "lsmg_fps_klwe_lumin__klwe_smg_energy_01_blue_gold"
- },
- "Lumin V \"Piconalia\" SMG": {
-  "f": "lsmg_fps_klwe_lumin__klwe_smg_energy_01_lumi01",
-  "tmp": 1
  },
  "Lumin V \"SecondWind\" SMG": {
   "f": "lsmg_fps_klwe_lumin__klwe_smg_energy_01_mr01",
@@ -863,9 +649,6 @@
  },
  "Arrowhead \"Pathfinder\" Sniper Rifle": {
   "f": "lsnp_fps_klwe_arrowhead__klwe_sniper_energy_01_imp01"
- },
- "Arrowhead \"Lamplighter\" Sniper Rifle": {
-  "f": "lsnp_fps_klwe_arrowhead__klwe_sniper_energy_01_luminalia_red01"
  },
  "Arrowhead \"Desert Shadow\" Sniper Rifle": {
   "f": "lsnp_fps_klwe_arrowhead__klwe_sniper_energy_01_tan01"
@@ -911,13 +694,6 @@
  "Karna \"Rager\" Rifle": {
   "f": "prfl_fps_ksar_karna__ksar_rifle_energy_01_cian_black01"
  },
- "Karna \"Scorched\" Rifle": {
-  "f": "prfl_fps_ksar_karna__ksar_rifle_energy_01_firerats01",
-  "tmp": 1
- },
- "Karna \"Ascension\" Rifle": {
-  "f": "prfl_fps_ksar_karna__ksar_rifle_energy_01_iae2023"
- },
  "Karna \"Fate\" Rifle": {
   "f": "prfl_fps_ksar_karna__ksar_rifle_energy_01_pink_red01"
  },
@@ -926,10 +702,6 @@
  },
  "Karna \"Alpine Sunset\" Rifle": {
   "f": "prfl_fps_ksar_karna__ksar_rifle_energy_01_red_green01"
- },
- "Karna \"Dominion Camo\" Rifle": {
-  "f": "prfl_fps_ksar_karna__ksar_rifle_energy_01_store01",
-  "tmp": 1
  },
  "Devastator Shotgun": {
   "f": "psgn_fps_ksar_devastator"
@@ -943,9 +715,6 @@
  },
  "Devastator \"Rager\" Shotgun": {
   "f": "psgn_fps_ksar_devastator__ksar_shotgun_energy_01_black_purple01"
- },
- "Devastator \"Whirlwind\" Shotgun": {
-  "f": "psgn_fps_ksar_devastator__ksar_shotgun_energy_01_blue01"
  },
  "Devastator \"Voyager\" Shotgun": {
   "f": "psgn_fps_ksar_devastator__ksar_shotgun_energy_01_cen01"
@@ -962,33 +731,14 @@
   "f": "psgn_fps_ksar_devastator__ksar_shotgun_energy_01_imp01",
   "tmp": 1
  },
- "Devastator \"Starchaser\" Shotgun": {
-  "f": "psgn_fps_ksar_devastator__ksar_shotgun_energy_01_purple01"
- },
  "Devastator \"Brimstone\" Shotgun": {
   "f": "psgn_fps_ksar_devastator__ksar_shotgun_energy_01_red01"
  },
  "Devastator \"Desert Shadow\" Shotgun": {
   "f": "psgn_fps_ksar_devastator__ksar_shotgun_energy_01_tan01"
  },
- "Devastator \"Boneyard\" Shotgun": {
-  "f": "psgn_fps_ksar_devastator__ksar_shotgun_energy_01_white02"
- },
  "Ravager-212 Twin Shotgun": {
   "f": "bsgn_fps_ksar_ravager"
- },
- "Ravager-212 \"Scorched\" Twin Shotgun": {
-  "f": "bsgn_fps_ksar_ravager__ksar_shotgun_ballistic_01_firerats01",
-  "tmp": 1
- },
- "Ravager-212 \"Red Alert\" Twin Shotgun": {
-  "f": "bsgn_fps_ksar_ravager__ksar_shotgun_ballistic_01_iae2201"
- },
- "Ravager-212 \"Bright Star\" Twin Shotgun": {
-  "f": "bsgn_fps_ksar_ravager__ksar_shotgun_ballistic_01_luminalia_blue01"
- },
- "Ravager-212 \"Infrared\" Twin Shotgun": {
-  "f": "bsgn_fps_ksar_ravager__ksar_shotgun_ballistic_01_store01"
  },
  "Ravager-212 \"Outcast\" Twin Shotgun": {
   "f": "bsgn_fps_ksar_ravager_none"
@@ -1064,15 +814,6 @@
  "Skarnov \"Raider Camo\" Rifle": {
   "f": "lbco_rifle_energy_01__lbco_rifle_energy_01_mr01"
  },
- "Skarnov \"Ferrite\" Rifle": {
-  "f": "lbco_rifle_energy_01__lbco_rifle_energy_01_tint01"
- },
- "Skarnov \"Relay\" Rifle": {
-  "f": "lbco_rifle_energy_01__lbco_rifle_energy_01_tint02"
- },
- "Skarnov \"Sparkplug\" Rifle": {
-  "f": "lbco_rifle_energy_01__lbco_rifle_energy_01_tint03"
- },
  "Atzkav Sniper Rifle": {
   "f": "esnp_fps_lbco_atzkav"
  },
@@ -1083,9 +824,6 @@
  "Atzkav \"Mirage\" Sniper Rifle": {
   "f": "esnp_fps_lbco_atzkav__lbco_sniper_energy_01_chromic01",
   "tmp": 1
- },
- "Atzkav \"Starwalker\" Sniper Rifle": {
-  "f": "esnp_fps_lbco_atzkav__lbco_sniper_energy_01_store01"
  },
  "Atzkav \"Igniter\" Sniper Rifle": {
   "f": "esnp_fps_lbco_atzkav__lbco_sniper_energy_01_sunset01",
@@ -1113,38 +851,8 @@
  "Pulverizer LMG": {
   "f": "none_lmg_ballistic_01"
  },
- "Pulverizer \"Bloody\" LMG": {
-  "f": "none_lmg_ballistic_01__none_lmg_ballistic_01_tint01"
- },
- "Pulverizer \"Mustard\" LMG": {
-  "f": "none_lmg_ballistic_01__none_lmg_ballistic_01_tint02"
- },
- "Pulverizer \"Bleach\" LMG": {
-  "f": "none_lmg_ballistic_01__none_lmg_ballistic_01_tint03"
- },
- "Pulverizer \"Zigzag\" LMG": {
-  "f": "none_lmg_ballistic_01__none_lmg_ballistic_01_tint04",
-  "tmp": 1
- },
- "Pulverizer \"Hemlock Camo\" LMG": {
-  "f": "none_lmg_ballistic_01__none_lmg_ballistic_01_tint05",
-  "tmp": 1
- },
  "Tripledown Pistol": {
   "f": "none_pistol_ballistic_01"
- },
- "Tripledown \"Heatwave\" Pistol": {
-  "f": "none_pistol_ballistic_01__none_pistol_ballistic_01_collector01",
-  "tmp": 1
- },
- "Tripledown \"Dark\" Pistol": {
-  "f": "none_pistol_ballistic_01__none_pistol_ballistic_01_tint01"
- },
- "Tripledown \"Heavy Metal\" Pistol": {
-  "f": "none_pistol_ballistic_01__none_pistol_ballistic_01_tint02"
- },
- "Tripledown \"Ridgeback\" Pistol": {
-  "f": "none_pistol_ballistic_01__none_pistol_ballistic_01_tint03"
  },
  "Killshot \"Payback\" Rifle": {
   "f": "none_rifle_multi_01_store_01"
@@ -1156,29 +864,11 @@
   "f": "none_rifle_multi_01__none_rifle_multi_01_collector01",
   "tmp": 1
  },
- "Killshot \"Bleach\" Rifle": {
-  "f": "none_rifle_multi_01__none_rifle_multi_01_tint01"
- },
- "Killshot \"Goodnight\" Rifle": {
-  "f": "none_rifle_multi_01__none_rifle_multi_01_tint02"
- },
- "Killshot \"Bloody\" Rifle": {
-  "f": "none_rifle_multi_01__none_rifle_multi_01_tint03"
- },
  "Deadrig Shotgun": {
   "f": "bsgn_fps_none_modified"
  },
- "Deadrig 'Noxious' Shotgun": {
-  "f": "bsgn_fps_none_modified__none_shotgun_ballistic_01_green01"
- },
- "Deadrig \"Smudge\" Shotgun": {
-  "f": "bsgn_fps_none_modified__none_shotgun_ballistic_01_tint01"
- },
  "Ripper \"Sunblock\" SMG": {
   "f": "esmg_fps_none_modified"
- },
- "Ripper SMG": {
-  "f": "esmg_fps_none_modified__none_smg_energy_01_tint01"
  },
  "WowBlast Desperado Toy Pistol Red": {
   "f": "bpst_fps_sasu_toy_pistol__sasu_pistol_toy_01_ea_elim",
@@ -1228,13 +918,6 @@
  "Fresnel \"Yormandi\" Energy LMG": {
   "f": "elmg_fps_volt_fresnel"
  },
- "Fresnel \"Deepwater\" Energy LMG": {
-  "f": "elmg_fps_volt_fresnel__volt_lmg_energy_01_collector01"
- },
- "Fresnel \"Shadow Gild\" Energy LMG": {
-  "f": "elmg_fps_volt_fresnel__volt_lmg_energy_01_store02",
-  "tmp": 1
- },
  "Fresnel \"Molten\" Energy LMG": {
   "f": "elmg_fps_volt_fresnel__volt_lmg_energy_01_tint01"
  },
@@ -1247,36 +930,11 @@
  "Pulse Laser Pistol": {
   "f": "epst_fps_volt_pulse"
  },
- "Pulse \"Hurston\" Laser Pistol": {
-  "f": "epst_fps_volt_pulse__volt_pistol_energy_01_black01"
- },
- "Pulse \"Crusader\" Laser Pistol": {
-  "f": "epst_fps_volt_pulse__volt_pistol_energy_01_blue01"
- },
- "Pulse \"Greycat\" Laser Pistol": {
-  "f": "epst_fps_volt_pulse__volt_pistol_energy_01_grey01"
- },
- "Pulse \"Piconalia\" Laser Pistol": {
-  "f": "epst_fps_volt_pulse__volt_pistol_energy_01_lumi01",
-  "tmp": 1
- },
- "Pulse \"ArcCorp\" Laser Pistol": {
-  "f": "epst_fps_volt_pulse__volt_pistol_energy_01_red01"
- },
- "Pulse \"Shubin\" Laser Pistol": {
-  "f": "epst_fps_volt_pulse__volt_pistol_energy_01_red_orange01"
- },
  "Pulse \"Blacklist\" Pistol": {
   "f": "epst_fps_volt_pulse__volt_pistol_energy_01_tint01"
  },
  "Pulse \"Rouge\" Pistol": {
   "f": "epst_fps_volt_pulse__volt_pistol_energy_01_tint02"
- },
- "Pulse \"microTech\" Laser Pistol": {
-  "f": "epst_fps_volt_pulse__volt_pistol_energy_01_white01"
- },
- "Pulse \"Pyrotechnic\" Laser Pistol": {
-  "f": "epst_fps_volt_pulse__volt_pistol_energy_01_yellow01"
  },
  "Parallax \"Fun Military Skull\" Energy Assault Rifle": {
   "f": "erfl_fps_volt_parallax_collector_01"
@@ -1296,21 +954,8 @@
  "Parallax Energy Assault Rifle": {
   "f": "erfl_fps_volt_parallax"
  },
- "Parallax \"Hurston\" Energy Assault Rifle": {
-  "f": "erfl_fps_volt_parallax__volt_rifle_energy_01_black01"
- },
- "Parallax \"Crusader\" Energy Assault Rifle": {
-  "f": "erfl_fps_volt_parallax__volt_rifle_energy_01_blue01"
- },
  "Parallax \"Shock Trooper\" Energy Assault Rifle": {
   "f": "erfl_fps_volt_parallax__volt_rifle_energy_01_camo01"
- },
- "Parallax \"Piconalia\" Energy Assault Rifle": {
-  "f": "erfl_fps_volt_parallax__volt_rifle_energy_01_lumi01",
-  "tmp": 1
- },
- "Parallax \"ArcCorp\" Energy Assault Rifle": {
-  "f": "erfl_fps_volt_parallax__volt_rifle_energy_01_red01"
  },
  "Parallax \"Sunstone\" Energy Assault Rifle": {
   "f": "erfl_fps_volt_parallax__volt_rifle_energy_01_tint01"
@@ -1318,36 +963,8 @@
  "Parallax \"Sanguine\" Energy Assault Rifle": {
   "f": "erfl_fps_volt_parallax__volt_rifle_energy_01_tint02"
  },
- "Parallax \"GCD-Army\" Rifle": {
-  "f": "erfl_fps_volt_parallax__volt_rifle_energy_01_uee01",
-  "tmp": 1
- },
- "Parallax \"microTech\" Energy Assault Rifle": {
-  "f": "erfl_fps_volt_parallax__volt_rifle_energy_01_white01"
- },
  "Prism Laser Shotgun": {
   "f": "esgn_fps_volt_prism"
- },
- "Prism \"Hurston\" Laser Shotgun": {
-  "f": "esgn_fps_volt_prism__volt_shotgun_energy_01_black01"
- },
- "Prism \"Crusader\" Laser Shotgun": {
-  "f": "esgn_fps_volt_prism__volt_shotgun_energy_01_blue01"
- },
- "Prism \"Irradiated\" Laser Shotgun": {
-  "f": "esgn_fps_volt_prism__volt_shotgun_energy_01_collector01",
-  "tmp": 1
- },
- "Prism \"ArcCorp\" Laser Shotgun": {
-  "f": "esgn_fps_volt_prism__volt_shotgun_energy_01_red01"
- },
- "Prism \"Hazard\" Laser Shotgun": {
-  "f": "esgn_fps_volt_prism__volt_shotgun_energy_01_store01",
-  "tmp": 1
- },
- "Prism \"Disrupt Camo\" Laser Shotgun": {
-  "f": "esgn_fps_volt_prism__volt_shotgun_energy_01_store02",
-  "tmp": 1
  },
  "Prism \"Bonedust\" Laser Shotgun": {
   "f": "esgn_fps_volt_prism__volt_shotgun_energy_01_tint01"
@@ -1358,45 +975,8 @@
  "Prism \"Firesteel\" Laser Shotgun": {
   "f": "esgn_fps_volt_prism__volt_shotgun_energy_01_tint03"
  },
- "Prism \"microTech\" Laser Shotgun": {
-  "f": "esgn_fps_volt_prism__volt_shotgun_energy_01_white01"
- },
  "Quartz Energy SMG": {
   "f": "esmg_fps_volt_quartz"
- },
- "Quartz \"Hurston\" Energy SMG": {
-  "f": "esmg_fps_volt_quartz__volt_smg_energy_01_black01"
- },
- "Quartz \"Crusader\" Energy SMG": {
-  "f": "esmg_fps_volt_quartz__volt_smg_energy_01_blue01"
- },
- "Quartz \"Jungle Camo\" Energy SMG": {
-  "f": "esmg_fps_volt_quartz__volt_smg_energy_01_collector01"
- },
- "Quartz \"Hunter Camo\" Energy SMG": {
-  "f": "esmg_fps_volt_quartz__volt_smg_energy_01_collector02"
- },
- "Quartz \"Cobalt Camo\" Energy SMG": {
-  "f": "esmg_fps_volt_quartz__volt_smg_energy_01_collector03"
- },
- "Quartz \"Piconalia\" Energy SMG": {
-  "f": "esmg_fps_volt_quartz__volt_smg_energy_01_lumi01",
-  "tmp": 1
- },
- "Quartz \"ArcCorp\" Energy SMG": {
-  "f": "esmg_fps_volt_quartz__volt_smg_energy_01_red01"
- },
- "Quartz \"True Valor\" Energy SMG": {
-  "f": "esmg_fps_volt_quartz__volt_smg_energy_01_store01",
-  "tmp": 1
- },
- "Quartz \"Clawed Steel\" Energy SMG": {
-  "f": "esmg_fps_volt_quartz__volt_smg_energy_01_store02",
-  "tmp": 1
- },
- "Quartz \"New Dawn\" Energy SMG": {
-  "f": "esmg_fps_volt_quartz__volt_smg_energy_01_store03",
-  "tmp": 1
  },
  "Quartz \"Deadfall\" Energy SMG": {
   "f": "esmg_fps_volt_quartz__volt_smg_energy_01_tint01_optic_001"
@@ -1407,22 +987,11 @@
  "Quartz \"Lumen\" Energy SMG": {
   "f": "esmg_fps_volt_quartz__volt_smg_energy_01_tint03_optic_001"
  },
- "Quartz \"GCD-Army\" SMG": {
-  "f": "esmg_fps_volt_quartz__volt_smg_energy_01_uee01",
-  "tmp": 1
- },
- "Quartz \"microTech\" Energy SMG": {
-  "f": "esmg_fps_volt_quartz__volt_smg_energy_01_white01"
- },
  "Zenith Laser Sniper Rifle": {
   "f": "esnp_fps_volt_zenith"
  },
  "Zenith \"Snow Camo\" Laser Sniper Rifle": {
   "f": "esnp_fps_volt_zenith__volt_sniper_energy_01_collector01"
- },
- "Zenith \"Golden Blossom\" Laser Sniper Rifle": {
-  "f": "esnp_fps_volt_zenith__volt_sniper_energy_01_store01",
-  "tmp": 1
  },
  "Zenith \"Darkwave\" Laser Sniper Rifle": {
   "f": "esnp_fps_volt_zenith__volt_sniper_energy_01_tint01"
@@ -2857,5 +2426,2968 @@
  },
  "Reign-3 Repeater": {
   "f": "hrst_storm_las_rep_s3_bas"
+ },
+ "CSP-68H Backpack": {
+  "f": "cds_combat_heavy_backpack_01"
+ },
+ "CSP-68L Backpack": {
+  "f": "cds_combat_light_backpack_01"
+ },
+ "CSP-68M Backpack": {
+  "f": "cds_combat_medium_backpack_01"
+ },
+ "H4-PBF Ammo Carrier": {
+  "f": "m_cds_combat_superheavy_backpack_01"
+ },
+ "H4-PBF Ammo Carrier Snow Camo": {
+  "f": "m_cds_combat_superheavy_backpack_01__cds_combat_superheavy_backpack_01_03_01",
+  "tmp": 1
+ },
+ "Pembroke Backpack": {
+  "f": "clda_utility_heavy_backpack_01"
+ },
+ "Novikov Backpack Smolder": {
+  "f": "m_clda_env_heavy_backpack_01"
+ },
+ "Novikov Backpack Halcyon": {
+  "f": "m_clda_env_heavy_backpack_01"
+ },
+ "Novikov Backpack Mire": {
+  "f": "m_clda_env_heavy_backpack_01"
+ },
+ "Novikov Backpack Patina": {
+  "f": "m_clda_env_heavy_backpack_01"
+ },
+ "Sinkhole Backpack": {
+  "f": "doom_combat_medium_backpack_01"
+ },
+ "Aril Backpack": {
+  "f": "grin_utility_medium_backpack_01"
+ },
+ "Strata Backpack": {
+  "f": "grin_utility_medium_backpack_02"
+ },
+ "Strata Backpack Levski Edition": {
+  "f": "grin_utility_medium_backpack_03"
+ },
+ "Monolith Backpack": {
+  "f": "kap_combat_heavy_backpack_01"
+ },
+ "Monolith Backpack Shadowflux": {
+  "f": "kap_combat_heavy_backpack_01__kap_combat_heavy_backpack_01_04_01",
+  "tmp": 1
+ },
+ "Testudo Backpack": {
+  "f": "qrt_combat_medium_backpack_01"
+ },
+ "Testudo Backpack Combustion": {
+  "f": "qrt_combat_medium_backpack_01__qrt_combat_medium_backpack_01_01_02"
+ },
+ "Testudo Backpack Nightveil": {
+  "f": "qrt_combat_medium_backpack_01__qrt_combat_medium_backpack_01_01_10"
+ },
+ "Testudo Backpack Earthshake": {
+  "f": "qrt_combat_medium_backpack_01__qrt_combat_medium_backpack_01_01_15"
+ },
+ "Testudo Backpack Turfwar": {
+  "f": "qrt_combat_medium_backpack_01__qrt_combat_medium_backpack_01_01_16"
+ },
+ "Testudo Backpack Purgatory Camo": {
+  "f": "qrt_combat_medium_backpack_01__qrt_combat_medium_backpack_01_02_01"
+ },
+ "Palatino Backpack Raider Camo": {
+  "f": "qrt_utility_heavy_backpack_01"
+ },
+ "Morozov-CH Backpack": {
+  "f": "rrs_combat_heavy_backpack_01"
+ },
+ "Arden-CL Backpack": {
+  "f": "rrs_combat_light_backpack_01"
+ },
+ "MacFlex \"Rucksack\" Backpack": {
+  "f": "rsi_utility_light_backpack_01"
+ },
+ "Stirling Exploration Backpack": {
+  "f": "rsi_utility_heavy_backpack_02"
+ },
+ "Warden Backpack Purgatory Camo": {
+  "f": "vgl_combat_heavy_backpack_01"
+ },
+ "Chiron Backpack Purgatory Camo": {
+  "f": "vgl_utility_light_backpack_01"
+ },
+ "Aves Shrike Helmet": {
+  "f": "ccc_medium_armor_helmet_01_01_shrike"
+ },
+ "Aves Talon Helmet": {
+  "f": "ccc_medium_armor_helmet_01_01_talon"
+ },
+ "Aves Arms": {
+  "f": "m_ccc_medium_armor_arms_01"
+ },
+ "Aves Shrike Arms": {
+  "f": "m_ccc_medium_armor_arms_01__ccc_medium_armor_arms_01_01_shrike",
+  "tmp": 1
+ },
+ "Aves Talon Arms": {
+  "f": "m_ccc_medium_armor_arms_01__ccc_medium_armor_arms_01_01_talon",
+  "tmp": 1
+ },
+ "Aves Core": {
+  "f": "m_ccc_medium_armor_core_01"
+ },
+ "Aves Shrike Core": {
+  "f": "m_ccc_medium_armor_core_01__ccc_medium_armor_core_01_01_shrike",
+  "tmp": 1
+ },
+ "Aves Talon Core": {
+  "f": "m_ccc_medium_armor_core_01__ccc_medium_armor_core_01_01_talon",
+  "tmp": 1
+ },
+ "Aves Legs": {
+  "f": "m_ccc_medium_armor_legs_01"
+ },
+ "Aves Shrike Legs": {
+  "f": "m_ccc_medium_armor_legs_01__ccc_medium_armor_legs_01_01_shrike",
+  "tmp": 1
+ },
+ "Aves Talon Legs": {
+  "f": "m_ccc_medium_armor_legs_01__ccc_medium_armor_legs_01_01_talon",
+  "tmp": 1
+ },
+ "Aves Helmet": {
+  "f": "m_ccc_medium_helmet_01_prop"
+ },
+ "ADP-mk4 Helmet Woodland": {
+  "f": "cds_armor_heavy_helmet_01_01_01"
+ },
+ "Field Recon Suit Helmet": {
+  "f": "cds_armor_light_helmet_01_01_01"
+ },
+ "FBL-8a Helmet SecondWind": {
+  "f": "cds_armor_light_helmet_01_01_01__cds_combat_light_helmet_02_02_01",
+  "tmp": 1
+ },
+ "Balor HCH Helmet": {
+  "f": "cds_legacy_armor_heavy_helmet_01_01_01"
+ },
+ "Balor HCH Helmet Red": {
+  "f": "cds_legacy_armor_heavy_helmet_01_01_02"
+ },
+ "Balor HCH Helmet Orange": {
+  "f": "cds_legacy_armor_heavy_helmet_01_01_03"
+ },
+ "Balor HCH Helmet Yellow": {
+  "f": "cds_legacy_armor_heavy_helmet_01_01_04"
+ },
+ "Balor HCH Helmet Green": {
+  "f": "cds_legacy_armor_heavy_helmet_01_01_05"
+ },
+ "Balor HCH Helmet Seagreen": {
+  "f": "cds_legacy_armor_heavy_helmet_01_01_06"
+ },
+ "Balor HCH Helmet Blue": {
+  "f": "cds_legacy_armor_heavy_helmet_01_01_07"
+ },
+ "Balor HCH Helmet Purple": {
+  "f": "cds_legacy_armor_heavy_helmet_01_01_08"
+ },
+ "Balor HCH Helmet Violet": {
+  "f": "cds_legacy_armor_heavy_helmet_01_01_09"
+ },
+ "Balor HCH Helmet White": {
+  "f": "cds_legacy_armor_heavy_helmet_01_01_10"
+ },
+ "Balor HCH Helmet Grey": {
+  "f": "cds_legacy_armor_heavy_helmet_01_01_11"
+ },
+ "Balor HCH Helmet Black": {
+  "f": "cds_legacy_armor_heavy_helmet_01_01_12"
+ },
+ "Balor HCH Helmet Dark Red": {
+  "f": "cds_legacy_armor_heavy_helmet_01_01_13"
+ },
+ "Balor HCH Helmet Sienna": {
+  "f": "cds_legacy_armor_heavy_helmet_01_01_14"
+ },
+ "Balor HCH Helmet Tan": {
+  "f": "cds_legacy_armor_heavy_helmet_01_01_15"
+ },
+ "Balor HCH Helmet Dark Green": {
+  "f": "cds_legacy_armor_heavy_helmet_01_01_16"
+ },
+ "Balor HCH Helmet Aqua": {
+  "f": "cds_legacy_armor_heavy_helmet_01_01_17"
+ },
+ "Balor HCH Helmet Twilight": {
+  "f": "cds_legacy_armor_heavy_helmet_01_01_18"
+ },
+ "Balor HCH Helmet Imperial": {
+  "f": "cds_legacy_armor_heavy_helmet_01_01_19"
+ },
+ "Balor HCH Helmet Olive": {
+  "f": "cds_legacy_armor_heavy_helmet_01_01_20"
+ },
+ "Balor HCH Helmet Hurston Edition": {
+  "f": "cds_legacy_armor_heavy_helmet_01_01_hd_sec"
+ },
+ "CBH-3 Helmet Base": {
+  "f": "cds_legacy_armor_light_helmet_01_01_01",
+  "tmp": 1
+ },
+ "CBH-3 Helmet Red": {
+  "f": "cds_legacy_armor_light_helmet_01_01_02",
+  "tmp": 1
+ },
+ "CBH-3 Helmet Orange": {
+  "f": "cds_legacy_armor_light_helmet_01_01_03",
+  "tmp": 1
+ },
+ "CBH-3 Helmet Yellow": {
+  "f": "cds_legacy_armor_light_helmet_01_01_04",
+  "tmp": 1
+ },
+ "CBH-3 Helmet Green": {
+  "f": "cds_legacy_armor_light_helmet_01_01_05",
+  "tmp": 1
+ },
+ "CBH-3 Helmet Seagreen": {
+  "f": "cds_legacy_armor_light_helmet_01_01_06",
+  "tmp": 1
+ },
+ "CBH-3 Helmet Blue": {
+  "f": "cds_legacy_armor_light_helmet_01_01_07",
+  "tmp": 1
+ },
+ "CBH-3 Helmet Purple": {
+  "f": "cds_legacy_armor_light_helmet_01_01_08",
+  "tmp": 1
+ },
+ "CBH-3 Helmet Violet": {
+  "f": "cds_legacy_armor_light_helmet_01_01_09",
+  "tmp": 1
+ },
+ "CBH-3 Helmet White": {
+  "f": "cds_legacy_armor_light_helmet_01_01_10",
+  "tmp": 1
+ },
+ "CBH-3 Helmet Grey": {
+  "f": "cds_legacy_armor_light_helmet_01_01_11",
+  "tmp": 1
+ },
+ "CBH-3 Helmet Black": {
+  "f": "cds_legacy_armor_light_helmet_01_01_12",
+  "tmp": 1
+ },
+ "CBH-3 Helmet Dark Red": {
+  "f": "cds_legacy_armor_light_helmet_01_01_13",
+  "tmp": 1
+ },
+ "CBH-3 Helmet Sienna": {
+  "f": "cds_legacy_armor_light_helmet_01_01_14",
+  "tmp": 1
+ },
+ "CBH-3 Helmet Tan": {
+  "f": "cds_legacy_armor_light_helmet_01_01_15",
+  "tmp": 1
+ },
+ "CBH-3 Helmet Dark Green": {
+  "f": "cds_legacy_armor_light_helmet_01_01_16",
+  "tmp": 1
+ },
+ "CBH-3 Helmet Aqua": {
+  "f": "cds_legacy_armor_light_helmet_01_01_17",
+  "tmp": 1
+ },
+ "CBH-3 Helmet Twilight": {
+  "f": "cds_legacy_armor_light_helmet_01_01_18",
+  "tmp": 1
+ },
+ "CBH-3 Helmet Imperial": {
+  "f": "cds_legacy_armor_light_helmet_01_01_19",
+  "tmp": 1
+ },
+ "CBH-3 Helmet Olive": {
+  "f": "cds_legacy_armor_light_helmet_01_01_20",
+  "tmp": 1
+ },
+ "G-2 Helmet Woodland": {
+  "f": "cds_legacy_armor_medium_helmet_01_01_01",
+  "tmp": 1
+ },
+ "G-2 Helmet Covalex Edition": {
+  "f": "cds_legacy_armor_medium_helmet_01_01_01__cds_legacy_armor_medium_helmet_01_01_covalex"
+ },
+ "G-2 Helmet Red": {
+  "f": "cds_legacy_armor_medium_helmet_01_01_02",
+  "tmp": 1
+ },
+ "G-2 Helmet Orange": {
+  "f": "cds_legacy_armor_medium_helmet_01_01_03",
+  "tmp": 1
+ },
+ "G-2 Helmet Yellow": {
+  "f": "cds_legacy_armor_medium_helmet_01_01_04",
+  "tmp": 1
+ },
+ "G-2 Helmet Green": {
+  "f": "cds_legacy_armor_medium_helmet_01_01_05",
+  "tmp": 1
+ },
+ "G-2 Helmet Seagreen": {
+  "f": "cds_legacy_armor_medium_helmet_01_01_06",
+  "tmp": 1
+ },
+ "G-2 Helmet Blue": {
+  "f": "cds_legacy_armor_medium_helmet_01_01_07",
+  "tmp": 1
+ },
+ "G-2 Helmet Purple": {
+  "f": "cds_legacy_armor_medium_helmet_01_01_08",
+  "tmp": 1
+ },
+ "G-2 Helmet Violet": {
+  "f": "cds_legacy_armor_medium_helmet_01_01_09",
+  "tmp": 1
+ },
+ "G-2 Helmet White": {
+  "f": "cds_legacy_armor_medium_helmet_01_01_10",
+  "tmp": 1
+ },
+ "G-2 Helmet Grey": {
+  "f": "cds_legacy_armor_medium_helmet_01_01_11",
+  "tmp": 1
+ },
+ "G-2 Helmet Black": {
+  "f": "cds_legacy_armor_medium_helmet_01_01_12",
+  "tmp": 1
+ },
+ "G-2 Helmet Dark Red": {
+  "f": "cds_legacy_armor_medium_helmet_01_01_13",
+  "tmp": 1
+ },
+ "G-2 Helmet Sienna": {
+  "f": "cds_legacy_armor_medium_helmet_01_01_14",
+  "tmp": 1
+ },
+ "G-2 Helmet Tan": {
+  "f": "cds_legacy_armor_medium_helmet_01_01_15",
+  "tmp": 1
+ },
+ "G-2 Helmet Dark Green": {
+  "f": "cds_legacy_armor_medium_helmet_01_01_16",
+  "tmp": 1
+ },
+ "G-2 Helmet Aqua": {
+  "f": "cds_legacy_armor_medium_helmet_01_01_17",
+  "tmp": 1
+ },
+ "G-2 Helmet Twilight": {
+  "f": "cds_legacy_armor_medium_helmet_01_01_18",
+  "tmp": 1
+ },
+ "G-2 Helmet Imperial": {
+  "f": "cds_legacy_armor_medium_helmet_01_01_19",
+  "tmp": 1
+ },
+ "G-2 Helmet Desert": {
+  "f": "cds_legacy_armor_medium_helmet_01_01_20",
+  "tmp": 1
+ },
+ "G-2 Helmet Cry-Astro Edition": {
+  "f": "cds_legacy_armor_medium_helmet_01_01_cryastro",
+  "tmp": 1
+ },
+ "G-2 Helmet Greycat Edition": {
+  "f": "cds_legacy_armor_medium_helmet_01_01_greycat",
+  "tmp": 1
+ },
+ "G-2 Helmet Crusader Edition": {
+  "f": "cds_legacy_armor_medium_helmet_01_crus01_01",
+  "tmp": 1
+ },
+ "ORC-mkX Helmet Woodland": {
+  "f": "m_cds_combat_medium_helmet_01"
+ },
+ "ORC-mkX Helmet SecondWind": {
+  "f": "m_cds_combat_medium_helmet_01__cds_combat_medium_helmet_01_02_01",
+  "tmp": 1
+ },
+ "ORC-mkX Helmet Arctic": {
+  "f": "m_cds_combat_medium_helmet_01_01_10"
+ },
+ "ORC-mkX Helmet Desert": {
+  "f": "m_cds_combat_medium_helmet_01_01_15"
+ },
+ "ORC-mkX Helmet Twilight": {
+  "f": "m_cds_combat_medium_helmet_01_01_18"
+ },
+ "ORC-mkX Helmet Autumn": {
+  "f": "m_cds_combat_medium_helmet_01_01_20"
+ },
+ "BUL-H4 Helmet": {
+  "f": "m_cds_combat_superheavy_helmet_01"
+ },
+ "BUL-H4 Helmet Snow Camo": {
+  "f": "m_cds_combat_superheavy_helmet_01__cds_combat_superheavy_helmet_01_03_01"
+ },
+ "ADP-mk4 Arms Woodland": {
+  "f": "m_cds_heavy_armor_01_arms"
+ },
+ "ADP-mk4 Arms SecondWind": {
+  "f": "m_cds_heavy_armor_01_arms__cds_combat_heavy_arms_01_02_02",
+  "tmp": 1
+ },
+ "ADP-mk4 Core Woodland": {
+  "f": "m_cds_heavy_armor_01_core"
+ },
+ "ADP-mk4 Core SecondWind": {
+  "f": "m_cds_heavy_armor_01_core__cds_combat_heavy_core_01_02_02",
+  "tmp": 1
+ },
+ "ADP-mk4 Legs Woodland": {
+  "f": "m_cds_heavy_armor_01_legs"
+ },
+ "ADP-mk4 Legs SecondWind": {
+  "f": "m_cds_heavy_armor_01_legs__cds_combat_heavy_legs_01_02_02",
+  "tmp": 1
+ },
+ "Defiance Legs Tactical": {
+  "f": "m_cds_heavy_armor_01_legs__slaver_armor_heavy_legs_01_01_01"
+ },
+ "Defiance Legs Sunchaser": {
+  "f": "m_cds_heavy_armor_01_legs__slaver_armor_heavy_legs_01_01_03"
+ },
+ "Defiance Legs Hailstorm": {
+  "f": "m_cds_heavy_armor_01_legs__slaver_armor_heavy_legs_01_01_10"
+ },
+ "Defiance Legs Charcoal": {
+  "f": "m_cds_heavy_armor_01_legs__slaver_armor_heavy_legs_01_01_11"
+ },
+ "Defiance Legs Firestarter": {
+  "f": "m_cds_heavy_armor_01_legs__slaver_armor_heavy_legs_01_01_13"
+ },
+ "Defiance Legs Desert": {
+  "f": "m_cds_heavy_armor_01_legs__slaver_armor_heavy_legs_01_01_15"
+ },
+ "Defiance Legs (Modified)": {
+  "f": "m_cds_heavy_armor_01_legs_9tails"
+ },
+ "ADP-mk4 Helmet SecondWind": {
+  "f": "m_cds_heavy_helmet_01_prop"
+ },
+ "Balor HCH Helmet Crusader Edition": {
+  "f": "m_cds_legacy_armor_heavy_helmet_crus01"
+ },
+ "ADP Arms Woodland": {
+  "f": "m_cds_legacy_heavyarmor_arms_01"
+ },
+ "ADP Arms Red": {
+  "f": "m_cds_legacy_heavyarmor_arms_01__cds_legacy_armor_heavy_arms_01_01_02"
+ },
+ "ADP Arms Orange": {
+  "f": "m_cds_legacy_heavyarmor_arms_01__cds_legacy_armor_heavy_arms_01_01_03"
+ },
+ "ADP Arms Yellow": {
+  "f": "m_cds_legacy_heavyarmor_arms_01__cds_legacy_armor_heavy_arms_01_01_04"
+ },
+ "ADP Arms Green": {
+  "f": "m_cds_legacy_heavyarmor_arms_01__cds_legacy_armor_heavy_arms_01_01_05"
+ },
+ "ADP Arms Seagreen": {
+  "f": "m_cds_legacy_heavyarmor_arms_01__cds_legacy_armor_heavy_arms_01_01_06"
+ },
+ "ADP Arms Blue": {
+  "f": "m_cds_legacy_heavyarmor_arms_01__cds_legacy_armor_heavy_arms_01_01_07"
+ },
+ "ADP Arms Purple": {
+  "f": "m_cds_legacy_heavyarmor_arms_01__cds_legacy_armor_heavy_arms_01_01_08"
+ },
+ "ADP Arms Violet": {
+  "f": "m_cds_legacy_heavyarmor_arms_01__cds_legacy_armor_heavy_arms_01_01_09"
+ },
+ "ADP Arms White": {
+  "f": "m_cds_legacy_heavyarmor_arms_01__cds_legacy_armor_heavy_arms_01_01_10"
+ },
+ "ADP Arms Grey": {
+  "f": "m_cds_legacy_heavyarmor_arms_01__cds_legacy_armor_heavy_arms_01_01_11"
+ },
+ "ADP Arms Black": {
+  "f": "m_cds_legacy_heavyarmor_arms_01__cds_legacy_armor_heavy_arms_01_01_12"
+ },
+ "ADP Arms Dark Red": {
+  "f": "m_cds_legacy_heavyarmor_arms_01__cds_legacy_armor_heavy_arms_01_01_13"
+ },
+ "ADP Arms Sienna": {
+  "f": "m_cds_legacy_heavyarmor_arms_01__cds_legacy_armor_heavy_arms_01_01_14"
+ },
+ "ADP Arms Tan": {
+  "f": "m_cds_legacy_heavyarmor_arms_01__cds_legacy_armor_heavy_arms_01_01_15"
+ },
+ "ADP Arms Dark Green": {
+  "f": "m_cds_legacy_heavyarmor_arms_01__cds_legacy_armor_heavy_arms_01_01_16"
+ },
+ "ADP Arms Aqua": {
+  "f": "m_cds_legacy_heavyarmor_arms_01__cds_legacy_armor_heavy_arms_01_01_17"
+ },
+ "ADP Arms Twilight": {
+  "f": "m_cds_legacy_heavyarmor_arms_01__cds_legacy_armor_heavy_arms_01_01_18"
+ },
+ "ADP Arms Imperial": {
+  "f": "m_cds_legacy_heavyarmor_arms_01__cds_legacy_armor_heavy_arms_01_01_19"
+ },
+ "ADP Arms Olive": {
+  "f": "m_cds_legacy_heavyarmor_arms_01__cds_legacy_armor_heavy_arms_01_01_20"
+ },
+ "ADP Arms Hurston Edition": {
+  "f": "m_cds_legacy_heavyarmor_arms_01__cds_legacy_armor_heavy_arms_01_01_hd_sec",
+  "tmp": 1
+ },
+ "ADP Arms (Modified)": {
+  "f": "m_cds_legacy_heavyarmor_arms_01_9tails"
+ },
+ "ADP Arms Crusader Edition": {
+  "f": "m_cds_legacy_heavyarmor_arms_crus01"
+ },
+ "ADP Core": {
+  "f": "m_cds_legacy_heavyarmor_core_01"
+ },
+ "ADP Core Red": {
+  "f": "m_cds_legacy_heavyarmor_core_01__cds_legacy_armor_heavy_core_01_01_02"
+ },
+ "ADP Core Orange": {
+  "f": "m_cds_legacy_heavyarmor_core_01__cds_legacy_armor_heavy_core_01_01_03"
+ },
+ "ADP Core Yellow": {
+  "f": "m_cds_legacy_heavyarmor_core_01__cds_legacy_armor_heavy_core_01_01_04"
+ },
+ "ADP Core Green": {
+  "f": "m_cds_legacy_heavyarmor_core_01__cds_legacy_armor_heavy_core_01_01_05"
+ },
+ "ADP Core Seagreen": {
+  "f": "m_cds_legacy_heavyarmor_core_01__cds_legacy_armor_heavy_core_01_01_06"
+ },
+ "ADP Core Blue": {
+  "f": "m_cds_legacy_heavyarmor_core_01__cds_legacy_armor_heavy_core_01_01_07"
+ },
+ "ADP Core Purple": {
+  "f": "m_cds_legacy_heavyarmor_core_01__cds_legacy_armor_heavy_core_01_01_08"
+ },
+ "ADP Core Violet": {
+  "f": "m_cds_legacy_heavyarmor_core_01__cds_legacy_armor_heavy_core_01_01_09"
+ },
+ "ADP Core White": {
+  "f": "m_cds_legacy_heavyarmor_core_01__cds_legacy_armor_heavy_core_01_01_10"
+ },
+ "ADP Core Grey": {
+  "f": "m_cds_legacy_heavyarmor_core_01__cds_legacy_armor_heavy_core_01_01_11"
+ },
+ "ADP Core Black": {
+  "f": "m_cds_legacy_heavyarmor_core_01__cds_legacy_armor_heavy_core_01_01_12"
+ },
+ "ADP Core Dark Red": {
+  "f": "m_cds_legacy_heavyarmor_core_01__cds_legacy_armor_heavy_core_01_01_13"
+ },
+ "ADP Core Sienna": {
+  "f": "m_cds_legacy_heavyarmor_core_01__cds_legacy_armor_heavy_core_01_01_14"
+ },
+ "ADP Core Tan": {
+  "f": "m_cds_legacy_heavyarmor_core_01__cds_legacy_armor_heavy_core_01_01_15"
+ },
+ "ADP Core Dark Green": {
+  "f": "m_cds_legacy_heavyarmor_core_01__cds_legacy_armor_heavy_core_01_01_16"
+ },
+ "ADP Core Aqua": {
+  "f": "m_cds_legacy_heavyarmor_core_01__cds_legacy_armor_heavy_core_01_01_17"
+ },
+ "ADP Core Twilight": {
+  "f": "m_cds_legacy_heavyarmor_core_01__cds_legacy_armor_heavy_core_01_01_18"
+ },
+ "ADP Core Imperial": {
+  "f": "m_cds_legacy_heavyarmor_core_01__cds_legacy_armor_heavy_core_01_01_19"
+ },
+ "ADP Core Olive": {
+  "f": "m_cds_legacy_heavyarmor_core_01__cds_legacy_armor_heavy_core_01_01_20"
+ },
+ "ADP Core Hurston Edition": {
+  "f": "m_cds_legacy_heavyarmor_core_01__cds_legacy_armor_heavy_core_01_01_hd_sec",
+  "tmp": 1
+ },
+ "ADP Core (Modified)": {
+  "f": "m_cds_legacy_heavyarmor_core_01_9tails"
+ },
+ "ADP Core Crusader Edition": {
+  "f": "m_cds_legacy_heavyarmor_core_crus01"
+ },
+ "ADP Legs Woodland": {
+  "f": "m_cds_legacy_heavyarmor_legs_01"
+ },
+ "ADP Legs Red": {
+  "f": "m_cds_legacy_heavyarmor_legs_01__cds_legacy_armor_heavy_legs_01_01_02"
+ },
+ "ADP Legs Orange": {
+  "f": "m_cds_legacy_heavyarmor_legs_01__cds_legacy_armor_heavy_legs_01_01_03"
+ },
+ "ADP Legs Yellow": {
+  "f": "m_cds_legacy_heavyarmor_legs_01__cds_legacy_armor_heavy_legs_01_01_04"
+ },
+ "ADP Legs Green": {
+  "f": "m_cds_legacy_heavyarmor_legs_01__cds_legacy_armor_heavy_legs_01_01_05"
+ },
+ "ADP Legs Seagreen": {
+  "f": "m_cds_legacy_heavyarmor_legs_01__cds_legacy_armor_heavy_legs_01_01_06"
+ },
+ "ADP Legs Blue": {
+  "f": "m_cds_legacy_heavyarmor_legs_01__cds_legacy_armor_heavy_legs_01_01_07"
+ },
+ "ADP Legs Purple": {
+  "f": "m_cds_legacy_heavyarmor_legs_01__cds_legacy_armor_heavy_legs_01_01_08"
+ },
+ "ADP Legs Violet": {
+  "f": "m_cds_legacy_heavyarmor_legs_01__cds_legacy_armor_heavy_legs_01_01_09"
+ },
+ "ADP Legs White": {
+  "f": "m_cds_legacy_heavyarmor_legs_01__cds_legacy_armor_heavy_legs_01_01_10"
+ },
+ "ADP Legs Grey": {
+  "f": "m_cds_legacy_heavyarmor_legs_01__cds_legacy_armor_heavy_legs_01_01_11"
+ },
+ "ADP Legs Black": {
+  "f": "m_cds_legacy_heavyarmor_legs_01__cds_legacy_armor_heavy_legs_01_01_12"
+ },
+ "ADP Legs Dark Red": {
+  "f": "m_cds_legacy_heavyarmor_legs_01__cds_legacy_armor_heavy_legs_01_01_13"
+ },
+ "ADP Legs Sienna": {
+  "f": "m_cds_legacy_heavyarmor_legs_01__cds_legacy_armor_heavy_legs_01_01_14"
+ },
+ "ADP Legs Tan": {
+  "f": "m_cds_legacy_heavyarmor_legs_01__cds_legacy_armor_heavy_legs_01_01_15"
+ },
+ "ADP Legs Dark Green": {
+  "f": "m_cds_legacy_heavyarmor_legs_01__cds_legacy_armor_heavy_legs_01_01_16"
+ },
+ "ADP Legs Aqua": {
+  "f": "m_cds_legacy_heavyarmor_legs_01__cds_legacy_armor_heavy_legs_01_01_17"
+ },
+ "ADP Legs Twilight": {
+  "f": "m_cds_legacy_heavyarmor_legs_01__cds_legacy_armor_heavy_legs_01_01_18"
+ },
+ "ADP Legs Imperial": {
+  "f": "m_cds_legacy_heavyarmor_legs_01__cds_legacy_armor_heavy_legs_01_01_19"
+ },
+ "ADP Legs Olive": {
+  "f": "m_cds_legacy_heavyarmor_legs_01__cds_legacy_armor_heavy_legs_01_01_20"
+ },
+ "ADP Legs Hurston Edition": {
+  "f": "m_cds_legacy_heavyarmor_legs_01__cds_legacy_armor_heavy_legs_01_01_hd_sec",
+  "tmp": 1
+ },
+ "ADP Legs Crusader Edition": {
+  "f": "m_cds_legacy_heavyarmor_legs_crus01"
+ },
+ "PAB-1 Arms": {
+  "f": "m_cds_legacy_lightarmor_arms_01"
+ },
+ "PAB-1 Arms Red": {
+  "f": "m_cds_legacy_lightarmor_arms_01__cds_legacy_armor_light_arms_01_01_02"
+ },
+ "PAB-1 Arms Orange": {
+  "f": "m_cds_legacy_lightarmor_arms_01__cds_legacy_armor_light_arms_01_01_03"
+ },
+ "PAB-1 Arms Yellow": {
+  "f": "m_cds_legacy_lightarmor_arms_01__cds_legacy_armor_light_arms_01_01_04"
+ },
+ "PAB-1 Arms Green": {
+  "f": "m_cds_legacy_lightarmor_arms_01__cds_legacy_armor_light_arms_01_01_05"
+ },
+ "PAB-1 Arms Seagreen": {
+  "f": "m_cds_legacy_lightarmor_arms_01__cds_legacy_armor_light_arms_01_01_06"
+ },
+ "PAB-1 Arms Blue": {
+  "f": "m_cds_legacy_lightarmor_arms_01__cds_legacy_armor_light_arms_01_01_07"
+ },
+ "PAB-1 Arms Purple": {
+  "f": "m_cds_legacy_lightarmor_arms_01__cds_legacy_armor_light_arms_01_01_08"
+ },
+ "PAB-1 Arms Violet": {
+  "f": "m_cds_legacy_lightarmor_arms_01__cds_legacy_armor_light_arms_01_01_09"
+ },
+ "PAB-1 Arms White": {
+  "f": "m_cds_legacy_lightarmor_arms_01__cds_legacy_armor_light_arms_01_01_10"
+ },
+ "PAB-1 Arms Grey": {
+  "f": "m_cds_legacy_lightarmor_arms_01__cds_legacy_armor_light_arms_01_01_11"
+ },
+ "PAB-1 Arms Black": {
+  "f": "m_cds_legacy_lightarmor_arms_01__cds_legacy_armor_light_arms_01_01_12"
+ },
+ "PAB-1 Arms Dark Red": {
+  "f": "m_cds_legacy_lightarmor_arms_01__cds_legacy_armor_light_arms_01_01_13"
+ },
+ "PAB-1 Arms Sienna": {
+  "f": "m_cds_legacy_lightarmor_arms_01__cds_legacy_armor_light_arms_01_01_14"
+ },
+ "PAB-1 Arms Tan": {
+  "f": "m_cds_legacy_lightarmor_arms_01__cds_legacy_armor_light_arms_01_01_15"
+ },
+ "PAB-1 Arms Dark Green": {
+  "f": "m_cds_legacy_lightarmor_arms_01__cds_legacy_armor_light_arms_01_01_16"
+ },
+ "PAB-1 Arms Aqua": {
+  "f": "m_cds_legacy_lightarmor_arms_01__cds_legacy_armor_light_arms_01_01_17"
+ },
+ "PAB-1 Arms Twilight": {
+  "f": "m_cds_legacy_lightarmor_arms_01__cds_legacy_armor_light_arms_01_01_18"
+ },
+ "PAB-1 Arms Imperial": {
+  "f": "m_cds_legacy_lightarmor_arms_01__cds_legacy_armor_light_arms_01_01_19"
+ },
+ "PAB-1 Arms Desert": {
+  "f": "m_cds_legacy_lightarmor_arms_01__cds_legacy_armor_light_arms_01_01_20"
+ },
+ "PAB-1 Core": {
+  "f": "m_cds_legacy_lightarmor_core_01"
+ },
+ "PAB-1 Core Red": {
+  "f": "m_cds_legacy_lightarmor_core_01__cds_legacy_armor_light_core_01_01_02"
+ },
+ "PAB-1 Core Orange": {
+  "f": "m_cds_legacy_lightarmor_core_01__cds_legacy_armor_light_core_01_01_03"
+ },
+ "PAB-1 Core Yellow": {
+  "f": "m_cds_legacy_lightarmor_core_01__cds_legacy_armor_light_core_01_01_04"
+ },
+ "PAB-1 Core Green": {
+  "f": "m_cds_legacy_lightarmor_core_01__cds_legacy_armor_light_core_01_01_05"
+ },
+ "PAB-1 Core Seagreen": {
+  "f": "m_cds_legacy_lightarmor_core_01__cds_legacy_armor_light_core_01_01_06"
+ },
+ "PAB-1 Core Blue": {
+  "f": "m_cds_legacy_lightarmor_core_01__cds_legacy_armor_light_core_01_01_07"
+ },
+ "PAB-1 Core Purple": {
+  "f": "m_cds_legacy_lightarmor_core_01__cds_legacy_armor_light_core_01_01_08"
+ },
+ "PAB-1 Core Violet": {
+  "f": "m_cds_legacy_lightarmor_core_01__cds_legacy_armor_light_core_01_01_09"
+ },
+ "PAB-1 Core White": {
+  "f": "m_cds_legacy_lightarmor_core_01__cds_legacy_armor_light_core_01_01_10"
+ },
+ "PAB-1 Core Grey": {
+  "f": "m_cds_legacy_lightarmor_core_01__cds_legacy_armor_light_core_01_01_11"
+ },
+ "PAB-1 Core Black": {
+  "f": "m_cds_legacy_lightarmor_core_01__cds_legacy_armor_light_core_01_01_12"
+ },
+ "PAB-1 Core Dark Red": {
+  "f": "m_cds_legacy_lightarmor_core_01__cds_legacy_armor_light_core_01_01_13"
+ },
+ "PAB-1 Core Sienna": {
+  "f": "m_cds_legacy_lightarmor_core_01__cds_legacy_armor_light_core_01_01_14"
+ },
+ "PAB-1 Core Tan": {
+  "f": "m_cds_legacy_lightarmor_core_01__cds_legacy_armor_light_core_01_01_15"
+ },
+ "PAB-1 Core Dark Green": {
+  "f": "m_cds_legacy_lightarmor_core_01__cds_legacy_armor_light_core_01_01_16"
+ },
+ "PAB-1 Core Aqua": {
+  "f": "m_cds_legacy_lightarmor_core_01__cds_legacy_armor_light_core_01_01_17"
+ },
+ "PAB-1 Core Twilight": {
+  "f": "m_cds_legacy_lightarmor_core_01__cds_legacy_armor_light_core_01_01_18"
+ },
+ "PAB-1 Core Imperial": {
+  "f": "m_cds_legacy_lightarmor_core_01__cds_legacy_armor_light_core_01_01_19"
+ },
+ "PAB-1 Core Desert": {
+  "f": "m_cds_legacy_lightarmor_core_01__cds_legacy_armor_light_core_01_01_20"
+ },
+ "PAB-1 Legs": {
+  "f": "m_cds_legacy_lightarmor_legs_01"
+ },
+ "PAB-1 Legs Red": {
+  "f": "m_cds_legacy_lightarmor_legs_01__cds_legacy_armor_light_legs_01_01_02"
+ },
+ "PAB-1 Legs Orange": {
+  "f": "m_cds_legacy_lightarmor_legs_01__cds_legacy_armor_light_legs_01_01_03"
+ },
+ "PAB-1 Legs Yellow": {
+  "f": "m_cds_legacy_lightarmor_legs_01__cds_legacy_armor_light_legs_01_01_04"
+ },
+ "PAB-1 Legs Green": {
+  "f": "m_cds_legacy_lightarmor_legs_01__cds_legacy_armor_light_legs_01_01_05"
+ },
+ "PAB-1 Legs Seagreen": {
+  "f": "m_cds_legacy_lightarmor_legs_01__cds_legacy_armor_light_legs_01_01_06"
+ },
+ "PAB-1 Legs Blue": {
+  "f": "m_cds_legacy_lightarmor_legs_01__cds_legacy_armor_light_legs_01_01_07"
+ },
+ "PAB-1 Legs Purple": {
+  "f": "m_cds_legacy_lightarmor_legs_01__cds_legacy_armor_light_legs_01_01_08"
+ },
+ "PAB-1 Legs Violet": {
+  "f": "m_cds_legacy_lightarmor_legs_01__cds_legacy_armor_light_legs_01_01_09"
+ },
+ "PAB-1 Legs White": {
+  "f": "m_cds_legacy_lightarmor_legs_01__cds_legacy_armor_light_legs_01_01_10"
+ },
+ "PAB-1 Legs Grey": {
+  "f": "m_cds_legacy_lightarmor_legs_01__cds_legacy_armor_light_legs_01_01_11"
+ },
+ "PAB-1 Legs Black": {
+  "f": "m_cds_legacy_lightarmor_legs_01__cds_legacy_armor_light_legs_01_01_12"
+ },
+ "PAB-1 Legs Dark Red": {
+  "f": "m_cds_legacy_lightarmor_legs_01__cds_legacy_armor_light_legs_01_01_13"
+ },
+ "PAB-1 Legs Sienna": {
+  "f": "m_cds_legacy_lightarmor_legs_01__cds_legacy_armor_light_legs_01_01_14"
+ },
+ "PAB-1 Legs Tan": {
+  "f": "m_cds_legacy_lightarmor_legs_01__cds_legacy_armor_light_legs_01_01_15"
+ },
+ "PAB-1 Legs Dark Green": {
+  "f": "m_cds_legacy_lightarmor_legs_01__cds_legacy_armor_light_legs_01_01_16"
+ },
+ "PAB-1 Legs Aqua": {
+  "f": "m_cds_legacy_lightarmor_legs_01__cds_legacy_armor_light_legs_01_01_17"
+ },
+ "PAB-1 Legs Twilight": {
+  "f": "m_cds_legacy_lightarmor_legs_01__cds_legacy_armor_light_legs_01_01_18"
+ },
+ "PAB-1 Legs Imperial": {
+  "f": "m_cds_legacy_lightarmor_legs_01__cds_legacy_armor_light_legs_01_01_19"
+ },
+ "PAB-1 Legs Desert": {
+  "f": "m_cds_legacy_lightarmor_legs_01__cds_legacy_armor_light_legs_01_01_20"
+ },
+ "ORC-mkV Arms": {
+  "f": "m_cds_legacy_medium_armor_arms_01"
+ },
+ "ORC-mkV Arms Red": {
+  "f": "m_cds_legacy_medium_armor_arms_01__cds_legacy_armor_medium_arms_01_01_02"
+ },
+ "ORC-mkV Arms Orange": {
+  "f": "m_cds_legacy_medium_armor_arms_01__cds_legacy_armor_medium_arms_01_01_03"
+ },
+ "ORC-mkV Arms Yellow": {
+  "f": "m_cds_legacy_medium_armor_arms_01__cds_legacy_armor_medium_arms_01_01_04"
+ },
+ "ORC-mkV Arms Green": {
+  "f": "m_cds_legacy_medium_armor_arms_01__cds_legacy_armor_medium_arms_01_01_05"
+ },
+ "ORC-mkV Arms Seagreen": {
+  "f": "m_cds_legacy_medium_armor_arms_01__cds_legacy_armor_medium_arms_01_01_06"
+ },
+ "ORC-mkV Arms Blue": {
+  "f": "m_cds_legacy_medium_armor_arms_01__cds_legacy_armor_medium_arms_01_01_07"
+ },
+ "ORC-mkV Arms Purple": {
+  "f": "m_cds_legacy_medium_armor_arms_01__cds_legacy_armor_medium_arms_01_01_08"
+ },
+ "ORC-mkV Arms Violet": {
+  "f": "m_cds_legacy_medium_armor_arms_01__cds_legacy_armor_medium_arms_01_01_09"
+ },
+ "ORC-mkV Arms White": {
+  "f": "m_cds_legacy_medium_armor_arms_01__cds_legacy_armor_medium_arms_01_01_10"
+ },
+ "ORC-mkV Arms Grey": {
+  "f": "m_cds_legacy_medium_armor_arms_01__cds_legacy_armor_medium_arms_01_01_11"
+ },
+ "ORC-mkV Arms Black": {
+  "f": "m_cds_legacy_medium_armor_arms_01__cds_legacy_armor_medium_arms_01_01_12"
+ },
+ "ORC-mkV Arms Dark Red": {
+  "f": "m_cds_legacy_medium_armor_arms_01__cds_legacy_armor_medium_arms_01_01_13"
+ },
+ "ORC-mkV Arms Sienna": {
+  "f": "m_cds_legacy_medium_armor_arms_01__cds_legacy_armor_medium_arms_01_01_14"
+ },
+ "ORC-mkV Arms Tan": {
+  "f": "m_cds_legacy_medium_armor_arms_01__cds_legacy_armor_medium_arms_01_01_15"
+ },
+ "ORC-mkV Arms Dark Green": {
+  "f": "m_cds_legacy_medium_armor_arms_01__cds_legacy_armor_medium_arms_01_01_16"
+ },
+ "ORC-mkV Arms Aqua": {
+  "f": "m_cds_legacy_medium_armor_arms_01__cds_legacy_armor_medium_arms_01_01_17"
+ },
+ "ORC-mkV Arms Twilight": {
+  "f": "m_cds_legacy_medium_armor_arms_01__cds_legacy_armor_medium_arms_01_01_18"
+ },
+ "ORC-mkV Arms Imperial": {
+  "f": "m_cds_legacy_medium_armor_arms_01__cds_legacy_armor_medium_arms_01_01_19"
+ },
+ "ORC-mkV Arms Desert": {
+  "f": "m_cds_legacy_medium_armor_arms_01__cds_legacy_armor_medium_arms_01_01_20"
+ },
+ "ORC-mkV Arms Scorched": {
+  "f": "m_cds_legacy_medium_armor_arms_01__cds_legacy_armor_medium_arms_01_01_22",
+  "tmp": 1
+ },
+ "ORC-mkV Arms Covalex Edition": {
+  "f": "m_cds_legacy_medium_armor_arms_01__cds_legacy_armor_medium_arms_01_01_covalex"
+ },
+ "ORC-mkV Arms Cry-Astro Edition": {
+  "f": "m_cds_legacy_medium_armor_arms_01__cds_legacy_armor_medium_arms_01_01_cryastro"
+ },
+ "ORC-mkV Arms Greycat Edition": {
+  "f": "m_cds_legacy_medium_armor_arms_01__cds_legacy_armor_medium_arms_01_01_greycat"
+ },
+ "ORC-mkV Arms Crusader Edition": {
+  "f": "m_cds_legacy_medium_armor_arms_crus01"
+ },
+ "ORC-mkV Core": {
+  "f": "m_cds_legacy_medium_armor_core_01"
+ },
+ "ORC-mkV Core Red": {
+  "f": "m_cds_legacy_medium_armor_core_01__cds_legacy_armor_medium_core_01_01_02"
+ },
+ "ORC-mkV Core Orange": {
+  "f": "m_cds_legacy_medium_armor_core_01__cds_legacy_armor_medium_core_01_01_03"
+ },
+ "ORC-mkV Core Yellow": {
+  "f": "m_cds_legacy_medium_armor_core_01__cds_legacy_armor_medium_core_01_01_04"
+ },
+ "ORC-mkV Core Green": {
+  "f": "m_cds_legacy_medium_armor_core_01__cds_legacy_armor_medium_core_01_01_05"
+ },
+ "ORC-mkV Core Seagreen": {
+  "f": "m_cds_legacy_medium_armor_core_01__cds_legacy_armor_medium_core_01_01_06"
+ },
+ "ORC-mkV Core Blue": {
+  "f": "m_cds_legacy_medium_armor_core_01__cds_legacy_armor_medium_core_01_01_07"
+ },
+ "ORC-mkV Core Purple": {
+  "f": "m_cds_legacy_medium_armor_core_01__cds_legacy_armor_medium_core_01_01_08"
+ },
+ "ORC-mkV Core Violet": {
+  "f": "m_cds_legacy_medium_armor_core_01__cds_legacy_armor_medium_core_01_01_09"
+ },
+ "ORC-mkV Core White": {
+  "f": "m_cds_legacy_medium_armor_core_01__cds_legacy_armor_medium_core_01_01_10"
+ },
+ "ORC-mkV Core Grey": {
+  "f": "m_cds_legacy_medium_armor_core_01__cds_legacy_armor_medium_core_01_01_11"
+ },
+ "ORC-mkV Core Black": {
+  "f": "m_cds_legacy_medium_armor_core_01__cds_legacy_armor_medium_core_01_01_12"
+ },
+ "ORC-mkV Core Dark Red": {
+  "f": "m_cds_legacy_medium_armor_core_01__cds_legacy_armor_medium_core_01_01_13"
+ },
+ "ORC-mkV Core Sienna": {
+  "f": "m_cds_legacy_medium_armor_core_01__cds_legacy_armor_medium_core_01_01_14"
+ },
+ "ORC-mkV Core Tan": {
+  "f": "m_cds_legacy_medium_armor_core_01__cds_legacy_armor_medium_core_01_01_15"
+ },
+ "ORC-mkV Core Dark Green": {
+  "f": "m_cds_legacy_medium_armor_core_01__cds_legacy_armor_medium_core_01_01_16"
+ },
+ "ORC-mkV Core Aqua": {
+  "f": "m_cds_legacy_medium_armor_core_01__cds_legacy_armor_medium_core_01_01_17"
+ },
+ "ORC-mkV Core Twilight": {
+  "f": "m_cds_legacy_medium_armor_core_01__cds_legacy_armor_medium_core_01_01_18"
+ },
+ "ORC-mkV Core Imperial": {
+  "f": "m_cds_legacy_medium_armor_core_01__cds_legacy_armor_medium_core_01_01_19"
+ },
+ "ORC-mkV Core Desert": {
+  "f": "m_cds_legacy_medium_armor_core_01__cds_legacy_armor_medium_core_01_01_20"
+ },
+ "ORC-mkV Core Scorched": {
+  "f": "m_cds_legacy_medium_armor_core_01__cds_legacy_armor_medium_core_01_01_22",
+  "tmp": 1
+ },
+ "ORC-mkV Core Covalex Edition": {
+  "f": "m_cds_legacy_medium_armor_core_01__cds_legacy_armor_medium_core_01_01_covalex"
+ },
+ "ORC-mkV Core Cry-Astro Edition": {
+  "f": "m_cds_legacy_medium_armor_core_01__cds_legacy_armor_medium_core_01_01_cryastro"
+ },
+ "ORC-mkV Core Greycat Edition": {
+  "f": "m_cds_legacy_medium_armor_core_01__cds_legacy_armor_medium_core_01_01_greycat"
+ },
+ "ORC-mkV Core microTech Edition": {
+  "f": "m_cds_legacy_medium_armor_core_01__cds_legacy_armor_medium_core_01_01_microtech",
+  "tmp": 1
+ },
+ "ORC-mkV Core (Modified)": {
+  "f": "m_cds_legacy_medium_armor_core_01_9tails"
+ },
+ "ORC-mkV Core Crusader Edition": {
+  "f": "m_cds_legacy_medium_armor_core_crus01"
+ },
+ "ORC-mkV Legs": {
+  "f": "m_cds_legacy_medium_armor_legs_01"
+ },
+ "ORC-mkV Legs Red": {
+  "f": "m_cds_legacy_medium_armor_legs_01__cds_legacy_armor_medium_legs_01_01_02"
+ },
+ "ORC-mkV Legs Orange": {
+  "f": "m_cds_legacy_medium_armor_legs_01__cds_legacy_armor_medium_legs_01_01_03"
+ },
+ "ORC-mkV Legs Yellow": {
+  "f": "m_cds_legacy_medium_armor_legs_01__cds_legacy_armor_medium_legs_01_01_04"
+ },
+ "ORC-mkV Legs Green": {
+  "f": "m_cds_legacy_medium_armor_legs_01__cds_legacy_armor_medium_legs_01_01_05"
+ },
+ "ORC-mkV Legs Seagreen": {
+  "f": "m_cds_legacy_medium_armor_legs_01__cds_legacy_armor_medium_legs_01_01_06"
+ },
+ "ORC-mkV Legs Blue": {
+  "f": "m_cds_legacy_medium_armor_legs_01__cds_legacy_armor_medium_legs_01_01_07"
+ },
+ "ORC-mkV Legs Purple": {
+  "f": "m_cds_legacy_medium_armor_legs_01__cds_legacy_armor_medium_legs_01_01_08"
+ },
+ "ORC-mkV Legs Violet": {
+  "f": "m_cds_legacy_medium_armor_legs_01__cds_legacy_armor_medium_legs_01_01_09"
+ },
+ "ORC-mkV Legs White": {
+  "f": "m_cds_legacy_medium_armor_legs_01__cds_legacy_armor_medium_legs_01_01_10"
+ },
+ "ORC-mkV Legs Grey": {
+  "f": "m_cds_legacy_medium_armor_legs_01__cds_legacy_armor_medium_legs_01_01_11"
+ },
+ "ORC-mkV Legs Black": {
+  "f": "m_cds_legacy_medium_armor_legs_01__cds_legacy_armor_medium_legs_01_01_12"
+ },
+ "ORC-mkV Legs Dark Red": {
+  "f": "m_cds_legacy_medium_armor_legs_01__cds_legacy_armor_medium_legs_01_01_13"
+ },
+ "ORC-mkV Legs Sienna": {
+  "f": "m_cds_legacy_medium_armor_legs_01__cds_legacy_armor_medium_legs_01_01_14"
+ },
+ "ORC-mkV Legs Tan": {
+  "f": "m_cds_legacy_medium_armor_legs_01__cds_legacy_armor_medium_legs_01_01_15"
+ },
+ "ORC-mkV Legs Dark Green": {
+  "f": "m_cds_legacy_medium_armor_legs_01__cds_legacy_armor_medium_legs_01_01_16"
+ },
+ "ORC-mkV Legs Aqua": {
+  "f": "m_cds_legacy_medium_armor_legs_01__cds_legacy_armor_medium_legs_01_01_17"
+ },
+ "ORC-mkV Legs Twilight": {
+  "f": "m_cds_legacy_medium_armor_legs_01__cds_legacy_armor_medium_legs_01_01_18"
+ },
+ "ORC-mkV Legs Imperial": {
+  "f": "m_cds_legacy_medium_armor_legs_01__cds_legacy_armor_medium_legs_01_01_19"
+ },
+ "ORC-mkV Legs Desert": {
+  "f": "m_cds_legacy_medium_armor_legs_01__cds_legacy_armor_medium_legs_01_01_20"
+ },
+ "ORC-mkV Legs Scorched": {
+  "f": "m_cds_legacy_medium_armor_legs_01__cds_legacy_armor_medium_legs_01_01_22",
+  "tmp": 1
+ },
+ "ORC-mkV Legs Covalex Edition": {
+  "f": "m_cds_legacy_medium_armor_legs_01__cds_legacy_armor_medium_legs_01_01_covalex"
+ },
+ "ORC-mkV Legs Cry-Astro Edition": {
+  "f": "m_cds_legacy_medium_armor_legs_01__cds_legacy_armor_medium_legs_01_01_cryastro"
+ },
+ "ORC-mkV Legs Greycat Edition": {
+  "f": "m_cds_legacy_medium_armor_legs_01__cds_legacy_armor_medium_legs_01_01_greycat"
+ },
+ "ORC-mkV Legs (Modified)": {
+  "f": "m_cds_legacy_medium_armor_legs_01__cds_legacy_armor_medium_legs_01_9tails_01",
+  "tmp": 1
+ },
+ "ORC-mkV Legs Crusader Edition": {
+  "f": "m_cds_legacy_medium_armor_legs_crus01"
+ },
+ "Field Recon Suit Arms": {
+  "f": "m_cds_light_armor_01_arms"
+ },
+ "Field Recon Suit Core": {
+  "f": "m_cds_light_armor_01_core"
+ },
+ "Field Recon Suit Legs": {
+  "f": "m_cds_light_armor_01_legs"
+ },
+ "Calico Legs Tactical": {
+  "f": "m_cds_light_armor_01_legs__slaver_armor_light_legs_01_01_01"
+ },
+ "Calico Legs Desert": {
+  "f": "m_cds_light_armor_01_legs__slaver_armor_light_legs_01_01_15"
+ },
+ "FBL-8a Arms SecondWind": {
+  "f": "m_cds_light_armor_arms_02"
+ },
+ "FBL-8a Core SecondWind": {
+  "f": "m_cds_light_armor_core_02"
+ },
+ "FBL-8a Legs SecondWind": {
+  "f": "m_cds_light_armor_legs_02"
+ },
+ "ORC-mkX Arms Woodland": {
+  "f": "m_cds_medium_armor_01_arms"
+ },
+ "ORC-mkX Arms Arctic": {
+  "f": "m_cds_medium_armor_01_arms__cds_armor_medium_arms_01_01_10"
+ },
+ "ORC-mkX Arms Desert": {
+  "f": "m_cds_medium_armor_01_arms__cds_armor_medium_arms_01_01_15",
+  "tmp": 1
+ },
+ "ORC-mkX Arms Twilight": {
+  "f": "m_cds_medium_armor_01_arms__cds_armor_medium_arms_01_01_18",
+  "tmp": 1
+ },
+ "ORC-mkX Arms Autumn": {
+  "f": "m_cds_medium_armor_01_arms__cds_armor_medium_arms_01_01_20",
+  "tmp": 1
+ },
+ "ORC-mkX Arms (Modified)": {
+  "f": "m_cds_medium_armor_01_arms__cds_armor_medium_arms_01_9tails_01"
+ },
+ "ORC-mkX Arms SecondWind": {
+  "f": "m_cds_medium_armor_01_arms__cds_combat_medium_arms_01_02_01",
+  "tmp": 1
+ },
+ "ORC-mkX Core Woodland": {
+  "f": "m_cds_medium_armor_01_core"
+ },
+ "ORC-mkX Core Arctic": {
+  "f": "m_cds_medium_armor_01_core__cds_armor_medium_core_01_01_10"
+ },
+ "ORC-mkX Core Desert": {
+  "f": "m_cds_medium_armor_01_core__cds_armor_medium_core_01_01_15",
+  "tmp": 1
+ },
+ "ORC-mkX Core Twilight": {
+  "f": "m_cds_medium_armor_01_core__cds_armor_medium_core_01_01_18",
+  "tmp": 1
+ },
+ "ORC-mkX Core Autumn": {
+  "f": "m_cds_medium_armor_01_core__cds_armor_medium_core_01_01_20",
+  "tmp": 1
+ },
+ "ORC-mkX Core SecondWind": {
+  "f": "m_cds_medium_armor_01_core__cds_combat_medium_core_01_02_01",
+  "tmp": 1
+ },
+ "ORC-mkX Legs Woodland": {
+  "f": "m_cds_medium_armor_01_legs"
+ },
+ "ORC-mkX Legs Arctic": {
+  "f": "m_cds_medium_armor_01_legs__cds_armor_medium_legs_01_01_10"
+ },
+ "ORC-mkX Legs Desert": {
+  "f": "m_cds_medium_armor_01_legs__cds_armor_medium_legs_01_01_15",
+  "tmp": 1
+ },
+ "ORC-mkX Legs Twilight": {
+  "f": "m_cds_medium_armor_01_legs__cds_armor_medium_legs_01_01_18",
+  "tmp": 1
+ },
+ "ORC-mkX Legs Autumn": {
+  "f": "m_cds_medium_armor_01_legs__cds_armor_medium_legs_01_01_20",
+  "tmp": 1
+ },
+ "ORC-mkX Legs SecondWind": {
+  "f": "m_cds_medium_armor_01_legs__cds_combat_medium_legs_01_02_01",
+  "tmp": 1
+ },
+ "DustUp Legs Tactical": {
+  "f": "m_cds_medium_armor_01_legs__slaver_armor_medium_legs_01_01_01"
+ },
+ "DustUp Legs Desert (v1)": {
+  "f": "m_cds_medium_armor_01_legs__slaver_armor_medium_legs_01_01_13"
+ },
+ "DustUp Legs Desert (v2)": {
+  "f": "m_cds_medium_armor_01_legs__slaver_armor_medium_legs_01_01_15"
+ },
+ "TCS-4 Undersuit": {
+  "f": "m_cds_undersuit_armor_01"
+ },
+ "FBL-8u Undersuit SecondWind": {
+  "f": "m_cds_undersuit_armor_01__cds_undersuit_01_02_02"
+ },
+ "A23 Flight Helmet Woodland": {
+  "f": "m_cds_undersuit_helmet_01_prop"
+ },
+ "BUL-H4 Armor": {
+  "f": "superheavy_suit_01"
+ },
+ "BUL-H4 Armor Snow Camo": {
+  "f": "superheavy_suit_01_03"
+ },
+ "Badami Helmet": {
+  "f": "m_clda_combat_light_helmet"
+ },
+ "Novikov Helmet": {
+  "f": "m_clda_env_heavy_helmet_01"
+ },
+ "Novikov Exploration Suit": {
+  "f": "m_clda_env_heavy_suit_01"
+ },
+ "Levin Undersuit (Refurbished)": {
+  "f": "m_clda_undersuit_01"
+ },
+ "Markanda Undersuit (Refurbished)": {
+  "f": "m_clda_undersuit_armor_02"
+ },
+ "Pembroke Helmet": {
+  "f": "m_clda_utility_heavy_helmet_01"
+ },
+ "Siebe Helmet": {
+  "f": "m_clda_utility_heavy_helmet_03"
+ },
+ "Stirling Exploration Helmet": {
+  "f": "m_clda_utility_heavy_helmet_04"
+ },
+ "Pembroke Exploration Suit": {
+  "f": "m_clda_utility_heavy_suit_01"
+ },
+ "Stirling Exploration Suit": {
+  "f": "m_clda_utility_heavy_suit_03"
+ },
+ "The Butcher Helmet": {
+  "f": "doom_armor_medium_helmet_02_01_01"
+ },
+ "Strata Helmet Levski Edition": {
+  "f": "fta_medium_helmet_01_14_01"
+ },
+ "Strata Helmet Shooting Star": {
+  "f": "m_fta_medium_helmet_01_prop"
+ },
+ "Strata Helmet Amber": {
+  "f": "m_fta_medium_helmet_01_prop__fta_medium_helmet_01_01_03"
+ },
+ "Strata Helmet": {
+  "f": "m_fta_medium_helmet_01_prop__fta_medium_helmet_01_01_05"
+ },
+ "Strata Helmet Neptune": {
+  "f": "m_fta_medium_helmet_01_prop__fta_medium_helmet_01_01_07"
+ },
+ "Strata Helmet Lodestar": {
+  "f": "m_fta_medium_helmet_01_prop__fta_medium_helmet_01_01_12"
+ },
+ "Strata Helmet Onyx": {
+  "f": "m_fta_medium_helmet_01_prop__fta_medium_helmet_01_01_13"
+ },
+ "Strata Helmet Calico": {
+  "f": "m_fta_medium_helmet_01_prop__fta_medium_helmet_01_01_15"
+ },
+ "Strata Helmet Shire": {
+  "f": "m_fta_medium_helmet_01_prop__fta_medium_helmet_01_01_16"
+ },
+ "Strata Helmet Piston": {
+  "f": "m_fta_medium_helmet_01_prop__fta_medium_helmet_01_01_18"
+ },
+ "Aril Helmet": {
+  "f": "grin_utility_medium_01"
+ },
+ "Aril Arms": {
+  "f": "m_grin_utility_medium_arms_01"
+ },
+ "Strata Arms": {
+  "f": "m_grin_utility_medium_arms_02"
+ },
+ "Strata Arms Amber": {
+  "f": "m_grin_utility_medium_arms_02__grin_utility_medium_arms_02_01_03"
+ },
+ "Strata Arms Neptune": {
+  "f": "m_grin_utility_medium_arms_02__grin_utility_medium_arms_02_01_07"
+ },
+ "Strata Arms Lodestar": {
+  "f": "m_grin_utility_medium_arms_02__grin_utility_medium_arms_02_01_12"
+ },
+ "Strata Arms Shire": {
+  "f": "m_grin_utility_medium_arms_02__grin_utility_medium_arms_02_01_16"
+ },
+ "Strata Arms Levski Edition": {
+  "f": "m_grin_utility_medium_arms_03"
+ },
+ "Aril Core": {
+  "f": "m_grin_utility_medium_core_01"
+ },
+ "Strata Core": {
+  "f": "m_grin_utility_medium_core_02"
+ },
+ "Strata Core Amber": {
+  "f": "m_grin_utility_medium_core_02__grin_utility_medium_core_02_01_03"
+ },
+ "Strata Core Neptune": {
+  "f": "m_grin_utility_medium_core_02__grin_utility_medium_core_02_01_07"
+ },
+ "Strata Core Lodestar": {
+  "f": "m_grin_utility_medium_core_02__grin_utility_medium_core_02_01_12"
+ },
+ "Strata Core Shire": {
+  "f": "m_grin_utility_medium_core_02__grin_utility_medium_core_02_01_16"
+ },
+ "Strata Core Levski Edition": {
+  "f": "m_grin_utility_medium_core_03"
+ },
+ "Aril Legs": {
+  "f": "m_grin_utility_medium_legs_01"
+ },
+ "Strata Legs": {
+  "f": "m_grin_utility_medium_legs_02"
+ },
+ "Strata Legs Amber": {
+  "f": "m_grin_utility_medium_legs_02__grin_utility_medium_legs_02_01_03"
+ },
+ "Strata Legs Neptune": {
+  "f": "m_grin_utility_medium_legs_02__grin_utility_medium_legs_02_01_07"
+ },
+ "Strata Legs Lodestar": {
+  "f": "m_grin_utility_medium_legs_02__grin_utility_medium_legs_02_01_12"
+ },
+ "Strata Legs Shire": {
+  "f": "m_grin_utility_medium_legs_02__grin_utility_medium_legs_02_01_16"
+ },
+ "Strata Legs Levski Edition": {
+  "f": "m_grin_utility_medium_legs_03"
+ },
+ "Deep-Space Undersuit": {
+  "f": "m_gys_undersuit_01"
+ },
+ "Lamont Undersuit": {
+  "f": "m_hdtc_undersuit_01"
+ },
+ "Geist Armor Helmet Snow Camo": {
+  "f": "kap_combat_light_helmet_02_02_01"
+ },
+ "Monolith Armor Arms": {
+  "f": "m_kap_combat_heavy_arms_01"
+ },
+ "Monolith Armor Arms Shadowflux": {
+  "f": "m_kap_combat_heavy_arms_01__kap_combat_heavy_arms_01_04_01",
+  "tmp": 1
+ },
+ "Monde Arms": {
+  "f": "m_kap_combat_heavy_arms_02"
+ },
+ "Monde Arms Hemlock Camo": {
+  "f": "m_kap_combat_heavy_arms_02__kap_combat_heavy_arms_02_04_01",
+  "tmp": 1
+ },
+ "Monde Arms Daimyo": {
+  "f": "m_kap_combat_heavy_arms_02__kap_combat_heavy_arms_02_05_01",
+  "tmp": 1
+ },
+ "Monde Arms Crimson Camo": {
+  "f": "m_kap_combat_heavy_arms_02__kap_combat_heavy_arms_02_06_01"
+ },
+ "Monde Arms Delta Camo": {
+  "f": "m_kap_combat_heavy_arms_02__kap_combat_heavy_arms_02_07_01"
+ },
+ "Monde Arms Hiro": {
+  "f": "m_kap_combat_heavy_arms_02__kap_combat_heavy_arms_02_08_01",
+  "tmp": 1
+ },
+ "Monde Arms Purgatory Camo": {
+  "f": "m_kap_combat_heavy_arms_02__kap_combat_heavy_arms_02_09_01"
+ },
+ "Monolith Armor Core": {
+  "f": "m_kap_combat_heavy_core_01"
+ },
+ "Monolith Armor Core Shadowflux": {
+  "f": "m_kap_combat_heavy_core_01__kap_combat_heavy_core_01_04_01",
+  "tmp": 1
+ },
+ "Monde Core": {
+  "f": "m_kap_combat_heavy_core_02"
+ },
+ "Monde Core Hemlock Camo": {
+  "f": "m_kap_combat_heavy_core_02__kap_combat_heavy_core_02_04_01",
+  "tmp": 1
+ },
+ "Monde Core Daimyo": {
+  "f": "m_kap_combat_heavy_core_02__kap_combat_heavy_core_02_05_01",
+  "tmp": 1
+ },
+ "Monde Core Crimson Camo": {
+  "f": "m_kap_combat_heavy_core_02__kap_combat_heavy_core_02_06_01"
+ },
+ "Monde Core Delta Camo": {
+  "f": "m_kap_combat_heavy_core_02__kap_combat_heavy_core_02_07_01"
+ },
+ "Monde Core Hiro": {
+  "f": "m_kap_combat_heavy_core_02__kap_combat_heavy_core_02_08_01",
+  "tmp": 1
+ },
+ "Monde Core Purgatory Camo": {
+  "f": "m_kap_combat_heavy_core_02__kap_combat_heavy_core_02_09_01"
+ },
+ "Monolith Helmet": {
+  "f": "m_kap_combat_heavy_helmet_01"
+ },
+ "Monolith Helmet Shadowflux": {
+  "f": "m_kap_combat_heavy_helmet_01__kap_combat_heavy_helmet_01_04_01",
+  "tmp": 1
+ },
+ "Monde Helmet": {
+  "f": "m_kap_combat_heavy_helmet_02"
+ },
+ "Monde Helmet Purgatory Camo": {
+  "f": "m_kap_combat_heavy_helmet_02__kap_combat_heavy_helmet_02_09_01"
+ },
+ "Monde Helmet Hemlock Camo": {
+  "f": "m_kap_combat_heavy_helmet_02_04"
+ },
+ "Monde Helmet Daimyo": {
+  "f": "m_kap_combat_heavy_helmet_02_05"
+ },
+ "Monde Helmet Crimson Camo": {
+  "f": "m_kap_combat_heavy_helmet_02_06"
+ },
+ "Monde Helmet Delta Camo": {
+  "f": "m_kap_combat_heavy_helmet_02_07"
+ },
+ "Monde Helmet Hiro": {
+  "f": "m_kap_combat_heavy_helmet_02_08"
+ },
+ "Monolith Armor Legs": {
+  "f": "m_kap_combat_heavy_legs_01"
+ },
+ "Monolith Armor Legs Shadowflux": {
+  "f": "m_kap_combat_heavy_legs_01__kap_combat_heavy_legs_01_04_01",
+  "tmp": 1
+ },
+ "Monde Legs": {
+  "f": "m_kap_combat_heavy_legs_02"
+ },
+ "Monde Legs Hemlock Camo": {
+  "f": "m_kap_combat_heavy_legs_02__kap_combat_heavy_legs_02_04_01",
+  "tmp": 1
+ },
+ "Monde Legs Daimyo": {
+  "f": "m_kap_combat_heavy_legs_02__kap_combat_heavy_legs_02_05_01",
+  "tmp": 1
+ },
+ "Monde Legs Crimson Camo": {
+  "f": "m_kap_combat_heavy_legs_02__kap_combat_heavy_legs_02_06_01"
+ },
+ "Monde Legs Delta Camo": {
+  "f": "m_kap_combat_heavy_legs_02__kap_combat_heavy_legs_02_07_01"
+ },
+ "Monde Legs Hiro": {
+  "f": "m_kap_combat_heavy_legs_02__kap_combat_heavy_legs_02_08_01",
+  "tmp": 1
+ },
+ "Monde Legs Purgatory Camo": {
+  "f": "m_kap_combat_heavy_legs_02__kap_combat_heavy_legs_02_09_01"
+ },
+ "Geist Armor Arms": {
+  "f": "m_kap_combat_light_arms_01"
+ },
+ "Geist Armor Arms Rogue": {
+  "f": "m_kap_combat_light_arms_01__kap_combat_light_arms_01_01_02"
+ },
+ "Geist Armor Arms Whiteout": {
+  "f": "m_kap_combat_light_arms_01__kap_combat_light_arms_01_01_10"
+ },
+ "Geist Armor Arms Desert": {
+  "f": "m_kap_combat_light_arms_01__kap_combat_light_arms_01_01_15"
+ },
+ "Geist Armor Arms Forest": {
+  "f": "m_kap_combat_light_arms_01__kap_combat_light_arms_01_01_16"
+ },
+ "Geist Armor Arms ASD Edition": {
+  "f": "m_kap_combat_light_arms_02_01"
+ },
+ "Geist Armor Arms Snow Camo": {
+  "f": "m_kap_combat_light_arms_02_01__kap_combat_light_arms_02_02_01",
+  "tmp": 1
+ },
+ "Geist Armor Core": {
+  "f": "m_kap_combat_light_core_01"
+ },
+ "Geist Armor Core Rogue": {
+  "f": "m_kap_combat_light_core_01__kap_combat_light_core_01_01_02"
+ },
+ "Geist Armor Core Whiteout": {
+  "f": "m_kap_combat_light_core_01__kap_combat_light_core_01_01_10"
+ },
+ "Geist Armor Core Desert": {
+  "f": "m_kap_combat_light_core_01__kap_combat_light_core_01_01_15"
+ },
+ "Geist Armor Core Forest": {
+  "f": "m_kap_combat_light_core_01__kap_combat_light_core_01_01_16"
+ },
+ "Geist Armor Core ASD Edition": {
+  "f": "m_kap_combat_light_core_02_01"
+ },
+ "Geist Armor Core Snow Camo": {
+  "f": "m_kap_combat_light_core_02_01__kap_combat_light_core_02_02_01",
+  "tmp": 1
+ },
+ "Geist Armor Helmet": {
+  "f": "m_kap_combat_light_helmet_01"
+ },
+ "Geist Armor Helmet Rogue": {
+  "f": "m_kap_combat_light_helmet_01__kap_combat_light_helmet_01_01_02"
+ },
+ "Geist Armor Helmet Whiteout": {
+  "f": "m_kap_combat_light_helmet_01__kap_combat_light_helmet_01_01_10"
+ },
+ "Geist Armor Helmet Desert": {
+  "f": "m_kap_combat_light_helmet_01__kap_combat_light_helmet_01_01_15"
+ },
+ "Geist Armor Helmet Forest": {
+  "f": "m_kap_combat_light_helmet_01__kap_combat_light_helmet_01_01_16"
+ },
+ "Geist Armor Helmet ASD Edition": {
+  "f": "m_kap_combat_light_helmet_02_01"
+ },
+ "Geist Armor Legs": {
+  "f": "m_kap_combat_light_legs_01"
+ },
+ "Geist Armor Legs Rogue": {
+  "f": "m_kap_combat_light_legs_01__kap_combat_light_legs_01_01_02"
+ },
+ "Geist Armor Legs Whiteout": {
+  "f": "m_kap_combat_light_legs_01__kap_combat_light_legs_01_01_10"
+ },
+ "Geist Armor Legs Desert": {
+  "f": "m_kap_combat_light_legs_01__kap_combat_light_legs_01_01_15"
+ },
+ "Geist Armor Legs Forest": {
+  "f": "m_kap_combat_light_legs_01__kap_combat_light_legs_01_01_16"
+ },
+ "Geist Armor Legs ASD Edition": {
+  "f": "m_kap_combat_light_legs_02_01"
+ },
+ "Geist Armor Legs Snow Camo": {
+  "f": "m_kap_combat_light_legs_02_01__kap_combat_light_legs_02_02_01",
+  "tmp": 1
+ },
+ "Manticore Helmet": {
+  "f": "ksar_combat_heavy_helmet_01"
+ },
+ "Microid Battle Suit Arms": {
+  "f": "m_ksar_light_armor_arms_01"
+ },
+ "Microid Battle Suit Core": {
+  "f": "m_ksar_light_armor_core_01"
+ },
+ "Microid Battle Suit Helmet": {
+  "f": "m_ksar_light_armor_helmet_01"
+ },
+ "Microid Battle Suit Legs": {
+  "f": "m_ksar_light_armor_legs_01"
+ },
+ "Scaleweave Undersuit": {
+  "f": "m_ksar_undersuit_armor_01"
+ },
+ "Neutrino Racing Flight Suit Mirai\\n": {
+  "f": "m_mrai_flightsuit_01_01"
+ },
+ "Neutrino Racing Flight Suit WhiteHot": {
+  "f": "m_mrai_flightsuit_01_01__mrai_flightsuit_01_07_02"
+ },
+ "Neutrino Racing Flight Suit BlackFire": {
+  "f": "m_mrai_flightsuit_01_01__mrai_flightsuit_01_07_12"
+ },
+ "Neutrino Racing Flight Suit BlueFlame": {
+  "f": "m_mrai_flightsuit_01_01__mrai_flightsuit_01_07_18"
+ },
+ "Neutrino Racing Helmet Mirai": {
+  "f": "mrai_flightsuit_helmet_01_01_01"
+ },
+ "Neutrino Racing Helmet WhiteHot": {
+  "f": "mrai_flightsuit_helmet_01_01_01__mrai_flightsuit_helmet_01_07_02"
+ },
+ "Neutrino Racing Helmet BlackFire": {
+  "f": "mrai_flightsuit_helmet_01_01_01__mrai_flightsuit_helmet_01_07_12"
+ },
+ "Neutrino Racing Helmet BlueFlame": {
+  "f": "mrai_flightsuit_helmet_01_01_01__mrai_flightsuit_helmet_01_07_18"
+ },
+ "Corbel Arms Smolder": {
+  "f": "m_omc_utility_heavy_arms_01"
+ },
+ "Corbel Arms Halcyon": {
+  "f": "m_omc_utility_heavy_arms_01__omc_utility_heavy_arms_01_01_04"
+ },
+ "Corbel Arms Mire": {
+  "f": "m_omc_utility_heavy_arms_01__omc_utility_heavy_arms_01_01_16"
+ },
+ "Corbel Arms Patina": {
+  "f": "m_omc_utility_heavy_arms_01__omc_utility_heavy_arms_01_01_17"
+ },
+ "Corbel Arms Crush": {
+  "f": "m_omc_utility_heavy_arms_01__omc_utility_heavy_arms_01_02_01"
+ },
+ "Corbel Arms Raider Camo": {
+  "f": "m_omc_utility_heavy_arms_01__omc_utility_heavy_arms_01_03_01"
+ },
+ "Corbel Core Smolder": {
+  "f": "m_omc_utility_heavy_core_01"
+ },
+ "Corbel Core Halcyon": {
+  "f": "m_omc_utility_heavy_core_01__omc_utility_heavy_core_01_01_04"
+ },
+ "Corbel Core Mire": {
+  "f": "m_omc_utility_heavy_core_01__omc_utility_heavy_core_01_01_16"
+ },
+ "Corbel Core Patina": {
+  "f": "m_omc_utility_heavy_core_01__omc_utility_heavy_core_01_01_17"
+ },
+ "Corbel Core Crush": {
+  "f": "m_omc_utility_heavy_core_01__omc_utility_heavy_core_01_02_01"
+ },
+ "Corbel Core Raider Camo": {
+  "f": "m_omc_utility_heavy_core_01__omc_utility_heavy_core_01_03_01"
+ },
+ "Corbel Helmet Smolder": {
+  "f": "m_omc_utility_heavy_helmet_01"
+ },
+ "Corbel Helmet Halcyon": {
+  "f": "m_omc_utility_heavy_helmet_01__omc_utility_heavy_helmet_01_01_04"
+ },
+ "Corbel Helmet Mire": {
+  "f": "m_omc_utility_heavy_helmet_01__omc_utility_heavy_helmet_01_01_16"
+ },
+ "Corbel Helmet Patina": {
+  "f": "m_omc_utility_heavy_helmet_01__omc_utility_heavy_helmet_01_01_17"
+ },
+ "Corbel Helmet Raider Camo": {
+  "f": "m_omc_utility_heavy_helmet_01__omc_utility_heavy_helmet_01_03_01"
+ },
+ "Corbel Helmet Crush": {
+  "f": "m_omc_utility_heavy_helmet_01_02"
+ },
+ "Corbel Legs Smolder": {
+  "f": "m_omc_utility_heavy_legs_01"
+ },
+ "Corbel Legs Halcyon": {
+  "f": "m_omc_utility_heavy_legs_01__omc_utility_heavy_legs_01_01_04"
+ },
+ "Corbel Legs Mire": {
+  "f": "m_omc_utility_heavy_legs_01__omc_utility_heavy_legs_01_01_16"
+ },
+ "Corbel Legs Patina": {
+  "f": "m_omc_utility_heavy_legs_01__omc_utility_heavy_legs_01_01_17"
+ },
+ "Corbel Legs Crush": {
+  "f": "m_omc_utility_heavy_legs_01__omc_utility_heavy_legs_01_02_01"
+ },
+ "Corbel Legs Raider Camo": {
+  "f": "m_omc_utility_heavy_legs_01__omc_utility_heavy_legs_01_03_01"
+ },
+ "Citadel Arms Base": {
+  "f": "m_outlaw_legacy_heavy_armor_arm_01"
+ },
+ "Citadel Arms Dark Red": {
+  "f": "m_outlaw_legacy_heavy_armor_arm_01__outlaw_legacy_armor_heavy_arms_01_01_13"
+ },
+ "Citadel Arms (Modified)": {
+  "f": "m_outlaw_legacy_heavy_armor_arm_01_9tails"
+ },
+ "Citadel Core Base": {
+  "f": "m_outlaw_legacy_heavy_armor_core_01"
+ },
+ "Citadel Core Dark Red": {
+  "f": "m_outlaw_legacy_heavy_armor_core_01__outlaw_legacy_armor_heavy_core_01_01_13"
+ },
+ "Citadel Core (Modified)": {
+  "f": "m_outlaw_legacy_heavy_armor_core_01_9tails"
+ },
+ "Citadel Legs Base": {
+  "f": "m_outlaw_legacy_heavy_armor_pants_01"
+ },
+ "Citadel Legs Dark Red": {
+  "f": "m_outlaw_legacy_heavy_armor_pants_01__outlaw_legacy_armor_heavy_legs_01_01_13"
+ },
+ "Lynx Arms": {
+  "f": "m_outlaw_legacy_light_arms_01"
+ },
+ "Lynx Arms Cold Steel": {
+  "f": "m_outlaw_legacy_light_arms_01__outlaw_legacy_armor_light_arms_01_01_11"
+ },
+ "Lynx Core": {
+  "f": "m_outlaw_legacy_light_core_01"
+ },
+ "Lynx Core Cold Steel": {
+  "f": "m_outlaw_legacy_light_core_01__outlaw_legacy_armor_light_core_01_01_11"
+ },
+ "Oracle Helmet": {
+  "f": "m_outlaw_legacy_light_helmet_01"
+ },
+ "Oracle Helmet Cold Steel": {
+  "f": "m_outlaw_legacy_light_helmet_01__outlaw_legacy_armor_light_helmet_01_01_11"
+ },
+ "Lynx Legs": {
+  "f": "m_outlaw_legacy_light_legs_01"
+ },
+ "Lynx Legs Cold Steel": {
+  "f": "m_outlaw_legacy_light_legs_01__outlaw_legacy_armor_light_legs_01_01_11"
+ },
+ "Inquisitor Arms Base": {
+  "f": "m_outlaw_legacy_medium_armor_arms_01"
+ },
+ "Inquisitor Arms Red": {
+  "f": "m_outlaw_legacy_medium_armor_arms_01__outlaw_legacy_armor_medium_arms_01_01_02"
+ },
+ "Inquisitor Arms Orange": {
+  "f": "m_outlaw_legacy_medium_armor_arms_01__outlaw_legacy_armor_medium_arms_01_01_03"
+ },
+ "Inquisitor Arms Yellow": {
+  "f": "m_outlaw_legacy_medium_armor_arms_01__outlaw_legacy_armor_medium_arms_01_01_04"
+ },
+ "Inquisitor Arms Green": {
+  "f": "m_outlaw_legacy_medium_armor_arms_01__outlaw_legacy_armor_medium_arms_01_01_05"
+ },
+ "Inquisitor Arms Seagreen": {
+  "f": "m_outlaw_legacy_medium_armor_arms_01__outlaw_legacy_armor_medium_arms_01_01_06"
+ },
+ "Inquisitor Arms Blue": {
+  "f": "m_outlaw_legacy_medium_armor_arms_01__outlaw_legacy_armor_medium_arms_01_01_07"
+ },
+ "Inquisitor Arms Purple": {
+  "f": "m_outlaw_legacy_medium_armor_arms_01__outlaw_legacy_armor_medium_arms_01_01_08"
+ },
+ "Inquisitor Arms Violet": {
+  "f": "m_outlaw_legacy_medium_armor_arms_01__outlaw_legacy_armor_medium_arms_01_01_09"
+ },
+ "Inquisitor Arms White": {
+  "f": "m_outlaw_legacy_medium_armor_arms_01__outlaw_legacy_armor_medium_arms_01_01_10"
+ },
+ "Inquisitor Arms Grey": {
+  "f": "m_outlaw_legacy_medium_armor_arms_01__outlaw_legacy_armor_medium_arms_01_01_11"
+ },
+ "Inquisitor Arms Black": {
+  "f": "m_outlaw_legacy_medium_armor_arms_01__outlaw_legacy_armor_medium_arms_01_01_12"
+ },
+ "Inquisitor Arms Dark Red": {
+  "f": "m_outlaw_legacy_medium_armor_arms_01__outlaw_legacy_armor_medium_arms_01_01_13"
+ },
+ "Inquisitor Arms Sienna": {
+  "f": "m_outlaw_legacy_medium_armor_arms_01__outlaw_legacy_armor_medium_arms_01_01_14"
+ },
+ "Inquisitor Arms Tan": {
+  "f": "m_outlaw_legacy_medium_armor_arms_01__outlaw_legacy_armor_medium_arms_01_01_15"
+ },
+ "Inquisitor Arms Dark Green": {
+  "f": "m_outlaw_legacy_medium_armor_arms_01__outlaw_legacy_armor_medium_arms_01_01_16"
+ },
+ "Inquisitor Arms Aqua": {
+  "f": "m_outlaw_legacy_medium_armor_arms_01__outlaw_legacy_armor_medium_arms_01_01_17"
+ },
+ "Inquisitor Arms Twilight": {
+  "f": "m_outlaw_legacy_medium_armor_arms_01__outlaw_legacy_armor_medium_arms_01_01_18"
+ },
+ "Inquisitor Arms Imperial": {
+  "f": "m_outlaw_legacy_medium_armor_arms_01__outlaw_legacy_armor_medium_arms_01_01_19"
+ },
+ "Inquisitor Arms Olive": {
+  "f": "m_outlaw_legacy_medium_armor_arms_01__outlaw_legacy_armor_medium_arms_01_01_20"
+ },
+ "Inquisitor Core": {
+  "f": "m_outlaw_legacy_medium_armor_core_01"
+ },
+ "Inquisitor Core Red": {
+  "f": "m_outlaw_legacy_medium_armor_core_01__outlaw_legacy_armor_medium_core_01_01_02"
+ },
+ "Inquisitor Core Orange": {
+  "f": "m_outlaw_legacy_medium_armor_core_01__outlaw_legacy_armor_medium_core_01_01_03"
+ },
+ "Inquisitor Core Yellow": {
+  "f": "m_outlaw_legacy_medium_armor_core_01__outlaw_legacy_armor_medium_core_01_01_04"
+ },
+ "Inquisitor Core Green": {
+  "f": "m_outlaw_legacy_medium_armor_core_01__outlaw_legacy_armor_medium_core_01_01_05"
+ },
+ "Inquisitor Core Seagreen": {
+  "f": "m_outlaw_legacy_medium_armor_core_01__outlaw_legacy_armor_medium_core_01_01_06"
+ },
+ "Inquisitor Core Blue": {
+  "f": "m_outlaw_legacy_medium_armor_core_01__outlaw_legacy_armor_medium_core_01_01_07"
+ },
+ "Inquisitor Core Purple": {
+  "f": "m_outlaw_legacy_medium_armor_core_01__outlaw_legacy_armor_medium_core_01_01_08"
+ },
+ "Inquisitor Core Violet": {
+  "f": "m_outlaw_legacy_medium_armor_core_01__outlaw_legacy_armor_medium_core_01_01_09"
+ },
+ "Inquisitor Core White": {
+  "f": "m_outlaw_legacy_medium_armor_core_01__outlaw_legacy_armor_medium_core_01_01_10"
+ },
+ "Inquisitor Core Grey": {
+  "f": "m_outlaw_legacy_medium_armor_core_01__outlaw_legacy_armor_medium_core_01_01_11"
+ },
+ "Inquisitor Core Black": {
+  "f": "m_outlaw_legacy_medium_armor_core_01__outlaw_legacy_armor_medium_core_01_01_12"
+ },
+ "Inquisitor Core Dark Red": {
+  "f": "m_outlaw_legacy_medium_armor_core_01__outlaw_legacy_armor_medium_core_01_01_13"
+ },
+ "Inquisitor Core Sienna": {
+  "f": "m_outlaw_legacy_medium_armor_core_01__outlaw_legacy_armor_medium_core_01_01_14"
+ },
+ "Inquisitor Core Tan": {
+  "f": "m_outlaw_legacy_medium_armor_core_01__outlaw_legacy_armor_medium_core_01_01_15"
+ },
+ "Inquisitor Core Dark Green": {
+  "f": "m_outlaw_legacy_medium_armor_core_01__outlaw_legacy_armor_medium_core_01_01_16"
+ },
+ "Inquisitor Core Aqua": {
+  "f": "m_outlaw_legacy_medium_armor_core_01__outlaw_legacy_armor_medium_core_01_01_17"
+ },
+ "Inquisitor Core Twilight": {
+  "f": "m_outlaw_legacy_medium_armor_core_01__outlaw_legacy_armor_medium_core_01_01_18"
+ },
+ "Inquisitor Core Imperial": {
+  "f": "m_outlaw_legacy_medium_armor_core_01__outlaw_legacy_armor_medium_core_01_01_19"
+ },
+ "Inquisitor Core Olive (v1)": {
+  "f": "m_outlaw_legacy_medium_armor_core_01__outlaw_legacy_armor_medium_core_01_01_20"
+ },
+ "Inquisitor Core Olive (v2)": {
+  "f": "m_outlaw_legacy_medium_armor_core_01__outlaw_legacy_armor_medium_core_01_01_21",
+  "tmp": 1
+ },
+ "Inquisitor Legs Base": {
+  "f": "m_outlaw_legacy_medium_armor_legs_01"
+ },
+ "Inquisitor Legs Red": {
+  "f": "m_outlaw_legacy_medium_armor_legs_01__outlaw_legacy_armor_medium_legs_01_01_02"
+ },
+ "Inquisitor Legs Orange": {
+  "f": "m_outlaw_legacy_medium_armor_legs_01__outlaw_legacy_armor_medium_legs_01_01_03"
+ },
+ "Inquisitor Legs Yellow": {
+  "f": "m_outlaw_legacy_medium_armor_legs_01__outlaw_legacy_armor_medium_legs_01_01_04"
+ },
+ "Inquisitor Legs Green": {
+  "f": "m_outlaw_legacy_medium_armor_legs_01__outlaw_legacy_armor_medium_legs_01_01_05"
+ },
+ "Inquisitor Legs Seagreen": {
+  "f": "m_outlaw_legacy_medium_armor_legs_01__outlaw_legacy_armor_medium_legs_01_01_06"
+ },
+ "Inquisitor Legs Blue": {
+  "f": "m_outlaw_legacy_medium_armor_legs_01__outlaw_legacy_armor_medium_legs_01_01_07"
+ },
+ "Inquisitor Legs Purple": {
+  "f": "m_outlaw_legacy_medium_armor_legs_01__outlaw_legacy_armor_medium_legs_01_01_08"
+ },
+ "Inquisitor Legs Violet": {
+  "f": "m_outlaw_legacy_medium_armor_legs_01__outlaw_legacy_armor_medium_legs_01_01_09"
+ },
+ "Inquisitor Legs White": {
+  "f": "m_outlaw_legacy_medium_armor_legs_01__outlaw_legacy_armor_medium_legs_01_01_10"
+ },
+ "Inquisitor Legs Grey": {
+  "f": "m_outlaw_legacy_medium_armor_legs_01__outlaw_legacy_armor_medium_legs_01_01_11"
+ },
+ "Inquisitor Legs Black": {
+  "f": "m_outlaw_legacy_medium_armor_legs_01__outlaw_legacy_armor_medium_legs_01_01_12"
+ },
+ "Inquisitor Legs Dark Red": {
+  "f": "m_outlaw_legacy_medium_armor_legs_01__outlaw_legacy_armor_medium_legs_01_01_13"
+ },
+ "Inquisitor Legs Sienna": {
+  "f": "m_outlaw_legacy_medium_armor_legs_01__outlaw_legacy_armor_medium_legs_01_01_14"
+ },
+ "Inquisitor Legs Tan": {
+  "f": "m_outlaw_legacy_medium_armor_legs_01__outlaw_legacy_armor_medium_legs_01_01_15"
+ },
+ "Inquisitor Legs Dark Green": {
+  "f": "m_outlaw_legacy_medium_armor_legs_01__outlaw_legacy_armor_medium_legs_01_01_16"
+ },
+ "Inquisitor Legs Aqua": {
+  "f": "m_outlaw_legacy_medium_armor_legs_01__outlaw_legacy_armor_medium_legs_01_01_17"
+ },
+ "Inquisitor Legs Twilight": {
+  "f": "m_outlaw_legacy_medium_armor_legs_01__outlaw_legacy_armor_medium_legs_01_01_18"
+ },
+ "Inquisitor Legs Imperial": {
+  "f": "m_outlaw_legacy_medium_armor_legs_01__outlaw_legacy_armor_medium_legs_01_01_19"
+ },
+ "Inquisitor Legs Olive": {
+  "f": "m_outlaw_legacy_medium_armor_legs_01__outlaw_legacy_armor_medium_legs_01_01_20"
+ },
+ "Inquisitor Legs Scorched": {
+  "f": "m_outlaw_legacy_medium_armor_legs_01__outlaw_legacy_armor_medium_legs_01_01_21",
+  "tmp": 1
+ },
+ "Fortifier Helmet Base": {
+  "f": "outlaw_legacy_armor_heavy_helmet_01_01_01"
+ },
+ "Fortifier Helmet Dark Red": {
+  "f": "outlaw_legacy_armor_heavy_helmet_01_01_13"
+ },
+ "Morningstar Helmet Icefall": {
+  "f": "outlaw_legacy_medium_armor_helmet_01_02_01"
+ },
+ "Sabine Undersuit": {
+  "f": "m_qrt_mantis_undersuit_01"
+ },
+ "Calva Racing Helmet": {
+  "f": "qrt_mantis_undersuit_helmet_01_01_01"
+ },
+ "Testudo Arms": {
+  "f": "m_qrt_combat_medium_arms_01"
+ },
+ "Testudo Arms Combustion": {
+  "f": "m_qrt_combat_medium_arms_01__qrt_combat_medium_arms_01_01_02"
+ },
+ "Testudo Arms Nightveil": {
+  "f": "m_qrt_combat_medium_arms_01__qrt_combat_medium_arms_01_01_10"
+ },
+ "Testudo Arms Earthshake": {
+  "f": "m_qrt_combat_medium_arms_01__qrt_combat_medium_arms_01_01_15"
+ },
+ "Testudo Arms Turfwar": {
+  "f": "m_qrt_combat_medium_arms_01__qrt_combat_medium_arms_01_01_16"
+ },
+ "Testudo Arms Purgatory Camo": {
+  "f": "m_qrt_combat_medium_arms_01__qrt_combat_medium_arms_01_02_01"
+ },
+ "Testudo Arms Clanguard": {
+  "f": "m_qrt_combat_medium_arms_02"
+ },
+ "Testudo Core": {
+  "f": "m_qrt_combat_medium_core_01"
+ },
+ "Testudo Core Combustion": {
+  "f": "m_qrt_combat_medium_core_01__qrt_combat_medium_core_01_01_02"
+ },
+ "Testudo Core Nightveil": {
+  "f": "m_qrt_combat_medium_core_01__qrt_combat_medium_core_01_01_10"
+ },
+ "Testudo Core Earthshake": {
+  "f": "m_qrt_combat_medium_core_01__qrt_combat_medium_core_01_01_15"
+ },
+ "Testudo Core Turfwar": {
+  "f": "m_qrt_combat_medium_core_01__qrt_combat_medium_core_01_01_16"
+ },
+ "Testudo Core Purgatory Camo": {
+  "f": "m_qrt_combat_medium_core_01__qrt_combat_medium_core_01_02_01"
+ },
+ "Testudo Core Clanguard": {
+  "f": "m_qrt_combat_medium_core_02"
+ },
+ "Testudo Helmet": {
+  "f": "m_qrt_combat_medium_helmet_01"
+ },
+ "Testudo Helmet Combustion": {
+  "f": "m_qrt_combat_medium_helmet_01__qrt_combat_medium_helmet_01_01_02"
+ },
+ "Testudo Helmet Nightveil": {
+  "f": "m_qrt_combat_medium_helmet_01__qrt_combat_medium_helmet_01_01_10"
+ },
+ "Testudo Helmet Earthshake": {
+  "f": "m_qrt_combat_medium_helmet_01__qrt_combat_medium_helmet_01_01_15"
+ },
+ "Testudo Helmet Turfwar": {
+  "f": "m_qrt_combat_medium_helmet_01__qrt_combat_medium_helmet_01_01_16"
+ },
+ "Testudo Helmet Purgatory Camo": {
+  "f": "m_qrt_combat_medium_helmet_01__qrt_combat_medium_helmet_01_02_01"
+ },
+ "Testudo Helmet Clanguard": {
+  "f": "m_qrt_combat_medium_helmet_02"
+ },
+ "Testudo Legs": {
+  "f": "m_qrt_combat_medium_legs_01"
+ },
+ "Testudo Legs Combustion": {
+  "f": "m_qrt_combat_medium_legs_01__qrt_combat_medium_legs_01_01_02"
+ },
+ "Testudo Legs Nightveil": {
+  "f": "m_qrt_combat_medium_legs_01__qrt_combat_medium_legs_01_01_10"
+ },
+ "Testudo Legs Earthshake": {
+  "f": "m_qrt_combat_medium_legs_01__qrt_combat_medium_legs_01_01_15"
+ },
+ "Testudo Legs Turfwar": {
+  "f": "m_qrt_combat_medium_legs_01__qrt_combat_medium_legs_01_01_16"
+ },
+ "Testudo Legs Purgatory Camo": {
+  "f": "m_qrt_combat_medium_legs_01__qrt_combat_medium_legs_01_02_01"
+ },
+ "Testudo Legs Clanguard": {
+  "f": "m_qrt_combat_medium_legs_02"
+ },
+ "Antium Arms": {
+  "f": "m_qrt_specialist_heavy_arms_01"
+ },
+ "Antium Arms Storm": {
+  "f": "m_qrt_specialist_heavy_arms_01__qrt_specialist_heavy_arms_01_01_10"
+ },
+ "Antium Arms Jet": {
+  "f": "m_qrt_specialist_heavy_arms_01__qrt_specialist_heavy_arms_01_01_12"
+ },
+ "Antium Helmet Jet": {
+  "f": "m_qrt_specialist_heavy_arms_01__qrt_specialist_heavy_arms_01_01_13"
+ },
+ "Antium Arms Sand": {
+  "f": "m_qrt_specialist_heavy_arms_01__qrt_specialist_heavy_arms_01_01_15"
+ },
+ "Antium Arms Moss Camo": {
+  "f": "m_qrt_specialist_heavy_arms_01_02"
+ },
+ "Antium Arms Midnight Sun": {
+  "f": "m_qrt_specialist_heavy_arms_01_03"
+ },
+ "Antium Core": {
+  "f": "m_qrt_specialist_heavy_core_01"
+ },
+ "Antium Core Storm": {
+  "f": "m_qrt_specialist_heavy_core_01__qrt_specialist_heavy_core_01_01_10"
+ },
+ "Antium Core Jet (Core)": {
+  "f": "m_qrt_specialist_heavy_core_01__qrt_specialist_heavy_core_01_01_12"
+ },
+ "Antium Core Maroon": {
+  "f": "m_qrt_specialist_heavy_core_01__qrt_specialist_heavy_core_01_01_13"
+ },
+ "Antium Core Sand": {
+  "f": "m_qrt_specialist_heavy_core_01__qrt_specialist_heavy_core_01_01_15"
+ },
+ "Antium Core Moss Camo": {
+  "f": "m_qrt_specialist_heavy_core_01_02"
+ },
+ "Antium Core Midnight Sun": {
+  "f": "m_qrt_specialist_heavy_core_01_03"
+ },
+ "Antium Helmet": {
+  "f": "m_qrt_specialist_heavy_helmet_01"
+ },
+ "Antium Helmet Storm": {
+  "f": "m_qrt_specialist_heavy_helmet_01__qrt_specialist_heavy_helmet_01_01_10"
+ },
+ "Antium Core Jet (Helmet)": {
+  "f": "m_qrt_specialist_heavy_helmet_01__qrt_specialist_heavy_helmet_01_01_12"
+ },
+ "Antium Helmet Maroon": {
+  "f": "m_qrt_specialist_heavy_helmet_01__qrt_specialist_heavy_helmet_01_01_13"
+ },
+ "Antium Helmet Sand": {
+  "f": "m_qrt_specialist_heavy_helmet_01__qrt_specialist_heavy_helmet_01_01_15"
+ },
+ "Antium Helmet Moss Camo": {
+  "f": "m_qrt_specialist_heavy_helmet_01_02"
+ },
+ "Antium Helmet Midnight Sun": {
+  "f": "m_qrt_specialist_heavy_helmet_01_03"
+ },
+ "Antium Legs": {
+  "f": "m_qrt_specialist_heavy_legs_01"
+ },
+ "Antium Legs Storm": {
+  "f": "m_qrt_specialist_heavy_legs_01__qrt_specialist_heavy_legs_01_01_10"
+ },
+ "Antium Legs Jet": {
+  "f": "m_qrt_specialist_heavy_legs_01__qrt_specialist_heavy_legs_01_01_12"
+ },
+ "Antium Legs Maroon": {
+  "f": "m_qrt_specialist_heavy_legs_01__qrt_specialist_heavy_legs_01_01_13"
+ },
+ "Antium Legs Sand": {
+  "f": "m_qrt_specialist_heavy_legs_01__qrt_specialist_heavy_legs_01_01_15"
+ },
+ "Antium Legs Moss Camo": {
+  "f": "m_qrt_specialist_heavy_legs_01_02"
+ },
+ "Antium Legs Midnight Sun": {
+  "f": "m_qrt_specialist_heavy_legs_01_03"
+ },
+ "Artimex Arms": {
+  "f": "m_qrt_specialist_medium_arms_01"
+ },
+ "Artimex Arms Wildwood": {
+  "f": "m_qrt_specialist_medium_arms_01"
+ },
+ "Artimex Arms Chairman's Club": {
+  "f": "m_qrt_specialist_medium_arms_01__qrt_specialist_medium_arms_01_01_04",
+  "tmp": 1
+ },
+ "Artimex Arms Canuto": {
+  "f": "m_qrt_specialist_medium_arms_01__qrt_specialist_medium_arms_01_01_10"
+ },
+ "Artimex Arms Lodestone": {
+  "f": "m_qrt_specialist_medium_arms_01__qrt_specialist_medium_arms_01_01_15"
+ },
+ "Artimex Arms Red Alert": {
+  "f": "m_qrt_specialist_medium_arms_01__qrt_specialist_medium_arms_01_01_iae2022"
+ },
+ "Artimex Arms Starchaser": {
+  "f": "m_qrt_specialist_medium_arms_01__qrt_specialist_medium_arms_01_01_iae2024",
+  "tmp": 1
+ },
+ "Artimex Arms Elysium": {
+  "f": "m_qrt_specialist_medium_arms_01__qrt_specialist_medium_arms_01_03_01",
+  "tmp": 1
+ },
+ "Artimex Arms (Modified)": {
+  "f": "m_qrt_specialist_medium_arms_01__qrt_specialist_medium_arms_01_9tails_01"
+ },
+ "Artimex Arms Hurston Dynamics Executive Security": {
+  "f": "m_qrt_specialist_medium_arms_02"
+ },
+ "Artimex Core": {
+  "f": "m_qrt_specialist_medium_core_01"
+ },
+ "Artimex Core Chairman's Club": {
+  "f": "m_qrt_specialist_medium_core_01__qrt_specialist_medium_core_01_01_04",
+  "tmp": 1
+ },
+ "Artimex Core Canuto": {
+  "f": "m_qrt_specialist_medium_core_01__qrt_specialist_medium_core_01_01_10"
+ },
+ "Artimex Core Lodestone": {
+  "f": "m_qrt_specialist_medium_core_01__qrt_specialist_medium_core_01_01_15"
+ },
+ "Artimex Core Wildwood": {
+  "f": "m_qrt_specialist_medium_core_01__qrt_specialist_medium_core_01_01_16"
+ },
+ "Artimex Core Red Alert": {
+  "f": "m_qrt_specialist_medium_core_01__qrt_specialist_medium_core_01_01_iae2022"
+ },
+ "Artimex Core Starchaser": {
+  "f": "m_qrt_specialist_medium_core_01__qrt_specialist_medium_core_01_01_iae2024",
+  "tmp": 1
+ },
+ "Artimex Core Elysium": {
+  "f": "m_qrt_specialist_medium_core_01__qrt_specialist_medium_core_01_03_01",
+  "tmp": 1
+ },
+ "Artimex Core (Modified)": {
+  "f": "m_qrt_specialist_medium_core_01_9tails"
+ },
+ "Artimex Core Hurston Dynamics Executive Security": {
+  "f": "m_qrt_specialist_medium_core_02"
+ },
+ "Artimex Helmet": {
+  "f": "m_qrt_specialist_medium_helmet_01"
+ },
+ "Artimex Helmet Canuto": {
+  "f": "m_qrt_specialist_medium_helmet_01__qrt_specialist_medium_helmet_01_01_10"
+ },
+ "Artimex Helmet Lodestone": {
+  "f": "m_qrt_specialist_medium_helmet_01__qrt_specialist_medium_helmet_01_01_15"
+ },
+ "Artimex Helmet Wildwood": {
+  "f": "m_qrt_specialist_medium_helmet_01__qrt_specialist_medium_helmet_01_01_16"
+ },
+ "Artimex Legs": {
+  "f": "m_qrt_specialist_medium_legs_01"
+ },
+ "Artimex Legs Chairman's Club": {
+  "f": "m_qrt_specialist_medium_legs_01__qrt_specialist_medium_legs_01_01_04"
+ },
+ "Artimex Legs Canuto": {
+  "f": "m_qrt_specialist_medium_legs_01__qrt_specialist_medium_legs_01_01_10"
+ },
+ "Artimex Legs Lodestone": {
+  "f": "m_qrt_specialist_medium_legs_01__qrt_specialist_medium_legs_01_01_15"
+ },
+ "Artimex Legs Wildwood": {
+  "f": "m_qrt_specialist_medium_legs_01__qrt_specialist_medium_legs_01_01_16"
+ },
+ "Artimex Legs Red Alert": {
+  "f": "m_qrt_specialist_medium_legs_01__qrt_specialist_medium_legs_01_01_iae2022"
+ },
+ "Artimex Legs Starchaser": {
+  "f": "m_qrt_specialist_medium_legs_01__qrt_specialist_medium_legs_01_01_iae2024",
+  "tmp": 1
+ },
+ "Artimex Legs Elysium": {
+  "f": "m_qrt_specialist_medium_legs_01__qrt_specialist_medium_legs_01_03_01"
+ },
+ "Artimex Legs Hurston Dynamics Executive Security": {
+  "f": "m_qrt_specialist_medium_legs_02"
+ },
+ "Palatino Arms": {
+  "f": "m_qrt_utility_heavy_arms_01"
+ },
+ "Palatino Arms Sunstone": {
+  "f": "m_qrt_utility_heavy_arms_01__qrt_utility_heavy_arms_01_01_03"
+ },
+ "Palatino Arms Daystar": {
+  "f": "m_qrt_utility_heavy_arms_01__qrt_utility_heavy_arms_01_01_04"
+ },
+ "Palatino Arms Moonfall": {
+  "f": "m_qrt_utility_heavy_arms_01__qrt_utility_heavy_arms_01_01_10"
+ },
+ "Palatino Arms Necropolis": {
+  "f": "m_qrt_utility_heavy_arms_01__qrt_utility_heavy_arms_01_01_12"
+ },
+ "Palatino Arms Metropolis": {
+  "f": "m_qrt_utility_heavy_arms_01__qrt_utility_heavy_arms_01_01_17"
+ },
+ "Palatino Arms Raider Camo": {
+  "f": "m_qrt_utility_heavy_arms_01__qrt_utility_heavy_arms_01_04_01",
+  "tmp": 1
+ },
+ "Palatino Core": {
+  "f": "m_qrt_utility_heavy_core_01"
+ },
+ "Palatino Core Sunstone": {
+  "f": "m_qrt_utility_heavy_core_01__qrt_utility_heavy_core_01_01_03"
+ },
+ "Palatino Core Daystar": {
+  "f": "m_qrt_utility_heavy_core_01__qrt_utility_heavy_core_01_01_04"
+ },
+ "Palatino Core Moonfall": {
+  "f": "m_qrt_utility_heavy_core_01__qrt_utility_heavy_core_01_01_10"
+ },
+ "Palatino Core Necropolis": {
+  "f": "m_qrt_utility_heavy_core_01__qrt_utility_heavy_core_01_01_12"
+ },
+ "Palatino Core Metropolis": {
+  "f": "m_qrt_utility_heavy_core_01__qrt_utility_heavy_core_01_01_17"
+ },
+ "Palatino Core Raider Camo": {
+  "f": "m_qrt_utility_heavy_core_01__qrt_utility_heavy_core_01_04_01",
+  "tmp": 1
+ },
+ "Palatino Helmet": {
+  "f": "m_qrt_utility_heavy_helmet_01"
+ },
+ "Palatino Helmet Sunstone": {
+  "f": "m_qrt_utility_heavy_helmet_01__qrt_utility_heavy_helmet_01_01_03"
+ },
+ "Palatino Helmet Daystar": {
+  "f": "m_qrt_utility_heavy_helmet_01__qrt_utility_heavy_helmet_01_01_04"
+ },
+ "Palatino Helmet Moonfall": {
+  "f": "m_qrt_utility_heavy_helmet_01__qrt_utility_heavy_helmet_01_01_10"
+ },
+ "Palatino Helmet Metropolis": {
+  "f": "m_qrt_utility_heavy_helmet_01__qrt_utility_heavy_helmet_01_01_17"
+ },
+ "Palatino Helmet Raider Camo": {
+  "f": "m_qrt_utility_heavy_helmet_01__qrt_utility_heavy_helmet_01_04_01",
+  "tmp": 1
+ },
+ "Palatino Legs": {
+  "f": "m_qrt_utility_heavy_legs_01"
+ },
+ "Palatino Legs Sunstone": {
+  "f": "m_qrt_utility_heavy_legs_01__qrt_utility_heavy_legs_01_01_03"
+ },
+ "Palatino Legs Daystar": {
+  "f": "m_qrt_utility_heavy_legs_01__qrt_utility_heavy_legs_01_01_04"
+ },
+ "Palatino Legs Moonfall": {
+  "f": "m_qrt_utility_heavy_legs_01__qrt_utility_heavy_legs_01_01_10"
+ },
+ "Palatino Legs Necropolis": {
+  "f": "m_qrt_utility_heavy_legs_01__qrt_utility_heavy_legs_01_01_12"
+ },
+ "Palatino Legs Metropolis": {
+  "f": "m_qrt_utility_heavy_legs_01__qrt_utility_heavy_legs_01_01_17"
+ },
+ "Palatino Legs Raider Camo": {
+  "f": "m_qrt_utility_heavy_legs_01__qrt_utility_heavy_legs_01_04_01",
+  "tmp": 1
+ },
+ "Artimex Helmet Chairman's Club": {
+  "f": "qrt_specialist_medium_helmet_01_01_04"
+ },
+ "Artimex Helmet Red Alert": {
+  "f": "qrt_specialist_medium_helmet_01_01_iae2022"
+ },
+ "Artimex Helmet Starchaser": {
+  "f": "qrt_specialist_medium_helmet_01_01_iae2024"
+ },
+ "Artimex Helmet Elysium": {
+  "f": "qrt_specialist_medium_helmet_01_03_01"
+ },
+ "Artimex Helmet Hurston Dynamics Executive Security": {
+  "f": "qrt_specialist_medium_helmet_02_01_01"
+ },
+ "Morozov-SH Arms": {
+  "f": "m_rrs_specialist_heavy_arms_01"
+ },
+ "Morozov-SH Arms Terracotta": {
+  "f": "m_rrs_specialist_heavy_arms_01__rrs_specialist_heavy_arms_01_01_03"
+ },
+ "Morozov-SH Arms Thule": {
+  "f": "m_rrs_specialist_heavy_arms_01__rrs_specialist_heavy_arms_01_01_10"
+ },
+ "Morozov-SH Arms Aftershock": {
+  "f": "m_rrs_specialist_heavy_arms_01__rrs_specialist_heavy_arms_01_01_12"
+ },
+ "Morozov-SH Arms Snowdrift": {
+  "f": "m_rrs_specialist_heavy_arms_01__rrs_specialist_heavy_arms_01_02_01"
+ },
+ "Morozov-SH Arms (Modified)": {
+  "f": "m_rrs_specialist_heavy_arms_01_9tails"
+ },
+ "Morozov-SH Core": {
+  "f": "m_rrs_specialist_heavy_core_01"
+ },
+ "Morozov-SH Core Terracotta": {
+  "f": "m_rrs_specialist_heavy_core_01__rrs_specialist_heavy_core_01_01_03"
+ },
+ "Morozov-SH Core Thule": {
+  "f": "m_rrs_specialist_heavy_core_01__rrs_specialist_heavy_core_01_01_10"
+ },
+ "Morozov-SH Core Aftershock": {
+  "f": "m_rrs_specialist_heavy_core_01__rrs_specialist_heavy_core_01_01_12"
+ },
+ "Morozov-SH Core Snowdrift": {
+  "f": "m_rrs_specialist_heavy_core_01__rrs_specialist_heavy_core_01_02_01"
+ },
+ "Morozov-SH Core (Modified)": {
+  "f": "m_rrs_specialist_heavy_core_01_9tails"
+ },
+ "Morozov-SH Helmet": {
+  "f": "m_rrs_specialist_heavy_helmet_01"
+ },
+ "Morozov-SH Helmet Terracotta": {
+  "f": "m_rrs_specialist_heavy_helmet_01__rrs_specialist_heavy_helmet_01_01_03"
+ },
+ "Morozov-SH Helmet Thule": {
+  "f": "m_rrs_specialist_heavy_helmet_01__rrs_specialist_heavy_helmet_01_01_10"
+ },
+ "Morozov-SH Helmet Aftershock": {
+  "f": "m_rrs_specialist_heavy_helmet_01__rrs_specialist_heavy_helmet_01_01_12"
+ },
+ "Morozov-SH Helmet Snowdrift": {
+  "f": "m_rrs_specialist_heavy_helmet_01__rrs_specialist_heavy_helmet_01_02_01"
+ },
+ "Morozov-SH Legs": {
+  "f": "m_rrs_specialist_heavy_legs_01"
+ },
+ "Morozov-SH Legs Terracotta": {
+  "f": "m_rrs_specialist_heavy_legs_01__rrs_specialist_heavy_legs_01_01_03"
+ },
+ "Morozov-SH Legs Thule": {
+  "f": "m_rrs_specialist_heavy_legs_01__rrs_specialist_heavy_legs_01_01_10"
+ },
+ "Morozov-SH Legs Aftershock": {
+  "f": "m_rrs_specialist_heavy_legs_01__rrs_specialist_heavy_legs_01_01_12"
+ },
+ "Morozov-SH Legs Snowdrift": {
+  "f": "m_rrs_specialist_heavy_legs_01__rrs_specialist_heavy_legs_01_02_01"
+ },
+ "Morozov-SH Legs Scorched": {
+  "f": "m_rrs_specialist_heavy_legs_01__rrs_specialist_heavy_legs_01_02_02",
+  "tmp": 1
+ },
+ "Morozov-SH Legs (Modified)": {
+  "f": "m_rrs_specialist_heavy_legs_01_9tails"
+ },
+ "Arden-SL Arms": {
+  "f": "m_rrs_specialist_light_arms_01"
+ },
+ "Arden-SL Core": {
+  "f": "m_rrs_specialist_light_core_01"
+ },
+ "Arden-SL Helmet": {
+  "f": "m_rrs_specialist_light_helmet_01"
+ },
+ "Arden-SL Legs": {
+  "f": "m_rrs_specialist_light_legs_01"
+ },
+ "Morozov-SH Helmet Iceflow": {
+  "f": "rrs_specialist_heavy_helmet_01_03_01"
+ },
+ "Morozov-SH Helmet Scorched-X": {
+  "f": "rrs_specialist_heavy_helmet_01_05_01"
+ },
+ "MacFlex Arms": {
+  "f": "m_rsi_deckcrew_01_arms"
+ },
+ "MacFlex Core": {
+  "f": "m_rsi_deckcrew_01_core"
+ },
+ "MacFlex Legs": {
+  "f": "m_rsi_deckcrew_01_legs"
+ },
+ "Beacon Undersuit": {
+  "f": "m_rsi_deckcrew_01_undersuit"
+ },
+ "Horizon Helmet": {
+  "f": "rsi_deckcrew_helmet_01"
+ },
+ "Venture Arms": {
+  "f": "m_rsi_explorer_01_arms"
+ },
+ "Venture Core": {
+  "f": "m_rsi_explorer_01_core"
+ },
+ "Venture Legs": {
+  "f": "m_rsi_explorer_01_legs"
+ },
+ "Venture Helmet White": {
+  "f": "m_rsi_explorer_light_helmet_01"
+ },
+ "Venture Undersuit Base": {
+  "f": "m_rsi_explorer_undersuit_01"
+ },
+ "Odyssey II Undersuit Alpha": {
+  "f": "m_rsi_odyssey_undersuit_01"
+ },
+ "Odyssey II Racing Helmet Alpha": {
+  "f": "rsi_odyssey_undersuit_helmet_01_01_01"
+ },
+ "Calico Core Tactical": {
+  "f": "m_slaver_armor_light_core_01"
+ },
+ "Calico Core Desert": {
+  "f": "m_slaver_armor_light_core_01__slaver_armor_light_core_01_01_15"
+ },
+ "Defiance Arms Tactical": {
+  "f": "m_slaver_heavy_armor_01_arms"
+ },
+ "Defiance Arms Sunchaser": {
+  "f": "m_slaver_heavy_armor_01_arms__slaver_armor_heavy_arms_01_01_03"
+ },
+ "Defiance Arms Hailstorm": {
+  "f": "m_slaver_heavy_armor_01_arms__slaver_armor_heavy_arms_01_01_10"
+ },
+ "Defiance Arms Charcoal": {
+  "f": "m_slaver_heavy_armor_01_arms__slaver_armor_heavy_arms_01_01_11"
+ },
+ "Defiance Arms Firestarter": {
+  "f": "m_slaver_heavy_armor_01_arms__slaver_armor_heavy_arms_01_01_13"
+ },
+ "Defiance Arms Desert": {
+  "f": "m_slaver_heavy_armor_01_arms__slaver_armor_heavy_arms_01_01_15"
+ },
+ "Defiance Arms (Modified)": {
+  "f": "m_slaver_heavy_armor_01_arms__slaver_armor_heavy_arms_01_9tails_01",
+  "tmp": 1
+ },
+ "Defiance Core Tactical": {
+  "f": "m_slaver_heavy_armor_01_core"
+ },
+ "Defiance Core Sunchaser": {
+  "f": "m_slaver_heavy_armor_01_core__slaver_armor_heavy_core_01_01_03"
+ },
+ "Defiance Core Hailstorm": {
+  "f": "m_slaver_heavy_armor_01_core__slaver_armor_heavy_core_01_01_10"
+ },
+ "Defiance Core Charcoal": {
+  "f": "m_slaver_heavy_armor_01_core__slaver_armor_heavy_core_01_01_11"
+ },
+ "Defiance Core Firestarter": {
+  "f": "m_slaver_heavy_armor_01_core__slaver_armor_heavy_core_01_01_13"
+ },
+ "Defiance Core Scorched": {
+  "f": "m_slaver_heavy_armor_01_core__slaver_armor_heavy_core_01_01_14",
+  "tmp": 1
+ },
+ "Defiance Core Desert": {
+  "f": "m_slaver_heavy_armor_01_core__slaver_armor_heavy_core_01_01_15"
+ },
+ "Defiance Core (Modified)": {
+  "f": "m_slaver_heavy_armor_01_core_9tails"
+ },
+ "Calico Arms Tactical": {
+  "f": "m_slaver_light_armor_01_arms"
+ },
+ "Calico Arms Desert": {
+  "f": "m_slaver_light_armor_01_arms__slaver_armor_light_arms_01_01_15"
+ },
+ "DustUp Arms Tactical": {
+  "f": "m_slaver_medium_armor_01_arms"
+ },
+ "DustUp Arms Firestarter": {
+  "f": "m_slaver_medium_armor_01_arms__slaver_armor_medium_arms_01_01_13"
+ },
+ "DustUp Arms Desert": {
+  "f": "m_slaver_medium_armor_01_arms__slaver_armor_medium_arms_01_01_15"
+ },
+ "DustUp Core Tactical": {
+  "f": "m_slaver_medium_armor_01_core"
+ },
+ "DustUp Core Firestarter": {
+  "f": "m_slaver_medium_armor_01_core__slaver_armor_medium_core_01_01_13"
+ },
+ "DustUp Core Desert": {
+  "f": "m_slaver_medium_armor_01_core__slaver_armor_medium_core_01_01_15"
+ },
+ "Defiance Helmet Tactical": {
+  "f": "slaver_armor_heavy_helmet_01_01_01"
+ },
+ "Defiance Helmet Sunchaser": {
+  "f": "slaver_armor_heavy_helmet_01_01_01__slaver_armor_heavy_helmet_01_01_03"
+ },
+ "Defiance Helmet Hailstorm": {
+  "f": "slaver_armor_heavy_helmet_01_01_01__slaver_armor_heavy_helmet_01_01_10"
+ },
+ "Defiance Helmet Charcoal": {
+  "f": "slaver_armor_heavy_helmet_01_01_01__slaver_armor_heavy_helmet_01_01_11"
+ },
+ "Defiance Helmet Firestarter": {
+  "f": "slaver_armor_heavy_helmet_01_01_13"
+ },
+ "Defiance Helmet Desert": {
+  "f": "slaver_armor_heavy_helmet_01_01_15"
+ },
+ "Defiance Helmet (Modified)": {
+  "f": "slaver_armor_heavy_helmet_01_9tails_01"
+ },
+ "Calico Helmet Tactical": {
+  "f": "slaver_armor_light_helmet_01_01_01"
+ },
+ "Calico Helmet Desert": {
+  "f": "slaver_armor_light_helmet_01_01_15"
+ },
+ "DustUp Helmet Tactical": {
+  "f": "slaver_armor_medium_helmet_01_01_01"
+ },
+ "DustUp Helmet Firestarter": {
+  "f": "slaver_armor_medium_helmet_01_01_13"
+ },
+ "DustUp Helmet Desert": {
+  "f": "slaver_armor_medium_helmet_01_01_15"
+ },
+ "Piecemeal Armor Arms": {
+  "f": "m_srvl_combat_light_arms_01"
+ },
+ "Piecemeal Armor Core": {
+  "f": "m_srvl_combat_light_core_01"
+ },
+ "Piecemeal Armor Legs": {
+  "f": "m_srvl_combat_light_legs_01"
+ },
+ "Overlord Arms Supernova": {
+  "f": "m_srvl_heavy_armor_arms_01"
+ },
+ "Overlord Core Supernova": {
+  "f": "m_srvl_heavy_armor_core_01"
+ },
+ "Overlord Legs Supernova": {
+  "f": "m_srvl_heavy_armor_legs_01"
+ },
+ "Second Life Undersuit": {
+  "f": "m_srvl_undersuit_01"
+ },
+ "Why Not? Flight Helmet": {
+  "f": "m_srvl_undersuit_helmet_01"
+ },
+ "Overlord Helmet Supernova": {
+  "f": "srvl_armor_heavy_helmet_01_01_01"
+ },
+ "Xanthule Flight Suit": {
+  "f": "m_syfb_flightsuit_01"
+ },
+ "Xanthule Flight Helmet": {
+  "f": "syfb_flightsuit_helmet_01_01_01"
+ },
+ "Aztalan Arms": {
+  "f": "m_thp_light_arms_01"
+ },
+ "Aztalan Tamarack Arms": {
+  "f": "m_thp_light_arms_01__thp_light_arms_01_01_03"
+ },
+ "Aztalan Galena Arms": {
+  "f": "m_thp_light_arms_01__thp_light_arms_01_01_12"
+ },
+ "Aztalan Core": {
+  "f": "m_thp_light_core_01"
+ },
+ "Aztalan Tamarack Core": {
+  "f": "m_thp_light_core_01__thp_light_core_01_01_03"
+ },
+ "Aztalan Galena Core": {
+  "f": "m_thp_light_core_01__thp_light_core_01_01_12"
+ },
+ "Aztalan Helmet": {
+  "f": "m_thp_light_helmet_01"
+ },
+ "Aztalan Tamarack Helmet": {
+  "f": "m_thp_light_helmet_01__thp_light_helmet_01_01_03"
+ },
+ "Aztalan Galena Helmet": {
+  "f": "m_thp_light_helmet_01__thp_light_helmet_01_01_12"
+ },
+ "Aztalan Legs": {
+  "f": "m_thp_light_legs_01"
+ },
+ "Aztalan Tamarack Legs": {
+  "f": "m_thp_light_legs_01__thp_light_legs_01_01_03"
+ },
+ "Aztalan Galena Legs": {
+  "f": "m_thp_light_legs_01__thp_light_legs_01_01_12"
+ },
+ "TrueDef-Pro Arms": {
+  "f": "m_vgl_advocacy_lightarmor_arms_01"
+ },
+ "TrueDef-Pro Arms Red/Silver": {
+  "f": "m_vgl_advocacy_lightarmor_arms_01__vgl_armor_light_arms_01_01_02"
+ },
+ "TrueDef-Pro Arms Yellow/Black": {
+  "f": "m_vgl_advocacy_lightarmor_arms_01__vgl_armor_light_arms_01_01_03"
+ },
+ "TrueDef-Pro Arms Yellow/Grey": {
+  "f": "m_vgl_advocacy_lightarmor_arms_01__vgl_armor_light_arms_01_01_04",
+  "tmp": 1
+ },
+ "TrueDef-Pro Arms Grey/Green": {
+  "f": "m_vgl_advocacy_lightarmor_arms_01__vgl_armor_light_arms_01_01_05",
+  "tmp": 1
+ },
+ "TrueDef-Pro Arms Aqua/Black": {
+  "f": "m_vgl_advocacy_lightarmor_arms_01__vgl_armor_light_arms_01_01_06",
+  "tmp": 1
+ },
+ "TrueDef-Pro Arms Gold/Grey/Black": {
+  "f": "m_vgl_advocacy_lightarmor_arms_01__vgl_armor_light_arms_01_01_07",
+  "tmp": 1
+ },
+ "TrueDef-Pro Arms Black/White/Violet": {
+  "f": "m_vgl_advocacy_lightarmor_arms_01__vgl_armor_light_arms_01_01_08",
+  "tmp": 1
+ },
+ "TrueDef-Pro Arms Black/Pink/Purple": {
+  "f": "m_vgl_advocacy_lightarmor_arms_01__vgl_armor_light_arms_01_01_09",
+  "tmp": 1
+ },
+ "TrueDef-Pro Arms White/Silver/Grey": {
+  "f": "m_vgl_advocacy_lightarmor_arms_01__vgl_armor_light_arms_01_01_10",
+  "tmp": 1
+ },
+ "TrueDef-Pro Arms Black/Silver (v2)": {
+  "f": "m_vgl_advocacy_lightarmor_arms_01__vgl_armor_light_arms_01_01_11",
+  "tmp": 1
+ },
+ "TrueDef-Pro Arms Black/Grey": {
+  "f": "m_vgl_advocacy_lightarmor_arms_01__vgl_armor_light_arms_01_01_12",
+  "tmp": 1
+ },
+ "TrueDef-Pro Arms Black/Grey/Red": {
+  "f": "m_vgl_advocacy_lightarmor_arms_01__vgl_armor_light_arms_01_01_13",
+  "tmp": 1
+ },
+ "TrueDef-Pro Arms Black/Gold/Silver": {
+  "f": "m_vgl_advocacy_lightarmor_arms_01__vgl_armor_light_arms_01_01_14",
+  "tmp": 1
+ },
+ "TrueDef-Pro Arms Black/Silver (v1)": {
+  "f": "m_vgl_advocacy_lightarmor_arms_01__vgl_armor_light_arms_01_01_15",
+  "tmp": 1
+ },
+ "TrueDef-Pro Arms Black/Silver/Green": {
+  "f": "m_vgl_advocacy_lightarmor_arms_01__vgl_armor_light_arms_01_01_16"
+ },
+ "TrueDef-Pro Arms Black/Aqua/Silver": {
+  "f": "m_vgl_advocacy_lightarmor_arms_01__vgl_armor_light_arms_01_01_17"
+ },
+ "TrueDef-Pro Arms Black/Silver/Blue": {
+  "f": "m_vgl_advocacy_lightarmor_arms_01__vgl_armor_light_arms_01_01_18"
+ },
+ "TrueDef-Pro Arms Black/Silver/Yellow": {
+  "f": "m_vgl_advocacy_lightarmor_arms_01__vgl_armor_light_arms_01_01_19",
+  "tmp": 1
+ },
+ "TrueDef-Pro Arms Silver/Gold/Grey": {
+  "f": "m_vgl_advocacy_lightarmor_arms_01__vgl_armor_light_arms_01_01_20"
+ },
+ "TrueDef-Pro Core Base": {
+  "f": "m_vgl_advocacy_lightarmor_core_01"
+ },
+ "TrueDef-Pro Core Red/Silver": {
+  "f": "m_vgl_advocacy_lightarmor_core_01__vgl_armor_light_core_01_01_02"
+ },
+ "TrueDef-Pro Core Yellow/Black": {
+  "f": "m_vgl_advocacy_lightarmor_core_01__vgl_armor_light_core_01_01_03"
+ },
+ "TrueDef-Pro Core Yellow/Grey": {
+  "f": "m_vgl_advocacy_lightarmor_core_01__vgl_armor_light_core_01_01_04",
+  "tmp": 1
+ },
+ "TrueDef-Pro Core Grey/Green": {
+  "f": "m_vgl_advocacy_lightarmor_core_01__vgl_armor_light_core_01_01_05",
+  "tmp": 1
+ },
+ "TrueDef-Pro Core Aqua/Black": {
+  "f": "m_vgl_advocacy_lightarmor_core_01__vgl_armor_light_core_01_01_06",
+  "tmp": 1
+ },
+ "TrueDef-Pro Core Gold/Grey/Black": {
+  "f": "m_vgl_advocacy_lightarmor_core_01__vgl_armor_light_core_01_01_07",
+  "tmp": 1
+ },
+ "TrueDef-Pro Core Black/White/Violet": {
+  "f": "m_vgl_advocacy_lightarmor_core_01__vgl_armor_light_core_01_01_08",
+  "tmp": 1
+ },
+ "TrueDef-Pro Core Black/Pink/Purple": {
+  "f": "m_vgl_advocacy_lightarmor_core_01__vgl_armor_light_core_01_01_09",
+  "tmp": 1
+ },
+ "TrueDef-Pro Core White/Silver/Grey": {
+  "f": "m_vgl_advocacy_lightarmor_core_01__vgl_armor_light_core_01_01_10",
+  "tmp": 1
+ },
+ "TrueDef-Pro Core Black/Silver (v2)": {
+  "f": "m_vgl_advocacy_lightarmor_core_01__vgl_armor_light_core_01_01_11",
+  "tmp": 1
+ },
+ "TrueDef-Pro Core Black/Grey": {
+  "f": "m_vgl_advocacy_lightarmor_core_01__vgl_armor_light_core_01_01_12",
+  "tmp": 1
+ },
+ "TrueDef-Pro Core Black/Grey/Red": {
+  "f": "m_vgl_advocacy_lightarmor_core_01__vgl_armor_light_core_01_01_13",
+  "tmp": 1
+ },
+ "TrueDef-Pro Core Black/Gold/Silver": {
+  "f": "m_vgl_advocacy_lightarmor_core_01__vgl_armor_light_core_01_01_14",
+  "tmp": 1
+ },
+ "TrueDef-Pro Core Black/Silver (v1)": {
+  "f": "m_vgl_advocacy_lightarmor_core_01__vgl_armor_light_core_01_01_15",
+  "tmp": 1
+ },
+ "TrueDef-Pro Core Black/Silver/Green": {
+  "f": "m_vgl_advocacy_lightarmor_core_01__vgl_armor_light_core_01_01_16"
+ },
+ "TrueDef-Pro Core Black/Aqua/Silver": {
+  "f": "m_vgl_advocacy_lightarmor_core_01__vgl_armor_light_core_01_01_17"
+ },
+ "TrueDef-Pro Core Black/Silver/Blue": {
+  "f": "m_vgl_advocacy_lightarmor_core_01__vgl_armor_light_core_01_01_18"
+ },
+ "TrueDef-Pro Core Black/Silver/Yellow": {
+  "f": "m_vgl_advocacy_lightarmor_core_01__vgl_armor_light_core_01_01_19",
+  "tmp": 1
+ },
+ "TrueDef-Pro Legs": {
+  "f": "m_vgl_advocacy_lightarmor_legs_01"
+ },
+ "TrueDef-Pro Legs Red/Silver": {
+  "f": "m_vgl_advocacy_lightarmor_legs_01__vgl_armor_light_legs_01_01_02"
+ },
+ "TrueDef-Pro Legs Yellow/Black": {
+  "f": "m_vgl_advocacy_lightarmor_legs_01__vgl_armor_light_legs_01_01_03"
+ },
+ "TrueDef-Pro Legs Yellow/Grey": {
+  "f": "m_vgl_advocacy_lightarmor_legs_01__vgl_armor_light_legs_01_01_04",
+  "tmp": 1
+ },
+ "TrueDef-Pro Legs Grey/Green": {
+  "f": "m_vgl_advocacy_lightarmor_legs_01__vgl_armor_light_legs_01_01_05",
+  "tmp": 1
+ },
+ "TrueDef-Pro Legs Aqua/Black": {
+  "f": "m_vgl_advocacy_lightarmor_legs_01__vgl_armor_light_legs_01_01_06",
+  "tmp": 1
+ },
+ "TrueDef-Pro Legs Gold/Grey/Black": {
+  "f": "m_vgl_advocacy_lightarmor_legs_01__vgl_armor_light_legs_01_01_07",
+  "tmp": 1
+ },
+ "TrueDef-Pro Legs Black/White/Violet": {
+  "f": "m_vgl_advocacy_lightarmor_legs_01__vgl_armor_light_legs_01_01_08",
+  "tmp": 1
+ },
+ "TrueDef-Pro Legs Black/Pink/Purple": {
+  "f": "m_vgl_advocacy_lightarmor_legs_01__vgl_armor_light_legs_01_01_09",
+  "tmp": 1
+ },
+ "TrueDef-Pro Legs White/Silver/Grey": {
+  "f": "m_vgl_advocacy_lightarmor_legs_01__vgl_armor_light_legs_01_01_10",
+  "tmp": 1
+ },
+ "TrueDef-Pro Legs Black/Silver (v2)": {
+  "f": "m_vgl_advocacy_lightarmor_legs_01__vgl_armor_light_legs_01_01_11",
+  "tmp": 1
+ },
+ "TrueDef-Pro Legs Black/Grey": {
+  "f": "m_vgl_advocacy_lightarmor_legs_01__vgl_armor_light_legs_01_01_12",
+  "tmp": 1
+ },
+ "TrueDef-Pro Legs Black/Grey/Red": {
+  "f": "m_vgl_advocacy_lightarmor_legs_01__vgl_armor_light_legs_01_01_13",
+  "tmp": 1
+ },
+ "TrueDef-Pro Legs Black/Gold/Silver": {
+  "f": "m_vgl_advocacy_lightarmor_legs_01__vgl_armor_light_legs_01_01_14",
+  "tmp": 1
+ },
+ "TrueDef-Pro Legs Black/Silver (v1)": {
+  "f": "m_vgl_advocacy_lightarmor_legs_01__vgl_armor_light_legs_01_01_15",
+  "tmp": 1
+ },
+ "TrueDef-Pro Legs Black/Silver/Green": {
+  "f": "m_vgl_advocacy_lightarmor_legs_01__vgl_armor_light_legs_01_01_16"
+ },
+ "TrueDef-Pro Legs Black/Aqua/Silver": {
+  "f": "m_vgl_advocacy_lightarmor_legs_01__vgl_armor_light_legs_01_01_17"
+ },
+ "TrueDef-Pro Legs Black/Silver/Blue": {
+  "f": "m_vgl_advocacy_lightarmor_legs_01__vgl_armor_light_legs_01_01_18"
+ },
+ "TrueDef-Pro Legs Black/Silver/Yellow": {
+  "f": "m_vgl_advocacy_lightarmor_legs_01__vgl_armor_light_legs_01_01_19",
+  "tmp": 1
+ },
+ "TrueDef-Pro Legs Silver/Gold/Grey": {
+  "f": "m_vgl_advocacy_lightarmor_legs_01__vgl_armor_light_legs_01_01_20"
+ },
+ "ForceFlex Undersuit Black/Gold": {
+  "f": "m_vgl_advocacy_undersuit_base_01"
+ },
+ "Tailwind Flight Suit": {
+  "f": "m_vgl_flightsuit_01"
+ },
+ "Tailwind Flight Suit Dominion Camo": {
+  "f": "m_vgl_flightsuit_01__vgl_flightsuit_01_02_01"
+ },
+ "Tailwind Flight Suit Raider Camo": {
+  "f": "m_vgl_flightsuit_01__vgl_flightsuit_01_03_01",
+  "tmp": 1
+ },
+ "Tailwind Helmet Raider Camo": {
+  "f": "m_vgl_flightsuit_helmet_01"
+ },
+ "Tailwind Flight Helmet Dominion Camo": {
+  "f": "m_vgl_flightsuit_helmet_01_02"
+ },
+ "Tailwind Flight Helmet Big Bite": {
+  "f": "m_vgl_flightsuit_helmet_01_03"
+ },
+ "Tailwind Flight Helmet Blackbolt": {
+  "f": "m_vgl_flightsuit_helmet_01_04"
+ },
+ "Tailwind Flight Helmet Thunderstruck": {
+  "f": "m_vgl_flightsuit_helmet_01_05"
+ },
+ "Tailwind Flight Helmet Adrenaline": {
+  "f": "m_vgl_flightsuit_helmet_01_06"
+ },
+ "Tailwind Flight Helmet Blue Skies": {
+  "f": "m_vgl_flightsuit_helmet_01_07"
+ },
+ "Tailwind Flight Helmet Frostshock": {
+  "f": "m_vgl_flightsuit_helmet_01_08"
+ },
+ "Tailwind Flight Helmet Green Streak": {
+  "f": "m_vgl_flightsuit_helmet_01_09"
+ },
+ "Tailwind Flight Helmet Airwolf": {
+  "f": "m_vgl_flightsuit_helmet_01_10"
+ },
+ "Chiron Arms": {
+  "f": "m_vgl_utility_light_arms_01"
+ },
+ "Chiron Arms Purgatory Camo": {
+  "f": "m_vgl_utility_light_arms_01__vgl_utility_light_arms_01_04_01",
+  "tmp": 1
+ },
+ "Chiron Core": {
+  "f": "m_vgl_utility_light_core_01"
+ },
+ "Chiron Core Purgatory Camo": {
+  "f": "m_vgl_utility_light_core_01__vgl_utility_light_core_01_04_01",
+  "tmp": 1
+ },
+ "Chiron Helmet": {
+  "f": "m_vgl_utility_light_helmet_01_01"
+ },
+ "Chiron Helmet Purgatory Camo": {
+  "f": "m_vgl_utility_light_helmet_01_01__vgl_utility_light_helmet_01_05_01",
+  "tmp": 1
+ },
+ "Chiron Legs": {
+  "f": "m_vgl_utility_light_legs_01"
+ },
+ "Chiron Legs Purgatory Camo": {
+  "f": "m_vgl_utility_light_legs_01__vgl_utility_light_legs_01_04_01",
+  "tmp": 1
+ },
+ "Argus Helmet": {
+  "f": "vgl_armor_light_helmet_01_01_01"
+ },
+ "Argus Helmet Red/Silver": {
+  "f": "vgl_armor_light_helmet_01_01_02"
+ },
+ "Argus Helmet Yellow/Black": {
+  "f": "vgl_armor_light_helmet_01_01_03"
+ },
+ "Argus Helmet Yellow/Grey": {
+  "f": "vgl_armor_light_helmet_01_01_04"
+ },
+ "Argus Helmet Grey/Green": {
+  "f": "vgl_armor_light_helmet_01_01_05"
+ },
+ "Argus Helmet Aqua/Black": {
+  "f": "vgl_armor_light_helmet_01_01_06"
+ },
+ "Argus Helmet Gold/Grey/Black": {
+  "f": "vgl_armor_light_helmet_01_01_07"
+ },
+ "Argus Helmet Black/White/Violet": {
+  "f": "vgl_armor_light_helmet_01_01_08"
+ },
+ "Argus Helmet Black/Pink/Purple": {
+  "f": "vgl_armor_light_helmet_01_01_09"
+ },
+ "Argus Helmet White/Silver/Grey": {
+  "f": "vgl_armor_light_helmet_01_01_10"
+ },
+ "Argus Helmet Black/Silver (v1)": {
+  "f": "vgl_armor_light_helmet_01_01_11"
+ },
+ "Argus Helmet Black/Grey": {
+  "f": "vgl_armor_light_helmet_01_01_12"
+ },
+ "Argus Helmet Black/Grey/Red": {
+  "f": "vgl_armor_light_helmet_01_01_13"
+ },
+ "Argus Helmet Black/Gold/Silver": {
+  "f": "vgl_armor_light_helmet_01_01_14"
+ },
+ "Argus Helmet Black/Silver (v2)": {
+  "f": "vgl_armor_light_helmet_01_01_15"
+ },
+ "Argus Helmet Black/Silver/Green": {
+  "f": "vgl_armor_light_helmet_01_01_16"
+ },
+ "Argus Helmet Black/Aqua/Silver": {
+  "f": "vgl_armor_light_helmet_01_01_17"
+ },
+ "Argus Helmet Black/Silver/Blue": {
+  "f": "vgl_armor_light_helmet_01_01_18"
+ },
+ "Argus Helmet Black/Silver/Yellow": {
+  "f": "vgl_armor_light_helmet_01_01_19"
+ },
+ "Argus Helmet Silver/Gold/Grey": {
+  "f": "vgl_armor_light_helmet_01_01_20"
+ },
+ "Argus Helmet Scorched": {
+  "f": "vgl_armor_light_helmet_01_01_21"
+ },
+ "Bellator Jacket": {
+  "f": "m_hdtc_jacket_01"
+ },
+ "Bellator Trousers": {
+  "f": "m_hdtc_pants_01"
+ },
+ "Bellator Shirt and Waistcoat": {
+  "f": "m_hdtc_shirt_02"
+ },
+ "Spettro Shoes": {
+  "f": "m_hdtc_shoes_01"
+ },
+ "Dust Devil Armor Arms": {
+  "f": "m_srvl_heavy_armor_arms_02"
+ },
+ "Carnifex Armor Core": {
+  "f": "m_gys_jacket_01"
+ },
+ "Dust Devil Armor Core": {
+  "f": "m_srvl_combat_heavy_core_02"
+ },
+ "Carnifex Armor Legs": {
+  "f": "m_gys_pants_01"
+ },
+ "Dust Devil Armor Legs": {
+  "f": "m_srvl_heavy_armor_legs_02"
  }
 }
