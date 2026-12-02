@@ -21,13 +21,15 @@ sh=json.dumps(shops,ensure_ascii=False,separators=(',',':')).replace('<','\\u003
 import re,hashlib
 m3={'v':'','i':{}};mp=os.path.join(here,'3d','models.json')
 if os.path.exists(mp):
-    md=json.load(open(mp,encoding='utf-8'));nk=lambda x:re.sub(r'\s+',' ',(x or '').lower().replace('“','"').replace('”','"')).strip()
+    md=json.load(open(mp,encoding='utf-8'));nk=lambda x:re.sub(r'\s+',' ',(x or '').replace('\\n',' ').lower().replace('“','"').replace('”','"')).strip()
+    ALIAS={'radr_rsi_s04_polaris':'radar s4 (polaris)'}   # game data renamed the item; the model still carries the old name
     byname={}
     for mid,e in md.items():
         if not os.path.exists(os.path.join(here,'..','blueprints','3d',mid+'.glb')):continue
         vp=os.path.join(here,'..','blueprints','3d',mid+'.v.json');VV=json.load(open(vp,encoding='utf-8')) if os.path.exists(vp) else {}
         for cls,c in e['classes'].items():
             n=c[0]
+            if n and nk(n) in ALIAS: byname.setdefault(ALIAS[nk(n)],[mid,0])
             if n: byname.setdefault(nk(n),[mid,0 if n==e.get('name') else (cls if cls in VV else 1)]+([1] if cls in VV and VV[cls].get('p') else []))
         if e.get('name'): byname[nk(e['name'])]=[mid,0]
     for i in json.loads(cat.replace('\\u003c','<'))['items']:

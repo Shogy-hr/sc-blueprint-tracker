@@ -2091,9 +2091,6 @@
  "Deterrent": {
   "f": "rsi_polaris_capital_components_shield_generator"
  },
- "RADR_RSI_S04_Polaris": {
-  "f": "rsi_polaris_rear_eng_data_collector"
- },
  "Trawler Scraper Module": {
   "f": "subi_como_wlop_s01_pl01"
  },
@@ -4012,9 +4009,6 @@
  "Scaleweave Undersuit": {
   "f": "m_ksar_undersuit_armor_01"
  },
- "Neutrino Racing Flight Suit Mirai\\n": {
-  "f": "m_mrai_flightsuit_01_01"
- },
  "Neutrino Racing Flight Suit WhiteHot": {
   "f": "m_mrai_flightsuit_01_01__mrai_flightsuit_01_07_02"
  },
@@ -5418,5 +5412,11 @@
  },
  "Dust Devil Armor Legs": {
   "f": "m_srvl_heavy_armor_legs_02"
+ },
+ "Neutrino Racing Flight Suit Mirai": {
+  "f": "m_mrai_flightsuit_01_01"
+ },
+ "Radar S4 (Polaris)": {
+  "f": "rsi_polaris_rear_eng_data_collector"
  }
 }
