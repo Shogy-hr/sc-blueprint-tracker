@@ -45,7 +45,7 @@ main{display:grid;grid-template-columns:minmax(300px,420px) 1fr;gap:18px;padding
 .grp{color:var(--mut);font-size:12px;letter-spacing:1.5px;text-transform:uppercase;margin:8px 4px 0}
 .det{background:var(--pan);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:grid;grid-template-rows:auto 1fr;min-height:0}
 .view{position:relative;overflow:hidden;contain:strict;height:min(52vh,520px);background:radial-gradient(closest-side,#173b38,#081816)}
-.view .m3{position:absolute;inset:0;overflow:hidden}.view .m3 canvas{display:block;width:100%!important;height:100%!important}
+.view .m3{position:absolute;inset:0;overflow:hidden}.view .m3 canvas{display:block;touch-action:none;width:100%!important;height:100%!important}
 .view .hint{position:absolute;left:12px;bottom:8px;color:var(--mut);font-size:12px}
 .view .ld{position:absolute;inset:0;display:grid;place-items:center;color:var(--dim);pointer-events:none}.view .ld[hidden]{display:none}
 .info{padding:16px 20px 20px;display:grid;gap:12px;align-content:start}
@@ -65,6 +65,7 @@ main{display:grid;grid-template-columns:minmax(300px,420px) 1fr;gap:18px;padding
 .shelf img.on{opacity:1;filter:none}.ph{width:56px;height:56px;border-radius:50%;border:2px dashed var(--mut);display:grid;place-items:center;color:var(--mut);font-weight:700;font-size:20px}.shelf .ph{width:34px;height:34px;font-size:13px;opacity:.35}.shelf .ph.on{opacity:1;border-color:var(--ok);color:var(--ok)}
 footer{color:var(--mut);font-size:13px;text-align:center;padding:18px 22px 30px;max-width:900px;margin:0 auto}
 .close{display:none}
+.toss{position:absolute;left:50%;top:10px;z-index:2;background:#071413cc;border:1px solid #514d22;border-radius:10px;padding:2px 18px;transform:translate(-50%,0) scale(.6);font-size:44px;font-weight:600;letter-spacing:6px;color:var(--gold);text-shadow:0 2px 16px #000c;pointer-events:none;opacity:0;transition:opacity .25s,transform .35s cubic-bezier(.2,1.6,.4,1)}.toss.on{opacity:1;transform:translate(-50%,0) scale(1)}.toss[hidden]{display:none}
 @media (max-width:820px){
  header{flex-wrap:wrap;gap:6px 14px;padding:10px 14px}header h1{font-size:22px}.prog{flex:1 1 100%;margin:0;text-align:left;font-size:14px}
  main{grid-template-columns:1fr;padding:10px 12px;gap:10px}#list{max-height:none;overflow:visible}
@@ -97,7 +98,7 @@ footer{color:var(--mut);font-size:13px;text-align:center;padding:18px 22px 30px;
  </section>
  <section class="det" aria-modal="true">
   <button class="close" id="cl" type="button">‹ All coins</button>
-  <div class="view"><div class="m3" id="m3"></div><div class="ld" id="ld">Loading 3D…</div><span class="hint" id="hint">Drag to rotate · scroll to zoom</span></div>
+  <div class="view"><div class="m3" id="m3"></div><div class="ld" id="ld">Loading 3D…</div><div class="toss" id="toss" hidden></div><span class="hint" id="hint">Drag to rotate · scroll to zoom</span></div>
   <div class="info" id="info"></div>
   <div class="shelf" id="shelf" aria-label="Your collection"></div>
  </section>
@@ -147,6 +148,17 @@ function show(i) {
   if (c.sh) { $('#ld').textContent = 'No 3D design for this coin in the game files yet.'; }
   else view = mount($('#m3'), `3d/${c.m}.glb`, { onLoad: () => $('#ld').hidden = true, onError: () => $('#ld').textContent = '3D model could not be loaded.' });
   history.replaceState(null, '', '#' + encodeURIComponent(c.n));
+}
+// easter egg: double-click / double-tap the coin to toss it
+let lastTap = 0, downAt = null;
+$('#m3').addEventListener('pointerdown', e => { downAt = [e.clientX, e.clientY]; });
+$('#m3').addEventListener('pointerup', e => {
+  if (!downAt || Math.hypot(e.clientX - downAt[0], e.clientY - downAt[1]) > 12) { lastTap = 0; return; }
+  const now = performance.now(); if (now - lastTap < 350) { lastTap = 0; toss(); } else lastTap = now;
+});
+function toss() {
+  if (!view || !view.flip || view.flipping) return; const tb = $('#toss'); tb.classList.remove('on'); tb.hidden = true;
+  view.flip(heads => { tb.textContent = heads ? 'HEADS' : 'TAILS'; tb.hidden = false; requestAnimationFrame(() => tb.classList.add('on')); clearTimeout(toss.t); toss.t = setTimeout(() => { tb.classList.remove('on'); setTimeout(() => tb.hidden = true, 300); }, 1800); });
 }
 function toggle(n) { if (got[n]) delete got[n]; else got[n] = 1; save(); progress(); show(sel); }
 $('#list').onclick = e => { const ck = e.target.closest('[data-ck]'); const b = e.target.closest('.it'); if (!b) return; if (ck) { toggle(C[+ck.dataset.ck].n); return; } show(+b.dataset.i); if (MOB.matches) openSheet(); };
