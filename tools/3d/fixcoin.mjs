@@ -25,6 +25,6 @@ for (const f of process.argv.slice(3)) {
   const b = getBounds(sc); const c = b.min.map((v, k) => (v + b.max[k]) / 2);
   const ctr = doc.createNode('center').setTranslation(c.map(v => -v)); for (const n of sc.listChildren()) { sc.removeChild(n); ctr.addChild(n); }
   const spin = doc.createNode('spin').setRotation(q([0, 1, 0], -(spins[id] ?? spins._ ?? 0))).addChild(ctr);
-  const tilt = doc.createNode('tilt').setRotation(q([1, 0, 0], 65)).addChild(spin); sc.addChild(tilt);
+  const tilt = doc.createNode('tilt').setRotation(q([1, 0, 0], +(process.env.TILT || 90))).addChild(spin); sc.addChild(tilt);
   await io.write(f, doc);
 }
