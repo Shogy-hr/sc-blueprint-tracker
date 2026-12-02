@@ -62,7 +62,7 @@ main{display:grid;grid-template-columns:minmax(300px,420px) 1fr;gap:18px;padding
 .src a{display:block;font-size:13px;word-break:break-all;color:var(--dim)}
 .shelf{display:flex;flex-wrap:wrap;gap:6px;padding:10px 20px 18px;border-top:1px solid var(--line)}
 .shelf img{width:34px;height:34px;object-fit:contain;opacity:.22;filter:grayscale(1)}
-.shelf img.on{opacity:1;filter:none}
+.shelf img.on{opacity:1;filter:none}.ph{width:56px;height:56px;border-radius:50%;border:2px dashed var(--mut);display:grid;place-items:center;color:var(--mut);font-weight:700;font-size:20px}.shelf .ph{width:34px;height:34px;font-size:13px;opacity:.35}.shelf .ph.on{opacity:1;border-color:var(--ok);color:var(--ok)}
 footer{color:var(--mut);font-size:13px;text-align:center;padding:18px 22px 30px;max-width:900px;margin:0 auto}
 @media (max-width:820px){main{grid-template-columns:1fr}#list{max-height:none}.view{height:46vh}.prog{min-width:0}}
 </style>
@@ -104,7 +104,7 @@ let filt = 'all', sel = 0, view = null;
 function progress() {
   const n = C.filter(c => got[c.n]).length;
   $('#pt').innerHTML = `Collected <b>${n}</b> / ${C.length} (${Math.round(n / C.length * 100)}%)`; $('#pb').style.width = (n / C.length * 100) + '%';
-  $('#shelf').innerHTML = C.map(c => `<img src="img/${c.m}.webp" alt="" title="${esc(c.n)}" class="${got[c.n] ? 'on' : ''}" loading="lazy">`).join('');
+  $('#shelf').innerHTML = C.map(c => (c.sh ? `<span class="ph${got[c.n] ? ' on' : ''}" title="${esc(c.n)}">?</span>` : `<img src="img/${c.m}.webp" alt="" title="${esc(c.n)}" class="${got[c.n] ? 'on' : ''}" loading="lazy">`)).join('');
 }
 function list() {
   const q = $('#q').value.trim().toLowerCase();
@@ -113,7 +113,7 @@ function list() {
   let y = null, h = '';
   for (const c of L) {
     if (c.y !== y) { y = c.y; h += `<div class="grp">${y}</div>`; }
-    h += `<button class="it${got[c.n] ? ' got' : ''}${c.i === sel ? ' sel' : ''}" data-i="${c.i}" role="listitem"><img src="img/${c.m}.webp" alt="" loading="lazy"><span><span class="n">${esc(c.n)}</span><br><span class="e">${esc(c.ev)}</span></span><span class="ck" data-ck="${c.i}" title="Collected">✓</span></button>`;
+    h += `<button class="it${got[c.n] ? ' got' : ''}${c.i === sel ? ' sel' : ''}" data-i="${c.i}" role="listitem">${c.sh ? '<span class="ph">?</span>' : `<img src="img/${c.m}.webp" alt="" loading="lazy">`}<span><span class="n">${esc(c.n)}</span><br><span class="e">${esc(c.ev)}</span></span><span class="ck" data-ck="${c.i}" title="Collected">✓</span></button>`;
   }
   $('#list').innerHTML = h || '<p style="color:var(--dim)">No coins match.</p>';
 }
@@ -125,11 +125,12 @@ function show(i) {
    <div class="sec"><h3>Can it drop in the game?</h3><p>No. Coins are not loot and cannot be crafted or bought in game; they are handed out as event, pledge or ownership rewards and then live in your hangar / hab.</p></div>
    <div class="sec"><h3>Meaning</h3><p>${esc(c.mean)}</p></div>
    ${c.guess ? '<div class="note">Acquisition not confirmed by an official source — best available guess.</div>' : ''}
-   ${c.sh ? '<div class="note">The game files give this coin no material of its own; the 3D model shows the shared design it points to, which may differ from what you see in game.</div>' : ''}
+   ${c.sh ? '<div class="note">The game files give this coin no design of its own (it points to another coin\'s design), so no 3D model is shown.</div>' : ''}
    <div class="sec src"><h3>Sources</h3>${c.src.map(u => `<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(u.replace(/^https:\/\//, ''))}</a>`).join('')}</div>`;
   $('#gb').onclick = () => toggle(c.n);
-  if (view) view.dispose(); $('#m3').innerHTML = ''; $('#ld').hidden = false;
-  view = mount($('#m3'), `3d/${c.m}.glb`, { onLoad: () => $('#ld').hidden = true, onError: () => $('#ld').textContent = '3D model could not be loaded.' });
+  if (view) { view.dispose(); view = null; } $('#m3').innerHTML = ''; $('#ld').hidden = false; $('#ld').textContent = 'Loading 3D…';
+  if (c.sh) { $('#ld').textContent = 'No 3D design for this coin in the game files yet.'; }
+  else view = mount($('#m3'), `3d/${c.m}.glb`, { onLoad: () => $('#ld').hidden = true, onError: () => $('#ld').textContent = '3D model could not be loaded.' });
   history.replaceState(null, '', '#' + encodeURIComponent(c.n));
 }
 function toggle(n) { if (got[n]) delete got[n]; else got[n] = 1; save(); progress(); show(sel); }
