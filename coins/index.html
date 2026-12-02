@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Coin Collector · ShoGy-HR</title>
+<meta name="description" content="Every collectible coin in Star Citizen: how it was obtained, whether you can still get it, what it means, and a 3D model from the game files. Track your collection.">
+<meta name="theme-color" content="#0c2a29">
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" href="../favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<style>
+@font-face{font-family:'Rajdhani';font-style:normal;font-display:swap;font-weight:500;src:url(../assets/fonts/rajdhani-500-latin.woff2) format('woff2')}
+@font-face{font-family:'Rajdhani';font-style:normal;font-display:swap;font-weight:600;src:url(../assets/fonts/rajdhani-600-latin.woff2) format('woff2')}
+:root{--ff:Rajdhani,"Barlow Semi Condensed","Arial Narrow",system-ui,sans-serif;--tx:#d5ece8;--dim:#7fa7a2;--mut:#55807b;--line:#24504c;--gold:#e2cf78;--ok:#79e0b4;--bg:#071413;--pan:#0b1f1e}
+*{box-sizing:border-box}
+html,body{margin:0;background:radial-gradient(1200px 600px at 70% -10%,#123a37 0,transparent 60%),var(--bg);color:var(--tx);font:16px/1.45 var(--ff);min-height:100vh}
+a{color:var(--gold)}
+header{display:flex;align-items:center;gap:16px;padding:14px 22px;border-bottom:1px solid var(--line)}
+header .back{color:var(--dim);text-decoration:none;font-weight:600}
+header .back:hover{color:var(--tx)}
+header h1{margin:0;font-size:26px;letter-spacing:.5px;font-weight:600}
+header h1 small{display:block;font-size:13px;color:var(--dim);font-weight:500;letter-spacing:1px;text-transform:uppercase}
+.prog{margin-left:auto;min-width:220px;text-align:right}
+.prog b{color:var(--gold)}
+.bar{height:6px;background:#0f2f2d;border-radius:4px;margin-top:6px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#3fb6a4,var(--gold));transition:width .3s}
+main{display:grid;grid-template-columns:minmax(300px,420px) 1fr;gap:18px;padding:18px 22px;max-width:1400px;margin:0 auto}
+.side{display:flex;flex-direction:column;gap:10px;min-width:0}
+.tools{display:flex;flex-wrap:wrap;gap:8px}
+.tools input{flex:1 1 100%;background:var(--pan);border:1px solid var(--line);border-radius:8px;color:var(--tx);font:inherit;padding:8px 12px}
+.tools button{background:var(--pan);border:1px solid var(--line);color:var(--dim);font:inherit;font-weight:600;padding:4px 12px;border-radius:8px;cursor:pointer}
+.tools button.on{background:#1b4a46;color:var(--tx);border-color:#3c7c75}
+#list{display:flex;flex-direction:column;gap:6px;max-height:calc(100vh - 230px);overflow:auto;padding-right:4px}
+.it{display:grid;grid-template-columns:56px 1fr auto;align-items:center;gap:10px;padding:6px 10px;border:1px solid transparent;border-radius:10px;background:var(--pan);cursor:pointer;text-align:left;color:inherit;font:inherit;width:100%}
+.it:hover{border-color:var(--line)}
+.it.sel{border-color:#3c7c75;background:#10302e}
+.it img{width:56px;height:56px;object-fit:contain}
+.it .n{font-weight:600;line-height:1.15}
+.it .e{color:var(--dim);font-size:13px}
+.ck{width:26px;height:26px;border-radius:50%;border:2px solid var(--mut);display:grid;place-items:center;color:transparent;font-weight:700}
+.it.got .ck{background:var(--ok);border-color:var(--ok);color:#06221d}
+.it.got img{filter:none}
+.it:not(.got) img{filter:saturate(.75) brightness(.9)}
+.grp{color:var(--mut);font-size:12px;letter-spacing:1.5px;text-transform:uppercase;margin:8px 4px 0}
+.det{background:var(--pan);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:grid;grid-template-rows:auto 1fr;min-height:0}
+.view{position:relative;height:min(52vh,520px);background:radial-gradient(closest-side,#173b38,#081816)}
+.view .m3{position:absolute;inset:0}
+.view .hint{position:absolute;left:12px;bottom:8px;color:var(--mut);font-size:12px}
+.view .ld{position:absolute;inset:0;display:grid;place-items:center;color:var(--dim);pointer-events:none}.view .ld[hidden]{display:none}
+.info{padding:16px 20px 20px;display:grid;gap:12px;align-content:start}
+.ttl{display:flex;align-items:flex-start;gap:12px;flex-wrap:wrap}
+.ttl h2{margin:0;font-size:28px;font-weight:600;line-height:1.1;flex:1}
+.ttl h2 small{display:block;color:var(--dim);font-size:15px;font-weight:500}
+.got-btn{background:transparent;border:1px solid var(--mut);color:var(--tx);font:inherit;font-weight:600;padding:6px 14px;border-radius:20px;cursor:pointer}
+.got-btn.on{background:var(--ok);border-color:var(--ok);color:#06221d}
+.sec h3{margin:0 0 2px;font-size:13px;letter-spacing:1.5px;text-transform:uppercase;color:var(--gold);font-weight:600}
+.sec p{margin:0;color:#c3dcd8}
+.badge{display:inline-block;font-size:13px;font-weight:600;border-radius:12px;padding:2px 10px;margin-right:6px}
+.b-over{background:#3a2328;color:#f0b8bf}.b-now{background:#173d2c;color:#9ff0c6}.b-unk{background:#2d2d1a;color:#e7dc98}
+.note{font-size:13px;color:#e7dc98;background:#2a2914;border:1px solid #514d22;border-radius:8px;padding:6px 10px}
+.src a{display:block;font-size:13px;word-break:break-all;color:var(--dim)}
+.shelf{display:flex;flex-wrap:wrap;gap:6px;padding:10px 20px 18px;border-top:1px solid var(--line)}
+.shelf img{width:34px;height:34px;object-fit:contain;opacity:.22;filter:grayscale(1)}
+.shelf img.on{opacity:1;filter:none}
+footer{color:var(--mut);font-size:13px;text-align:center;padding:18px 22px 30px;max-width:900px;margin:0 auto}
+@media (max-width:820px){main{grid-template-columns:1fr}#list{max-height:none}.view{height:46vh}.prog{min-width:0}}
+</style>
+</head>
+<body>
+<header>
+ <a class="back" href="../">‹ ShoGy-HR</a>
+ <h1><small>Star Citizen</small>Coin Collector</h1>
+ <div class="prog"><span id="pt"></span><div class="bar"><i id="pb"></i></div></div>
+</header>
+<main>
+ <section class="side">
+  <div class="tools">
+   <input id="q" type="search" placeholder="Search coin or event…" aria-label="Search">
+   <button data-f="all" class="on">All</button><button data-f="got">Collected</button><button data-f="miss">Missing</button><button data-f="now">Obtainable now</button>
+  </div>
+  <div id="list" role="list"></div>
+ </section>
+ <section class="det">
+  <div class="view"><div class="m3" id="m3"></div><div class="ld" id="ld">Loading 3D…</div><span class="hint">Drag to rotate · scroll to zoom</span></div>
+  <div class="info" id="info"></div>
+  <div class="shelf" id="shelf" aria-label="Your collection"></div>
+ </section>
+</main>
+<footer>
+ Fan-made by ShoGy-HR, not affiliated with Cloud Imperium Games. 3D models and textures are converted from the game files (Star Citizen 4.10.3) and shown as they are in the game data.
+ Acquisition info was gathered from public sources (linked under each coin) and written in our own words — events can return, so treat "event over" as "not available right now".
+ Your collection is stored only in this browser; nothing is sent anywhere.
+</footer>
+<script type="module">
+import { mount } from '../blueprints/vendor/viewer3d.js';
+const C = [{"n":"Ship Showdown '52 Carrack Coin","m":"coin_1_a","sh":1,"ev":"Ship Showdown 2952 / IAE 2952","y":2022,"how":"Free Best in Show reward for everyone who had an Anvil Carrack in their hangar when IAE 2952 started (27 Nov 2022). The Carrack won Ship Showdown 2952.","av":"over","mean":"Celebrates the Carrack's 2952 Ship Showdown win: the explorer on one face, the Anvil Aerospace logo on the other, with a red ring.","src":["https://robertsspaceindustries.com/spectrum/community/SC/forum/1/thread/ship-showdown-2952-best-in-show-prizes","https://api.star-citizen.wiki/items/ship-showdown-52-carrack-coin"]},{"n":"Ship Showdown '52 Mercury Coin","m":"coin_1_a","ev":"Ship Showdown 2952 / IAE 2952","y":2022,"how":"Free Best in Show reward for Mercury Star Runner owners at IAE 2952 (27 Nov 2022).","av":"over","mean":"Honours the Mercury's runner-up finish: the courier ship on one face, the Crusader Industries logo on the other, ringed in blue.","src":["https://robertsspaceindustries.com/spectrum/community/SC/forum/1/thread/ship-showdown-2952-best-in-show-prizes","https://api.star-citizen.wiki/items/ship-showdown-52-mercury-coin"]},{"n":"Ship Showdown '52 C8X Pisces Coin","m":"coin_1_c","ev":"Ship Showdown 2952 / IAE 2952","y":2022,"how":"Free Best in Show reward for C8X Pisces Expedition owners at IAE 2952 (27 Nov 2022).","av":"over","mean":"Marks the Pisces reaching the final four: the snub craft on one face, the Anvil logo on the other.","src":["https://robertsspaceindustries.com/spectrum/community/SC/forum/1/thread/ship-showdown-2952-best-in-show-prizes","https://api.star-citizen.wiki/items/ship-showdown-52-c8x-pisces-coin"]},{"n":"Ship Showdown '52 Scorpius Coin","m":"coin_1_b","ev":"Ship Showdown 2952 / IAE 2952","y":2022,"how":"Free Best in Show reward for RSI Scorpius owners at IAE 2952 (27 Nov 2022).","av":"over","mean":"Marks the Scorpius reaching the final four: its X-wing silhouette on one face, the RSI logo on the other.","src":["https://robertsspaceindustries.com/spectrum/community/SC/forum/1/thread/ship-showdown-2952-best-in-show-prizes","https://starcitizen.tools/Ship_Showdown_'52_Scorpius_Coin"]},{"n":"Ship Showdown '52 Coin","m":"coin_1_e","ev":"Ship Showdown 2952 / IAE 2952","y":2022,"how":"Part of the Ship Showdown 2952 Best in Show prizes handed out at IAE 2952.","av":"over","mean":"The contest itself: a Cutlass and a Hornet facing off across a blue/orange field split by a lightning bolt.","src":["https://starcitizen.tools/Ship_Showdown_'52_Coin","https://theimpound.com/blogs/star-citizen-wiki/challenge-coins"]},{"n":"Zeus Coin","m":"coin_1_f","ev":"CitizenCon 2953","y":2023,"how":"In the CitizenCon 2953 Digital Goodies Pack (pledge store, CitizenCon 2023). The items reached the game in Alpha 3.24.3. The pack is no longer sold.","av":"over","mean":"Honours the RSI Zeus, lore's first commercial ship with a quantum drive; RSI logo on the reverse.","src":["https://starcitizen.tools/CitizenCon_2953_Digital_Goodies_Pack","https://api.star-citizen.wiki/items/zeus-coin"]},{"n":"Coramor '54 Coin","m":"coin_1_j","sh":1,"ev":"Coramor 2954","y":2024,"how":"Reward from the February 2024 events (Coramor, Free Fly and Red Festival 2954).","av":"over","mean":"Coramor is the 'verse's lovers' holiday: pink hearts on one face, two spacefaring lovers on the other.","src":["https://theimpound.com/blogs/star-citizen-wiki/challenge-coins","https://starcitizen.tools/Coramor_'54_Coin"]},{"n":"Year of the Dog Coin","m":"coin_1_a","sh":1,"ev":"Red Festival 2954","y":2024,"how":"Win a match of the Kill Collector mode between 8 and 26 February 2024.","av":"over","mean":"A red-gilded Red Festival gift coin, said to bring luck for the coming year.","src":["https://theimpound.com/blogs/star-citizen-wiki/challenge-coins","https://api.star-citizen.wiki/items/year-of-the-dog-coin"]},{"n":"Stella Fortuna '54 Coin","m":"coin_1_a","sh":1,"ev":"Stella Fortuna 2954","y":2024,"how":"Be the top player of the winning team in Team Elimination between 14 and 26 March 2024.","av":"over","mean":"The luck festival: a four-leaf clover with the words \"Tempt Fate\".","src":["https://theimpound.com/blogs/star-citizen-wiki/challenge-coins","https://starcitizen.tools/Stella_Fortuna_'54_Coin"]},{"n":"First Contact Day ’54 Coin","m":"coin_1_p","ev":"First Contact Day 2954","y":2024,"how":"Not confirmed. Most likely the Alien Week 2954 challenge coin (code from the Tales from the Cryptograph activity, 12–24 June 2024).","av":"over","guess":1,"mean":"Celebrates humanity's first contact with alien species: \"First Contact\" written in Xi'an on one side and in Banu on the other.","src":["https://api.star-citizen.wiki/items/first-contact-day-54-coin","https://theimpound.com/blogs/star-citizen-wiki/challenge-coins"]},{"n":"Foundation Festival '54 Coin","m":"coin_1_q","ev":"Foundation Festival 2954","y":2024,"how":"Complete a Refresher Basics guide session, as guide or as recruit, between 12 and 29 July 2024.","av":"over","mean":"Thanks volunteers who help their community; shows the festival's winged-torch logo.","src":["https://theimpound.com/blogs/star-citizen-wiki/challenge-coins","https://starcitizen.tools/Foundation_Festival_'54_Coin"]},{"n":"Death Mask '54 Coin","m":"coin_1_s","ev":"Pirate Week 2954","y":2024,"how":"Not confirmed. Most likely the Pirate Week 2954 challenge coin (code from the X Marks the Spot activity, 18–28 Sept 2024).","av":"over","guess":1,"mean":"Lore: carried by outlaws to show their rank in the pirate underworld. A human skull and a defaced UEE emblem.","src":["https://starcitizen.tools/Death_Mask_'54_Coin","https://theimpound.com/blogs/star-citizen-wiki/challenge-coins"]},{"n":"Day of the Vara '54 Coin","m":"coin_1_r","ev":"Day of the Vara 2954","y":2024,"how":"Reach the top of the leaderboards / win a Kill Collector match between 4 Oct and 2 Nov 2024.","av":"over","mean":"The 'verse's spooky holiday: a skeletal handshake on one side, the UEE emblem on the other, with a green-purple sheen.","src":["https://robertsspaceindustries.com/spectrum/community/SC/forum/1/thread/day-of-the-vara-2954-begins-now/7238112","https://starcitizen.tools/Day_of_the_Vara_'54_Coin"]},{"n":"CitizenCon '54 Coin","m":"coin_1_t","ev":"CitizenCon 2954","y":2024,"how":"In the CitizenCon 2954 Digital Goodies Pack (and CitizenCon 2954 tickets), October 2024.","av":"over","mean":"Souvenir of CitizenCon 2954: UEE logo on one side, the conference logo on the other.","src":["https://starcitizen.tools/CitizenCon_2954_Challenge_Coin","https://robertsspaceindustries.com/spectrum/community/SC/forum/1/thread/citizencon-2954-digital-goodies-pack"]},{"n":"Luminalia '55 Coin","m":"coin_1_luminalia_a","ev":"Luminalia 2955","y":2025,"how":"Gift on day 10 of the Luminalia 2955 advent calendar.","av":"over","mean":"Luminalia is the 'verse's winter festival of lights.","src":["https://theimpound.com/blogs/star-citizen-wiki/challenge-coins"]},{"n":"Year of the Rat Coin","m":"coin_1_lunar_rat_a","ev":"Red Festival 2956","y":2026,"how":"Redeemed from the Red Festival 2956 comm-link.","av":"over","mean":"Red Festival luck coin for the Year of the Rat.","src":["https://theimpound.com/blogs/star-citizen-wiki/challenge-coins"]},{"n":"Levski Coin","m":"coin_1_levski_a","ev":"Levski / Nyx","y":2025,"how":"Unknown — the wiki lists no source and it is not loot, craftable or for sale.","av":"unk","mean":"\"Welcome to Levski\" on one face; the People's Alliance symbol and motto \"Stronger Together\" on the other.","src":["https://starcitizen.tools/Levski_Coin"]},{"n":"Invictus Launch Week Coin","m":"coin_1_t","sh":1,"ev":"Invictus Launch Week","y":2025,"how":"Unknown — the wiki lists no source.","av":"unk","mean":"Navy Fleet Week souvenir: UEE logo on one face, the Invictus Launch Week logo on the other.","src":["https://starcitizen.tools/Invictus_Launch_Week_Coin"]},{"n":"Chairman's Club Coin","m":"coin_1_levski_a","sh":1,"ev":"Chairman's Club","y":2026,"how":"Unknown — probably a Chairman's Club (high-tier backer) item; not confirmed.","av":"unk","guess":1,"mean":"Carries the Chairman's Club logo.","src":["https://starcitizen.tools/Chairman's_Club_Coin"]},{"n":"Crossed Swords '56 Coin","m":"coin_constellation_mk5","ev":"Pirate Week 2026","y":2026,"how":"Pirate Week 2026 (Sept 2026) treasure hunt — reported by community trackers as the golden 'doubloon' coin for cracking the code.","av":"over","guess":1,"mean":"Pirate treasure: a skull over two crossed cutlasses.","src":["https://starcitizen.tools/Crossed_Swords_'56_Coin","https://timesaver.gg/blog/star-citizen-pirate-week-2026-guide"]},{"n":"Constellation Mk V Coin","m":"coin_constellation_mk5","sh":1,"ev":"RSI Discovery Month","y":2026,"how":"In the RSI Discovery Month Digital Goodies Pack (October 2026).","av":"unk","mean":"Challenge coin for RSI's new Constellation Mk V.","src":["https://starcitizen.tools/File:RSI_Constellation_Mk_V_Coin.webp"]},{"n":"IAE BIS RSI Perseus 2026","m":"coin_iae_bis_rsi_perseus_2026","ev":"Ship Showdown 2956 / IAE 2956","y":2026,"how":"Best in Show reward at IAE 2956 for everyone with an RSI Perseus in their hangar at the start of Best in Show. The Perseus won Ship Showdown 2956.","av":"now","mean":"Champion's coin of Ship Showdown 2956 (IAE 2956 \"Best in Show\").","src":["https://robertsspaceindustries.com/spectrum/community/SC/forum/1/thread/ship-showdown-2956-and-the-winner-is/9045383"]},{"n":"IAE BIS Ironclad Assault 2026","m":"coin_iae_bis_drake_corsair_2026","sh":1,"ev":"Ship Showdown 2956 / IAE 2956","y":2026,"how":"Best in Show reward at IAE 2956 for Drake Ironclad Assault owners (runner-up). The plain Ironclad does not count.","av":"now","mean":"Runner-up coin of Ship Showdown 2956, Drake-themed.","src":["https://robertsspaceindustries.com/spectrum/community/SC/forum/1/thread/ship-showdown-2956-and-the-winner-is/9045383","https://theimpound.com/blogs/guides/iae-2956-best-in-show-the-four-ships-and-their-rewards"]},{"n":"IAE BIS Origin M80 2026","m":"coin_iae_bis_origin_m80_2026","ev":"Ship Showdown 2956 / IAE 2956","y":2026,"how":"Best in Show reward at IAE 2956 for Origin M80 owners (third place).","av":"now","mean":"Third-place coin of Ship Showdown 2956, Origin-themed.","src":["https://robertsspaceindustries.com/spectrum/community/SC/forum/1/thread/ship-showdown-2956-and-the-winner-is/9045383"]},{"n":"IAE BIS Drake Corsair 2026","m":"coin_iae_bis_drake_corsair_2026","ev":"Ship Showdown 2956 / IAE 2956","y":2026,"how":"Best in Show reward at IAE 2956 for Drake Corsair owners (fourth place).","av":"now","mean":"Fourth-place coin of Ship Showdown 2956, Drake-themed.","src":["https://robertsspaceindustries.com/spectrum/community/SC/forum/1/thread/ship-showdown-2956-and-the-winner-is/9045383"]}];
+const AV = { over: ['b-over', 'Event over'], now: ['b-now', 'Obtainable now'], unk: ['b-unk', 'Unknown'] };
+let got = {}; try { got = JSON.parse(localStorage.getItem('scbp-coins') || '{}') || {}; } catch { }
+const save = () => { try { localStorage.setItem('scbp-coins', JSON.stringify(got)); } catch { } };
+const $ = s => document.querySelector(s), esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+C.forEach((c, i) => c.i = i);
+let filt = 'all', sel = 0, view = null;
+function progress() {
+  const n = C.filter(c => got[c.n]).length;
+  $('#pt').innerHTML = `Collected <b>${n}</b> / ${C.length} (${Math.round(n / C.length * 100)}%)`; $('#pb').style.width = (n / C.length * 100) + '%';
+  $('#shelf').innerHTML = C.map(c => `<img src="img/${c.m}.webp" alt="" title="${esc(c.n)}" class="${got[c.n] ? 'on' : ''}" loading="lazy">`).join('');
+}
+function list() {
+  const q = $('#q').value.trim().toLowerCase();
+  const L = C.filter(c => (!q || (c.n + ' ' + c.ev).toLowerCase().includes(q)) && (filt === 'all' || (filt === 'got' ? got[c.n] : filt === 'miss' ? !got[c.n] : c.av === 'now')))
+    .sort((a, b) => b.y - a.y || a.n.localeCompare(b.n));
+  let y = null, h = '';
+  for (const c of L) {
+    if (c.y !== y) { y = c.y; h += `<div class="grp">${y}</div>`; }
+    h += `<button class="it${got[c.n] ? ' got' : ''}${c.i === sel ? ' sel' : ''}" data-i="${c.i}" role="listitem"><img src="img/${c.m}.webp" alt="" loading="lazy"><span><span class="n">${esc(c.n)}</span><br><span class="e">${esc(c.ev)}</span></span><span class="ck" data-ck="${c.i}" title="Collected">✓</span></button>`;
+  }
+  $('#list').innerHTML = h || '<p style="color:var(--dim)">No coins match.</p>';
+}
+function show(i) {
+  sel = i; const c = C[i]; list();
+  const a = AV[c.av];
+  $('#info').innerHTML = `<div class="ttl"><h2>${esc(c.n)}<small>${esc(c.ev)} · ${c.y}</small></h2><button class="got-btn${got[c.n] ? ' on' : ''}" id="gb">${got[c.n] ? '✓ Collected' : 'Mark as collected'}</button></div>
+   <div class="sec"><h3>How to get it</h3><p><span class="badge ${a[0]}">${a[1]}</span>${esc(c.how)}</p></div>
+   <div class="sec"><h3>Can it drop in the game?</h3><p>No. Coins are not loot and cannot be crafted or bought in game; they are handed out as event, pledge or ownership rewards and then live in your hangar / hab.</p></div>
+   <div class="sec"><h3>Meaning</h3><p>${esc(c.mean)}</p></div>
+   ${c.guess ? '<div class="note">Acquisition not confirmed by an official source — best available guess.</div>' : ''}
+   ${c.sh ? '<div class="note">The game files give this coin no material of its own; the 3D model shows the shared design it points to, which may differ from what you see in game.</div>' : ''}
+   <div class="sec src"><h3>Sources</h3>${c.src.map(u => `<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(u.replace(/^https:\/\//, ''))}</a>`).join('')}</div>`;
+  $('#gb').onclick = () => toggle(c.n);
+  if (view) view.dispose(); $('#m3').innerHTML = ''; $('#ld').hidden = false;
+  view = mount($('#m3'), `3d/${c.m}.glb`, { onLoad: () => $('#ld').hidden = true, onError: () => $('#ld').textContent = '3D model could not be loaded.' });
+  history.replaceState(null, '', '#' + encodeURIComponent(c.n));
+}
+function toggle(n) { if (got[n]) delete got[n]; else got[n] = 1; save(); progress(); show(sel); }
+$('#list').onclick = e => { const ck = e.target.closest('[data-ck]'); const b = e.target.closest('.it'); if (!b) return; if (ck) { toggle(C[+ck.dataset.ck].n); return; } show(+b.dataset.i); if (matchMedia('(max-width:820px)').matches) document.querySelector('.det').scrollIntoView({ behavior: 'smooth' }); };
+$('#q').oninput = list;
+document.querySelectorAll('.tools button').forEach(b => b.onclick = () => { filt = b.dataset.f; document.querySelectorAll('.tools button').forEach(x => x.classList.toggle('on', x === b)); list(); });
+const h = decodeURIComponent(location.hash.slice(1)); const start = C.findIndex(c => c.n === h);
+progress(); show(start >= 0 ? start : C.findIndex(c => c.y === Math.max(...C.map(x => x.y))));
+</script>
+</body>
+</html>

@@ -154,7 +154,7 @@ footer b{color:var(--dim);font-weight:600}
  .card h2{font-size:24px}
  .card p{font-size:16px}
 }
-</style>
+.pv-coin{display:flex;align-items:center;justify-content:center;gap:4px}.pv-coin img{width:30%;height:auto;max-width:96px;filter:drop-shadow(0 6px 10px #0008)}</style>
 </head>
 <body>
 <div class="frame">
@@ -184,6 +184,13 @@ footer b{color:var(--dim);font-weight:600}
     <h2><small>Blueprints · Crafting</small>Fabrication Kiosk</h2>
     <p data-t="kioskD"></p>
     <span class="meta" id="kver"></span>
+    <span class="go"><span data-t="open"></span> ›</span>
+   </a>
+   <a class="card" href="coins/" id="cCoin">
+    <span class="tag live" data-t="newT"></span>
+    <div class="pv pv-coin" aria-hidden="true"><img src="coins/img/coin_1_r.webp" alt="" width="120" height="120" loading="lazy"><img src="coins/img/coin_iae_bis_rsi_perseus_2026.webp" alt="" width="120" height="120" loading="lazy"><img src="coins/img/coin_1_lunar_rat_a.webp" alt="" width="120" height="120" loading="lazy"></div>
+    <h2><small>Collectibles · 3D</small>Coin Collector</h2>
+    <p data-t="coinD"></p>
     <span class="go"><span data-t="open"></span> ›</span>
    </a>
    <a class="card wide" href="labels/" id="cLab">
@@ -228,6 +235,7 @@ var TX={
  h1:["Choose a tool","Odaberi alat","Werkzeug wählen","Wybierz narzędzie","Choisis un outil","Elige una herramienta"],
  lead:["Fan-made helpers for Star Citizen pilots","Pomagala za Star Citizen pilote, napravljena od zajednice","Von Fans gemachte Helfer für Star-Citizen-Piloten","Pomocnicy dla pilotów Star Citizen, stworzeni przez fanów","Des outils faits par des fans pour les pilotes de Star Citizen","Ayudas hechas por fans para pilotos de Star Citizen"],
  newT:["New","Novo","Neu","Nowe","Nouveau","Nuevo"],
+ coinD:["Every collectible coin in the game: how it was obtained, whether you can still get it, what it means, and a 3D model from the game files. Tick off your collection.","Svi kolekcionarski novčići u igri: kako su se dobivali, mogu li se još dobiti, što znače i 3D model iz datoteka igre. Označi svoju kolekciju.","Alle Sammelmünzen im Spiel: wie man sie bekam, ob man sie noch bekommt, was sie bedeuten, und ein 3D-Modell aus den Spieldateien. Hake deine Sammlung ab.","Wszystkie monety kolekcjonerskie w grze: jak je zdobyć, czy są jeszcze dostępne, co znaczą, oraz model 3D z plików gry. Odhaczaj swoją kolekcję.","Toutes les pièces de collection du jeu : comment les obtenir, si elles sont encore disponibles, leur signification et un modèle 3D tiré des fichiers du jeu. Coche ta collection.","Todas las monedas coleccionables del juego: cómo se conseguían, si aún se pueden obtener, qué significan y un modelo 3D de los archivos del juego. Marca tu colección."],
  labD:["Update your global.ini to every new patch in one click: component labels (type, class, size, grade) and your ship names are recognised and carried over. Works with StarStrings.","Ažuriraj global.ini na svaki novi patch jednim klikom: oznake komponenti (tip, klasa, veličina, razred) i imena tvojih brodova prepoznaju se i prenesu. Radi sa StarStringsom.","Bring deine global.ini mit einem Klick auf jeden neuen Patch: Komponenten-Labels (Typ, Klasse, Größe, Grad) und deine Schiffsnamen werden erkannt und übernommen. Funktioniert mit StarStrings.","Aktualizuj global.ini do każdego patcha jednym kliknięciem: etykiety komponentów (typ, klasa, rozmiar, jakość) i nazwy statków są rozpoznawane i przenoszone. Działa ze StarStrings.","Mets ton global.ini à jour à chaque patch en un clic : étiquettes de composants (type, classe, taille, grade) et noms de vaisseaux sont reconnus et repris. Compatible StarStrings.","Actualiza tu global.ini a cada parche con un clic: las etiquetas de componentes (tipo, clase, tamaño, grado) y los nombres de tus naves se reconocen y se conservan. Funciona con StarStrings."],
  galD:["UEE xenological archive: dossiers on every known species, a timeline of first contacts and an interactive star map.","UEE ksenološki arhiv: dosjei svih poznatih vrsta, vremenska crta prvih kontakata i interaktivna zvjezdana karta.","UEE-Xenologie-Archiv: Dossiers zu allen bekannten Spezies, eine Zeitleiste der Erstkontakte und eine interaktive Sternenkarte.","Ksenologiczne archiwum UEE: dossier wszystkich znanych gatunków, oś czasu pierwszych kontaktów i interaktywna mapa gwiazd.","Archive xénologique de l'UEE : dossiers de toutes les espèces connues, chronologie des premiers contacts et carte stellaire interactive.","Archivo xenológico de la UEE: expedientes de todas las especies conocidas, cronología de primeros contactos y mapa estelar interactivo."],
  kioskD:["Track which blueprints you own, check recipes and materials, and simulate crafting like at the in-game fabricator.","Prati koje blueprinte imaš, provjeri recepte i materijale i simuliraj izradu kao na fabrikatoru u igri.","Verfolge deine Blueprints, prüfe Rezepte und Materialien und simuliere die Herstellung wie am Fabrikator im Spiel.","Śledź posiadane blueprinty, sprawdzaj receptury i materiały oraz symuluj wytwarzanie jak na fabrykatorze w grze.","Suis les blueprints que tu possèdes, consulte recettes et matériaux et simule la fabrication comme au fabricateur du jeu.","Controla los blueprints que tienes, consulta recetas y materiales y simula la fabricación como en el fabricador del juego."],
