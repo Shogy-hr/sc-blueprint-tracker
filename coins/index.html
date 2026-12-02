@@ -64,7 +64,21 @@ main{display:grid;grid-template-columns:minmax(300px,420px) 1fr;gap:18px;padding
 .shelf img{width:34px;height:34px;object-fit:contain;opacity:.22;filter:grayscale(1)}
 .shelf img.on{opacity:1;filter:none}.ph{width:56px;height:56px;border-radius:50%;border:2px dashed var(--mut);display:grid;place-items:center;color:var(--mut);font-weight:700;font-size:20px}.shelf .ph{width:34px;height:34px;font-size:13px;opacity:.35}.shelf .ph.on{opacity:1;border-color:var(--ok);color:var(--ok)}
 footer{color:var(--mut);font-size:13px;text-align:center;padding:18px 22px 30px;max-width:900px;margin:0 auto}
-@media (max-width:820px){main{grid-template-columns:1fr}#list{max-height:none}.view{height:46vh}.prog{min-width:0}}
+.close{display:none}
+@media (max-width:820px){
+ header{flex-wrap:wrap;gap:6px 14px;padding:10px 14px}header h1{font-size:22px}.prog{flex:1 1 100%;margin:0;text-align:left;font-size:14px}
+ main{grid-template-columns:1fr;padding:10px 12px;gap:10px}#list{max-height:none;overflow:visible}
+ .tools{position:sticky;top:0;z-index:2;background:var(--bg);padding:6px 0;flex-wrap:nowrap;overflow-x:auto}.tools input{flex:1 0 100%}
+ .tools{flex-wrap:wrap}.tools button{flex:0 0 auto;padding:4px 10px;font-size:14px}
+ .it{grid-template-columns:48px 1fr auto;padding:6px 8px}.it img,.it .ph{width:48px;height:48px}.it .n{font-size:15px}.it .e{font-size:12px}
+ .det{position:fixed;inset:0;z-index:20;border-radius:0;border:0;overflow-y:auto;display:none;grid-template-rows:auto auto 1fr auto}
+ body.open .det{display:grid}body.open{overflow:hidden}
+ .close{display:flex;align-items:center;gap:6px;position:sticky;top:0;z-index:3;background:var(--pan);border:0;border-bottom:1px solid var(--line);color:var(--tx);font:inherit;font-weight:600;font-size:16px;padding:12px 14px;cursor:pointer;width:100%;text-align:left}
+ .view{height:min(42vh,360px)}
+ .info{padding:12px 16px 16px;gap:10px}.ttl{flex-direction:column;align-items:stretch;gap:8px}.ttl h2{font-size:22px}.ttl h2 small{font-size:14px}
+ .got-btn{width:100%;padding:10px}.sec p{font-size:15px}.shelf{padding:10px 14px 24px}
+ footer{padding:14px 14px 24px}
+}
 </style>
 </head>
 <body>
@@ -81,8 +95,9 @@ footer{color:var(--mut);font-size:13px;text-align:center;padding:18px 22px 30px;
   </div>
   <div id="list" role="list"></div>
  </section>
- <section class="det">
-  <div class="view"><div class="m3" id="m3"></div><div class="ld" id="ld">Loading 3D…</div><span class="hint">Drag to rotate · scroll to zoom</span></div>
+ <section class="det" aria-modal="true">
+  <button class="close" id="cl" type="button">‹ All coins</button>
+  <div class="view"><div class="m3" id="m3"></div><div class="ld" id="ld">Loading 3D…</div><span class="hint" id="hint">Drag to rotate · scroll to zoom</span></div>
   <div class="info" id="info"></div>
   <div class="shelf" id="shelf" aria-label="Your collection"></div>
  </section>
@@ -134,11 +149,18 @@ function show(i) {
   history.replaceState(null, '', '#' + encodeURIComponent(c.n));
 }
 function toggle(n) { if (got[n]) delete got[n]; else got[n] = 1; save(); progress(); show(sel); }
-$('#list').onclick = e => { const ck = e.target.closest('[data-ck]'); const b = e.target.closest('.it'); if (!b) return; if (ck) { toggle(C[+ck.dataset.ck].n); return; } show(+b.dataset.i); if (matchMedia('(max-width:820px)').matches) document.querySelector('.det').scrollIntoView({ behavior: 'smooth' }); };
+$('#list').onclick = e => { const ck = e.target.closest('[data-ck]'); const b = e.target.closest('.it'); if (!b) return; if (ck) { toggle(C[+ck.dataset.ck].n); return; } show(+b.dataset.i); if (MOB.matches) openSheet(); };
+const MOB = matchMedia('(max-width:820px)');
+function openSheet() { if (document.body.classList.contains('open')) return; document.body.classList.add('open'); history.pushState({ sheet: 1 }, '', location.hash); document.querySelector('.det').scrollTop = 0; }
+function closeSheet() { document.body.classList.remove('open'); }
+$('#cl').onclick = () => history.state && history.state.sheet ? history.back() : closeSheet();
+addEventListener('popstate', closeSheet);
+if (matchMedia('(pointer:coarse)').matches) $('#hint').textContent = 'Drag to rotate · pinch to zoom';
 $('#q').oninput = list;
 document.querySelectorAll('.tools button').forEach(b => b.onclick = () => { filt = b.dataset.f; document.querySelectorAll('.tools button').forEach(x => x.classList.toggle('on', x === b)); list(); });
 const h = decodeURIComponent(location.hash.slice(1)); const start = C.findIndex(c => c.n === h);
 progress(); show(start >= 0 ? start : C.findIndex(c => c.y === Math.max(...C.map(x => x.y))));
+if (start >= 0 && MOB.matches) openSheet();
 </script>
 </body>
 </html>
