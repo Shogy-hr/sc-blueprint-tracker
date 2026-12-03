@@ -46,6 +46,7 @@ main{display:grid;grid-template-columns:minmax(300px,420px) 1fr;gap:18px;padding
 .det{background:var(--pan);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:grid;grid-template-rows:auto 1fr;min-height:0}
 .view{position:relative;overflow:hidden;contain:strict;height:min(52vh,520px);background:radial-gradient(closest-side,#173b38,#081816)}
 .view .m3{position:absolute;inset:0;overflow:hidden}.view .m3 canvas{display:block;touch-action:none;width:100%!important;height:100%!important}
+.view::after{content:"";position:absolute;right:12px;bottom:10px;width:56px;height:56px;background:url(../assets/fankit/made-by-the-community-black.png) center/contain no-repeat;opacity:.85;pointer-events:none;z-index:3}
 .view .hint{position:absolute;left:12px;bottom:8px;color:var(--mut);font-size:12px}
 .view .ld{position:absolute;inset:0;display:grid;place-items:center;color:var(--dim);pointer-events:none}.view .ld[hidden]{display:none}
 .info{padding:16px 20px 20px;display:grid;gap:12px;align-content:start}
@@ -104,7 +105,7 @@ footer{color:var(--mut);font-size:13px;text-align:center;padding:18px 22px 30px;
  </section>
 </main>
 <footer>
- <p class="cig-note" style="font-size:12px;opacity:.85;margin:6px 0 0;text-align:center;flex-basis:100%">This is an unofficial Star Citizen fansite, not affiliated with the Cloud Imperium group of companies. Official site: <a href="https://robertsspaceindustries.com" target="_blank" rel="noopener noreferrer">robertsspaceindustries.com</a></p>
+ <p class="cig-note" style="font-size:14px;opacity:1;color:#c9e3de;margin:6px 0 0;text-align:center;flex-basis:100%"><img src="../assets/fankit/made-by-the-community-black.png" alt="Made by the Community" width="44" height="44" style="width:44px;height:44px;vertical-align:middle;margin-right:10px;opacity:1">This is an unofficial Star Citizen fansite, not affiliated with the Cloud Imperium group of companies. Star Citizen®, Roberts Space Industries® and Cloud Imperium® are registered trademarks of Cloud Imperium Rights LLC. Official site: <a href="https://robertsspaceindustries.com" target="_blank" rel="noopener noreferrer">robertsspaceindustries.com</a></p>
  Fan-made by ShoGy-HR, not affiliated with Cloud Imperium Games. 3D models and textures are converted from the game files (Star Citizen 4.10.3) and shown as they are in the game data.
  Acquisition info was gathered from public sources (linked under each coin) and written in our own words — events can return, so treat "event over" as "not available right now".
  Your collection is stored only in this browser; nothing is sent anywhere.
