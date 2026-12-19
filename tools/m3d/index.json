@@ -1,2501 +1,4 @@
 {
- "Animus Missile": {
-  "f": "ammo_fps_apar_50mb"
- },
- "Boomtube Rocket": {
-  "f": "ammo_fps_none_modified_rocket"
- },
- "Cambio SRT Canister": {
-  "f": "cnst_s04_grin_salvage"
- },
- "Vendetta HMG Magazine (1000 Cap)": {
-  "f": "mgzn_s05_apar_01"
- },
- "Scourge Railgun Magazine (5 cap)": {
-  "f": "mgzn_s05_apar_20sb_01_full"
- },
- "Animus Missile Launcher Magazine (3 cap)": {
-  "f": "mgzn_s05_apar_50mb"
- },
- "CQ7 Rifle Magazine (40 Cap)": {
-  "f": "mgzn_behr_rifle_ballistic_03_a"
- },
- "S-38 Magazine (20 cap)": {
-  "f": "mgzn_s01_behr_10pb_01"
- },
- "P8-SC SMG Magazine (45 cap)": {
-  "f": "mgzn_s02_behr_10pb_01"
- },
- "P4-AR Magazine (40 cap)": {
-  "f": "mgzn_s03_behr_5rb_01"
- },
- "P8-ARM Rifle Magazine (30 cap)": {
-  "f": "mgzn_s03_behr_7rb_01"
- },
- "P8-AR Rifle Magazine (15 Cap)": {
-  "f": "mgzn_s03_behr_7rb_01"
- },
- "P6-LR Magazine (8 cap)": {
-  "f": "mgzn_s03_behr_p6lr"
- },
- "BR-2 Shotgun Magazine (12 cap)": {
-  "f": "mgzn_s04_behr_12gb_01"
- },
- "GP-33 MOD Grenade Launcher Magazine (6 cap)": {
-  "f": "mgzn_s04_behr_40gb_01"
- },
- "FS-9 Magazine (75 cap)": {
-  "f": "mgzn_s04_behr_5rb_01"
- },
- "LH86 Pistol Magazine (25 cap)": {
-  "f": "mgzn_s01_gmni_10pb_01"
- },
- "C54 SMG Magazine (50 cap)": {
-  "f": "mgzn_s03_gmni_10sb_01"
- },
- "R97 Shotgun Magazine (18 cap)": {
-  "f": "mgzn_s03_gmni_12gb_01"
- },
- "S71 Rifle Magazine (30 cap)": {
-  "f": "mgzn_s03_gmni_5rb_01"
- },
- "A03 Sniper Rifle Magazine (15 cap)": {
-  "f": "mgzn_s03_gmni_7rb_01"
- },
- "F55 LMG Magazine (150 cap)": {
-  "f": "mgzn_s04_gmni_5rb_01"
- },
- "Cambrio SRT Battery": {
-  "f": "mgzn_s03_grin_50en"
- },
- "MaxLift Tractor Beam Battery": {
-  "f": "mgzn_s03_grin_50en"
- },
- "Salvo Frag Pistol Magazine (8 cap)": {
-  "f": "mgzn_hdby_s01"
- },
- "Arlington Rifle Magazine (20 Cap)": {
-  "f": "mgzn_hdgw_rifle_ballistic_01_a"
- },
- "Arclight Pistol Battery (30 cap)": {
-  "f": "mgzn_s01_klwe_6pl_01"
- },
- "Gallant Rifle Battery (45 cap)": {
-  "f": "mgzn_s03_klwe_10rl_01"
- },
- "Lumin V SMG Battery (45 cap)": {
-  "f": "mgzn_s03_klwe_10rl_01"
- },
- "Demeco LMG Battery (100 cap)": {
-  "f": "mgzn_s04_klwe_10ll_01"
- },
- "Arrowhead Sniper Rifle Battery (16 cap)": {
-  "f": "mgzn_s04_klwe_10sl_01"
- },
- "Coda Pistol Magazine (6 cap)": {
-  "f": "mgzn_s01_ksar_50pb_01"
- },
- "Custodian SMG Magazine (60 cap)": {
-  "f": "mgzn_s02_ksar_6pl_01"
- },
- "Karna Rifle Battery (35 cap)": {
-  "f": "mgzn_s03_ksar_12gp_01"
- },
- "Devastator Shotgun Battery (12 cap)": {
-  "f": "mgzn_s03_ksar_12gp_01"
- },
- "Ravager-212 Twin Shotgun Magazine (16 cap)": {
-  "f": "mgzn_s03_ksar_ravager_01"
- },
- "Scalpel Sniper Rifle Magazine (12 cap)": {
-  "f": "mgzn_s04_ksar_7sb_01"
- },
- "Skarnov Rifle Battery (30 cap)": {
-  "f": "mgzn_lbco_rifle_energy_01_a"
- },
- "Atzkav Sniper Rifle Battery (8 cap)": {
-  "f": "mgzn_lbco_s02_8en_01"
- },
- "Yubarev Pistol Battery (10 cap)": {
-  "f": "mgzn_s01_lbco_10en_01"
- },
- "Pulverizer LMG Magazine (120 Cap)": {
-  "f": "mgzn_none_lmg_ballistic_01_a"
- },
- "Tripledown Pistol Magazine (12 Cap)": {
-  "f": "mgzn_none_pistol_ballistic_01_a"
- },
- "Killshot Rifle Magazine (45 Cap)": {
-  "f": "mgzn_none_rifle_multi_01_a"
- },
- "Deadrig Shotgun Magazine (8 cap)": {
-  "f": "mgzn_none_s03_modified_shotgun_01"
- },
- "Ripper SMG Battery (60 cap)": {
-  "f": "mgzn_none_s03_modified_smg_01"
- },
- "WowBlast Desperado Toy Pistol Magazine (10 cap)": {
-  "f": "mgzn_s01_sasu_toy_pistol_01"
- },
- "Novian Bolt Magazine (5 Cap)": {
-  "f": "mgzn_s03_utfl_8bt"
- },
- "Pulse Laser Pistol Battery (60 Cap)": {
-  "f": "mgzn_volt_s01_pulse_01"
- },
- "Parallax Rifle Battery (80 Cap)": {
-  "f": "mgzn_volt_s02_80en_01"
- },
- "Quartz Energy SMG Battery (45 cap)": {
-  "f": "mgzn_volt_s02_quartz_01"
- },
- "Prism Laser Shotgun Battery (20 cap)": {
-  "f": "mgzn_volt_s03_prism_01"
- },
- "Fresnel Energy LMG Battery (165 Cap)": {
-  "f": "mgzn_volt_s04_fresnel_01"
- },
- "Zenith Laser Sniper Rifle Battery (22 Cap)": {
-  "f": "mgzn_volt_s04_zenith_01"
- },
- "XDL Monocular Rangefinder": {
-  "f": "gdgt_fps_behr_bncl"
- },
- "ParaMed Medical Device": {
-  "f": "gdgt_fps_crlf_medical_gun"
- },
- "ParaMed Refill": {
-  "f": "crlf_medical_vial_01"
- },
- "LifeGuard Refill": {
-  "f": "gdgt_fps_grin_multitool_canister_medical"
- },
- "Cambio-Lite SRT Canister": {
-  "f": "gdgt_fps_grin_multitool_canister_salvage"
- },
- "Pyro RYT Multi-Tool": {
-  "f": "gdgt_fps_grin_multitool"
- },
- "Pyro RYT Multi-Tool Battery": {
-  "f": "gdgt_fps_grin_multitool_battery"
- },
- "Cambio SRT": {
-  "f": "gdgt_fps_grin_salvage"
- },
- "MaxLift Tractor Beam": {
-  "f": "gdgt_fps_grin_tractor"
- },
- "APX Fire Extinguisher": {
-  "f": "gdgt_fps_kegr_fire_extinguisher"
- },
- "Vendetta HMG": {
-  "f": "apar_hmg_ballistic_01"
- },
- "Vendetta \"Snow Camo\" HMG": {
-  "f": "apar_hmg_ballistic_01__apar_hmg_ballistic_01_collector01",
-  "tmp": 1
- },
- "Vendetta \"Siegebreaker\" HMG": {
-  "f": "apar_hmg_ballistic_01__apar_hmg_ballistic_01_mr01",
-  "tmp": 1
- },
- "Vendetta \"Stronghold\" HMG": {
-  "f": "apar_hmg_ballistic_01__apar_hmg_ballistic_01_mr02",
-  "tmp": 1
- },
- "Vendetta \"SteelTek\" HMG": {
-  "f": "apar_hmg_ballistic_01__apar_hmg_ballistic_01_store01",
-  "tmp": 1
- },
- "Vendetta \"Trencher\" HMG": {
-  "f": "apar_hmg_ballistic_01__apar_hmg_ballistic_01_tint01"
- },
- "Vendetta \"Darkstalker\" HMG": {
-  "f": "apar_hmg_ballistic_01__apar_hmg_ballistic_01_tint02"
- },
- "Vendetta \"Brightstar\" HMG": {
-  "f": "apar_hmg_ballistic_01__apar_hmg_ballistic_01_tint03"
- },
- "Animus Missile Launcher": {
-  "f": "bmsl_fps_apar_animus"
- },
- "Animus \"Quite Useful\" Missile Launcher": {
-  "f": "bmsl_fps_apar_animus__apar_special_ballistic_02_mat01",
-  "tmp": 1
- },
- "Scourge Railgun": {
-  "f": "bspc_fps_apar_scourge"
- },
- "FS-9 LMG": {
-  "f": "blmg_fps_behr_fs9"
- },
- "FS-9 \"Evergreen\" LMG": {
-  "f": "blmg_fps_behr_fs9__behr_lmg_ballistic_01_luminalia_green01"
- },
- "FS-9 \"Blacklist\" LMG": {
-  "f": "blmg_fps_behr_fs9__behr_lmg_ballistic_01_tint01"
- },
- "FS-9 \"Stoneface\" LMG": {
-  "f": "blmg_fps_behr_fs9__behr_lmg_ballistic_01_xenothreat01"
- },
- "FS-9 \"Finish Line\" LMG": {
-  "f": "blmg_fps_behr_fs9__behr_lmg_ballistic_01_yellow_grey01"
- },
- "S-38 Pistol": {
-  "f": "bpst_fps_behr_s38"
- },
- "S-38 \"Scorched\" Pistol": {
-  "f": "bpst_fps_behr_s38__behr_pistol_ballistic_01_firerats01",
-  "tmp": 1
- },
- "S-38 \"SecondWind\" Pistol": {
-  "f": "bpst_fps_behr_s38__behr_pistol_ballistic_01_mr01",
-  "tmp": 1
- },
- "S-38 \"One Empire\" Pistol": {
-  "f": "bpst_fps_behr_s38_300"
- },
- "CQ7 Rifle": {
-  "f": "behr_rifle_ballistic_03"
- },
- "CQ7 \"Skullcap\" Rifle": {
-  "f": "behr_rifle_ballistic_03__behr_rifle_ballistic_03_sf01",
-  "tmp": 1
- },
- "CQ7 \"Goldsmith\" Rifle": {
-  "f": "behr_rifle_ballistic_03__behr_rifle_ballistic_03_store01",
-  "tmp": 1
- },
- "CQ7 \"Blacklist\" Rifle": {
-  "f": "behr_rifle_ballistic_03__behr_rifle_ballistic_03_tint01"
- },
- "CQ7 \"Snowfire\" Rifle": {
-  "f": "behr_rifle_ballistic_03__behr_rifle_ballistic_03_tint02"
- },
- "CQ7 \"Infantry\" Rifle": {
-  "f": "behr_rifle_ballistic_03__behr_rifle_ballistic_03_tint03"
- },
- "P4-AR Rifle": {
-  "f": "brfl_fps_behr_p4ar"
- },
- "P4-AR \"Nightstalker\" Rifle": {
-  "f": "brfl_fps_behr_p4ar__behr_rifle_ballistic_01_black02",
-  "tmp": 1
- },
- "P4-AR \"Warhawk\" Rifle": {
-  "f": "brfl_fps_behr_p4ar__behr_rifle_ballistic_01_green01",
-  "tmp": 1
- },
- "P4-AR \"SecondWind\" Rifle": {
-  "f": "brfl_fps_behr_p4ar__behr_rifle_ballistic_01_mr01",
-  "tmp": 1
- },
- "P4-AR \"Star Kitten\" Rifle": {
-  "f": "brfl_fps_behr_p4ar__behr_rifle_ballistic_01_sf01",
-  "tmp": 1
- },
- "P4-AR \"Fortuna\" Rifle": {
-  "f": "brfl_fps_behr_p4ar__behr_rifle_ballistic_01_store01"
- },
- "P4-AR \"Desert Shadow\" Rifle": {
-  "f": "brfl_fps_behr_p4ar__behr_rifle_ballistic_01_tan01"
- },
- "P4-AR \"Blacklist\" Rifle": {
-  "f": "brfl_fps_behr_p4ar__behr_rifle_ballistic_01_tint01"
- },
- "P4-AR \"Boneyard\" Rifle": {
-  "f": "brfl_fps_behr_p4ar__behr_rifle_ballistic_01_white02_tow"
- },
- "<= PLACEHOLDER =>": {
-  "f": "brfl_fps_behr_p4ar__vlk_spewgun_ballistic_irradiated_juvi"
- },
- "P8-AR Rifle": {
-  "f": "brfl_fps_behr_p8ar"
- },
- "P8-AR \"Blackguard\" Rifle": {
-  "f": "brfl_fps_behr_p8ar__behr_rifle_ballistic_02_civilian_black01"
- },
- "P8-AR \"Metro Camo\" Rifle": {
-  "f": "brfl_fps_behr_p8ar__behr_rifle_ballistic_02_civilian_digi01",
-  "tmp": 1
- },
- "P8-AR \"Dominion Camo\" Rifle": {
-  "f": "brfl_fps_behr_p8ar__behr_rifle_ballistic_02_civilian_store01",
-  "tmp": 1
- },
- "P8AR Akuma Rifle": {
-  "f": "brfl_fps_behr_p8ar__behr_rifle_ballistic_02_civilian_store02",
-  "tmp": 1
- },
- "P8-AR \"CitizenCon 2954\" Rifle": {
-  "f": "brfl_fps_behr_p8ar_citcon"
- },
- "BR-2 Shotgun": {
-  "f": "bsgn_fps_behr_br2"
- },
- "BR-2 \"Permafrost\" Shotgun": {
-  "f": "bsgn_fps_behr_br2__behr_shotgun_ballistic_01_blue_white01"
- },
- "BR-2 \"Purgatory Camo\" Shotgun": {
-  "f": "bsgn_fps_behr_br2__behr_shotgun_ballistic_01_mr01",
-  "tmp": 1
- },
- "P8-SC SMG": {
-  "f": "bsmg_fps_behr_p8sc"
- },
- "P8-SC \"Midnight\" SMG": {
-  "f": "bsmg_fps_behr_p8sc__behr_smg_ballistic_01_black01"
- },
- "P8-SC \"Nightstalker\" SMG": {
-  "f": "bsmg_fps_behr_p8sc__behr_smg_ballistic_01_black02",
-  "tmp": 1
- },
- "P8-SC \"Executive Edition\" SMG": {
-  "f": "bsmg_fps_behr_p8sc__behr_smg_ballistic_01_gold01",
-  "tmp": 1
- },
- "P8-SC \"Warhawk\" SMG": {
-  "f": "bsmg_fps_behr_p8sc__behr_smg_ballistic_01_green01",
-  "tmp": 1
- },
- "P8-SC \"Desert Shadow\" SMG": {
-  "f": "bsmg_fps_behr_p8sc__behr_smg_ballistic_01_tan01"
- },
- "P8-SC \"Stormfall\" SMG": {
-  "f": "bsmg_fps_behr_p8sc__behr_smg_ballistic_01_white01",
-  "tmp": 1
- },
- "P8-SC \"Boneyard\" SMG": {
-  "f": "bsmg_fps_behr_p8sc__behr_smg_ballistic_01_white02_tow",
-  "tmp": 1
- },
- "P8-SC \"Epoque\" SMG": {
-  "f": "bsmg_fps_behr_p8sc_store_01"
- },
- "P6-LR Sniper Rifle": {
-  "f": "bsnp_fps_behr_p6lr"
- },
- "P6-LR \"Rime\" Sniper Rifle": {
-  "f": "bsnp_fps_behr_p6lr__behr_sniper_ballistic_01_arctic01",
-  "tmp": 1
- },
- "P6-LR \"Archangel\" Sniper Rifle": {
-  "f": "bsnp_fps_behr_p6lr__behr_sniper_ballistic_01_black01",
-  "tmp": 1
- },
- "P6-LR \"Blacklist\" Sniper Rifle": {
-  "f": "bsnp_fps_behr_p6lr__behr_sniper_ballistic_01_tint01"
- },
- "GP-33 MOD Grenade Launcher": {
-  "f": "bspc_fps_behr_gp33"
- },
- "F55 LMG": {
-  "f": "blmg_fps_gmni_f55"
- },
- "F55 \"Valor\" LMG": {
-  "f": "blmg_fps_gmni_f55__gmni_lmg_ballistic_01_blue_gold"
- },
- "F55 \"Mark I\" LMG": {
-  "f": "blmg_fps_gmni_f55__gmni_lmg_ballistic_01_collector01"
- },
- "F55 \"Shadowflux\" LMG": {
-  "f": "blmg_fps_gmni_f55__gmni_lmg_ballistic_01_collector02",
-  "tmp": 1
- },
- "F55 \"Scorched\" LMG": {
-  "f": "blmg_fps_gmni_f55__gmni_lmg_ballistic_01_firerats01",
-  "tmp": 1
- },
- "F55 \"Alpine Sunset\" LMG": {
-  "f": "blmg_fps_gmni_f55__gmni_lmg_ballistic_01_green_red01"
- },
- "F55 \"Starchaser\" LMG": {
-  "f": "blmg_fps_gmni_f55__gmni_lmg_ballistic_01_purple01"
- },
- "F55 \"Deadlock\" LMG": {
-  "f": "blmg_fps_gmni_f55__gmni_lmg_ballistic_01_store01"
- },
- "LH86 Pistol": {
-  "f": "bpst_fps_gmni_lh86"
- },
- "LH86 \"Nightstalker\" Pistol": {
-  "f": "bpst_fps_gmni_lh86__gmni_pistol_ballistic_01_black02",
-  "tmp": 1
- },
- "LH86 \"Permafrost\" Pistol": {
-  "f": "bpst_fps_gmni_lh86__gmni_pistol_ballistic_01_blue_white01"
- },
- "LH86 \"Voyager\" Pistol": {
-  "f": "bpst_fps_gmni_lh86__gmni_pistol_ballistic_01_cen01"
- },
- "LH86 \"Scorched\" Pistol": {
-  "f": "bpst_fps_gmni_lh86__gmni_pistol_ballistic_01_firerats01",
-  "tmp": 1
- },
- "LH86 \"Executive Edition\" Pistol": {
-  "f": "bpst_fps_gmni_lh86__gmni_pistol_ballistic_01_gold01"
- },
- "LH86 \"Warhawk\" Pistol": {
-  "f": "bpst_fps_gmni_lh86__gmni_pistol_ballistic_01_green01",
-  "tmp": 1
- },
- "LH86 \"Luckbringer\" Pistol": {
-  "f": "bpst_fps_gmni_lh86__gmni_pistol_ballistic_01_green_grey01"
- },
- "LH86 \"Pathfinder\" Pistol": {
-  "f": "bpst_fps_gmni_lh86__gmni_pistol_ballistic_01_imp01"
- },
- "LH86 \"Takahashi Racing\" Pistol": {
-  "f": "bpst_fps_gmni_lh86__gmni_pistol_ballistic_01_pink_cian01"
- },
- "LH86 \"Righteous\" Pistol": {
-  "f": "bpst_fps_gmni_lh86__gmni_pistol_ballistic_01_red_black01"
- },
- "LH86 Akuma Pistol": {
-  "f": "bpst_fps_gmni_lh86__gmni_pistol_ballistic_01_store01",
-  "tmp": 1
- },
- "LH86 \"Desert Shadow\" Pistol": {
-  "f": "bpst_fps_gmni_lh86__gmni_pistol_ballistic_01_tan01"
- },
- "LH86 \"Stormfall\" Pistol": {
-  "f": "bpst_fps_gmni_lh86__gmni_pistol_ballistic_01_white01",
-  "tmp": 1
- },
- "LH86 \"Boneyard\" Pistol": {
-  "f": "bpst_fps_gmni_lh86__gmni_pistol_ballistic_01_white02"
- },
- "S71 Rifle": {
-  "f": "brfl_fps_gmni_s71"
- },
- "S71 \"Hemlock Camo\" Rifle": {
-  "f": "brfl_fps_gmni_s71__gmni_rifle_ballistic_01_collector01",
-  "tmp": 1
- },
- "S71 \"Bullseye\" Rifle": {
-  "f": "brfl_fps_gmni_s71__gmni_rifle_ballistic_01_firerats01"
- },
- "S71 \"Scorched\" Rifle": {
-  "f": "brfl_fps_gmni_s71__gmni_rifle_ballistic_01_firerats02",
-  "tmp": 1
- },
- "S71 \"Justified\" Rifle": {
-  "f": "brfl_fps_gmni_s71__gmni_rifle_ballistic_01_grey_red01"
- },
- "S71 \"Ascension\" Rifle": {
-  "f": "brfl_fps_gmni_s71__gmni_rifle_ballistic_01_iae2023"
- },
- "S71 \"Purgatory Camo\" Rifle": {
-  "f": "brfl_fps_gmni_s71__gmni_rifle_ballistic_01_mr01",
-  "tmp": 1
- },
- "S71 \"Infrared\" Rifle": {
-  "f": "brfl_fps_gmni_s71__gmni_rifle_ballistic_01_store01"
- },
- "S71 \"Murray Cup Racing\" Rifle": {
-  "f": "brfl_fps_gmni_s71__gmni_rifle_ballistic_01_yellow_blue01"
- },
- "R97 Shotgun": {
-  "f": "bsgn_fps_gmni_r97"
- },
- "R97 \"Scorched\" Shotgun": {
-  "f": "bsgn_fps_gmni_r97__gmni_shotgun_ballistic_01_firerats01",
-  "tmp": 1
- },
- "R97 \"Kismet\" Shotgun": {
-  "f": "bsgn_fps_gmni_r97__gmni_shotgun_ballistic_01_pink_red01"
- },
- "R97 \"Righteous\" Shotgun": {
-  "f": "bsgn_fps_gmni_r97__gmni_shotgun_ballistic_01_red_black01"
- },
- "C54 SMG": {
-  "f": "bsmg_fps_gmni_c54__gmni_smg_ballistic_01_contestedzonereward",
-  "tmp": 1
- },
- "C54 \"Scorched\" SMG": {
-  "f": "bsmg_fps_gmni_c54__gmni_smg_ballistic_01_firerats01",
-  "tmp": 1
- },
- "C54 \"Luckbringer\" SMG": {
-  "f": "bsmg_fps_gmni_c54__gmni_smg_ballistic_01_green_grey01"
- },
- "C54 \"Justified\" SMG": {
-  "f": "bsmg_fps_gmni_c54__gmni_smg_ballistic_01_grey_red01"
- },
- "C54 \"Epoque\" SMG": {
-  "f": "bsmg_fps_gmni_c54_store01"
- },
- "A03 Sniper Rifle": {
-  "f": "bsnp_fps_gmni_a03"
- },
- "A03 \"Canuto\" Sniper Rifle": {
-  "f": "bsnp_fps_gmni_a03__gmni_sniper_ballistic_01_arctic01"
- },
- "A03 \"Scorched\" Sniper Rifle": {
-  "f": "bsnp_fps_gmni_a03__gmni_sniper_ballistic_01_firerats01",
-  "tmp": 1
- },
- "A03 \"Luckbringer\" Sniper Rifle": {
-  "f": "bsnp_fps_gmni_a03__gmni_sniper_ballistic_01_green_grey01"
- },
- "A03 \"Lodestone\" Sniper Rifle": {
-  "f": "bsnp_fps_gmni_a03__gmni_sniper_ballistic_01_urban01",
-  "tmp": 1
- },
- "Salvo Frag Pistol": {
-  "f": "bpst_fps_hdgw_salvo"
- },
- "Salvo Saeed Frag Pistol": {
-  "f": "bpst_fps_hdgw_salvo__hdgw_pistol_ballistic_01_engraved01"
- },
- "Salvo Esteban Frag Pistol": {
-  "f": "bpst_fps_hdgw_salvo__hdgw_pistol_ballistic_01_engraved02"
- },
- "Arlington Rifle": {
-  "f": "hdgw_rifle_ballistic_01"
- },
- "Arlington \"Everglade\" Rifle": {
-  "f": "hdgw_rifle_ballistic_01__hdgw_rifle_ballistic_01_store01"
- },
- "Arlington \"Gamekeeper\" Rifle": {
-  "f": "hdgw_rifle_ballistic_01__hdgw_rifle_ballistic_01_tint01"
- },
- "Arlington \"Widowmaker\" Rifle": {
-  "f": "hdgw_rifle_ballistic_01__hdgw_rifle_ballistic_01_tint02"
- },
- "Arlington \"Watchpoint\" Rifle": {
-  "f": "hdgw_rifle_ballistic_01__hdgw_rifle_ballistic_01_tint03"
- },
- "Demeco LMG": {
-  "f": "llmg_fps_klwe_demeco"
- },
- "Demeco \"Purgatory Camo\" LMG": {
-  "f": "llmg_fps_klwe_demeco__klwe_lmg_energy_01_mr01"
- },
- "Arclight Pistol": {
-  "f": "lpst_fps_klwe_arclight"
- },
- "Arclight \"Midnight\" Pistol": {
-  "f": "lpst_fps_klwe_arclight__klwe_pistol_energy_01_black01"
- },
- "Arclight \"Nightstalker\" Pistol": {
-  "f": "lpst_fps_klwe_arclight__klwe_pistol_energy_01_black02",
-  "tmp": 1
- },
- "Arclight \"Herrero\" Pistol": {
-  "f": "lpst_fps_klwe_arclight__klwe_pistol_energy_01_engraved01"
- },
- "Arclight \"Executive Edition\" Pistol": {
-  "f": "lpst_fps_klwe_arclight__klwe_pistol_energy_01_gold01",
-  "tmp": 1
- },
- "Arclight \"Warhawk\" Pistol": {
-  "f": "lpst_fps_klwe_arclight__klwe_pistol_energy_01_green01",
-  "tmp": 1
- },
- "Arclight \"Desert Shadow\" Pistol": {
-  "f": "lpst_fps_klwe_arclight__klwe_pistol_energy_01_tan01"
- },
- "Arclight \"Stormfall\" Pistol": {
-  "f": "lpst_fps_klwe_arclight__klwe_pistol_energy_01_white01",
-  "tmp": 1
- },
- "Gallant Rifle": {
-  "f": "lrfl_fps_klwe_gallant"
- },
- "Gallant \"Midnight\" Rifle": {
-  "f": "lrfl_fps_klwe_gallant__klwe_rifle_energy_01_black01"
- },
- "Gallant \"Nightstalker\" Rifle": {
-  "f": "lrfl_fps_klwe_gallant__klwe_rifle_energy_01_black02",
-  "tmp": 1
- },
- "Gallant \"Executive Edition\" Rifle": {
-  "f": "lrfl_fps_klwe_gallant__klwe_rifle_energy_01_gold01",
-  "tmp": 1
- },
- "Gallant \"Warhawk\" Rifle": {
-  "f": "lrfl_fps_klwe_gallant__klwe_rifle_energy_01_green01",
-  "tmp": 1
- },
- "Gallant \"Desert Shadow\" Rifle": {
-  "f": "lrfl_fps_klwe_gallant__klwe_rifle_energy_01_tan01"
- },
- "Gallant \"Stormfall\" Rifle": {
-  "f": "lrfl_fps_klwe_gallant__klwe_rifle_energy_01_white01",
-  "tmp": 1
- },
- "Gallant \"Boneyard\" Rifle": {
-  "f": "lrfl_fps_klwe_gallant__klwe_rifle_energy_01_white02_tow"
- },
- "Lumin V SMG": {
-  "f": "lsmg_fps_klwe_lumin"
- },
- "Lumin V \"Valor\" SMG": {
-  "f": "lsmg_fps_klwe_lumin__klwe_smg_energy_01_blue_gold"
- },
- "Lumin V \"SecondWind\" SMG": {
-  "f": "lsmg_fps_klwe_lumin__klwe_smg_energy_01_mr01",
-  "tmp": 1
- },
- "Arrowhead Sniper Rifle": {
-  "f": "lsnp_fps_klwe_arrowhead"
- },
- "Arrowhead \"Midnight\" Sniper Rifle": {
-  "f": "lsnp_fps_klwe_arrowhead__klwe_sniper_energy_01_black01"
- },
- "Arrowhead \"Nightstalker\" Sniper Rifle": {
-  "f": "lsnp_fps_klwe_arrowhead__klwe_sniper_energy_01_black02",
-  "tmp": 1
- },
- "Arrowhead \"Voyager\" Sniper Rifle": {
-  "f": "lsnp_fps_klwe_arrowhead__klwe_sniper_energy_01_cen01"
- },
- "Arrowhead \"Executive\" Sniper Rifle": {
-  "f": "lsnp_fps_klwe_arrowhead__klwe_sniper_energy_01_gold01",
-  "tmp": 1
- },
- "Arrowhead \"Warhawk\" Sniper Rifle": {
-  "f": "lsnp_fps_klwe_arrowhead__klwe_sniper_energy_01_green01",
-  "tmp": 1
- },
- "Arrowhead \"Pathfinder\" Sniper Rifle": {
-  "f": "lsnp_fps_klwe_arrowhead__klwe_sniper_energy_01_imp01"
- },
- "Arrowhead \"Desert Shadow\" Sniper Rifle": {
-  "f": "lsnp_fps_klwe_arrowhead__klwe_sniper_energy_01_tan01"
- },
- "Arrowhead \"Stormfall\" Sniper Rifle": {
-  "f": "lsnp_fps_klwe_arrowhead__klwe_sniper_energy_01_white01",
-  "tmp": 1
- },
- "Arrowhead \"Boneyard\" Sniper Rifle": {
-  "f": "lsnp_fps_klwe_arrowhead__klwe_sniper_energy_01_white02"
- },
- "Verdict \"Derivation\" LMG": {
-  "f": "ksar_lmg_energy_01"
- },
- "Coda Pistol": {
-  "f": "bpst_fps_ksar_coda"
- },
- "Coda Pistol (Modified)": {
-  "f": "bpst_fps_ksar_coda"
- },
- "Coda \"Nighthawk\" Pistol": {
-  "f": "bpst_fps_ksar_coda__ksar_pistol_ballistic_01_headhunters01"
- },
- "Coda \"Ascension\" Pistol": {
-  "f": "bpst_fps_ksar_coda__ksar_pistol_ballistic_01_iae2023"
- },
- "Coda \"Piconalia\" Pistol": {
-  "f": "bpst_fps_ksar_coda__ksar_pistol_ballistic_01_lumi01",
-  "tmp": 1
- },
- "Coda \"Ultraviolet\" Pistol": {
-  "f": "bpst_fps_ksar_coda__ksar_pistol_ballistic_01_purple_pink01"
- },
- "Coda \"Big Boss\" Pistol": {
-  "f": "bpst_fps_ksar_coda__ksar_pistol_ballistic_01_yellow_black01"
- },
- "Karna Rifle": {
-  "f": "prfl_fps_ksar_karna"
- },
- "Karna \"Valor\" Rifle": {
-  "f": "prfl_fps_ksar_karna__ksar_rifle_energy_01_blue_gold_contestedzonereward"
- },
- "Karna \"Rager\" Rifle": {
-  "f": "prfl_fps_ksar_karna__ksar_rifle_energy_01_cian_black01"
- },
- "Karna \"Fate\" Rifle": {
-  "f": "prfl_fps_ksar_karna__ksar_rifle_energy_01_pink_red01"
- },
- "Karna \"Brimstone\" Rifle": {
-  "f": "prfl_fps_ksar_karna__ksar_rifle_energy_01_red01"
- },
- "Karna \"Alpine Sunset\" Rifle": {
-  "f": "prfl_fps_ksar_karna__ksar_rifle_energy_01_red_green01"
- },
- "Devastator Shotgun": {
-  "f": "psgn_fps_ksar_devastator"
- },
- "Devastator \"Midnight\" Shotgun": {
-  "f": "psgn_fps_ksar_devastator__ksar_shotgun_energy_01_black01"
- },
- "Devastator \"Nightstalker\" Shotgun": {
-  "f": "psgn_fps_ksar_devastator__ksar_shotgun_energy_01_black02",
-  "tmp": 1
- },
- "Devastator \"Rager\" Shotgun": {
-  "f": "psgn_fps_ksar_devastator__ksar_shotgun_energy_01_black_purple01"
- },
- "Devastator \"Voyager\" Shotgun": {
-  "f": "psgn_fps_ksar_devastator__ksar_shotgun_energy_01_cen01"
- },
- "Devastator \"Executive Edition\" Shotgun": {
-  "f": "psgn_fps_ksar_devastator__ksar_shotgun_energy_01_gold01",
-  "tmp": 1
- },
- "Devastator \"Warhawk\" Shotgun": {
-  "f": "psgn_fps_ksar_devastator__ksar_shotgun_energy_01_green01",
-  "tmp": 1
- },
- "Devastator \"Pathfinder\" Shotgun": {
-  "f": "psgn_fps_ksar_devastator__ksar_shotgun_energy_01_imp01",
-  "tmp": 1
- },
- "Devastator \"Brimstone\" Shotgun": {
-  "f": "psgn_fps_ksar_devastator__ksar_shotgun_energy_01_red01"
- },
- "Devastator \"Desert Shadow\" Shotgun": {
-  "f": "psgn_fps_ksar_devastator__ksar_shotgun_energy_01_tan01"
- },
- "Ravager-212 Twin Shotgun": {
-  "f": "bsgn_fps_ksar_ravager"
- },
- "Ravager-212 \"Outcast\" Twin Shotgun": {
-  "f": "bsgn_fps_ksar_ravager_none"
- },
- "Custodian SMG": {
-  "f": "lsmg_fps_ksar_custodian"
- },
- "Custodian \"Midnight\" SMG": {
-  "f": "lsmg_fps_ksar_custodian__ksar_smg_energy_01_black01",
-  "tmp": 1
- },
- "Custodian \"Nightstalker\" SMG": {
-  "f": "lsmg_fps_ksar_custodian__ksar_smg_energy_01_black02_tow",
-  "tmp": 1
- },
- "Custodian \"Big Boss\" SMG": {
-  "f": "lsmg_fps_ksar_custodian__ksar_smg_energy_01_black_green01"
- },
- "Custodian \"Scorched\" SMG": {
-  "f": "lsmg_fps_ksar_custodian__ksar_smg_energy_01_firerats01",
-  "tmp": 1
- },
- "Custodian \"Executive Edition\" SMG": {
-  "f": "lsmg_fps_ksar_custodian__ksar_smg_energy_01_gold01",
-  "tmp": 1
- },
- "Custodian \"Warhawk\" SMG": {
-  "f": "lsmg_fps_ksar_custodian__ksar_smg_energy_01_green01",
-  "tmp": 1
- },
- "Custodian \"Brimstone\" SMG": {
-  "f": "lsmg_fps_ksar_custodian__ksar_smg_energy_01_red01"
- },
- "Custodian \"Desert Shadow\" SMG": {
-  "f": "lsmg_fps_ksar_custodian__ksar_smg_energy_01_tan01",
-  "tmp": 1
- },
- "Custodian \"Boneyard\" SMG": {
-  "f": "lsmg_fps_ksar_custodian__ksar_smg_energy_01_white02",
-  "tmp": 1
- },
- "Custodian \"CitizenCon 2947\" SMG": {
-  "f": "lsmg_fps_ksar_custodian_cc17"
- },
- "Custodian \"Foundry's Fire\" SMG": {
-  "f": "lsmg_fps_ksar_custodian_cc17_a"
- },
- "Custodian \"Citizen's Pride\" SMG": {
-  "f": "lsmg_fps_ksar_custodian_cc17_b"
- },
- "Scalpel Sniper Rifle": {
-  "f": "bsnp_fps_ksar_scalpel"
- },
- "Scalpel \"Permafrost\" Sniper Rifle": {
-  "f": "bsnp_fps_ksar_scalpel__ksar_sniper_ballistic_01_white_blue_01"
- },
- "Yubarev Pistol": {
-  "f": "epst_fps_lbco_yubarev"
- },
- "Yubarev \"Venom\" Pistol": {
-  "f": "epst_fps_lbco_yubarev__lbco_pistol_energy_01_acid01"
- },
- "Yubarev \"Mirage\" Pistol": {
-  "f": "epst_fps_lbco_yubarev__lbco_pistol_energy_01_chromic01"
- },
- "Yubarev \"Igniter\" Pistol": {
-  "f": "epst_fps_lbco_yubarev__lbco_pistol_energy_01_sunset01",
-  "tmp": 1
- },
- "Skarnov Rifle": {
-  "f": "lbco_rifle_energy_01"
- },
- "Skarnov \"Raider Camo\" Rifle": {
-  "f": "lbco_rifle_energy_01__lbco_rifle_energy_01_mr01"
- },
- "Skarnov \"Ferrite\" Rifle": {
-  "f": "lbco_rifle_energy_01__lbco_rifle_energy_01_tint01"
- },
- "Skarnov \"Relay\" Rifle": {
-  "f": "lbco_rifle_energy_01__lbco_rifle_energy_01_tint02"
- },
- "Skarnov \"Sparkplug\" Rifle": {
-  "f": "lbco_rifle_energy_01__lbco_rifle_energy_01_tint03"
- },
- "Atzkav Sniper Rifle": {
-  "f": "esnp_fps_lbco_atzkav"
- },
- "Atzkav \"Venom\" Sniper Rifle": {
-  "f": "esnp_fps_lbco_atzkav__lbco_sniper_energy_01_acid01",
-  "tmp": 1
- },
- "Atzkav \"Mirage\" Sniper Rifle": {
-  "f": "esnp_fps_lbco_atzkav__lbco_sniper_energy_01_chromic01",
-  "tmp": 1
- },
- "Atzkav \"Starwalker\" Sniper Rifle": {
-  "f": "esnp_fps_lbco_atzkav__lbco_sniper_energy_01_store01"
- },
- "Atzkav \"Igniter\" Sniper Rifle": {
-  "f": "esnp_fps_lbco_atzkav__lbco_sniper_energy_01_sunset01",
-  "tmp": 1
- },
- "Atzkav \"Deadeye\" Sniper Rifle": {
-  "f": "esnp_fps_lbco_atzkav__lbco_sniper_energy_imp01",
-  "tmp": 1
- },
- "Boomtube Rocket Launcher": {
-  "f": "bmsl_fps_none_modified"
- },
- "Boomtube \"Ruby\" Rocket Launcher": {
-  "f": "bmsl_fps_none_modified__none_special_ballistic_01_tint01"
- },
- "Boomtube \"Mean Green\" Rocket Launcher": {
-  "f": "bmsl_fps_none_modified__none_special_ballistic_01_tint02"
- },
- "Boomtube \"Clanguard\" Rocket Launcher": {
-  "f": "bmsl_fps_none_modified_collector_01"
- },
- "Pulverizer \"Payback\" LMG": {
-  "f": "none_lmg_ballistic_01_store_01"
- },
- "Pulverizer LMG": {
-  "f": "none_lmg_ballistic_01"
- },
- "Pulverizer \"Bloody\" LMG": {
-  "f": "none_lmg_ballistic_01__none_lmg_ballistic_01_tint01"
- },
- "Pulverizer \"Mustard\" LMG": {
-  "f": "none_lmg_ballistic_01__none_lmg_ballistic_01_tint02"
- },
- "Pulverizer \"Bleach\" LMG": {
-  "f": "none_lmg_ballistic_01__none_lmg_ballistic_01_tint03"
- },
- "Pulverizer \"Zigzag\" LMG": {
-  "f": "none_lmg_ballistic_01__none_lmg_ballistic_01_tint04",
-  "tmp": 1
- },
- "Pulverizer \"Hemlock Camo\" LMG": {
-  "f": "none_lmg_ballistic_01__none_lmg_ballistic_01_tint05",
-  "tmp": 1
- },
- "Tripledown Pistol": {
-  "f": "none_pistol_ballistic_01"
- },
- "Tripledown \"Heatwave\" Pistol": {
-  "f": "none_pistol_ballistic_01__none_pistol_ballistic_01_collector01",
-  "tmp": 1
- },
- "Tripledown \"Dark\" Pistol": {
-  "f": "none_pistol_ballistic_01__none_pistol_ballistic_01_tint01"
- },
- "Tripledown \"Heavy Metal\" Pistol": {
-  "f": "none_pistol_ballistic_01__none_pistol_ballistic_01_tint02"
- },
- "Tripledown \"Ridgeback\" Pistol": {
-  "f": "none_pistol_ballistic_01__none_pistol_ballistic_01_tint03"
- },
- "Killshot \"Payback\" Rifle": {
-  "f": "none_rifle_multi_01_store_01"
- },
- "Killshot Rifle": {
-  "f": "none_rifle_multi_01"
- },
- "Killshot \"Dominion Camo\" Rifle": {
-  "f": "none_rifle_multi_01__none_rifle_multi_01_collector01",
-  "tmp": 1
- },
- "Killshot \"Bleach\" Rifle": {
-  "f": "none_rifle_multi_01__none_rifle_multi_01_tint01"
- },
- "Killshot \"Goodnight\" Rifle": {
-  "f": "none_rifle_multi_01__none_rifle_multi_01_tint02"
- },
- "Killshot \"Bloody\" Rifle": {
-  "f": "none_rifle_multi_01__none_rifle_multi_01_tint03"
- },
- "Deadrig Shotgun": {
-  "f": "bsgn_fps_none_modified"
- },
- "Deadrig 'Noxious' Shotgun": {
-  "f": "bsgn_fps_none_modified__none_shotgun_ballistic_01_green01"
- },
- "Deadrig \"Smudge\" Shotgun": {
-  "f": "bsgn_fps_none_modified__none_shotgun_ballistic_01_tint01"
- },
- "Ripper \"Sunblock\" SMG": {
-  "f": "esmg_fps_none_modified"
- },
- "Ripper SMG": {
-  "f": "esmg_fps_none_modified__none_smg_energy_01_tint01"
- },
- "WowBlast Desperado Toy Pistol Red": {
-  "f": "bpst_fps_sasu_toy_pistol__sasu_pistol_toy_01_ea_elim",
-  "tmp": 1
- },
- "WowBlast Desperado Toy Pistol Teal": {
-  "f": "bpst_fps_sasu_toy_pistol__sasu_pistol_toy_01_blue_pink01",
-  "tmp": 1
- },
- "WowBlast Desperado Toy Pistol Blue": {
-  "f": "bpst_fps_sasu_toy_pistol__sasu_pistol_toy_01_blue_yellow01",
-  "tmp": 1
- },
- "WowBlast Desperado Toy Pistol Orange": {
-  "f": "bpst_fps_sasu_toy_pistol__sasu_pistol_toy_01_orange_purple01",
-  "tmp": 1
- },
- "WowBlast Desperado Toy Pistol F7C": {
-  "f": "bpst_fps_sasu_toy_pistol__sasu_pistol_toy_01_sf01",
-  "tmp": 1
- },
- "Novian Crossbow": {
-  "f": "bcrb_fps_utfl_novia"
- },
- "Novian \"Shroud\" Crossbow": {
-  "f": "bcrb_fps_utfl_novia__utfl_crossbow_ballistic_01_sota01",
-  "tmp": 1
- },
- "Novian \"Xy'kara\" Crossbow": {
-  "f": "bcrb_fps_utfl_novia__utfl_crossbow_ballistic_01_store01"
- },
- "Novian \"Nighthunter\" Crossbow": {
-  "f": "bcrb_fps_utfl_novia__utfl_crossbow_ballistic_01_tint01"
- },
- "Novian \"Ghostmaker\" Crossbow": {
-  "f": "bcrb_fps_utfl_novia__utfl_crossbow_ballistic_01_tint02"
- },
- "Novian \"Wildshot\" Crossbow": {
-  "f": "bcrb_fps_utfl_novia__utfl_crossbow_ballistic_01_tint03"
- },
- "Fresnel \"Elysium\" Energy LMG": {
-  "f": "elmg_fps_volt_fresnel_store_01"
- },
- "Fresnel Energy LMG": {
-  "f": "elmg_fps_volt_fresnel"
- },
- "Fresnel \"Yormandi\" Energy LMG": {
-  "f": "elmg_fps_volt_fresnel"
- },
- "Fresnel \"Molten\" Energy LMG": {
-  "f": "elmg_fps_volt_fresnel__volt_lmg_energy_01_tint01"
- },
- "Fresnel \"Icebox\" Energy LMG": {
-  "f": "elmg_fps_volt_fresnel__volt_lmg_energy_01_tint02"
- },
- "Fresnel \"Rockfall\" Energy LMG": {
-  "f": "elmg_fps_volt_fresnel__volt_lmg_energy_01_tint03"
- },
- "Pulse Laser Pistol": {
-  "f": "epst_fps_volt_pulse"
- },
- "Pulse \"Blacklist\" Pistol": {
-  "f": "epst_fps_volt_pulse__volt_pistol_energy_01_tint01"
- },
- "Pulse \"Rouge\" Pistol": {
-  "f": "epst_fps_volt_pulse__volt_pistol_energy_01_tint02"
- },
- "Parallax \"Fun Military Skull\" Energy Assault Rifle": {
-  "f": "erfl_fps_volt_parallax_collector_01"
- },
- "Parallax \"Fun Military Tooth\" Energy Assault Rifle": {
-  "f": "erfl_fps_volt_parallax_collector_02"
- },
- "Parallax \"Fun Kopion Tooth\" Energy Assault Rifle": {
-  "f": "erfl_fps_volt_parallax_collector_grph_01"
- },
- "Parallax \"Fun Kopion Skull\" Energy Assault Rifle": {
-  "f": "erfl_fps_volt_parallax_collector_grph_02"
- },
- "Parallax \"Downburst Camo\" Energy Assault Rifle": {
-  "f": "erfl_fps_volt_parallax_store_01"
- },
- "Parallax Energy Assault Rifle": {
-  "f": "erfl_fps_volt_parallax"
- },
- "Parallax \"Shock Trooper\" Energy Assault Rifle": {
-  "f": "erfl_fps_volt_parallax__volt_rifle_energy_01_camo01"
- },
- "Parallax \"Sunstone\" Energy Assault Rifle": {
-  "f": "erfl_fps_volt_parallax__volt_rifle_energy_01_tint01"
- },
- "Parallax \"Sanguine\" Energy Assault Rifle": {
-  "f": "erfl_fps_volt_parallax__volt_rifle_energy_01_tint02"
- },
- "Prism Laser Shotgun": {
-  "f": "esgn_fps_volt_prism"
- },
- "Prism \"Bonedust\" Laser Shotgun": {
-  "f": "esgn_fps_volt_prism__volt_shotgun_energy_01_tint01"
- },
- "Prism \"Deep Sea\" Laser Shotgun": {
-  "f": "esgn_fps_volt_prism__volt_shotgun_energy_01_tint02"
- },
- "Prism \"Firesteel\" Laser Shotgun": {
-  "f": "esgn_fps_volt_prism__volt_shotgun_energy_01_tint03"
- },
- "Quartz Energy SMG": {
-  "f": "esmg_fps_volt_quartz"
- },
- "Quartz \"Deadfall\" Energy SMG": {
-  "f": "esmg_fps_volt_quartz__volt_smg_energy_01_tint01_optic_001"
- },
- "Quartz \"Black Op\" Energy SMG": {
-  "f": "esmg_fps_volt_quartz__volt_smg_energy_01_tint02_optic_001"
- },
- "Quartz \"Lumen\" Energy SMG": {
-  "f": "esmg_fps_volt_quartz__volt_smg_energy_01_tint03_optic_001"
- },
- "Zenith Laser Sniper Rifle": {
-  "f": "esnp_fps_volt_zenith"
- },
- "Zenith \"Snow Camo\" Laser Sniper Rifle": {
-  "f": "esnp_fps_volt_zenith__volt_sniper_energy_01_collector01"
- },
- "Zenith \"Darkwave\" Laser Sniper Rifle": {
-  "f": "esnp_fps_volt_zenith__volt_sniper_energy_01_tint01"
- },
- "Zenith \"Landslide\" Laser Sniper Rifle": {
-  "f": "esnp_fps_volt_zenith__volt_sniper_energy_01_tint02"
- },
- "Zenith \"Thunderstrike\" Laser Sniper Rifle": {
-  "f": "esnp_fps_volt_zenith__volt_sniper_energy_01_tint03"
- },
- "Stampede Module": {
-  "f": "mining_consumable_1_thermyte_a"
- },
- "Clearcut Module": {
-  "f": "mining_consumable_2_shubin_a"
- },
- "Deluge Module": {
-  "f": "mining_consumable_2_shubin_a"
- },
- "Overrun Module": {
-  "f": "mining_consumable_2_shubin_a"
- },
- "Torrent III Module": {
-  "f": "mining_consumable_pl03_chargerate_a"
- },
- "Argo Ore Pod": {
-  "f": "cargo_mining_pod"
- },
- "MISC Enhanced Ore Pod": {
-  "f": "cargo_mining_pod"
- },
- "MISC Ore Pod": {
-  "f": "cargo_mining_pod__Cargo_ShipMining_Pod_Prospector"
- },
- "Blizzard": {
-  "f": "cool_aegs_s03_pl01"
- },
- "Elsen": {
-  "f": "cool_aegs_s03_pl01"
- },
- "Kragen": {
-  "f": "cool_aegs_s03_pl01"
- },
- "Tempest": {
-  "f": "cool_aegs_s03_pl02"
- },
- "Mercury": {
-  "f": "cool_aegs_s03_pl03"
- },
- "Galinstan": {
-  "f": "cool_aegs_s03_pl04"
- },
- "Cryo-Star XL": {
-  "f": "cool_jspn_s03_pl02"
- },
- "Frost-Star XL": {
-  "f": "cool_jspn_s03_pl03"
- },
- "Winter-Star XL": {
-  "f": "cool_jspn_s03_pl04"
- },
- "Chill-Max": {
-  "f": "cool_just_s03_pl01"
- },
- "Serac (890 Jump)": {
-  "f": "cool_just_s03_pl01"
- },
- "Ice-Flush": {
-  "f": "cool_just_s03_pl02"
- },
- "ThermalCore": {
-  "f": "cool_just_s03_pl03"
- },
- "Hydropulse": {
-  "f": "cool_just_s03_pl04"
- },
- "ColdSurge": {
-  "f": "cool_lplt_s03_pl02"
- },
- "FrostBite": {
-  "f": "cool_lplt_s03_pl02"
- },
- "FrostBurn": {
-  "f": "cool_lplt_s03_pl03"
- },
- "Draug": {
-  "f": "cool_wcpr_s03_pl03"
- },
- "AbsoluteZero": {
-  "f": "cool_acom_s02_pl02"
- },
- "IceDive": {
-  "f": "cool_acom_s02_pl03"
- },
- "RapidCool": {
-  "f": "cool_acom_s02_pl04"
- },
- "Avalanche": {
-  "f": "cool_aegs_s02_pl01"
- },
- "Permafrost": {
-  "f": "cool_aegs_s02_pl02"
- },
- "Arctic": {
-  "f": "cool_aegs_s02_pl03"
- },
- "Boreal": {
-  "f": "cool_aegs_s02_pl04"
- },
- "Cryo-Star EX": {
-  "f": "cool_jspn_s02_pl02"
- },
- "Winter-Star EX": {
-  "f": "cool_jspn_s02_pl02"
- },
- "Frost-Star EX": {
-  "f": "cool_jspn_s02_pl03"
- },
- "Snowpack": {
-  "f": "cool_just_s02_pl01"
- },
- "CoolCore": {
-  "f": "cool_just_s02_pl03"
- },
- "Snowfall": {
-  "f": "cool_just_s02_pl03"
- },
- "HydroJet": {
-  "f": "cool_just_s02_pl04"
- },
- "FullFrost": {
-  "f": "cool_lplt_s02_pl02"
- },
- "ColdSnap": {
-  "f": "cool_lplt_s02_pl03"
- },
- "WhiteOut": {
-  "f": "cool_lplt_s02_pl04"
- },
- "NightFall": {
-  "f": "cool_tydt_s02_pl01"
- },
- "IceBox": {
-  "f": "cool_tydt_s02_pl02"
- },
- "HeatSink": {
-  "f": "cool_tydt_s02_pl03"
- },
- "Aufeis": {
-  "f": "cool_wcpr_s02_pl01"
- },
- "Taiga": {
-  "f": "cool_wcpr_s02_pl02"
- },
- "Graupel": {
-  "f": "cool_wcpr_s02_pl03"
- },
- "ZeroRush": {
-  "f": "cool_acom_s01_pl02"
- },
- "IcePlunge": {
-  "f": "cool_acom_s01_pl03"
- },
- "QuikCool": {
-  "f": "cool_acom_s01_pl04"
- },
- "Glacier": {
-  "f": "cool_aegs_s01_pl02"
- },
- "Polar": {
-  "f": "cool_aegs_s01_pl02"
- },
- "Bracer": {
-  "f": "cool_aegs_s01_pl03"
- },
- "Tundra": {
-  "f": "cool_aegs_s01_pl03"
- },
- "Cryo-Star": {
-  "f": "cool_jspn_s01_pl02"
- },
- "Frost-Star": {
-  "f": "cool_jspn_s01_pl03"
- },
- "Winter-Star": {
-  "f": "cool_jspn_s01_pl04"
- },
- "Ultra-Flow": {
-  "f": "cool_just_s01_pl01"
- },
- "Eco-Flow": {
-  "f": "cool_just_s01_pl02"
- },
- "Thermax": {
-  "f": "cool_just_s01_pl03"
- },
- "Hydrocel": {
-  "f": "cool_just_s01_pl04"
- },
- "FlashFreeze": {
-  "f": "cool_lplt_s01_pl02"
- },
- "ArcticStorm": {
-  "f": "cool_lplt_s01_pl03"
- },
- "BlastChill": {
-  "f": "cool_lplt_s01_pl04"
- },
- "SnowBlind": {
-  "f": "cool_tydt_s01_pl01"
- },
- "HeatSafe": {
-  "f": "cool_tydt_s01_pl03"
- },
- "VaporBlock": {
-  "f": "cool_tydt_s01_pl03"
- },
- "Gelid": {
-  "f": "cool_wcpr_s01_pl01"
- },
- "Endo": {
-  "f": "cool_wcpr_s01_pl02"
- },
- "Berian": {
-  "f": "cool_wcpr_s01_pl03"
- },
- "Cryo-Star SL": {
-  "f": "cool_jspn_v01_pl02"
- },
- "Frost-Star SL": {
-  "f": "cool_jspn_v01_pl03"
- },
- "Winter-Star SL": {
-  "f": "cool_jspn_v01_pl04"
- },
- "Tepilo": {
-  "f": "cool_wcpr_v01_pl01"
- },
- "Fridan": {
-  "f": "cool_wcpr_v01_pl02"
- },
- "Kelvid": {
-  "f": "cool_wcpr_v01_pl02"
- },
- "QuadraCell MX": {
-  "f": "powr_aegs_s03_pl01"
- },
- "Fulgur": {
-  "f": "powr_aegs_s03_pl02"
- },
- "Centurion": {
-  "f": "powr_aegs_s03_pl03"
- },
- "Drassik": {
-  "f": "powr_aegs_s03_pl04"
- },
- "JS-500": {
-  "f": "powr_amrs_s03_pl01"
- },
- "MegaFlux": {
-  "f": "powr_amrs_s03_pl02"
- },
- "SuperDrive": {
-  "f": "powr_amrs_s03_pl03"
- },
- "SmartGen": {
-  "f": "powr_amrs_s03_pl04"
- },
- "Durango": {
-  "f": "powr_just_s03_pl01"
- },
- "Reliance": {
-  "f": "powr_just_s03_pl01"
- },
- "Stellate (890 Jump)": {
-  "f": "powr_just_s03_pl01"
- },
- "Ginzel": {
-  "f": "powr_just_s03_pl03"
- },
- "IonSurge Pro": {
-  "f": "powr_lplt_s03_pl02"
- },
- "FullForce Pro": {
-  "f": "powr_lplt_s03_pl03"
- },
- "SparkJet Pro": {
-  "f": "powr_lplt_s03_pl04"
- },
- "TigerLilly": {
-  "f": "powr_sasu_s03_pl01"
- },
- "Celestial": {
-  "f": "powr_sasu_s03_pl02"
- },
- "NewDawn": {
-  "f": "powr_sasu_s03_pl03"
- },
- "LuxCore": {
-  "f": "powr_acom_s02_pl01"
- },
- "StarBurn": {
-  "f": "powr_acom_s02_pl02"
- },
- "SolarFlare": {
-  "f": "powr_acom_s02_pl03"
- },
- "QuadraCell MT": {
-  "f": "powr_aegs_s02_pl01"
- },
- "Bolide": {
-  "f": "powr_aegs_s02_pl02"
- },
- "Maelstrom": {
-  "f": "powr_aegs_s02_pl03"
- },
- "Vortex": {
-  "f": "powr_aegs_s02_pl04"
- },
- "JS-400": {
-  "f": "powr_amrs_s02_pl01"
- },
- "UltraFlux": {
-  "f": "powr_amrs_s02_pl02"
- },
- "TurboDrive": {
-  "f": "powr_amrs_s02_pl03"
- },
- "ExoGen": {
-  "f": "powr_amrs_s02_pl04"
- },
- "Genoa": {
-  "f": "powr_just_s02_pl01"
- },
- "Sedulity": {
-  "f": "powr_just_s02_pl02"
- },
- "Diligence": {
-  "f": "powr_just_s02_pl03"
- },
- "Trommel": {
-  "f": "powr_just_s02_pl04"
- },
- "IonSurge": {
-  "f": "powr_lplt_s02_pl02"
- },
- "FullForce": {
-  "f": "powr_lplt_s02_pl03"
- },
- "SparkJet": {
-  "f": "powr_lplt_s02_pl04"
- },
- "Lotus": {
-  "f": "powr_sasu_s02_pl01"
- },
- "Radiance": {
-  "f": "powr_sasu_s02_pl02"
- },
- "DayBreak": {
-  "f": "powr_sasu_s02_pl03"
- },
- "Eclipse": {
-  "f": "powr_tydt_s02_pl01"
- },
- "GammaMax": {
-  "f": "powr_tydt_s02_pl02"
- },
- "Cirrus": {
-  "f": "powr_tydt_s02_pl03"
- },
- "LumaCore": {
-  "f": "powr_acom_s01_pl01"
- },
- "StarHeart": {
-  "f": "powr_acom_s01_pl02"
- },
- "SunFlare": {
-  "f": "powr_acom_s01_pl03"
- },
- "QuadraCell": {
-  "f": "powr_aegs_s01_pl01"
- },
- "Fierell Cascade": {
-  "f": "powr_aegs_s01_pl02"
- },
- "Regulus": {
-  "f": "powr_aegs_s01_pl03"
- },
- "Charger": {
-  "f": "powr_aegs_s01_pl04"
- },
- "JS-300": {
-  "f": "powr_amrs_s01_pl01"
- },
- "DynaFlux": {
-  "f": "powr_amrs_s01_pl02"
- },
- "OverDrive": {
-  "f": "powr_amrs_s01_pl03"
- },
- "HyperGen": {
-  "f": "powr_amrs_s01_pl04"
- },
- "Breton": {
-  "f": "powr_just_s01_pl01"
- },
- "Endurance": {
-  "f": "powr_just_s01_pl02"
- },
- "Fortitude": {
-  "f": "powr_just_s01_pl03"
- },
- "Roughneck": {
-  "f": "powr_just_s01_pl04"
- },
- "ZapJet": {
-  "f": "powr_lplt_s01_pl02"
- },
- "IonBurst": {
-  "f": "powr_lplt_s01_pl03"
- },
- "PowerBolt": {
-  "f": "powr_lplt_s01_pl03"
- },
- "MagnaBloom": {
-  "f": "powr_sasu_s01_pl02"
- },
- "WhiteRose": {
-  "f": "powr_sasu_s01_pl02"
- },
- "LightBlossom": {
-  "f": "powr_sasu_s01_pl03"
- },
- "Slipstream": {
-  "f": "powr_tydt_s01_pl01"
- },
- "DeltaMax": {
-  "f": "powr_tydt_s01_pl02"
- },
- "SonicLite": {
-  "f": "powr_tydt_s01_pl03"
- },
- "Defiant": {
-  "f": "powr_just_v01_pl03"
- },
- "Jennet": {
-  "f": "powr_just_v01_pl03"
- },
- "Steadfast": {
-  "f": "powr_just_v01_pl03"
- },
- "DuraJet": {
-  "f": "powr_lplt_v01_pl03"
- },
- "IonWave": {
-  "f": "powr_lplt_v01_pl03"
- },
- "Radix": {
-  "f": "powr_lplt_v01_pl03"
- },
- "Impulse": {
-  "f": "qdrv_arcc_s03_pl02"
- },
- "Fissure": {
-  "f": "qdrv_arcc_s03_pl03"
- },
- "Echo": {
-  "f": "qdrv_arcc_s03_pl04"
- },
- "Agni": {
-  "f": "qdrv_just_s03_pl02"
- },
- "Kama": {
-  "f": "qdrv_just_s03_pl03"
- },
- "Vesta": {
-  "f": "qdrv_just_s03_pl04"
- },
- "Erebos": {
-  "f": "qdrv_rsi_s03_pl01"
- },
- "Tyche": {
-  "f": "qdrv_rsi_s03_pl02"
- },
- "Metis": {
-  "f": "qdrv_rsi_s03_pl03"
- },
- "Ranger": {
-  "f": "qdrv_tars_s03_pl02"
- },
- "Pontes": {
-  "f": "qdrv_tars_s03_pl02"
- },
- "Wanderer": {
-  "f": "qdrv_tars_s03_pl03"
- },
- "Drifter": {
-  "f": "qdrv_tars_s03_pl04"
- },
- "TS-2": {
-  "f": "qdrv_wetk_s03_pl01"
- },
- "Balandin": {
-  "f": "qdrv_wetk_s03_pl02"
- },
- "SunFire": {
-  "f": "qdrv_acas_s02_pl02"
- },
- "SparkFire": {
-  "f": "qdrv_acas_s02_pl03"
- },
- "Flash": {
-  "f": "qdrv_arcc_s02_pl02"
- },
- "Torrent": {
-  "f": "qdrv_arcc_s02_pl03"
- },
- "Cascade": {
-  "f": "qdrv_arcc_s02_pl04"
- },
- "Huracan": {
-  "f": "qdrv_just_s02_pl02"
- },
- "Bolon": {
-  "f": "qdrv_just_s02_pl03"
- },
- "Yaluk": {
-  "f": "qdrv_just_s02_pl04"
- },
- "Bolt": {
-  "f": "qdrv_raco_s02_pl01"
- },
- "Spicule": {
-  "f": "qdrv_raco_s02_pl01"
- },
- "Nova": {
-  "f": "qdrv_raco_s02_pl03"
- },
- "Hemera": {
-  "f": "qdrv_rsi_s02_pl01"
- },
- "Aither": {
-  "f": "qdrv_rsi_s02_pl02"
- },
- "Khaos": {
-  "f": "qdrv_rsi_s02_pl03"
- },
- "Sojourn": {
-  "f": "qdrv_tars_s02_pl02"
- },
- "Odyssey": {
-  "f": "qdrv_tars_s02_pl03"
- },
- "Quest": {
-  "f": "qdrv_tars_s02_pl04"
- },
- "XL-1": {
-  "f": "qdrv_wetk_s02_pl01"
- },
- "Yeager": {
-  "f": "qdrv_wetk_s02_pl02"
- },
- "Crossfield": {
-  "f": "qdrv_wetk_s02_pl03"
- },
- "FoxFire": {
-  "f": "qdrv_acas_s01_pl02"
- },
- "LightFire": {
-  "f": "qdrv_acas_s01_pl03"
- },
- "Burst": {
-  "f": "qdrv_arcc_s01_pl02"
- },
- "Rush": {
-  "f": "qdrv_arcc_s01_pl03"
- },
- "Flood": {
-  "f": "qdrv_arcc_s01_pl04"
- },
- "Colossus": {
-  "f": "qdrv_just_s01_pl02"
- },
- "Goliath": {
-  "f": "qdrv_just_s01_pl03"
- },
- "Vulcan": {
-  "f": "qdrv_just_s01_pl04"
- },
- "Spectre": {
-  "f": "qdrv_raco_s01_pl01"
- },
- "Zephyr": {
-  "f": "qdrv_raco_s01_pl02"
- },
- "Drift": {
-  "f": "qdrv_raco_s01_pl03"
- },
- "Atlas": {
-  "f": "qdrv_rsi_s01_pl01"
- },
- "Hyperion": {
-  "f": "qdrv_rsi_s01_pl02"
- },
- "Eos": {
-  "f": "qdrv_rsi_s01_pl03"
- },
- "Expedition": {
-  "f": "qdrv_tars_s01_pl03"
- },
- "Voyage": {
-  "f": "qdrv_tars_s01_pl03"
- },
- "Wayfare": {
-  "f": "qdrv_tars_s01_pl04"
- },
- "VK-00": {
-  "f": "qdrv_wetk_s01_pl01"
- },
- "Siren": {
-  "f": "qdrv_wetk_s01_pl02"
- },
- "Beacon": {
-  "f": "qdrv_wetk_s01_pl03"
- },
- "BroadSpec (S3)": {
-  "f": "radr_grnp_s03_pl01"
- },
- "FullSpec-Max": {
-  "f": "radr_grnp_s03_pl01"
- },
- "Observer-Max": {
-  "f": "radr_grnp_s03_pl01"
- },
- "Surveyor-Max": {
-  "f": "radr_grnp_s03_pl01"
- },
- "Devoue": {
-  "f": "radr_grnp_s03_pl01"
- },
- "Fidele": {
-  "f": "radr_grnp_s03_pl01"
- },
- "Resolu": {
-  "f": "radr_grnp_s03_pl01"
- },
- "V880": {
-  "f": "radr_grnp_s03_pl01"
- },
- "Anysta": {
-  "f": "radr_grnp_s03_pl01"
- },
- "Capsulo": {
-  "f": "radr_grnp_s03_pl01"
- },
- "Lephari": {
-  "f": "radr_grnp_s03_pl01"
- },
- "Socoria": {
-  "f": "radr_grnp_s03_pl01"
- },
- "Cassandra": {
-  "f": "radr_grnp_s02_pl01"
- },
- "Predator": {
-  "f": "radr_grnp_s02_pl01"
- },
- "Spyglass": {
-  "f": "radr_grnp_s02_pl01"
- },
- "BroadSpec (S2)": {
-  "f": "radr_grnp_s02_pl01"
- },
- "FullSpec": {
-  "f": "radr_grnp_s02_pl01"
- },
- "Observer": {
-  "f": "radr_grnp_s02_pl01"
- },
- "Surveyor": {
-  "f": "radr_grnp_s02_pl01"
- },
- "Epier": {
-  "f": "radr_grnp_s02_pl01"
- },
- "Savoir": {
-  "f": "radr_grnp_s02_pl01"
- },
- "V801-12": {
-  "f": "radr_grnp_s02_pl01"
- },
- "Vigilance": {
-  "f": "radr_grnp_s02_pl01"
- },
- "SNS-R5x": {
-  "f": "radr_grnp_s02_pl01"
- },
- "SNS-R7x": {
-  "f": "radr_grnp_s02_pl01"
- },
- "SNS-R6x": {
-  "f": "radr_grnp_s02_pl01"
- },
- "Agrippa": {
-  "f": "radr_grnp_s02_pl01"
- },
- "Battani": {
-  "f": "radr_grnp_s02_pl01"
- },
- "Chernykh": {
-  "f": "radr_grnp_s02_pl01"
- },
- "Fawad": {
-  "f": "radr_grnp_s02_pl01"
- },
- "Hunter": {
-  "f": "radr_grnp_s01_pl01"
- },
- "Pelerous": {
-  "f": "radr_grnp_s01_pl01"
- },
- "Prophet": {
-  "f": "radr_grnp_s01_pl01"
- },
- "Observer-Lite": {
-  "f": "radr_grnp_s01_pl01"
- },
- "Surveyor-Lite": {
-  "f": "radr_grnp_s01_pl01"
- },
- "Ecouter": {
-  "f": "radr_grnp_s01_pl01"
- },
- "Tige": {
-  "f": "radr_grnp_s01_pl01"
- },
- "V801-11": {
-  "f": "radr_grnp_s01_pl01"
- },
- "Voir": {
-  "f": "radr_grnp_s01_pl01"
- },
- "SNSR5": {
-  "f": "radr_grnp_s01_pl01"
- },
- "SNS-R6": {
-  "f": "radr_grnp_s01_pl01"
- },
- "SNSR7": {
-  "f": "radr_grnp_s01_pl01"
- },
- "Abetti": {
-  "f": "radr_grnp_s01_pl01"
- },
- "Backlund": {
-  "f": "radr_grnp_s01_pl01"
- },
- "Capston": {
-  "f": "radr_grnp_s01_pl01"
- },
- "Fleming": {
-  "f": "radr_grnp_s01_pl01"
- },
- "BroadSpec-Go": {
-  "f": "radr_grnp_v01_pl01"
- },
- "FullSpec-Go": {
-  "f": "radr_grnp_v01_pl01"
- },
- "Observer-Go": {
-  "f": "radr_grnp_v01_pl01"
- },
- "Surveyor-Go": {
-  "f": "radr_grnp_v01_pl01"
- },
- "Agure": {
-  "f": "radr_grnp_v01_pl01"
- },
- "Prevenir": {
-  "f": "radr_grnp_v01_pl01"
- },
- "Sens": {
-  "f": "radr_grnp_v01_pl01"
- },
- "V60-26": {
-  "f": "radr_grnp_v01_pl01"
- },
- "Denning": {
-  "f": "radr_grnp_v01_pl01"
- },
- "Fabian": {
-  "f": "radr_grnp_v01_pl01"
- },
- "Vogel": {
-  "f": "radr_grnp_v01_pl01"
- },
- "Parapet": {
-  "f": "shld_basl_s03_pl01"
- },
- "Barbican": {
-  "f": "shld_basl_s03_pl02"
- },
- "Stronghold": {
-  "f": "shld_basl_s03_pl03"
- },
- "Ward": {
-  "f": "shld_basl_s03_pl04"
- },
- "7CA 'Nargun'": {
-  "f": "shld_behr_s03_pl01"
- },
- "6CA 'Bila'": {
-  "f": "shld_behr_s03_pl02"
- },
- "5CA 'Akura'": {
-  "f": "shld_behr_s03_pl03"
- },
- "FR-86": {
-  "f": "shld_godi_s03_pl01"
- },
- "FullBlock": {
-  "f": "shld_godi_s03_pl02"
- },
- "SureStop": {
-  "f": "shld_godi_s03_pl03"
- },
- "SecureScreen": {
-  "f": "shld_godi_s03_pl04"
- },
- "ARMOR": {
-  "f": "shld_seco_s03_pl02"
- },
- "GUARD": {
-  "f": "shld_seco_s03_pl03"
- },
- "HAVEN": {
-  "f": "shld_seco_s03_pl04"
- },
- "Obscura": {
-  "f": "shld_asas_s02_pl03"
- },
- "Shroud": {
-  "f": "shld_asas_s02_pl03"
- },
- "Umbra": {
-  "f": "shld_basl_s02_pl01"
- },
- "Rampart": {
-  "f": "shld_basl_s02_pl01"
- },
- "Sheut": {
-  "f": "shld_basl_s02_pl02"
- },
- "Citadel": {
-  "f": "shld_basl_s02_pl02"
- },
- "Aspis": {
-  "f": "shld_basl_s02_pl03"
- },
- "Armada": {
-  "f": "shld_basl_s02_pl04"
- },
- "7MA 'Lorica'": {
-  "f": "shld_behr_s02_pl01"
- },
- "6MA 'Kozane'": {
-  "f": "shld_behr_s02_pl02"
- },
- "5MA 'Chimalli'": {
-  "f": "shld_behr_s02_pl03"
- },
- "FR-76": {
-  "f": "shld_godi_s02_pl01"
- },
- "CoverAll": {
-  "f": "shld_godi_s02_pl02"
- },
- "FullStop": {
-  "f": "shld_godi_s02_pl03"
- },
- "SecureShield": {
-  "f": "shld_godi_s02_pl04"
- },
- "BLOC": {
-  "f": "shld_seco_s02_pl02"
- },
- "RPEL": {
-  "f": "shld_seco_s02_pl03"
- },
- "STOP": {
-  "f": "shld_seco_s02_pl03"
- },
- "Haltur": {
-  "f": "shld_yorm_s02_pl02"
- },
- "Trenta": {
-  "f": "shld_yorm_s02_pl03"
- },
- "Bamoty": {
-  "f": "shld_yorm_s02_pl04"
- },
- "Mirage": {
-  "f": "shld_asas_s01_pl01"
- },
- "Cloak": {
-  "f": "shld_asas_s01_pl03"
- },
- "Shimmer": {
-  "f": "asas_shld_asas_s01_pl03"
- },
- "Veil": {
-  "f": "asas_shld_asas_s01_pl03"
- },
- "Palisade": {
-  "f": "shld_basl_s01_pl01"
- },
- "Steward": {
-  "f": "shld_basl_s01_pl01"
- },
- "Guardian": {
-  "f": "shld_basl_s01_pl02"
- },
- "Bulwark": {
-  "f": "shld_basl_s01_pl03"
- },
- "7SA 'Concord'": {
-  "f": "shld_behr_s01_pl01"
- },
- "6SA 'Arbiter'": {
-  "f": "shld_behr_s01_pl02"
- },
- "5SA 'Rhada'": {
-  "f": "shld_behr_s01_pl03"
- },
- "FR-66": {
-  "f": "shld_godi_s01_pl01"
- },
- "ForceWall": {
-  "f": "shld_godi_s01_pl02"
- },
- "AllStop": {
-  "f": "shld_godi_s01_pl03"
- },
- "SecureHyde": {
-  "f": "shld_godi_s01_pl04"
- },
- "HEX": {
-  "f": "shld_seco_s01_pl02"
- },
- "WEB": {
-  "f": "shld_seco_s01_pl03"
- },
- "INK": {
-  "f": "shld_seco_s01_pl04"
- },
- "Jaghte": {
-  "f": "shld_yorm_s01_pl02"
- },
- "Targa": {
-  "f": "shld_yorm_s01_pl03"
- },
- "Falco": {
-  "f": "shld_yorm_s01_pl04"
- },
- "Castra": {
-  "f": "shld_basl_v01_pl03"
- },
- "PIN": {
-  "f": "shld_seco_v01_pl03"
- },
- "Exotherm": {
-  "f": "er_midceiling"
- },
- "Frontline": {
-  "f": "hangar_wall_component"
- },
- "Holdstrong": {
-  "f": "hangar_wall_component"
- },
- "Drake Ore Pod": {
-  "f": "drak_golem_cargo"
- },
- "GOLEM MC-4 Ore Pod": {
-  "f": "drak_golem_cargo"
- },
- "Pitman Mining Laser": {
-  "f": "drak_golem_mining_arm_head"
- },
- "Norfield": {
-  "f": "misc_starlite_fuel_nozzle"
- },
- "Marlin": {
-  "f": "misc_starlite_fuel_nozzle"
- },
- "Lindstrom": {
-  "f": "misc_starlite_fuel_nozzle"
- },
- "Harkin": {
-  "f": "misc_starlite_fuel_nozzle"
- },
- "RN-7s": {
-  "f": "misc_starlite_fuel_nozzle"
- },
- "Bendix": {
-  "f": "misc_starlite_fuel_nozzle"
- },
- "Torrez": {
-  "f": "misc_starlite_fuel_nozzle"
- },
- "Ezra": {
-  "f": "misc_starlite_fuel_nozzle"
- },
- "Main Powerplant (Idris)": {
-  "f": "rsi_polaris_power_plant"
- },
- "Main Powerplant (Reclaimer)": {
-  "f": "rsi_polaris_power_plant"
- },
- "Stellate (Polaris)": {
-  "f": "rsi_polaris_power_plant"
- },
- "Serac (Polaris)": {
-  "f": "rsi_polaris_capital_components_cooler"
- },
- "Deterrent": {
-  "f": "rsi_polaris_capital_components_shield_generator"
- },
- "Trawler Scraper Module": {
-  "f": "subi_como_wlop_s01_pl01"
- },
- "Abrade Scraper Module": {
-  "f": "subi_como_wlop_s01_pl01"
- },
- "Comer Scraper Module": {
-  "f": "subi_como_wlop_s01_pl01"
- },
- "Hart Scraper Module": {
-  "f": "subi_como_wlop_s01_pl01"
- },
- "Cinch Scraper Module": {
-  "f": "subi_como_wlop_s01_pl01"
- },
- "Algid": {
-  "f": "coolers_capital"
- },
- "BroadSpec-Max": {
-  "f": "radars_capital"
- },
- "RS-Barrier": {
-  "f": "shield_generators_capital"
- },
- "SureGrip S1 Tractor Beam": {
-  "f": "grin_tractor_beam_s1"
- },
- "ViseLock S1 Tractor Beam": {
-  "f": "grin_tractor_beam_s1"
- },
- "SureGrip HV-S1 Tractor Beam": {
-  "f": "grin_tractor_beam_s1"
- },
- "SureGrip PR-S1 Tractor Beam": {
-  "f": "grin_tractor_beam_s1"
- },
- "SureGrip S2 Tractor Beam": {
-  "f": "grin_tractor_beam_s2"
- },
- "ViseLock S2 Tractor Beam": {
-  "f": "grin_tractor_beam_s2"
- },
- "SureGrip HV-S2 Tractor Beam": {
-  "f": "grin_tractor_beam_s2"
- },
- "SureGrip PR-S2 Tractor Beam": {
-  "f": "grin_tractor_beam_s2"
- },
- "SureGrip S3 Tractor Beam": {
-  "f": "grin_tractor_beam_s3"
- },
- "ViseLock S3 Tractor Beam": {
-  "f": "grin_tractor_beam_s3"
- },
- "SureGrip HV-S3 Tractor Beam": {
-  "f": "grin_tractor_beam_s3"
- },
- "SureGrip PR-S3 Tractor Beam": {
-  "f": "grin_tractor_beam_s3"
- },
- "Omnisky III Cannon": {
-  "f": "amrs_las_can_s1_l1"
- },
- "Omnisky VI Cannon": {
-  "f": "amrs_las_can_s2_l1"
- },
- "Omnisky IX Cannon": {
-  "f": "amrs_las_can_s3_l1"
- },
- "Omnisky XII Cannon": {
-  "f": "amrs_las_can_s4_l1"
- },
- "Omnisky XV Cannon": {
-  "f": "amrs_las_can_s5_l1"
- },
- "Omnisky XVIII Cannon": {
-  "f": "amrs_las_can_s6_l1"
- },
- "PyroBurst Scattergun": {
-  "f": "amrs_plasmashotgun_s3"
- },
- "Revenant Gatling": {
-  "f": "apar_ballisticgatling_s4"
- },
- "Draugar Gatling": {
-  "f": "apar_ballisticgatling_s4"
- },
- "Strife Mass Driver Cannon": {
-  "f": "apar_massdriver_s2"
- },
- "Havoc Scattergun": {
-  "f": "apar_bal_sca_s1_l1"
- },
- "Hellion Scattergun": {
-  "f": "apar_bal_sca_s2_l1"
- },
- "Predator Scattergun": {
-  "f": "apar_bal_sca_s3_l1"
- },
- "DR Model-XJ1 Repeater": {
-  "f": "asad_dis_rep_s1_bas"
- },
- "DR Model-XJ2 Repeater": {
-  "f": "asad_dis_rep_s2_bas"
- },
- "DR Model-XJ3 Repeater": {
-  "f": "asad_dis_rep_s3_bas"
- },
- "Singe Cannon (S1)": {
-  "f": "banu_tac_can_s1_bas"
- },
- "Singe Cannon (S2)": {
-  "f": "banu_tac_can_s2_bas"
- },
- "Singe Cannon (S3)": {
-  "f": "banu_tac_can_s3_bas"
- },
- "AD4B Ballistic Gatling": {
-  "f": "behr_bal_gat_s4_bas"
- },
- "AD5B Ballistic Gatling": {
-  "f": "behr_bal_gat_s5_bas"
- },
- "AD6B Ballistic Gatling": {
-  "f": "behr_bal_gat_s6_bas"
- },
- "SW16BR1 “Buzzsaw” Repeater": {
-  "f": "behr_bal_rep_s1_bas"
- },
- "SW16BR2 “Sawbuck” Repeater": {
-  "f": "behr_bal_rep_s2_bas"
- },
- "SW16BR3 “Shredder” Repeater": {
-  "f": "behr_bal_rep_s3_bas"
- },
- "C-788 Cannon": {
-  "f": "behr_ballisticcannon_s4"
- },
- "M3A Cannon": {
-  "f": "behr_lasercannon_s1"
- },
- "M3A Cannon Raider Camo": {
-  "f": "behr_lasercannon_s1__BEHR_LaserCannon_S1_mr02"
- },
- "M4A Cannon": {
-  "f": "behr_lasercannon_s2"
- },
- "M4A Cannon Raider Camo": {
-  "f": "behr_lasercannon_s2__BEHR_LaserCannon_S2_mr02"
- },
- "M5A Cannon": {
-  "f": "behr_lasercannon_s3"
- },
- "M5A Cannon Raider Camo": {
-  "f": "behr_lasercannon_s3__BEHR_LaserCannon_S3_mr02"
- },
- "M6A Cannon": {
-  "f": "behr_lasercannon_s4"
- },
- "M7A Cannon": {
-  "f": "behr_lasercannon_s5"
- },
- "M8A Cannon": {
-  "f": "behr_lasercannon_s5"
- },
- "Deadbolt I Cannon": {
-  "f": "espr_bal_can_s1_bas"
- },
- "Deadbolt II Cannon": {
-  "f": "espr_bal_can_s2_bas"
- },
- "Deadbolt III Cannon": {
-  "f": "espr_bal_can_s3_bas"
- },
- "Deadbolt IV Cannon": {
-  "f": "espr_bal_can_s4_bas"
- },
- "Deadbolt V Cannon": {
-  "f": "espr_bal_can_s5_bas"
- },
- "Deadbolt VI Cannon": {
-  "f": "espr_bal_can_s6_bas"
- },
- "Lightstrike I Cannon": {
-  "f": "espr_las_can_s1_bas"
- },
- "Lightstrike II Cannon": {
-  "f": "espr_las_can_s2_bas"
- },
- "Lightstrike III Cannon": {
-  "f": "espr_las_can_s3_bas"
- },
- "Lightstrike IV Cannon": {
-  "f": "espr_las_can_s4_bas"
- },
- "Lightstrike V Cannon": {
-  "f": "espr_las_can_s5_bas"
- },
- "Lightstrike VI Cannon": {
-  "f": "espr_las_can_s6_bas"
- },
- "Tarantula GT-870 Mark 1 Cannon": {
-  "f": "gats_bal_can_s1_bas"
- },
- "Tarantula GT-870 Mark 2 Cannon": {
-  "f": "gats_bal_can_s2_bas"
- },
- "Tarantula GT-870 Mark 3 Cannon": {
-  "f": "gats_bal_can_s3_bas"
- },
- "YellowJacket GT-210 Gatling": {
-  "f": "gats_bal_gat_s1_bas"
- },
- "Scorpion GT-215 Gatling": {
-  "f": "gats_bal_gat_s2_bas"
- },
- "Mantis GT-220 Gatling": {
-  "f": "gats_bal_gat_s3_bas"
- },
- "Arbor MHV Mining Laser": {
-  "f": "grin_min_hed_s0_1"
- },
- "S00 Hofstede": {
-  "f": "grin_min_hed_s0_1"
- },
- "Lawson Mining Laser": {
-  "f": "grin_min_hed_s0_1"
- },
- "S0 Helix": {
-  "f": "grin_min_hed_s0_1"
- },
- "Lancet MH1 Mining Laser": {
-  "f": "grin_min_hed_s1_1"
- },
- "Lancet MH2 Mining Laser": {
-  "f": "grin_min_hed_s1_1"
- },
- "Arbor MH1 Mining Laser": {
-  "f": "grin_min_hed_s1_2"
- },
- "Arbor MH2 Mining Laser": {
-  "f": "grin_min_hed_s1_2"
- },
- "Attrition-1 Repeater": {
-  "f": "hrst_las_rep_s1_bas"
- },
- "Attrition-2 Repeater": {
-  "f": "hrst_las_rep_s2_bas"
- },
- "Attrition-3 Repeater": {
-  "f": "hrst_las_rep_s3_bas"
- },
- "Attrition-4 Repeater": {
-  "f": "hrst_las_rep_s4_bas"
- },
- "Attrition-5 Repeater": {
-  "f": "hrst_las_rep_s5_bas"
- },
- "Attrition-6 Repeater": {
-  "f": "hrst_las_rep_s6_bas"
- },
- "Dominance-1 Scattergun": {
-  "f": "hrst_las_sca_s1_bas"
- },
- "Dominance-2 Scattergun": {
-  "f": "hrst_las_sca_s2_bas"
- },
- "Dominance-3 Scattergun": {
-  "f": "hrst_las_sca_s3_bas"
- },
- "Suckerpunch Cannon": {
-  "f": "jokr_dis_can_s1_bas"
- },
- "Suckerpunch-L Cannon": {
-  "f": "jokr_dis_can_s2_bas"
- },
- "Suckerpunch-XL Cannon": {
-  "f": "jokr_dis_can_s3_bas"
- },
- "9-Series Longsword Cannon": {
-  "f": "kbar_bal_can_s1_l1"
- },
- "10-Series Greatsword Cannon": {
-  "f": "kbar_bal_can_s2_l1"
- },
- "11-Series Broadsword Cannon": {
-  "f": "kbar_bal_can_s3_l1"
- },
- "Sledge I Mass Driver Cannon": {
-  "f": "klwe_bal_mas_s1_bas"
- },
- "Sledge II Mass Driver Cannon": {
-  "f": "klwe_bal_mas_s2_bas"
- },
- "Sledge III Mass Driver Cannon": {
-  "f": "klwe_bal_mas_s3_bas"
- },
- "CF-117 Bulldog Repeater": {
-  "f": "klwe_las_rep_s1_l1"
- },
- "CF-117 Bulldog \"Hazard-Zone\" Repeater": {
-  "f": "klwe_las_rep_s1_l1"
- },
- "CF-227 Badger Repeater": {
-  "f": "klwe_las_rep_s2_l1"
- },
- "CF-227 Badger \"Hazard-Zone\" Repeater": {
-  "f": "klwe_las_rep_s2_l1"
- },
- "CF-337 Panther Repeater": {
-  "f": "klwe_las_rep_s3_l1"
- },
- "CF-337 Panther \"Hazard-Zone\" Repeater": {
-  "f": "klwe_las_rep_s3_l1"
- },
- "CF-447 Rhino Repeater": {
-  "f": "klwe_las_rep_s4_l1"
- },
- "CF-557 Galdereen Repeater": {
-  "f": "klwe_las_rep_s5_l1"
- },
- "CF-667 Mammoth Repeater": {
-  "f": "klwe_las_rep_s6_l1"
- },
- "Tigerstrike T-19P": {
-  "f": "krig_ballisticgatling_s2"
- },
- "Quarreler Cannon": {
-  "f": "krig_lasercannon_s3"
- },
- "FL-11 Cannon": {
-  "f": "kron_las_can_s1_bas"
- },
- "FL-22 Cannon": {
-  "f": "kron_las_can_s2_bas"
- },
- "FL-33 Cannon": {
-  "f": "kron_las_can_s3_bas"
- },
- "NN-13 Cannon": {
-  "f": "mxox_neu_can_s1_01_a"
- },
- "NN-14 Cannon": {
-  "f": "mxox_neu_can_s2_01_a"
- },
- "NN-15 Cannon": {
-  "f": "mxox_neu_can_s3_01_a"
- },
- "NDB-26 Repeater": {
-  "f": "mxox_neu_rep_s1_bas"
- },
- "NDB-28 Repeater": {
-  "f": "mxox_neu_rep_s2_bas"
- },
- "NDB-30 Repeater": {
-  "f": "mxox_neu_rep_s3_bas"
- },
- "Hofstede-S1 Mining Laser": {
-  "f": "shin_min_hed_s1_1"
- },
- "Hofstede-S2 Mining Laser": {
-  "f": "shin_min_hed_s1_1"
- },
- "Klein-S1 Mining Laser": {
-  "f": "shin_min_hed_s1_2"
- },
- "Klein-S2 Mining Laser": {
-  "f": "shin_min_hed_s1_2"
- },
- "Impact I Mining Laser": {
-  "f": "thcn_min_hed_s1_1"
- },
- "Impact II Mining Laser": {
-  "f": "thcn_min_hed_s1_1"
- },
- "Helix I Mining Laser": {
-  "f": "thcn_min_hed_s1_2"
- },
- "Helix II Mining Laser": {
-  "f": "thcn_min_hed_s1_2"
- },
- "Thlilye Laser Gatling": {
-  "f": "toag_las_gat_bas"
- },
- "CVSA Cannon": {
-  "f": "behr_bal_can_s2"
- },
- "BRVS Repeater": {
-  "f": "behr_bal_rep_s2"
- },
- "EVSD Cannon": {
-  "f": "behr_dis_can_s2"
- },
- "ATVS Repeater": {
-  "f": "behr_dis_rep_s2"
- },
- "MVSA Cannon": {
-  "f": "behr_las_can_s2"
- },
- "GVSR Repeater": {
-  "f": "behr_las_rep_s2"
- },
- "Reign-3 Repeater": {
-  "f": "hrst_storm_las_rep_s3_bas"
- },
  "CSP-68H Backpack": {
   "f": "cds_combat_heavy_backpack_01"
  },
@@ -4009,6 +1512,9 @@
  "Scaleweave Undersuit": {
   "f": "m_ksar_undersuit_armor_01"
  },
+ "Neutrino Racing Flight Suit Mirai": {
+  "f": "m_mrai_flightsuit_01_01"
+ },
  "Neutrino Racing Flight Suit WhiteHot": {
   "f": "m_mrai_flightsuit_01_01__mrai_flightsuit_01_07_02"
  },
@@ -4848,17 +2354,33 @@
  "Venture Undersuit Base": {
   "f": "m_rsi_explorer_undersuit_01"
  },
+ "Venture Undersuit \"Rust Society\"": {
+  "f": "m_rsi_explorer_undersuit_01__rsi_explorer_undersuit_01_01_ruso",
+  "tmp": 1
+ },
  "Odyssey II Undersuit Alpha": {
   "f": "m_rsi_odyssey_undersuit_01"
  },
  "Odyssey II Racing Helmet Alpha": {
   "f": "rsi_odyssey_undersuit_helmet_01_01_01"
  },
+ "Venture Arms \"Rust Society\"": {
+  "f": "m_ruso_light_arms_01"
+ },
+ "Venture Core \"Rust Society\"": {
+  "f": "m_ruso_light_core_01"
+ },
+ "Venture Legs \"Rust Society\"": {
+  "f": "m_ruso_light_legs_01"
+ },
+ "Venture Helmet \"Rust Society\"": {
+  "f": "ruso_armor_light_helmet_01_01_01"
+ },
  "Calico Core Tactical": {
   "f": "m_slaver_armor_light_core_01"
  },
  "Calico Core Desert": {
-  "f": "m_slaver_armor_light_core_01__slaver_armor_light_core_01_01_15"
+  "f": "m_slaver_armor_light_core_01__slaver_combat_light_core_01_04_01"
  },
  "Defiance Arms Tactical": {
   "f": "m_slaver_heavy_armor_01_arms"
@@ -5252,9 +2774,6 @@
  "TrueDef-Pro Legs Silver/Gold/Grey": {
   "f": "m_vgl_advocacy_lightarmor_legs_01__vgl_armor_light_legs_01_01_20"
  },
- "ForceFlex Undersuit Black/Gold": {
-  "f": "m_vgl_advocacy_undersuit_base_01"
- },
  "Tailwind Flight Suit": {
   "f": "m_vgl_flightsuit_01"
  },
@@ -5294,6 +2813,9 @@
  },
  "Tailwind Flight Helmet Airwolf": {
   "f": "m_vgl_flightsuit_helmet_01_10"
+ },
+ "ForceFlex Undersuit Black/Gold": {
+  "f": "m_vgl_undersuit_base_01"
  },
  "Chiron Arms": {
   "f": "m_vgl_utility_light_arms_01"
@@ -5396,7 +2918,7 @@
   "f": "m_hdtc_shirt_02"
  },
  "Spettro Shoes": {
-  "f": "m_hdtc_shoes_01"
+  "f": "m_lna_snoopy_shoes_01"
  },
  "Dust Devil Armor Arms": {
   "f": "m_srvl_heavy_armor_arms_02"
@@ -5413,8 +2935,3005 @@
  "Dust Devil Armor Legs": {
   "f": "m_srvl_heavy_armor_legs_02"
  },
- "Neutrino Racing Flight Suit Mirai": {
-  "f": "m_mrai_flightsuit_01_01"
+ "Animus Missile": {
+  "f": "ammo_fps_apar_50mb"
+ },
+ "Hellion Pistol Plasma Round": {
+  "f": "ammo_fps_ksar_grenade"
+ },
+ "Boomtube Rocket": {
+  "f": "ammo_fps_none_modified_rocket"
+ },
+ "Cambio SRT Canister": {
+  "f": "cnst_s04_grin_salvage"
+ },
+ "Vendetta HMG Magazine (1000 Cap)": {
+  "f": "mgzn_s05_apar_01"
+ },
+ "Scourge Railgun Magazine (5 cap)": {
+  "f": "mgzn_s05_apar_20sb_01_full"
+ },
+ "Animus Missile Launcher Magazine (3 cap)": {
+  "f": "mgzn_s05_apar_50mb"
+ },
+ "Model-K2 Rifle Battery (40 cap)": {
+  "f": "mgzn_asad_rifle_energy_01_a"
+ },
+ "CQ7 Rifle Magazine (40 Cap)": {
+  "f": "mgzn_behr_rifle_ballistic_03_a"
+ },
+ "S-38 Magazine (20 cap)": {
+  "f": "mgzn_s01_behr_10pb_01"
+ },
+ "P8-SC SMG Magazine (45 cap)": {
+  "f": "mgzn_s02_behr_10pb_01"
+ },
+ "P4-AR Magazine (40 cap)": {
+  "f": "mgzn_s03_behr_5rb_01"
+ },
+ "P8-ARM Rifle Magazine (30 cap)": {
+  "f": "mgzn_s03_behr_7rb_01"
+ },
+ "P8-AR Rifle Magazine (15 Cap)": {
+  "f": "mgzn_s03_behr_7rb_01"
+ },
+ "P6-LR Magazine (8 cap)": {
+  "f": "mgzn_s03_behr_p6lr"
+ },
+ "BR-2 Shotgun Magazine (12 cap)": {
+  "f": "mgzn_s04_behr_12gb_01"
+ },
+ "GP-33 MOD Grenade Launcher Magazine (6 cap)": {
+  "f": "mgzn_s04_behr_40gb_01"
+ },
+ "FS-9 Magazine (75 cap)": {
+  "f": "mgzn_s04_behr_5rb_01"
+ },
+ "LH86 Pistol Magazine (25 cap)": {
+  "f": "mgzn_s01_gmni_10pb_01"
+ },
+ "C54 SMG Magazine (50 cap)": {
+  "f": "mgzn_s03_gmni_10sb_01"
+ },
+ "R97 Shotgun Magazine (18 cap)": {
+  "f": "mgzn_s03_gmni_12gb_01"
+ },
+ "S71 Rifle Magazine (30 cap)": {
+  "f": "mgzn_s03_gmni_5rb_01"
+ },
+ "A03 Sniper Rifle Magazine (15 cap)": {
+  "f": "mgzn_s03_gmni_7rb_01"
+ },
+ "F55 LMG Magazine (150 cap)": {
+  "f": "mgzn_s04_gmni_5rb_01"
+ },
+ "Cambrio SRT Battery": {
+  "f": "mgzn_s03_grin_50en"
+ },
+ "MaxLift Tractor Beam Battery": {
+  "f": "mgzn_s03_grin_50en"
+ },
+ "Salvo Frag Pistol Magazine (8 cap)": {
+  "f": "mgzn_hdby_s01"
+ },
+ "Arlington Rifle Magazine (20 Cap)": {
+  "f": "mgzn_hdgw_rifle_ballistic_01_a"
+ },
+ "Arclight Pistol Battery (30 cap)": {
+  "f": "mgzn_s01_klwe_6pl_01"
+ },
+ "Gallant Rifle Battery (45 cap)": {
+  "f": "mgzn_s03_klwe_10rl_01"
+ },
+ "Lumin V SMG Battery (45 cap)": {
+  "f": "mgzn_s03_klwe_10rl_01"
+ },
+ "Demeco LMG Battery (100 cap)": {
+  "f": "mgzn_s04_klwe_10ll_01"
+ },
+ "Arrowhead Sniper Rifle Battery (16 cap)": {
+  "f": "mgzn_s04_klwe_10sl_01"
+ },
+ "Verdict LMG Battery (75 cap)": {
+  "f": "mgzn_ksar_lmg_energy_01_a"
+ },
+ "Coda Pistol Magazine (6 cap)": {
+  "f": "mgzn_s01_ksar_50pb_01"
+ },
+ "Custodian SMG Magazine (60 cap)": {
+  "f": "mgzn_s02_ksar_6pl_01"
+ },
+ "Karna Rifle Battery (35 cap)": {
+  "f": "mgzn_s03_ksar_12gp_01"
+ },
+ "Devastator Shotgun Battery (12 cap)": {
+  "f": "mgzn_s03_ksar_12gp_01"
+ },
+ "Ravager-212 Twin Shotgun Magazine (16 cap)": {
+  "f": "mgzn_s03_ksar_ravager_01"
+ },
+ "Scalpel Sniper Rifle Magazine (12 cap)": {
+  "f": "mgzn_s04_ksar_7sb_01"
+ },
+ "Skarnov Rifle Battery (30 cap)": {
+  "f": "mgzn_lbco_rifle_energy_01_a"
+ },
+ "Atzkav Sniper Rifle Battery (8 cap)": {
+  "f": "mgzn_lbco_s02_8en_01"
+ },
+ "Yubarev Pistol Battery (10 cap)": {
+  "f": "mgzn_s01_lbco_10en_01"
+ },
+ "Pulverizer LMG Magazine (120 Cap)": {
+  "f": "mgzn_none_lmg_ballistic_01_a"
+ },
+ "Tripledown Pistol Magazine (12 Cap)": {
+  "f": "mgzn_none_pistol_ballistic_01_a"
+ },
+ "Killshot Rifle Magazine (45 Cap)": {
+  "f": "mgzn_none_rifle_multi_01_a"
+ },
+ "Deadrig Shotgun Magazine (8 cap)": {
+  "f": "mgzn_none_s03_modified_shotgun_01"
+ },
+ "Ripper SMG Battery (60 cap)": {
+  "f": "mgzn_none_s03_modified_smg_01"
+ },
+ "WowBlast Desperado Toy Pistol Magazine (10 cap)": {
+  "f": "mgzn_s01_sasu_toy_pistol_01"
+ },
+ "Novian Bolt Magazine (5 Cap)": {
+  "f": "mgzn_s03_utfl_8bt"
+ },
+ "Pulse Laser Pistol Battery (60 Cap)": {
+  "f": "mgzn_volt_s01_pulse_01"
+ },
+ "Parallax Rifle Battery (80 Cap)": {
+  "f": "mgzn_volt_s02_80en_01"
+ },
+ "Quartz Energy SMG Battery (45 cap)": {
+  "f": "mgzn_volt_s02_quartz_01"
+ },
+ "Prism Laser Shotgun Battery (20 cap)": {
+  "f": "mgzn_volt_s03_prism_01"
+ },
+ "Fresnel Energy LMG Battery (165 Cap)": {
+  "f": "mgzn_volt_s04_fresnel_01"
+ },
+ "Zenith Laser Sniper Rifle Battery (22 Cap)": {
+  "f": "mgzn_volt_s04_zenith_01"
+ },
+ "XDL Monocular Rangefinder": {
+  "f": "gdgt_fps_behr_bncl"
+ },
+ "XDL \"Mark I\" Monocular Rangefinder": {
+  "f": "gdgt_fps_behr_bncl__behr_binoculars_01_collector01",
+  "tmp": 1
+ },
+ "XDL \"Snowfall\" Monocular Rangefinder": {
+  "f": "gdgt_fps_behr_bncl__behr_binoculars_01_tint01"
+ },
+ "XDL \"Tactical\" Monocular Rangefinder": {
+  "f": "gdgt_fps_behr_bncl__behr_binoculars_01_tint02"
+ },
+ "XDL \"Forest\" Monocular Rangefinder": {
+  "f": "gdgt_fps_behr_bncl__behr_binoculars_01_tint03"
+ },
+ "ParaMed Medical Device": {
+  "f": "gdgt_fps_crlf_medical_gun"
+ },
+ "ParaMed \"Amalgam\" Medical Device": {
+  "f": "gdgt_fps_crlf_medical_gun__crlf_medgun_01_grey01"
+ },
+ "ParaMed \"AA Transport\" Medical Device": {
+  "f": "gdgt_fps_crlf_medical_gun__crlf_medgun_01_msn_rwd01"
+ },
+ "ParaMed \"AA Support\" Medical Device": {
+  "f": "gdgt_fps_crlf_medical_gun__crlf_medgun_01_msn_rwd02"
+ },
+ "ParaMed \"AA Defense\" Medical Device": {
+  "f": "gdgt_fps_crlf_medical_gun__crlf_medgun_01_msn_rwd03"
+ },
+ "ParaMed \"Venule\" Medical Device": {
+  "f": "gdgt_fps_crlf_medical_gun__crlf_medgun_01_purple01"
+ },
+ "ParaMed \"Oxide\" Medical Device": {
+  "f": "gdgt_fps_crlf_medical_gun__crlf_medgun_01_red01"
+ },
+ "ParaMed \"Cyanosis\" Medical Device": {
+  "f": "gdgt_fps_crlf_medical_gun__crlf_medgun_01_store01"
+ },
+ "ParaMed \"Xanthic\" Medical Device": {
+  "f": "gdgt_fps_crlf_medical_gun__crlf_medgun_01_yellow01"
+ },
+ "ParaMed Refill": {
+  "f": "crlf_medical_vial_01"
+ },
+ "LifeGuard Refill": {
+  "f": "gdgt_fps_grin_multitool_canister_medical"
+ },
+ "Cambio-Lite SRT Canister": {
+  "f": "gdgt_fps_grin_multitool_canister_salvage"
+ },
+ "Pyro RYT Multi-Tool": {
+  "f": "gdgt_fps_grin_multitool"
+ },
+ "Pyro RYT \"Black Cherry\" Multi-Tool": {
+  "f": "gdgt_fps_grin_multitool__grin_multitool_01_black01"
+ },
+ "Pyro RYT \"Crusader\" Multi-Tool": {
+  "f": "gdgt_fps_grin_multitool__grin_multitool_01_blue_white01"
+ },
+ "Pyro RYT \"Mirage\" Multi-Tool": {
+  "f": "gdgt_fps_grin_multitool__grin_multitool_01_brown01"
+ },
+ "Pyro RYT \"Hurston\" Multi-Tool": {
+  "f": "gdgt_fps_grin_multitool__grin_multitool_01_grey_yellow01"
+ },
+ "Pyro RYT \"Harvester\" Multi-Tool": {
+  "f": "gdgt_fps_grin_multitool__grin_multitool_01_orange01"
+ },
+ "Pyro RYT \"Bloodline\" Multi-Tool": {
+  "f": "gdgt_fps_grin_multitool__grin_multitool_01_red01"
+ },
+ "Pyro RYT \"ArcCorp\" Multi-Tool": {
+  "f": "gdgt_fps_grin_multitool__grin_multitool_01_red_orange01"
+ },
+ "Pyro RYT \"QV\" Multi-Tool": {
+  "f": "gdgt_fps_grin_multitool__grin_multitool_01_reward01"
+ },
+ "Pyro RYT \"Quicksilver\" Multi-Tool": {
+  "f": "gdgt_fps_grin_multitool__grin_multitool_01_silver01"
+ },
+ "Pyro RYT \"Ghost\" Multi-Tool": {
+  "f": "gdgt_fps_grin_multitool__grin_multitool_01_white01"
+ },
+ "Pyro RYT \"microTech\" Multi-Tool": {
+  "f": "gdgt_fps_grin_multitool__grin_multitool_01_white_blue01"
+ },
+ "Pyro RYT Multi-Tool Battery": {
+  "f": "gdgt_fps_grin_multitool_battery"
+ },
+ "Cambio SRT": {
+  "f": "gdgt_fps_grin_salvage"
+ },
+ "Cambio \"Piconalia\" SRT": {
+  "f": "gdgt_fps_grin_salvage__grin_salvage_repair_01_lumi01",
+  "tmp": 1
+ },
+ "Cambio \"Heartthrob\" SRT": {
+  "f": "gdgt_fps_grin_salvage__grin_salvage_repair_01_store01",
+  "tmp": 1
+ },
+ "Cambio-II \"Glacier\" SRT": {
+  "f": "gdgt_fps_grin_salvage__grin_salvage_repair_iasi"
+ },
+ "MaxLift Tractor Beam": {
+  "f": "gdgt_fps_grin_tractor"
+ },
+ "MaxLift-II \"Keelback\" Tractor Beam": {
+  "f": "gdgt_fps_grin_tractor__grin_tractor_01_iasi",
+  "tmp": 1
+ },
+ "MaxLift AA Transport Tractor Beam": {
+  "f": "gdgt_fps_grin_tractor__grin_tractor_01_msn_rwd01"
+ },
+ "MaxLift AA Support Tractor Beam": {
+  "f": "gdgt_fps_grin_tractor__grin_tractor_01_msn_rwd02"
+ },
+ "MaxLift Keystone Tractor Beam": {
+  "f": "gdgt_fps_grin_tractor__grin_tractor_01_store01"
+ },
+ "APX Fire Extinguisher": {
+  "f": "gdgt_fps_kegr_fire_extinguisher"
+ },
+ "Vendetta HMG": {
+  "f": "apar_hmg_ballistic_01"
+ },
+ "Vendetta \"Snow Camo\" HMG": {
+  "f": "apar_hmg_ballistic_01__apar_hmg_ballistic_01_collector01",
+  "tmp": 1
+ },
+ "Vendetta \"Tripwire\" HMG": {
+  "f": "apar_hmg_ballistic_01__apar_hmg_ballistic_01_lr01",
+  "tmp": 1
+ },
+ "Vendetta \"Siegebreaker\" HMG": {
+  "f": "apar_hmg_ballistic_01__apar_hmg_ballistic_01_mr01",
+  "tmp": 1
+ },
+ "Vendetta \"Stronghold\" HMG": {
+  "f": "apar_hmg_ballistic_01__apar_hmg_ballistic_01_mr02",
+  "tmp": 1
+ },
+ "Vendetta \"SteelTek\" HMG": {
+  "f": "apar_hmg_ballistic_01__apar_hmg_ballistic_01_store01",
+  "tmp": 1
+ },
+ "Vendetta \"Trencher\" HMG": {
+  "f": "apar_hmg_ballistic_01__apar_hmg_ballistic_01_tint01"
+ },
+ "Vendetta \"Darkstalker\" HMG": {
+  "f": "apar_hmg_ballistic_01__apar_hmg_ballistic_01_tint02"
+ },
+ "Vendetta \"Brightstar\" HMG": {
+  "f": "apar_hmg_ballistic_01__apar_hmg_ballistic_01_tint03"
+ },
+ "Animus Missile Launcher": {
+  "f": "bmsl_fps_apar_animus"
+ },
+ "Animus \"Quite Useful\" Missile Launcher": {
+  "f": "bmsl_fps_apar_animus__apar_special_ballistic_02_mat01",
+  "tmp": 1
+ },
+ "Scourge Railgun": {
+  "f": "bspc_fps_apar_scourge"
+ },
+ "Scourge \"Nightstalker\" Railgun": {
+  "f": "bspc_fps_apar_scourge__apar_special_ballistic_01_black02",
+  "tmp": 1
+ },
+ "Scourge \"Quite Useful\" Railgun": {
+  "f": "bspc_fps_apar_scourge__apar_special_ballistic_01_mat01",
+  "tmp": 1
+ },
+ "Scourge \"Desert Shadow\" Railgun": {
+  "f": "bspc_fps_apar_scourge__apar_special_ballistic_01_tan01"
+ },
+ "Model-K2 Rifle": {
+  "f": "asad_rifle_energy_01"
+ },
+ "Model-K2 \"Adder Camo\" Rifle": {
+  "f": "asad_rifle_energy_01__asad_rifle_energy_01_lr01"
+ },
+ "Model-K2 \"Urban Camo\" Rifle": {
+  "f": "asad_rifle_energy_01__asad_rifle_energy_01_lr02"
+ },
+ "Model-K2 \"Dire Camo\" Rifle": {
+  "f": "asad_rifle_energy_01__asad_rifle_energy_01_lr03"
+ },
+ "Model-K2 \"Copse Camo\" Rifle": {
+  "f": "asad_rifle_energy_01__asad_rifle_energy_01_lr04"
+ },
+ "Model-K2 \"Metallic Gray\" Rifle": {
+  "f": "asad_rifle_energy_01__asad_rifle_energy_01_tint01"
+ },
+ "Model-K2 \"Dark Matter\" Rifle": {
+  "f": "asad_rifle_energy_01__asad_rifle_energy_01_tint02"
+ },
+ "Model-K2 \"Red and Black\" Rifle": {
+  "f": "asad_rifle_energy_01__asad_rifle_energy_01_tint03"
+ },
+ "Model-K2 \"Dark Gray\" Rifle": {
+  "f": "asad_rifle_energy_01__asad_rifle_energy_01_tint04"
+ },
+ "FS-9 LMG": {
+  "f": "blmg_fps_behr_fs9"
+ },
+ "FS-9 \"Tripwire\" LMG": {
+  "f": "blmg_fps_behr_fs9__behr_lmg_ballistic_01_lr01",
+  "tmp": 1
+ },
+ "FS-9 \"Evergreen\" LMG": {
+  "f": "blmg_fps_behr_fs9__behr_lmg_ballistic_01_luminalia_green01"
+ },
+ "FS-9 \"Blacklist\" LMG": {
+  "f": "blmg_fps_behr_fs9__behr_lmg_ballistic_01_tint01"
+ },
+ "FS-9 \"Stoneface\" LMG": {
+  "f": "blmg_fps_behr_fs9__behr_lmg_ballistic_01_xenothreat01"
+ },
+ "FS-9 \"Finish Line\" LMG": {
+  "f": "blmg_fps_behr_fs9__behr_lmg_ballistic_01_yellow_grey01"
+ },
+ "S-38 Pistol": {
+  "f": "bpst_fps_behr_s38"
+ },
+ "S-38 \"Scorched\" Pistol": {
+  "f": "bpst_fps_behr_s38__behr_pistol_ballistic_01_firerats01",
+  "tmp": 1
+ },
+ "S-38 \"Tripwire\" Pistol": {
+  "f": "bpst_fps_behr_s38__behr_pistol_ballistic_01_lr01"
+ },
+ "S-38 \"SecondWind\" Pistol": {
+  "f": "bpst_fps_behr_s38__behr_pistol_ballistic_01_mr01",
+  "tmp": 1
+ },
+ "S-38 \"One Empire\" Pistol": {
+  "f": "bpst_fps_behr_s38_300"
+ },
+ "CQ7 Rifle": {
+  "f": "behr_rifle_ballistic_03"
+ },
+ "CQ7 \"Tripwire\" Rifle": {
+  "f": "behr_rifle_ballistic_03__behr_rifle_ballistic_03_lr01",
+  "tmp": 1
+ },
+ "CQ7 \"Skullcap\" Rifle": {
+  "f": "behr_rifle_ballistic_03__behr_rifle_ballistic_03_sf01",
+  "tmp": 1
+ },
+ "CQ7 \"Goldsmith\" Rifle": {
+  "f": "behr_rifle_ballistic_03__behr_rifle_ballistic_03_store01",
+  "tmp": 1
+ },
+ "CQ7 \"Blacklist\" Rifle": {
+  "f": "behr_rifle_ballistic_03__behr_rifle_ballistic_03_tint01"
+ },
+ "CQ7 \"Snowfire\" Rifle": {
+  "f": "behr_rifle_ballistic_03__behr_rifle_ballistic_03_tint02"
+ },
+ "CQ7 \"Infantry\" Rifle": {
+  "f": "behr_rifle_ballistic_03__behr_rifle_ballistic_03_tint03"
+ },
+ "P4-AR Rifle": {
+  "f": "brfl_fps_behr_p4ar"
+ },
+ "P4-AR \"Nightstalker\" Rifle": {
+  "f": "brfl_fps_behr_p4ar__behr_rifle_ballistic_01_black02",
+  "tmp": 1
+ },
+ "P4-AR \"Warhawk\" Rifle": {
+  "f": "brfl_fps_behr_p4ar__behr_rifle_ballistic_01_green01",
+  "tmp": 1
+ },
+ "P4-AR \"Tripwire\" Rifle": {
+  "f": "brfl_fps_behr_p4ar__behr_rifle_ballistic_01_lr01",
+  "tmp": 1
+ },
+ "P4-AR \"SecondWind\" Rifle": {
+  "f": "brfl_fps_behr_p4ar__behr_rifle_ballistic_01_mr01",
+  "tmp": 1
+ },
+ "P4-AR \"Star Kitten\" Rifle": {
+  "f": "brfl_fps_behr_p4ar__behr_rifle_ballistic_01_sf01",
+  "tmp": 1
+ },
+ "P4-AR \"Fortuna\" Rifle": {
+  "f": "brfl_fps_behr_p4ar__behr_rifle_ballistic_01_store01"
+ },
+ "P4-AR \"Desert Shadow\" Rifle": {
+  "f": "brfl_fps_behr_p4ar__behr_rifle_ballistic_01_tan01"
+ },
+ "P4-AR \"Blacklist\" Rifle": {
+  "f": "brfl_fps_behr_p4ar__behr_rifle_ballistic_01_tint01"
+ },
+ "P4-AR \"Boneyard\" Rifle": {
+  "f": "brfl_fps_behr_p4ar__behr_rifle_ballistic_01_white02_tow"
+ },
+ "<= PLACEHOLDER =>": {
+  "f": "esmg_fps_volt_quartz__yormandi_weapon"
+ },
+ "P8-AR Rifle": {
+  "f": "brfl_fps_behr_p8ar"
+ },
+ "P8-AR \"Blackguard\" Rifle": {
+  "f": "brfl_fps_behr_p8ar__behr_rifle_ballistic_02_civilian_black01"
+ },
+ "P8-AR \"Metro Camo\" Rifle": {
+  "f": "brfl_fps_behr_p8ar__behr_rifle_ballistic_02_civilian_digi01",
+  "tmp": 1
+ },
+ "P8-AR \"Tripwire\" Rifle": {
+  "f": "brfl_fps_behr_p8ar__behr_rifle_ballistic_02_civilian_lr01",
+  "tmp": 1
+ },
+ "P8-AR \"Dominion Camo\" Rifle": {
+  "f": "brfl_fps_behr_p8ar__behr_rifle_ballistic_02_civilian_store01",
+  "tmp": 1
+ },
+ "P8AR Akuma Rifle": {
+  "f": "brfl_fps_behr_p8ar__behr_rifle_ballistic_02_civilian_store02",
+  "tmp": 1
+ },
+ "P8-AR \"CitizenCon 2954\" Rifle": {
+  "f": "brfl_fps_behr_p8ar_citcon"
+ },
+ "BR-2 Shotgun": {
+  "f": "bsgn_fps_behr_br2"
+ },
+ "BR-2 \"Permafrost\" Shotgun": {
+  "f": "bsgn_fps_behr_br2__behr_shotgun_ballistic_01_blue_white01"
+ },
+ "BR-2 \"Tripwire\" Shotgun": {
+  "f": "bsgn_fps_behr_br2__behr_shotgun_ballistic_01_lr01",
+  "tmp": 1
+ },
+ "BR-2 \"Purgatory Camo\" Shotgun": {
+  "f": "bsgn_fps_behr_br2__behr_shotgun_ballistic_01_mr01",
+  "tmp": 1
+ },
+ "BR-2 \"Blacklist\" Shotgun": {
+  "f": "bsgn_fps_behr_br2__behr_shotgun_ballistic_01_tint01"
+ },
+ "P8-SC SMG": {
+  "f": "bsmg_fps_behr_p8sc"
+ },
+ "P8-SC \"Midnight\" SMG": {
+  "f": "bsmg_fps_behr_p8sc__behr_smg_ballistic_01_black01"
+ },
+ "P8-SC \"Nightstalker\" SMG": {
+  "f": "bsmg_fps_behr_p8sc__behr_smg_ballistic_01_black02",
+  "tmp": 1
+ },
+ "P8-SC \"Executive Edition\" SMG": {
+  "f": "bsmg_fps_behr_p8sc__behr_smg_ballistic_01_gold01",
+  "tmp": 1
+ },
+ "P8-SC \"Warhawk\" SMG": {
+  "f": "bsmg_fps_behr_p8sc__behr_smg_ballistic_01_green01",
+  "tmp": 1
+ },
+ "P8-SC \"Red Alert\" SMG": {
+  "f": "bsmg_fps_behr_p8sc__behr_smg_ballistic_01_iae2201",
+  "tmp": 1
+ },
+ "P8-SC \"Echo\" SMG": {
+  "f": "bsmg_fps_behr_p8sc__behr_smg_ballistic_01_iasi",
+  "tmp": 1
+ },
+ "P8-SC \"Tripwire\" SMG": {
+  "f": "bsmg_fps_behr_p8sc__behr_smg_ballistic_01_lr01",
+  "tmp": 1
+ },
+ "P8-SC \"Desert Shadow\" SMG": {
+  "f": "bsmg_fps_behr_p8sc__behr_smg_ballistic_01_tan01"
+ },
+ "P8-SC \"Stormfall\" SMG": {
+  "f": "bsmg_fps_behr_p8sc__behr_smg_ballistic_01_white01",
+  "tmp": 1
+ },
+ "P8-SC \"Boneyard\" SMG": {
+  "f": "bsmg_fps_behr_p8sc__behr_smg_ballistic_01_white02_tow",
+  "tmp": 1
+ },
+ "P8-SC \"Epoque\" SMG": {
+  "f": "bsmg_fps_behr_p8sc_store_01"
+ },
+ "P6-LR Sniper Rifle": {
+  "f": "bsnp_fps_behr_p6lr"
+ },
+ "P6-LR \"Rime\" Sniper Rifle": {
+  "f": "bsnp_fps_behr_p6lr__behr_sniper_ballistic_01_arctic01",
+  "tmp": 1
+ },
+ "P6-LR \"Archangel\" Sniper Rifle": {
+  "f": "bsnp_fps_behr_p6lr__behr_sniper_ballistic_01_black01",
+  "tmp": 1
+ },
+ "P6-LR \"Tripwire\" Sniper Rifle": {
+  "f": "bsnp_fps_behr_p6lr__behr_sniper_ballistic_01_lr01",
+  "tmp": 1
+ },
+ "P6-LR \"Gideon\" Sniper Rifle": {
+  "f": "bsnp_fps_behr_p6lr__behr_sniper_ballistic_01_store01",
+  "tmp": 1
+ },
+ "P6-LR \"Blacklist\" Sniper Rifle": {
+  "f": "bsnp_fps_behr_p6lr__behr_sniper_ballistic_01_tint01"
+ },
+ "GP-33 MOD Grenade Launcher": {
+  "f": "bspc_fps_behr_gp33"
+ },
+ "GP-33 MOD \"Thunderclap\" Grenade Launcher": {
+  "f": "bspc_fps_behr_gp33__behr_glauncher_ballistic_01_black01"
+ },
+ "GP-33 MOD \"Ashfall\" Grenade Launcher": {
+  "f": "bspc_fps_behr_gp33__behr_glauncher_ballistic_01_cen01"
+ },
+ "GP-33 MOD \"Copperhead\" Grenade Launcher": {
+  "f": "bspc_fps_behr_gp33__behr_glauncher_ballistic_01_imp01",
+  "tmp": 1
+ },
+ "GP-33 MOD \"Quite Useful\" Grenade Launcher": {
+  "f": "bspc_fps_behr_gp33__behr_glauncher_ballistic_01_mat01",
+  "tmp": 1
+ },
+ "GP-33 MOD \"Umber\" Grenade Launcher": {
+  "f": "bspc_fps_behr_gp33__behr_glauncher_ballistic_01_shin01"
+ },
+ "F55 LMG": {
+  "f": "blmg_fps_gmni_f55"
+ },
+ "F55 \"Valor\" LMG": {
+  "f": "blmg_fps_gmni_f55__gmni_lmg_ballistic_01_blue_gold"
+ },
+ "F55 \"Mark I\" LMG": {
+  "f": "blmg_fps_gmni_f55__gmni_lmg_ballistic_01_collector01"
+ },
+ "F55 \"Shadowflux\" LMG": {
+  "f": "blmg_fps_gmni_f55__gmni_lmg_ballistic_01_collector02",
+  "tmp": 1
+ },
+ "F55 \"Scorched\" LMG": {
+  "f": "blmg_fps_gmni_f55__gmni_lmg_ballistic_01_firerats01",
+  "tmp": 1
+ },
+ "F55 \"Alpine Sunset\" LMG": {
+  "f": "blmg_fps_gmni_f55__gmni_lmg_ballistic_01_green_red01"
+ },
+ "F55 \"Starchaser\" LMG": {
+  "f": "blmg_fps_gmni_f55__gmni_lmg_ballistic_01_purple01"
+ },
+ "F55 \"Deadlock\" LMG": {
+  "f": "blmg_fps_gmni_f55__gmni_lmg_ballistic_01_store01"
+ },
+ "LH86 Pistol": {
+  "f": "bpst_fps_gmni_lh86"
+ },
+ "LH86 \"Nightstalker\" Pistol": {
+  "f": "bpst_fps_gmni_lh86__gmni_pistol_ballistic_01_black02",
+  "tmp": 1
+ },
+ "LH86 \"Permafrost\" Pistol": {
+  "f": "bpst_fps_gmni_lh86__gmni_pistol_ballistic_01_blue_white01"
+ },
+ "LH86 \"Voyager\" Pistol": {
+  "f": "bpst_fps_gmni_lh86__gmni_pistol_ballistic_01_cen01"
+ },
+ "LH86 \"Scorched\" Pistol": {
+  "f": "bpst_fps_gmni_lh86__gmni_pistol_ballistic_01_firerats01",
+  "tmp": 1
+ },
+ "LH86 \"Executive Edition\" Pistol": {
+  "f": "bpst_fps_gmni_lh86__gmni_pistol_ballistic_01_gold01"
+ },
+ "LH86 \"Warhawk\" Pistol": {
+  "f": "bpst_fps_gmni_lh86__gmni_pistol_ballistic_01_green01",
+  "tmp": 1
+ },
+ "LH86 \"Luckbringer\" Pistol": {
+  "f": "bpst_fps_gmni_lh86__gmni_pistol_ballistic_01_green_grey01"
+ },
+ "LH86 \"Pathfinder\" Pistol": {
+  "f": "bpst_fps_gmni_lh86__gmni_pistol_ballistic_01_imp01"
+ },
+ "LH86 \"Takahashi Racing\" Pistol": {
+  "f": "bpst_fps_gmni_lh86__gmni_pistol_ballistic_01_pink_cian01"
+ },
+ "LH86 \"Righteous\" Pistol": {
+  "f": "bpst_fps_gmni_lh86__gmni_pistol_ballistic_01_red_black01"
+ },
+ "LH86 Akuma Pistol": {
+  "f": "bpst_fps_gmni_lh86__gmni_pistol_ballistic_01_store01",
+  "tmp": 1
+ },
+ "LH86 \"Desert Shadow\" Pistol": {
+  "f": "bpst_fps_gmni_lh86__gmni_pistol_ballistic_01_tan01"
+ },
+ "LH86 \"Stormfall\" Pistol": {
+  "f": "bpst_fps_gmni_lh86__gmni_pistol_ballistic_01_white01",
+  "tmp": 1
+ },
+ "LH86 \"Boneyard\" Pistol": {
+  "f": "bpst_fps_gmni_lh86__gmni_pistol_ballistic_01_white02"
+ },
+ "S71 Rifle": {
+  "f": "brfl_fps_gmni_s71"
+ },
+ "S71 \"Hemlock Camo\" Rifle": {
+  "f": "brfl_fps_gmni_s71__gmni_rifle_ballistic_01_collector01",
+  "tmp": 1
+ },
+ "S71 \"Bullseye\" Rifle": {
+  "f": "brfl_fps_gmni_s71__gmni_rifle_ballistic_01_firerats01"
+ },
+ "S71 \"Scorched\" Rifle": {
+  "f": "brfl_fps_gmni_s71__gmni_rifle_ballistic_01_firerats02",
+  "tmp": 1
+ },
+ "S71 \"Justified\" Rifle": {
+  "f": "brfl_fps_gmni_s71__gmni_rifle_ballistic_01_grey_red01"
+ },
+ "S71 \"Ascension\" Rifle": {
+  "f": "brfl_fps_gmni_s71__gmni_rifle_ballistic_01_iae2023"
+ },
+ "S71 \"Purgatory Camo\" Rifle": {
+  "f": "brfl_fps_gmni_s71__gmni_rifle_ballistic_01_mr01",
+  "tmp": 1
+ },
+ "S71 \"Infrared\" Rifle": {
+  "f": "brfl_fps_gmni_s71__gmni_rifle_ballistic_01_store01"
+ },
+ "S71 \"Murray Cup Racing\" Rifle": {
+  "f": "brfl_fps_gmni_s71__gmni_rifle_ballistic_01_yellow_blue01"
+ },
+ "R97 Shotgun": {
+  "f": "bsgn_fps_gmni_r97"
+ },
+ "R97 \"Scorched\" Shotgun": {
+  "f": "bsgn_fps_gmni_r97__gmni_shotgun_ballistic_01_firerats01",
+  "tmp": 1
+ },
+ "R97 \"Kismet\" Shotgun": {
+  "f": "bsgn_fps_gmni_r97__gmni_shotgun_ballistic_01_pink_red01"
+ },
+ "R97 \"Righteous\" Shotgun": {
+  "f": "bsgn_fps_gmni_r97__gmni_shotgun_ballistic_01_red_black01"
+ },
+ "R97 \"Crimson Camo\" Shotgun": {
+  "f": "bsgn_fps_gmni_r97__gmni_shotgun_ballistic_01_reward01",
+  "tmp": 1
+ },
+ "R97 \"Runic\" Shotgun": {
+  "f": "bsgn_fps_gmni_r97__gmni_shotgun_ballistic_01_store01",
+  "tmp": 1
+ },
+ "C54 SMG": {
+  "f": "bsmg_fps_gmni_c54__gmni_smg_ballistic_01_contestedzonereward",
+  "tmp": 1
+ },
+ "C54 \"Origin Racing\" SMG": {
+  "f": "bsmg_fps_gmni_c54__gmni_smg_ballistic_01_blue_white01"
+ },
+ "C54 \"Scorched\" SMG": {
+  "f": "bsmg_fps_gmni_c54__gmni_smg_ballistic_01_firerats01",
+  "tmp": 1
+ },
+ "C54 \"Luckbringer\" SMG": {
+  "f": "bsmg_fps_gmni_c54__gmni_smg_ballistic_01_green_grey01"
+ },
+ "C54 \"Justified\" SMG": {
+  "f": "bsmg_fps_gmni_c54__gmni_smg_ballistic_01_grey_red01"
+ },
+ "C54 \"Luminalia\" SMG": {
+  "f": "bsmg_fps_gmni_c54__gmni_smg_ballistic_01_luminalia"
+ },
+ "C54 \"Starchaser\" SMG": {
+  "f": "bsmg_fps_gmni_c54__gmni_smg_ballistic_01_purple01"
+ },
+ "C54 \"Ochelo\" SMG": {
+  "f": "bsmg_fps_gmni_c54__gmni_smg_ballistic_01_sf01"
+ },
+ "C54 \"Epoque\" SMG": {
+  "f": "bsmg_fps_gmni_c54_store01"
+ },
+ "A03 Sniper Rifle": {
+  "f": "bsnp_fps_gmni_a03"
+ },
+ "A03 \"Canuto\" Sniper Rifle": {
+  "f": "bsnp_fps_gmni_a03__gmni_sniper_ballistic_01_arctic01"
+ },
+ "A03 \"Scorched\" Sniper Rifle": {
+  "f": "bsnp_fps_gmni_a03__gmni_sniper_ballistic_01_firerats01",
+  "tmp": 1
+ },
+ "A03 \"Luckbringer\" Sniper Rifle": {
+  "f": "bsnp_fps_gmni_a03__gmni_sniper_ballistic_01_green_grey01"
+ },
+ "A03 \"Red Alert\" Sniper Rifle": {
+  "f": "bsnp_fps_gmni_a03__gmni_sniper_ballistic_01_iae2201"
+ },
+ "A03 \"Wildwood\" Sniper Rifle": {
+  "f": "bsnp_fps_gmni_a03__gmni_sniper_ballistic_01_imp01",
+  "tmp": 1
+ },
+ "A03 \"HighSec\" Sniper Rifle": {
+  "f": "bsnp_fps_gmni_a03__gmni_sniper_ballistic_01_store01",
+  "tmp": 1
+ },
+ "A03 Akuma Sniper Rifle": {
+  "f": "bsnp_fps_gmni_a03__gmni_sniper_ballistic_01_store02",
+  "tmp": 1
+ },
+ "A03 \"Lodestone\" Sniper Rifle": {
+  "f": "bsnp_fps_gmni_a03__gmni_sniper_ballistic_01_urban01",
+  "tmp": 1
+ },
+ "Salvo Frag Pistol": {
+  "f": "bpst_fps_hdgw_salvo"
+ },
+ "Salvo Saeed Frag Pistol": {
+  "f": "bpst_fps_hdgw_salvo__hdgw_pistol_ballistic_01_engraved01"
+ },
+ "Salvo Esteban Frag Pistol": {
+  "f": "bpst_fps_hdgw_salvo__hdgw_pistol_ballistic_01_engraved02"
+ },
+ "Arlington Rifle": {
+  "f": "hdgw_rifle_ballistic_01"
+ },
+ "Arlington \"Tripwire\" Rifle": {
+  "f": "hdgw_rifle_ballistic_01__hdgw_rifle_ballistic_01_lr01"
+ },
+ "Arlington \"Debonair\" Rifle": {
+  "f": "hdgw_rifle_ballistic_01__hdgw_rifle_ballistic_01_sf01"
+ },
+ "Arlington \"Everglade\" Rifle": {
+  "f": "hdgw_rifle_ballistic_01__hdgw_rifle_ballistic_01_store01"
+ },
+ "Arlington \"Gamekeeper\" Rifle": {
+  "f": "hdgw_rifle_ballistic_01__hdgw_rifle_ballistic_01_tint01"
+ },
+ "Arlington \"Widowmaker\" Rifle": {
+  "f": "hdgw_rifle_ballistic_01__hdgw_rifle_ballistic_01_tint02"
+ },
+ "Arlington \"Watchpoint\" Rifle": {
+  "f": "hdgw_rifle_ballistic_01__hdgw_rifle_ballistic_01_tint03"
+ },
+ "Demeco LMG": {
+  "f": "llmg_fps_klwe_demeco"
+ },
+ "Demeco \"Red Alert\" LMG": {
+  "f": "llmg_fps_klwe_demeco__klwe_lmg_energy_01_iae2201"
+ },
+ "Demeco \"Tripwire\" LMG": {
+  "f": "llmg_fps_klwe_demeco__klwe_lmg_energy_01_lr01"
+ },
+ "Demeco \"Purgatory Camo\" LMG": {
+  "f": "llmg_fps_klwe_demeco__klwe_lmg_energy_01_mr01"
+ },
+ "Demeco \"Ultraviolet\" LMG": {
+  "f": "llmg_fps_klwe_demeco__klwe_lmg_energy_01_purple_blue01"
+ },
+ "Demeco \"Streamline\" LMG": {
+  "f": "llmg_fps_klwe_demeco__klwe_lmg_energy_01_store01",
+  "tmp": 1
+ },
+ "Arclight Pistol": {
+  "f": "lpst_fps_klwe_arclight"
+ },
+ "Arclight \"Midnight\" Pistol": {
+  "f": "lpst_fps_klwe_arclight__klwe_pistol_energy_01_black01"
+ },
+ "Arclight \"Nightstalker\" Pistol": {
+  "f": "lpst_fps_klwe_arclight__klwe_pistol_energy_01_black02",
+  "tmp": 1
+ },
+ "Arclight \"Glimmer\" Pistol": {
+  "f": "lpst_fps_klwe_arclight__klwe_pistol_energy_01_chromic01"
+ },
+ "Arclight \"Herrero\" Pistol": {
+  "f": "lpst_fps_klwe_arclight__klwe_pistol_energy_01_engraved01"
+ },
+ "Arclight \"Executive Edition\" Pistol": {
+  "f": "lpst_fps_klwe_arclight__klwe_pistol_energy_01_gold01",
+  "tmp": 1
+ },
+ "Arclight \"Warhawk\" Pistol": {
+  "f": "lpst_fps_klwe_arclight__klwe_pistol_energy_01_green01",
+  "tmp": 1
+ },
+ "Arclight \"Tripwire\" Pistol": {
+  "f": "lpst_fps_klwe_arclight__klwe_pistol_energy_01_lr01"
+ },
+ "Arclight \"Desert Shadow\" Pistol": {
+  "f": "lpst_fps_klwe_arclight__klwe_pistol_energy_01_tan01"
+ },
+ "Arclight \"Stormfall\" Pistol": {
+  "f": "lpst_fps_klwe_arclight__klwe_pistol_energy_01_white01",
+  "tmp": 1
+ },
+ "Arclight \"Boneyard\" Pistol": {
+  "f": "lpst_fps_klwe_arclight__klwe_pistol_energy_01_white02"
+ },
+ "Gallant Rifle": {
+  "f": "lrfl_fps_klwe_gallant"
+ },
+ "Gallant \"Midnight\" Rifle": {
+  "f": "lrfl_fps_klwe_gallant__klwe_rifle_energy_01_black01"
+ },
+ "Gallant \"Nightstalker\" Rifle": {
+  "f": "lrfl_fps_klwe_gallant__klwe_rifle_energy_01_black02",
+  "tmp": 1
+ },
+ "Gallant \"Executive Edition\" Rifle": {
+  "f": "lrfl_fps_klwe_gallant__klwe_rifle_energy_01_gold01",
+  "tmp": 1
+ },
+ "Gallant \"Warhawk\" Rifle": {
+  "f": "lrfl_fps_klwe_gallant__klwe_rifle_energy_01_green01",
+  "tmp": 1
+ },
+ "Gallant \"Red Alert\" Rifle": {
+  "f": "lrfl_fps_klwe_gallant__klwe_rifle_energy_01_iae2201"
+ },
+ "Gallant \"Tripwire\" Rifle": {
+  "f": "lrfl_fps_klwe_gallant__klwe_rifle_energy_01_lr01"
+ },
+ "Gallant \"Conviction Camo\" Rifle": {
+  "f": "lrfl_fps_klwe_gallant__klwe_rifle_energy_01_sf01"
+ },
+ "Gallant \"Redline\" Rifle": {
+  "f": "lrfl_fps_klwe_gallant__klwe_rifle_energy_01_store01",
+  "tmp": 1
+ },
+ "Gallant \"Desert Shadow\" Rifle": {
+  "f": "lrfl_fps_klwe_gallant__klwe_rifle_energy_01_tan01"
+ },
+ "Gallant \"Stormfall\" Rifle": {
+  "f": "lrfl_fps_klwe_gallant__klwe_rifle_energy_01_white01",
+  "tmp": 1
+ },
+ "Gallant \"Boneyard\" Rifle": {
+  "f": "lrfl_fps_klwe_gallant__klwe_rifle_energy_01_white02_tow"
+ },
+ "Lumin V SMG": {
+  "f": "lsmg_fps_klwe_lumin"
+ },
+ "Lumin V \"Valor\" SMG": {
+  "f": "lsmg_fps_klwe_lumin__klwe_smg_energy_01_blue_gold"
+ },
+ "Lumin V \"Tripwire\" SMG": {
+  "f": "lsmg_fps_klwe_lumin__klwe_smg_energy_01_lr01",
+  "tmp": 1
+ },
+ "Lumin V \"Piconalia\" SMG": {
+  "f": "lsmg_fps_klwe_lumin__klwe_smg_energy_01_lumi01",
+  "tmp": 1
+ },
+ "Lumin V \"SecondWind\" SMG": {
+  "f": "lsmg_fps_klwe_lumin__klwe_smg_energy_01_mr01",
+  "tmp": 1
+ },
+ "Arrowhead Sniper Rifle": {
+  "f": "lsnp_fps_klwe_arrowhead"
+ },
+ "Arrowhead \"Midnight\" Sniper Rifle": {
+  "f": "lsnp_fps_klwe_arrowhead__klwe_sniper_energy_01_black01"
+ },
+ "Arrowhead \"Nightstalker\" Sniper Rifle": {
+  "f": "lsnp_fps_klwe_arrowhead__klwe_sniper_energy_01_black02",
+  "tmp": 1
+ },
+ "Arrowhead \"Voyager\" Sniper Rifle": {
+  "f": "lsnp_fps_klwe_arrowhead__klwe_sniper_energy_01_cen01"
+ },
+ "Arrowhead \"Executive\" Sniper Rifle": {
+  "f": "lsnp_fps_klwe_arrowhead__klwe_sniper_energy_01_gold01",
+  "tmp": 1
+ },
+ "Arrowhead \"Warhawk\" Sniper Rifle": {
+  "f": "lsnp_fps_klwe_arrowhead__klwe_sniper_energy_01_green01",
+  "tmp": 1
+ },
+ "Arrowhead \"Pathfinder\" Sniper Rifle": {
+  "f": "lsnp_fps_klwe_arrowhead__klwe_sniper_energy_01_imp01"
+ },
+ "Arrowhead \"Tripwire\" Sniper Rifle": {
+  "f": "lsnp_fps_klwe_arrowhead__klwe_sniper_energy_01_lr01"
+ },
+ "Arrowhead \"Lamplighter\" Sniper Rifle": {
+  "f": "lsnp_fps_klwe_arrowhead__klwe_sniper_energy_01_luminalia_red01"
+ },
+ "Arrowhead \"Desert Shadow\" Sniper Rifle": {
+  "f": "lsnp_fps_klwe_arrowhead__klwe_sniper_energy_01_tan01"
+ },
+ "Arrowhead \"Stormfall\" Sniper Rifle": {
+  "f": "lsnp_fps_klwe_arrowhead__klwe_sniper_energy_01_white01",
+  "tmp": 1
+ },
+ "Arrowhead \"Boneyard\" Sniper Rifle": {
+  "f": "lsnp_fps_klwe_arrowhead__klwe_sniper_energy_01_white02"
+ },
+ "Verdict LMG": {
+  "f": "ksar_lmg_energy_01"
+ },
+ "Verdict \"Adder Camo\" LMG": {
+  "f": "ksar_lmg_energy_01__ksar_lmg_energy_01_lr01"
+ },
+ "Verdict \"Urban Camo\" LMG": {
+  "f": "ksar_lmg_energy_01__ksar_lmg_energy_01_lr02"
+ },
+ "Verdict \"Dire Camo\" LMG": {
+  "f": "ksar_lmg_energy_01__ksar_lmg_energy_01_lr03"
+ },
+ "Verdict \"Copse Camo\" LMG": {
+  "f": "ksar_lmg_energy_01__ksar_lmg_energy_01_lr04"
+ },
+ "Verdict \"Derivation\" LMG": {
+  "f": "ksar_lmg_energy_01__ksar_lmg_energy_01_store01"
+ },
+ "Verdict \"Barricade\" LMG": {
+  "f": "ksar_lmg_energy_01__ksar_lmg_energy_01_tint01"
+ },
+ "Verdict \"Rancor\" LMG": {
+  "f": "ksar_lmg_energy_01__ksar_lmg_energy_01_tint02"
+ },
+ "Verdict \"Memoir\" LMG": {
+  "f": "ksar_lmg_energy_01__ksar_lmg_energy_01_tint03"
+ },
+ "Coda Pistol": {
+  "f": "bpst_fps_ksar_coda"
+ },
+ "Coda Pistol (Modified)": {
+  "f": "bpst_fps_ksar_coda"
+ },
+ "Coda \"Nighthawk\" Pistol": {
+  "f": "bpst_fps_ksar_coda__ksar_pistol_ballistic_01_headhunters01"
+ },
+ "Coda \"Ascension\" Pistol": {
+  "f": "bpst_fps_ksar_coda__ksar_pistol_ballistic_01_iae2023"
+ },
+ "Coda \"Piconalia\" Pistol": {
+  "f": "bpst_fps_ksar_coda__ksar_pistol_ballistic_01_lumi01",
+  "tmp": 1
+ },
+ "Coda \"Ultraviolet\" Pistol": {
+  "f": "bpst_fps_ksar_coda__ksar_pistol_ballistic_01_purple_pink01"
+ },
+ "Coda \"Big Boss\" Pistol": {
+  "f": "bpst_fps_ksar_coda__ksar_pistol_ballistic_01_yellow_black01"
+ },
+ "Hellion Pistol": {
+  "f": "ksar_pistol_energy_01"
+ },
+ "Hellion \"Adder Camo\" Pistol": {
+  "f": "ksar_pistol_energy_01__ksar_pistol_energy_01_lr01"
+ },
+ "Hellion \"Urban Camo\" Pistol": {
+  "f": "ksar_pistol_energy_01__ksar_pistol_energy_01_lr02"
+ },
+ "Hellion \"Dire Camo\" Pistol": {
+  "f": "ksar_pistol_energy_01__ksar_pistol_energy_01_lr03"
+ },
+ "Hellion \"Copse Camo\" Pistol": {
+  "f": "ksar_pistol_energy_01__ksar_pistol_energy_01_lr04"
+ },
+ "Hellion \"Esquire\" Pistol": {
+  "f": "ksar_pistol_energy_01__ksar_pistol_energy_01_tint01"
+ },
+ "Hellion \"Primetime\" Pistol": {
+  "f": "ksar_pistol_energy_01__ksar_pistol_energy_01_tint02"
+ },
+ "Hellion \"Goodnite\" Pistol": {
+  "f": "ksar_pistol_energy_01__ksar_pistol_energy_01_tint03"
+ },
+ "Karna Rifle": {
+  "f": "prfl_fps_ksar_karna"
+ },
+ "Karna \"Valor\" Rifle": {
+  "f": "prfl_fps_ksar_karna__ksar_rifle_energy_01_blue_gold_contestedzonereward"
+ },
+ "Karna \"Rager\" Rifle": {
+  "f": "prfl_fps_ksar_karna__ksar_rifle_energy_01_cian_black01"
+ },
+ "Karna \"Scorched\" Rifle": {
+  "f": "prfl_fps_ksar_karna__ksar_rifle_energy_01_firerats01",
+  "tmp": 1
+ },
+ "Karna \"Ascension\" Rifle": {
+  "f": "prfl_fps_ksar_karna__ksar_rifle_energy_01_iae2023"
+ },
+ "Karna \"Fate\" Rifle": {
+  "f": "prfl_fps_ksar_karna__ksar_rifle_energy_01_pink_red01"
+ },
+ "Karna \"Brimstone\" Rifle": {
+  "f": "prfl_fps_ksar_karna__ksar_rifle_energy_01_red01"
+ },
+ "Karna \"Alpine Sunset\" Rifle": {
+  "f": "prfl_fps_ksar_karna__ksar_rifle_energy_01_red_green01"
+ },
+ "Karna \"Dominion Camo\" Rifle": {
+  "f": "prfl_fps_ksar_karna__ksar_rifle_energy_01_store01",
+  "tmp": 1
+ },
+ "Devastator Shotgun": {
+  "f": "psgn_fps_ksar_devastator"
+ },
+ "Devastator \"Midnight\" Shotgun": {
+  "f": "psgn_fps_ksar_devastator__ksar_shotgun_energy_01_black01"
+ },
+ "Devastator \"Nightstalker\" Shotgun": {
+  "f": "psgn_fps_ksar_devastator__ksar_shotgun_energy_01_black02",
+  "tmp": 1
+ },
+ "Devastator \"Rager\" Shotgun": {
+  "f": "psgn_fps_ksar_devastator__ksar_shotgun_energy_01_black_purple01"
+ },
+ "Devastator \"Whirlwind\" Shotgun": {
+  "f": "psgn_fps_ksar_devastator__ksar_shotgun_energy_01_blue01"
+ },
+ "Devastator \"Voyager\" Shotgun": {
+  "f": "psgn_fps_ksar_devastator__ksar_shotgun_energy_01_cen01"
+ },
+ "Devastator \"Executive Edition\" Shotgun": {
+  "f": "psgn_fps_ksar_devastator__ksar_shotgun_energy_01_gold01",
+  "tmp": 1
+ },
+ "Devastator \"Warhawk\" Shotgun": {
+  "f": "psgn_fps_ksar_devastator__ksar_shotgun_energy_01_green01",
+  "tmp": 1
+ },
+ "Devastator \"Pathfinder\" Shotgun": {
+  "f": "psgn_fps_ksar_devastator__ksar_shotgun_energy_01_imp01",
+  "tmp": 1
+ },
+ "Devastator \"Starchaser\" Shotgun": {
+  "f": "psgn_fps_ksar_devastator__ksar_shotgun_energy_01_purple01"
+ },
+ "Devastator \"Brimstone\" Shotgun": {
+  "f": "psgn_fps_ksar_devastator__ksar_shotgun_energy_01_red01"
+ },
+ "Devastator \"Desert Shadow\" Shotgun": {
+  "f": "psgn_fps_ksar_devastator__ksar_shotgun_energy_01_tan01"
+ },
+ "Devastator \"Boneyard\" Shotgun": {
+  "f": "psgn_fps_ksar_devastator__ksar_shotgun_energy_01_white02"
+ },
+ "Ravager-212 Twin Shotgun": {
+  "f": "bsgn_fps_ksar_ravager"
+ },
+ "Ravager-212 \"Scorched\" Twin Shotgun": {
+  "f": "bsgn_fps_ksar_ravager__ksar_shotgun_ballistic_01_firerats01",
+  "tmp": 1
+ },
+ "Ravager-212 \"Red Alert\" Twin Shotgun": {
+  "f": "bsgn_fps_ksar_ravager__ksar_shotgun_ballistic_01_iae2201"
+ },
+ "Ravager-212 \"Bright Star\" Twin Shotgun": {
+  "f": "bsgn_fps_ksar_ravager__ksar_shotgun_ballistic_01_luminalia_blue01"
+ },
+ "Ravager-212 \"Infrared\" Twin Shotgun": {
+  "f": "bsgn_fps_ksar_ravager__ksar_shotgun_ballistic_01_store01"
+ },
+ "Ravager-212 \"Outcast\" Twin Shotgun": {
+  "f": "bsgn_fps_ksar_ravager_none"
+ },
+ "Custodian SMG": {
+  "f": "lsmg_fps_ksar_custodian"
+ },
+ "Custodian \"Midnight\" SMG": {
+  "f": "lsmg_fps_ksar_custodian__ksar_smg_energy_01_black01",
+  "tmp": 1
+ },
+ "Custodian \"Nightstalker\" SMG": {
+  "f": "lsmg_fps_ksar_custodian__ksar_smg_energy_01_black02_tow",
+  "tmp": 1
+ },
+ "Custodian \"Big Boss\" SMG": {
+  "f": "lsmg_fps_ksar_custodian__ksar_smg_energy_01_black_green01"
+ },
+ "Custodian \"Scorched\" SMG": {
+  "f": "lsmg_fps_ksar_custodian__ksar_smg_energy_01_firerats01",
+  "tmp": 1
+ },
+ "Custodian \"Executive Edition\" SMG": {
+  "f": "lsmg_fps_ksar_custodian__ksar_smg_energy_01_gold01",
+  "tmp": 1
+ },
+ "Custodian \"Warhawk\" SMG": {
+  "f": "lsmg_fps_ksar_custodian__ksar_smg_energy_01_green01",
+  "tmp": 1
+ },
+ "Custodian \"Brimstone\" SMG": {
+  "f": "lsmg_fps_ksar_custodian__ksar_smg_energy_01_red01"
+ },
+ "Custodian \"Desert Shadow\" SMG": {
+  "f": "lsmg_fps_ksar_custodian__ksar_smg_energy_01_tan01",
+  "tmp": 1
+ },
+ "Custodian \"Boneyard\" SMG": {
+  "f": "lsmg_fps_ksar_custodian__ksar_smg_energy_01_white02",
+  "tmp": 1
+ },
+ "Custodian \"CitizenCon 2947\" SMG": {
+  "f": "lsmg_fps_ksar_custodian_cc17"
+ },
+ "Custodian \"Foundry's Fire\" SMG": {
+  "f": "lsmg_fps_ksar_custodian_cc17_a"
+ },
+ "Custodian \"Citizen's Pride\" SMG": {
+  "f": "lsmg_fps_ksar_custodian_cc17_b"
+ },
+ "Scalpel Sniper Rifle": {
+  "f": "bsnp_fps_ksar_scalpel"
+ },
+ "Scalpel \"Permafrost\" Sniper Rifle": {
+  "f": "bsnp_fps_ksar_scalpel__ksar_sniper_ballistic_01_white_blue_01"
+ },
+ "Yubarev Pistol": {
+  "f": "epst_fps_lbco_yubarev"
+ },
+ "Yubarev \"Venom\" Pistol": {
+  "f": "epst_fps_lbco_yubarev__lbco_pistol_energy_01_acid01"
+ },
+ "Yubarev \"Mirage\" Pistol": {
+  "f": "epst_fps_lbco_yubarev__lbco_pistol_energy_01_chromic01"
+ },
+ "Yubarev \"Igniter\" Pistol": {
+  "f": "epst_fps_lbco_yubarev__lbco_pistol_energy_01_sunset01",
+  "tmp": 1
+ },
+ "Skarnov Rifle": {
+  "f": "lbco_rifle_energy_01"
+ },
+ "Skarnov \"Raider Camo\" Rifle": {
+  "f": "lbco_rifle_energy_01__lbco_rifle_energy_01_mr01"
+ },
+ "Skarnov \"Ferrite\" Rifle": {
+  "f": "lbco_rifle_energy_01__lbco_rifle_energy_01_tint01"
+ },
+ "Skarnov \"Relay\" Rifle": {
+  "f": "lbco_rifle_energy_01__lbco_rifle_energy_01_tint02"
+ },
+ "Skarnov \"Sparkplug\" Rifle": {
+  "f": "lbco_rifle_energy_01__lbco_rifle_energy_01_tint03"
+ },
+ "Atzkav Sniper Rifle": {
+  "f": "esnp_fps_lbco_atzkav"
+ },
+ "Atzkav \"Venom\" Sniper Rifle": {
+  "f": "esnp_fps_lbco_atzkav__lbco_sniper_energy_01_acid01",
+  "tmp": 1
+ },
+ "Atzkav \"Mirage\" Sniper Rifle": {
+  "f": "esnp_fps_lbco_atzkav__lbco_sniper_energy_01_chromic01",
+  "tmp": 1
+ },
+ "Atzkav \"Starwalker\" Sniper Rifle": {
+  "f": "esnp_fps_lbco_atzkav__lbco_sniper_energy_01_store01"
+ },
+ "Atzkav \"Igniter\" Sniper Rifle": {
+  "f": "esnp_fps_lbco_atzkav__lbco_sniper_energy_01_sunset01",
+  "tmp": 1
+ },
+ "Atzkav \"Deadeye\" Sniper Rifle": {
+  "f": "esnp_fps_lbco_atzkav__lbco_sniper_energy_imp01",
+  "tmp": 1
+ },
+ "Boomtube Rocket Launcher": {
+  "f": "bmsl_fps_none_modified"
+ },
+ "Boomtube \"Ruby\" Rocket Launcher": {
+  "f": "bmsl_fps_none_modified__none_special_ballistic_01_tint01"
+ },
+ "Boomtube \"Mean Green\" Rocket Launcher": {
+  "f": "bmsl_fps_none_modified__none_special_ballistic_01_tint02"
+ },
+ "Boomtube \"Clanguard\" Rocket Launcher": {
+  "f": "bmsl_fps_none_modified_collector_01"
+ },
+ "Pulverizer \"Payback\" LMG": {
+  "f": "none_lmg_ballistic_01_store_01"
+ },
+ "Pulverizer LMG": {
+  "f": "none_lmg_ballistic_01"
+ },
+ "Pulverizer \"Bloody\" LMG": {
+  "f": "none_lmg_ballistic_01__none_lmg_ballistic_01_tint01"
+ },
+ "Pulverizer \"Mustard\" LMG": {
+  "f": "none_lmg_ballistic_01__none_lmg_ballistic_01_tint02"
+ },
+ "Pulverizer \"Bleach\" LMG": {
+  "f": "none_lmg_ballistic_01__none_lmg_ballistic_01_tint03"
+ },
+ "Pulverizer \"Zigzag\" LMG": {
+  "f": "none_lmg_ballistic_01__none_lmg_ballistic_01_tint04",
+  "tmp": 1
+ },
+ "Pulverizer \"Hemlock Camo\" LMG": {
+  "f": "none_lmg_ballistic_01__none_lmg_ballistic_01_tint05",
+  "tmp": 1
+ },
+ "Tripledown Pistol": {
+  "f": "none_pistol_ballistic_01"
+ },
+ "Tripledown \"Heatwave\" Pistol": {
+  "f": "none_pistol_ballistic_01__none_pistol_ballistic_01_collector01",
+  "tmp": 1
+ },
+ "Tripledown \"Dark\" Pistol": {
+  "f": "none_pistol_ballistic_01__none_pistol_ballistic_01_tint01"
+ },
+ "Tripledown \"Heavy Metal\" Pistol": {
+  "f": "none_pistol_ballistic_01__none_pistol_ballistic_01_tint02"
+ },
+ "Tripledown \"Ridgeback\" Pistol": {
+  "f": "none_pistol_ballistic_01__none_pistol_ballistic_01_tint03"
+ },
+ "Killshot \"Payback\" Rifle": {
+  "f": "none_rifle_multi_01_store_01"
+ },
+ "Killshot Rifle": {
+  "f": "none_rifle_multi_01"
+ },
+ "Killshot \"Dominion Camo\" Rifle": {
+  "f": "none_rifle_multi_01__none_rifle_multi_01_collector01",
+  "tmp": 1
+ },
+ "Killshot \"Bleach\" Rifle": {
+  "f": "none_rifle_multi_01__none_rifle_multi_01_tint01"
+ },
+ "Killshot \"Goodnight\" Rifle": {
+  "f": "none_rifle_multi_01__none_rifle_multi_01_tint02"
+ },
+ "Killshot \"Bloody\" Rifle": {
+  "f": "none_rifle_multi_01__none_rifle_multi_01_tint03"
+ },
+ "Deadrig Shotgun": {
+  "f": "bsgn_fps_none_modified"
+ },
+ "Deadrig 'Noxious' Shotgun": {
+  "f": "bsgn_fps_none_modified__none_shotgun_ballistic_01_green01"
+ },
+ "Deadrig \"Smudge\" Shotgun": {
+  "f": "bsgn_fps_none_modified__none_shotgun_ballistic_01_tint01"
+ },
+ "Ripper \"Sunblock\" SMG": {
+  "f": "esmg_fps_none_modified"
+ },
+ "Ripper SMG": {
+  "f": "esmg_fps_none_modified__none_smg_energy_01_tint01"
+ },
+ "WowBlast Desperado Toy Pistol Red": {
+  "f": "bpst_fps_sasu_toy_pistol__sasu_pistol_toy_01_ea_elim",
+  "tmp": 1
+ },
+ "WowBlast Desperado Toy Pistol Teal": {
+  "f": "bpst_fps_sasu_toy_pistol__sasu_pistol_toy_01_blue_pink01",
+  "tmp": 1
+ },
+ "WowBlast Desperado Toy Pistol Blue": {
+  "f": "bpst_fps_sasu_toy_pistol__sasu_pistol_toy_01_blue_yellow01",
+  "tmp": 1
+ },
+ "WowBlast Desperado Toy Pistol Orange": {
+  "f": "bpst_fps_sasu_toy_pistol__sasu_pistol_toy_01_orange_purple01",
+  "tmp": 1
+ },
+ "WowBlast Desperado Toy Pistol F7C": {
+  "f": "bpst_fps_sasu_toy_pistol__sasu_pistol_toy_01_sf01",
+  "tmp": 1
+ },
+ "Novian Crossbow": {
+  "f": "bcrb_fps_utfl_novia"
+ },
+ "Novian \"Tripwire\" Crossbow": {
+  "f": "bcrb_fps_utfl_novia__utfl_crossbow_ballistic_01_lr01"
+ },
+ "Novian \"Shroud\" Crossbow": {
+  "f": "bcrb_fps_utfl_novia__utfl_crossbow_ballistic_01_sota01",
+  "tmp": 1
+ },
+ "Novian \"Xy'kara\" Crossbow": {
+  "f": "bcrb_fps_utfl_novia__utfl_crossbow_ballistic_01_store01"
+ },
+ "Novian \"Nighthunter\" Crossbow": {
+  "f": "bcrb_fps_utfl_novia__utfl_crossbow_ballistic_01_tint01"
+ },
+ "Novian \"Ghostmaker\" Crossbow": {
+  "f": "bcrb_fps_utfl_novia__utfl_crossbow_ballistic_01_tint02"
+ },
+ "Novian \"Wildshot\" Crossbow": {
+  "f": "bcrb_fps_utfl_novia__utfl_crossbow_ballistic_01_tint03"
+ },
+ "Fresnel \"Elysium\" Energy LMG": {
+  "f": "elmg_fps_volt_fresnel_store_01"
+ },
+ "Fresnel Energy LMG": {
+  "f": "elmg_fps_volt_fresnel"
+ },
+ "Fresnel \"Yormandi\" Energy LMG": {
+  "f": "elmg_fps_volt_fresnel"
+ },
+ "Fresnel \"Deepwater\" Energy LMG": {
+  "f": "elmg_fps_volt_fresnel__volt_lmg_energy_01_collector01"
+ },
+ "Fresnel \"Shadow Gild\" Energy LMG": {
+  "f": "elmg_fps_volt_fresnel__volt_lmg_energy_01_store02",
+  "tmp": 1
+ },
+ "Fresnel \"Molten\" Energy LMG": {
+  "f": "elmg_fps_volt_fresnel__volt_lmg_energy_01_tint01"
+ },
+ "Fresnel \"Icebox\" Energy LMG": {
+  "f": "elmg_fps_volt_fresnel__volt_lmg_energy_01_tint02"
+ },
+ "Fresnel \"Rockfall\" Energy LMG": {
+  "f": "elmg_fps_volt_fresnel__volt_lmg_energy_01_tint03"
+ },
+ "Pulse Laser Pistol": {
+  "f": "epst_fps_volt_pulse"
+ },
+ "Pulse \"Hurston\" Laser Pistol": {
+  "f": "epst_fps_volt_pulse__volt_pistol_energy_01_black01"
+ },
+ "Pulse \"Crusader\" Laser Pistol": {
+  "f": "epst_fps_volt_pulse__volt_pistol_energy_01_blue01"
+ },
+ "Pulse \"Greycat\" Laser Pistol": {
+  "f": "epst_fps_volt_pulse__volt_pistol_energy_01_grey01"
+ },
+ "Pulse \"Piconalia\" Laser Pistol": {
+  "f": "epst_fps_volt_pulse__volt_pistol_energy_01_lumi01",
+  "tmp": 1
+ },
+ "Pulse \"ArcCorp\" Laser Pistol": {
+  "f": "epst_fps_volt_pulse__volt_pistol_energy_01_red01"
+ },
+ "Pulse \"Shubin\" Laser Pistol": {
+  "f": "epst_fps_volt_pulse__volt_pistol_energy_01_red_orange01"
+ },
+ "Pulse \"Blacklist\" Pistol": {
+  "f": "epst_fps_volt_pulse__volt_pistol_energy_01_tint01"
+ },
+ "Pulse \"Rouge\" Pistol": {
+  "f": "epst_fps_volt_pulse__volt_pistol_energy_01_tint02"
+ },
+ "Pulse \"microTech\" Laser Pistol": {
+  "f": "epst_fps_volt_pulse__volt_pistol_energy_01_white01"
+ },
+ "Pulse \"Pyrotechnic\" Laser Pistol": {
+  "f": "epst_fps_volt_pulse__volt_pistol_energy_01_yellow01"
+ },
+ "Parallax \"Fun Military Skull\" Energy Assault Rifle": {
+  "f": "erfl_fps_volt_parallax_collector_01"
+ },
+ "Parallax \"Fun Military Tooth\" Energy Assault Rifle": {
+  "f": "erfl_fps_volt_parallax_collector_02"
+ },
+ "Parallax \"Fun Kopion Tooth\" Energy Assault Rifle": {
+  "f": "erfl_fps_volt_parallax_collector_grph_01"
+ },
+ "Parallax \"Fun Kopion Skull\" Energy Assault Rifle": {
+  "f": "erfl_fps_volt_parallax_collector_grph_02"
+ },
+ "Parallax \"Downburst Camo\" Energy Assault Rifle": {
+  "f": "erfl_fps_volt_parallax_store_01"
+ },
+ "Parallax Energy Assault Rifle": {
+  "f": "erfl_fps_volt_parallax"
+ },
+ "Parallax \"Hurston\" Energy Assault Rifle": {
+  "f": "erfl_fps_volt_parallax__volt_rifle_energy_01_black01"
+ },
+ "Parallax \"Crusader\" Energy Assault Rifle": {
+  "f": "erfl_fps_volt_parallax__volt_rifle_energy_01_blue01"
+ },
+ "Parallax \"Shock Trooper\" Energy Assault Rifle": {
+  "f": "erfl_fps_volt_parallax__volt_rifle_energy_01_camo01"
+ },
+ "Parallax \"Piconalia\" Energy Assault Rifle": {
+  "f": "erfl_fps_volt_parallax__volt_rifle_energy_01_lumi01",
+  "tmp": 1
+ },
+ "Parallax \"ArcCorp\" Energy Assault Rifle": {
+  "f": "erfl_fps_volt_parallax__volt_rifle_energy_01_red01"
+ },
+ "Parallax \"Sunstone\" Energy Assault Rifle": {
+  "f": "erfl_fps_volt_parallax__volt_rifle_energy_01_tint01"
+ },
+ "Parallax \"Sanguine\" Energy Assault Rifle": {
+  "f": "erfl_fps_volt_parallax__volt_rifle_energy_01_tint02"
+ },
+ "Parallax \"GCD-Army\" Rifle": {
+  "f": "erfl_fps_volt_parallax__volt_rifle_energy_01_uee01",
+  "tmp": 1
+ },
+ "Parallax \"microTech\" Energy Assault Rifle": {
+  "f": "erfl_fps_volt_parallax__volt_rifle_energy_01_white01"
+ },
+ "Prism Laser Shotgun": {
+  "f": "esgn_fps_volt_prism"
+ },
+ "Prism \"Hurston\" Laser Shotgun": {
+  "f": "esgn_fps_volt_prism__volt_shotgun_energy_01_black01"
+ },
+ "Prism \"Crusader\" Laser Shotgun": {
+  "f": "esgn_fps_volt_prism__volt_shotgun_energy_01_blue01"
+ },
+ "Prism \"Irradiated\" Laser Shotgun": {
+  "f": "esgn_fps_volt_prism__volt_shotgun_energy_01_collector01",
+  "tmp": 1
+ },
+ "Prism \"ArcCorp\" Laser Shotgun": {
+  "f": "esgn_fps_volt_prism__volt_shotgun_energy_01_red01"
+ },
+ "Prism \"Hazard\" Laser Shotgun": {
+  "f": "esgn_fps_volt_prism__volt_shotgun_energy_01_store01",
+  "tmp": 1
+ },
+ "Prism \"Disrupt Camo\" Laser Shotgun": {
+  "f": "esgn_fps_volt_prism__volt_shotgun_energy_01_store02",
+  "tmp": 1
+ },
+ "Prism \"Bonedust\" Laser Shotgun": {
+  "f": "esgn_fps_volt_prism__volt_shotgun_energy_01_tint01"
+ },
+ "Prism \"Deep Sea\" Laser Shotgun": {
+  "f": "esgn_fps_volt_prism__volt_shotgun_energy_01_tint02"
+ },
+ "Prism \"Firesteel\" Laser Shotgun": {
+  "f": "esgn_fps_volt_prism__volt_shotgun_energy_01_tint03"
+ },
+ "Prism \"microTech\" Laser Shotgun": {
+  "f": "esgn_fps_volt_prism__volt_shotgun_energy_01_white01"
+ },
+ "Quartz Energy SMG": {
+  "f": "esmg_fps_volt_quartz"
+ },
+ "Quartz \"Hurston\" Energy SMG": {
+  "f": "esmg_fps_volt_quartz__volt_smg_energy_01_black01"
+ },
+ "Quartz \"Crusader\" Energy SMG": {
+  "f": "esmg_fps_volt_quartz__volt_smg_energy_01_blue01"
+ },
+ "Quartz \"Jungle Camo\" Energy SMG": {
+  "f": "esmg_fps_volt_quartz__volt_smg_energy_01_collector01"
+ },
+ "Quartz \"Hunter Camo\" Energy SMG": {
+  "f": "esmg_fps_volt_quartz__volt_smg_energy_01_collector02"
+ },
+ "Quartz \"Cobalt Camo\" Energy SMG": {
+  "f": "esmg_fps_volt_quartz__volt_smg_energy_01_collector03"
+ },
+ "Quartz \"Piconalia\" Energy SMG": {
+  "f": "esmg_fps_volt_quartz__volt_smg_energy_01_lumi01",
+  "tmp": 1
+ },
+ "Quartz \"ArcCorp\" Energy SMG": {
+  "f": "esmg_fps_volt_quartz__volt_smg_energy_01_red01"
+ },
+ "Quartz \"True Valor\" Energy SMG": {
+  "f": "esmg_fps_volt_quartz__volt_smg_energy_01_store01",
+  "tmp": 1
+ },
+ "Quartz \"Clawed Steel\" Energy SMG": {
+  "f": "esmg_fps_volt_quartz__volt_smg_energy_01_store02",
+  "tmp": 1
+ },
+ "Quartz \"New Dawn\" Energy SMG": {
+  "f": "esmg_fps_volt_quartz__volt_smg_energy_01_store03",
+  "tmp": 1
+ },
+ "Quartz \"Deadfall\" Energy SMG": {
+  "f": "esmg_fps_volt_quartz__volt_smg_energy_01_tint01_optic_001"
+ },
+ "Quartz \"Black Op\" Energy SMG": {
+  "f": "esmg_fps_volt_quartz__volt_smg_energy_01_tint02_optic_001"
+ },
+ "Quartz \"Lumen\" Energy SMG": {
+  "f": "esmg_fps_volt_quartz__volt_smg_energy_01_tint03_optic_001"
+ },
+ "Quartz \"GCD-Army\" SMG": {
+  "f": "esmg_fps_volt_quartz__volt_smg_energy_01_uee01",
+  "tmp": 1
+ },
+ "Quartz \"microTech\" Energy SMG": {
+  "f": "esmg_fps_volt_quartz__volt_smg_energy_01_white01"
+ },
+ "Zenith Laser Sniper Rifle": {
+  "f": "esnp_fps_volt_zenith"
+ },
+ "Zenith \"Snow Camo\" Laser Sniper Rifle": {
+  "f": "esnp_fps_volt_zenith__volt_sniper_energy_01_collector01"
+ },
+ "Zenith \"Golden Blossom\" Laser Sniper Rifle": {
+  "f": "esnp_fps_volt_zenith__volt_sniper_energy_01_store01",
+  "tmp": 1
+ },
+ "Zenith \"Darkwave\" Laser Sniper Rifle": {
+  "f": "esnp_fps_volt_zenith__volt_sniper_energy_01_tint01"
+ },
+ "Zenith \"Landslide\" Laser Sniper Rifle": {
+  "f": "esnp_fps_volt_zenith__volt_sniper_energy_01_tint02"
+ },
+ "Zenith \"Thunderstrike\" Laser Sniper Rifle": {
+  "f": "esnp_fps_volt_zenith__volt_sniper_energy_01_tint03"
+ },
+ "Stampede Module": {
+  "f": "mining_consumable_1_thermyte_a"
+ },
+ "Clearcut Module": {
+  "f": "mining_consumable_2_shubin_a"
+ },
+ "Deluge Module": {
+  "f": "mining_consumable_2_shubin_a"
+ },
+ "Overrun Module": {
+  "f": "mining_consumable_2_shubin_a"
+ },
+ "Torrent III Module": {
+  "f": "mining_consumable_pl03_chargerate_a"
+ },
+ "Argo Ore Pod": {
+  "f": "cargo_mining_pod"
+ },
+ "MISC Enhanced Ore Pod": {
+  "f": "cargo_mining_pod"
+ },
+ "MISC Ore Pod": {
+  "f": "cargo_mining_pod__Cargo_ShipMining_Pod_Prospector"
+ },
+ "Blizzard": {
+  "f": "cool_aegs_s03_pl01"
+ },
+ "Elsen": {
+  "f": "cool_aegs_s03_pl01"
+ },
+ "Kragen": {
+  "f": "cool_aegs_s03_pl01"
+ },
+ "Tempest": {
+  "f": "cool_aegs_s03_pl02"
+ },
+ "Mercury": {
+  "f": "cool_aegs_s03_pl03"
+ },
+ "Galinstan": {
+  "f": "cool_aegs_s03_pl04"
+ },
+ "Cryo-Star XL": {
+  "f": "cool_jspn_s03_pl02"
+ },
+ "Frost-Star XL": {
+  "f": "cool_jspn_s03_pl03"
+ },
+ "Winter-Star XL": {
+  "f": "cool_jspn_s03_pl04"
+ },
+ "Chill-Max": {
+  "f": "cool_just_s03_pl01"
+ },
+ "Serac (890 Jump)": {
+  "f": "cool_just_s03_pl01"
+ },
+ "Ice-Flush": {
+  "f": "cool_just_s03_pl02"
+ },
+ "ThermalCore": {
+  "f": "cool_just_s03_pl03"
+ },
+ "Hydropulse": {
+  "f": "cool_just_s03_pl04"
+ },
+ "ColdSurge": {
+  "f": "cool_lplt_s03_pl02"
+ },
+ "FrostBite": {
+  "f": "cool_lplt_s03_pl02"
+ },
+ "FrostBurn": {
+  "f": "cool_lplt_s03_pl03"
+ },
+ "Draug": {
+  "f": "cool_wcpr_s03_pl03"
+ },
+ "AbsoluteZero": {
+  "f": "cool_acom_s02_pl02"
+ },
+ "IceDive": {
+  "f": "cool_acom_s02_pl03"
+ },
+ "RapidCool": {
+  "f": "cool_acom_s02_pl04"
+ },
+ "Avalanche": {
+  "f": "cool_aegs_s02_pl01"
+ },
+ "Permafrost": {
+  "f": "cool_aegs_s02_pl02"
+ },
+ "Arctic": {
+  "f": "cool_aegs_s02_pl03"
+ },
+ "Boreal": {
+  "f": "cool_aegs_s02_pl04"
+ },
+ "Cryo-Star EX": {
+  "f": "cool_jspn_s02_pl02"
+ },
+ "Winter-Star EX": {
+  "f": "cool_jspn_s02_pl02"
+ },
+ "Frost-Star EX": {
+  "f": "cool_jspn_s02_pl03"
+ },
+ "Snowpack": {
+  "f": "cool_just_s02_pl01"
+ },
+ "CoolCore": {
+  "f": "cool_just_s02_pl03"
+ },
+ "Snowfall": {
+  "f": "cool_just_s02_pl03"
+ },
+ "HydroJet": {
+  "f": "cool_just_s02_pl04"
+ },
+ "FullFrost": {
+  "f": "cool_lplt_s02_pl02"
+ },
+ "ColdSnap": {
+  "f": "cool_lplt_s02_pl03"
+ },
+ "WhiteOut": {
+  "f": "cool_lplt_s02_pl04"
+ },
+ "NightFall": {
+  "f": "cool_tydt_s02_pl01"
+ },
+ "IceBox": {
+  "f": "cool_tydt_s02_pl02"
+ },
+ "HeatSink": {
+  "f": "cool_tydt_s02_pl03"
+ },
+ "Aufeis": {
+  "f": "cool_wcpr_s02_pl01"
+ },
+ "Taiga": {
+  "f": "cool_wcpr_s02_pl02"
+ },
+ "Graupel": {
+  "f": "cool_wcpr_s02_pl03"
+ },
+ "ZeroRush": {
+  "f": "cool_acom_s01_pl02"
+ },
+ "IcePlunge": {
+  "f": "cool_acom_s01_pl03"
+ },
+ "QuikCool": {
+  "f": "cool_acom_s01_pl04"
+ },
+ "Glacier": {
+  "f": "cool_aegs_s01_pl02"
+ },
+ "Polar": {
+  "f": "cool_aegs_s01_pl02"
+ },
+ "Bracer": {
+  "f": "cool_aegs_s01_pl03"
+ },
+ "Tundra": {
+  "f": "cool_aegs_s01_pl03"
+ },
+ "Cryo-Star": {
+  "f": "cool_jspn_s01_pl02"
+ },
+ "Frost-Star": {
+  "f": "cool_jspn_s01_pl03"
+ },
+ "Winter-Star": {
+  "f": "cool_jspn_s01_pl04"
+ },
+ "Ultra-Flow": {
+  "f": "cool_just_s01_pl01"
+ },
+ "Eco-Flow": {
+  "f": "cool_just_s01_pl02"
+ },
+ "Thermax": {
+  "f": "cool_just_s01_pl03"
+ },
+ "Hydrocel": {
+  "f": "cool_just_s01_pl04"
+ },
+ "FlashFreeze": {
+  "f": "cool_lplt_s01_pl02"
+ },
+ "ArcticStorm": {
+  "f": "cool_lplt_s01_pl03"
+ },
+ "BlastChill": {
+  "f": "cool_lplt_s01_pl04"
+ },
+ "SnowBlind": {
+  "f": "cool_tydt_s01_pl01"
+ },
+ "HeatSafe": {
+  "f": "cool_tydt_s01_pl03"
+ },
+ "VaporBlock": {
+  "f": "cool_tydt_s01_pl03"
+ },
+ "Gelid": {
+  "f": "cool_wcpr_s01_pl01"
+ },
+ "Endo": {
+  "f": "cool_wcpr_s01_pl02"
+ },
+ "Berian": {
+  "f": "cool_wcpr_s01_pl03"
+ },
+ "Cryo-Star SL": {
+  "f": "cool_jspn_v01_pl02"
+ },
+ "Frost-Star SL": {
+  "f": "cool_jspn_v01_pl03"
+ },
+ "Winter-Star SL": {
+  "f": "cool_jspn_v01_pl04"
+ },
+ "Tepilo": {
+  "f": "cool_wcpr_v01_pl01"
+ },
+ "Fridan": {
+  "f": "cool_wcpr_v01_pl02"
+ },
+ "Kelvid": {
+  "f": "cool_wcpr_v01_pl02"
+ },
+ "QuadraCell MX": {
+  "f": "powr_aegs_s03_pl01"
+ },
+ "Fulgur": {
+  "f": "powr_aegs_s03_pl02"
+ },
+ "Centurion": {
+  "f": "powr_aegs_s03_pl03"
+ },
+ "Drassik": {
+  "f": "powr_aegs_s03_pl04"
+ },
+ "JS-500": {
+  "f": "powr_amrs_s03_pl01"
+ },
+ "MegaFlux": {
+  "f": "powr_amrs_s03_pl02"
+ },
+ "SuperDrive": {
+  "f": "powr_amrs_s03_pl03"
+ },
+ "SmartGen": {
+  "f": "powr_amrs_s03_pl04"
+ },
+ "Durango": {
+  "f": "powr_just_s03_pl01"
+ },
+ "Reliance": {
+  "f": "powr_just_s03_pl01"
+ },
+ "Stellate (890 Jump)": {
+  "f": "powr_just_s03_pl01"
+ },
+ "Ginzel": {
+  "f": "powr_just_s03_pl03"
+ },
+ "IonSurge Pro": {
+  "f": "powr_lplt_s03_pl02"
+ },
+ "FullForce Pro": {
+  "f": "powr_lplt_s03_pl03"
+ },
+ "SparkJet Pro": {
+  "f": "powr_lplt_s03_pl04"
+ },
+ "TigerLilly": {
+  "f": "powr_sasu_s03_pl01"
+ },
+ "Celestial": {
+  "f": "powr_sasu_s03_pl02"
+ },
+ "NewDawn": {
+  "f": "powr_sasu_s03_pl03"
+ },
+ "LuxCore": {
+  "f": "powr_acom_s02_pl01"
+ },
+ "StarBurn": {
+  "f": "powr_acom_s02_pl02"
+ },
+ "SolarFlare": {
+  "f": "powr_acom_s02_pl03"
+ },
+ "QuadraCell MT": {
+  "f": "powr_aegs_s02_pl01"
+ },
+ "Bolide": {
+  "f": "powr_aegs_s02_pl02"
+ },
+ "Maelstrom": {
+  "f": "powr_aegs_s02_pl03"
+ },
+ "Vortex": {
+  "f": "powr_aegs_s02_pl04"
+ },
+ "JS-400": {
+  "f": "powr_amrs_s02_pl01"
+ },
+ "UltraFlux": {
+  "f": "powr_amrs_s02_pl02"
+ },
+ "TurboDrive": {
+  "f": "powr_amrs_s02_pl03"
+ },
+ "ExoGen": {
+  "f": "powr_amrs_s02_pl04"
+ },
+ "Genoa": {
+  "f": "powr_just_s02_pl01"
+ },
+ "Sedulity": {
+  "f": "powr_just_s02_pl02"
+ },
+ "Diligence": {
+  "f": "powr_just_s02_pl03"
+ },
+ "Trommel": {
+  "f": "powr_just_s02_pl04"
+ },
+ "IonSurge": {
+  "f": "powr_lplt_s02_pl02"
+ },
+ "FullForce": {
+  "f": "powr_lplt_s02_pl03"
+ },
+ "SparkJet": {
+  "f": "powr_lplt_s02_pl04"
+ },
+ "Lotus": {
+  "f": "powr_sasu_s02_pl01"
+ },
+ "Radiance": {
+  "f": "powr_sasu_s02_pl02"
+ },
+ "DayBreak": {
+  "f": "powr_sasu_s02_pl03"
+ },
+ "Eclipse": {
+  "f": "powr_tydt_s02_pl01"
+ },
+ "GammaMax": {
+  "f": "powr_tydt_s02_pl02"
+ },
+ "Cirrus": {
+  "f": "powr_tydt_s02_pl03"
+ },
+ "LumaCore": {
+  "f": "powr_acom_s01_pl01"
+ },
+ "StarHeart": {
+  "f": "powr_acom_s01_pl02"
+ },
+ "SunFlare": {
+  "f": "powr_acom_s01_pl03"
+ },
+ "QuadraCell": {
+  "f": "powr_aegs_s01_pl01"
+ },
+ "Fierell Cascade": {
+  "f": "powr_aegs_s01_pl02"
+ },
+ "Regulus": {
+  "f": "powr_aegs_s01_pl03"
+ },
+ "Charger": {
+  "f": "powr_aegs_s01_pl04"
+ },
+ "JS-300": {
+  "f": "powr_amrs_s01_pl01"
+ },
+ "DynaFlux": {
+  "f": "powr_amrs_s01_pl02"
+ },
+ "OverDrive": {
+  "f": "powr_amrs_s01_pl03"
+ },
+ "HyperGen": {
+  "f": "powr_amrs_s01_pl04"
+ },
+ "Breton": {
+  "f": "powr_just_s01_pl01"
+ },
+ "Endurance": {
+  "f": "powr_just_s01_pl02"
+ },
+ "Fortitude": {
+  "f": "powr_just_s01_pl03"
+ },
+ "Roughneck": {
+  "f": "powr_just_s01_pl04"
+ },
+ "ZapJet": {
+  "f": "powr_lplt_s01_pl02"
+ },
+ "IonBurst": {
+  "f": "powr_lplt_s01_pl03"
+ },
+ "PowerBolt": {
+  "f": "powr_lplt_s01_pl03"
+ },
+ "MagnaBloom": {
+  "f": "powr_sasu_s01_pl02"
+ },
+ "WhiteRose": {
+  "f": "powr_sasu_s01_pl02"
+ },
+ "LightBlossom": {
+  "f": "powr_sasu_s01_pl03"
+ },
+ "Slipstream": {
+  "f": "powr_tydt_s01_pl01"
+ },
+ "DeltaMax": {
+  "f": "powr_tydt_s01_pl02"
+ },
+ "SonicLite": {
+  "f": "powr_tydt_s01_pl03"
+ },
+ "Defiant": {
+  "f": "powr_just_v01_pl03"
+ },
+ "Jennet": {
+  "f": "powr_just_v01_pl03"
+ },
+ "Steadfast": {
+  "f": "powr_just_v01_pl03"
+ },
+ "DuraJet": {
+  "f": "powr_lplt_v01_pl03"
+ },
+ "IonWave": {
+  "f": "powr_lplt_v01_pl03"
+ },
+ "Radix": {
+  "f": "powr_lplt_v01_pl03"
+ },
+ "Impulse": {
+  "f": "qdrv_arcc_s03_pl02"
+ },
+ "Fissure": {
+  "f": "qdrv_arcc_s03_pl03"
+ },
+ "Echo": {
+  "f": "qdrv_arcc_s03_pl04"
+ },
+ "Agni": {
+  "f": "qdrv_just_s03_pl02"
+ },
+ "Kama": {
+  "f": "qdrv_just_s03_pl03"
+ },
+ "Vesta": {
+  "f": "qdrv_just_s03_pl04"
+ },
+ "Erebos": {
+  "f": "qdrv_rsi_s03_pl01"
+ },
+ "Tyche": {
+  "f": "qdrv_rsi_s03_pl02"
+ },
+ "Metis": {
+  "f": "qdrv_rsi_s03_pl03"
+ },
+ "Ranger": {
+  "f": "qdrv_tars_s03_pl02"
+ },
+ "Pontes": {
+  "f": "qdrv_tars_s03_pl02"
+ },
+ "Wanderer": {
+  "f": "qdrv_tars_s03_pl03"
+ },
+ "Drifter": {
+  "f": "qdrv_tars_s03_pl04"
+ },
+ "TS-2": {
+  "f": "qdrv_wetk_s03_pl01"
+ },
+ "Balandin": {
+  "f": "qdrv_wetk_s03_pl02"
+ },
+ "SunFire": {
+  "f": "qdrv_acas_s02_pl02"
+ },
+ "SparkFire": {
+  "f": "qdrv_acas_s02_pl03"
+ },
+ "Flash": {
+  "f": "qdrv_arcc_s02_pl02"
+ },
+ "Torrent": {
+  "f": "qdrv_arcc_s02_pl03"
+ },
+ "Cascade": {
+  "f": "qdrv_arcc_s02_pl04"
+ },
+ "Huracan": {
+  "f": "qdrv_just_s02_pl02"
+ },
+ "Bolon": {
+  "f": "qdrv_just_s02_pl03"
+ },
+ "Yaluk": {
+  "f": "qdrv_just_s02_pl04"
+ },
+ "Bolt": {
+  "f": "qdrv_raco_s02_pl01"
+ },
+ "Spicule": {
+  "f": "qdrv_raco_s02_pl01"
+ },
+ "Nova": {
+  "f": "qdrv_raco_s02_pl03"
+ },
+ "Hemera": {
+  "f": "qdrv_rsi_s02_pl01"
+ },
+ "Aither": {
+  "f": "qdrv_rsi_s02_pl02"
+ },
+ "Khaos": {
+  "f": "qdrv_rsi_s02_pl03"
+ },
+ "Sojourn": {
+  "f": "qdrv_tars_s02_pl02"
+ },
+ "Odyssey": {
+  "f": "qdrv_tars_s02_pl03"
+ },
+ "Quest": {
+  "f": "qdrv_tars_s02_pl04"
+ },
+ "XL-1": {
+  "f": "qdrv_wetk_s02_pl01"
+ },
+ "Yeager": {
+  "f": "qdrv_wetk_s02_pl02"
+ },
+ "Crossfield": {
+  "f": "qdrv_wetk_s02_pl03"
+ },
+ "FoxFire": {
+  "f": "qdrv_acas_s01_pl02"
+ },
+ "LightFire": {
+  "f": "qdrv_acas_s01_pl03"
+ },
+ "Burst": {
+  "f": "qdrv_arcc_s01_pl02"
+ },
+ "Rush": {
+  "f": "qdrv_arcc_s01_pl03"
+ },
+ "Flood": {
+  "f": "qdrv_arcc_s01_pl04"
+ },
+ "Colossus": {
+  "f": "qdrv_just_s01_pl02"
+ },
+ "Goliath": {
+  "f": "qdrv_just_s01_pl03"
+ },
+ "Vulcan": {
+  "f": "qdrv_just_s01_pl04"
+ },
+ "Spectre": {
+  "f": "qdrv_raco_s01_pl01"
+ },
+ "Zephyr": {
+  "f": "qdrv_raco_s01_pl02"
+ },
+ "Drift": {
+  "f": "qdrv_raco_s01_pl03"
+ },
+ "Atlas": {
+  "f": "qdrv_rsi_s01_pl01"
+ },
+ "Hyperion": {
+  "f": "qdrv_rsi_s01_pl02"
+ },
+ "Eos": {
+  "f": "qdrv_rsi_s01_pl03"
+ },
+ "Expedition": {
+  "f": "qdrv_tars_s01_pl03"
+ },
+ "Voyage": {
+  "f": "qdrv_tars_s01_pl03"
+ },
+ "Wayfare": {
+  "f": "qdrv_tars_s01_pl04"
+ },
+ "VK-00": {
+  "f": "qdrv_wetk_s01_pl01"
+ },
+ "Siren": {
+  "f": "qdrv_wetk_s01_pl02"
+ },
+ "Beacon": {
+  "f": "qdrv_wetk_s01_pl03"
+ },
+ "BroadSpec (S3)": {
+  "f": "radr_grnp_s03_pl01"
+ },
+ "FullSpec-Max": {
+  "f": "radr_grnp_s03_pl01"
+ },
+ "Observer-Max": {
+  "f": "radr_grnp_s03_pl01"
+ },
+ "Surveyor-Max": {
+  "f": "radr_grnp_s03_pl01"
+ },
+ "Devoue": {
+  "f": "radr_grnp_s03_pl01"
+ },
+ "Fidele": {
+  "f": "radr_grnp_s03_pl01"
+ },
+ "Resolu": {
+  "f": "radr_grnp_s03_pl01"
+ },
+ "V880": {
+  "f": "radr_grnp_s03_pl01"
+ },
+ "Anysta": {
+  "f": "radr_grnp_s03_pl01"
+ },
+ "Capsulo": {
+  "f": "radr_grnp_s03_pl01"
+ },
+ "Lephari": {
+  "f": "radr_grnp_s03_pl01"
+ },
+ "Socoria": {
+  "f": "radr_grnp_s03_pl01"
+ },
+ "Cassandra": {
+  "f": "radr_grnp_s02_pl01"
+ },
+ "Predator": {
+  "f": "radr_grnp_s02_pl01"
+ },
+ "Spyglass": {
+  "f": "radr_grnp_s02_pl01"
+ },
+ "BroadSpec (S2)": {
+  "f": "radr_grnp_s02_pl01"
+ },
+ "FullSpec": {
+  "f": "radr_grnp_s02_pl01"
+ },
+ "Observer": {
+  "f": "radr_grnp_s02_pl01"
+ },
+ "Surveyor": {
+  "f": "radr_grnp_s02_pl01"
+ },
+ "Epier": {
+  "f": "radr_grnp_s02_pl01"
+ },
+ "Savoir": {
+  "f": "radr_grnp_s02_pl01"
+ },
+ "V801-12": {
+  "f": "radr_grnp_s02_pl01"
+ },
+ "Vigilance": {
+  "f": "radr_grnp_s02_pl01"
+ },
+ "SNS-R5x": {
+  "f": "radr_grnp_s02_pl01"
+ },
+ "SNS-R7x": {
+  "f": "radr_grnp_s02_pl01"
+ },
+ "SNS-R6x": {
+  "f": "radr_grnp_s02_pl01"
+ },
+ "Agrippa": {
+  "f": "radr_grnp_s02_pl01"
+ },
+ "Battani": {
+  "f": "radr_grnp_s02_pl01"
+ },
+ "Chernykh": {
+  "f": "radr_grnp_s02_pl01"
+ },
+ "Fawad": {
+  "f": "radr_grnp_s02_pl01"
+ },
+ "Hunter": {
+  "f": "radr_grnp_s01_pl01"
+ },
+ "Pelerous": {
+  "f": "radr_grnp_s01_pl01"
+ },
+ "Prophet": {
+  "f": "radr_grnp_s01_pl01"
+ },
+ "Observer-Lite": {
+  "f": "radr_grnp_s01_pl01"
+ },
+ "Surveyor-Lite": {
+  "f": "radr_grnp_s01_pl01"
+ },
+ "Ecouter": {
+  "f": "radr_grnp_s01_pl01"
+ },
+ "Tige": {
+  "f": "radr_grnp_s01_pl01"
+ },
+ "V801-11": {
+  "f": "radr_grnp_s01_pl01"
+ },
+ "Voir": {
+  "f": "radr_grnp_s01_pl01"
+ },
+ "SNSR5": {
+  "f": "radr_grnp_s01_pl01"
+ },
+ "SNS-R6": {
+  "f": "radr_grnp_s01_pl01"
+ },
+ "SNSR7": {
+  "f": "radr_grnp_s01_pl01"
+ },
+ "Abetti": {
+  "f": "radr_grnp_s01_pl01"
+ },
+ "Backlund": {
+  "f": "radr_grnp_s01_pl01"
+ },
+ "Capston": {
+  "f": "radr_grnp_s01_pl01"
+ },
+ "Fleming": {
+  "f": "radr_grnp_s01_pl01"
+ },
+ "BroadSpec-Go": {
+  "f": "radr_grnp_v01_pl01"
+ },
+ "FullSpec-Go": {
+  "f": "radr_grnp_v01_pl01"
+ },
+ "Observer-Go": {
+  "f": "radr_grnp_v01_pl01"
+ },
+ "Surveyor-Go": {
+  "f": "radr_grnp_v01_pl01"
+ },
+ "Agure": {
+  "f": "radr_grnp_v01_pl01"
+ },
+ "Prevenir": {
+  "f": "radr_grnp_v01_pl01"
+ },
+ "Sens": {
+  "f": "radr_grnp_v01_pl01"
+ },
+ "V60-26": {
+  "f": "radr_grnp_v01_pl01"
+ },
+ "Denning": {
+  "f": "radr_grnp_v01_pl01"
+ },
+ "Fabian": {
+  "f": "radr_grnp_v01_pl01"
+ },
+ "Vogel": {
+  "f": "radr_grnp_v01_pl01"
+ },
+ "Parapet": {
+  "f": "shld_basl_s03_pl01"
+ },
+ "Barbican": {
+  "f": "shld_basl_s03_pl02"
+ },
+ "Stronghold": {
+  "f": "shld_basl_s03_pl03"
+ },
+ "Ward": {
+  "f": "shld_basl_s03_pl04"
+ },
+ "7CA 'Nargun'": {
+  "f": "shld_behr_s03_pl01"
+ },
+ "6CA 'Bila'": {
+  "f": "shld_behr_s03_pl02"
+ },
+ "5CA 'Akura'": {
+  "f": "shld_behr_s03_pl03"
+ },
+ "FR-86": {
+  "f": "shld_godi_s03_pl01"
+ },
+ "FullBlock": {
+  "f": "shld_godi_s03_pl02"
+ },
+ "SureStop": {
+  "f": "shld_godi_s03_pl03"
+ },
+ "SecureScreen": {
+  "f": "shld_godi_s03_pl04"
+ },
+ "ARMOR": {
+  "f": "shld_seco_s03_pl02"
+ },
+ "GUARD": {
+  "f": "shld_seco_s03_pl03"
+ },
+ "HAVEN": {
+  "f": "shld_seco_s03_pl04"
+ },
+ "Obscura": {
+  "f": "shld_asas_s02_pl03"
+ },
+ "Shroud": {
+  "f": "shld_asas_s02_pl03"
+ },
+ "Umbra": {
+  "f": "shld_basl_s02_pl01"
+ },
+ "Rampart": {
+  "f": "shld_basl_s02_pl01"
+ },
+ "Sheut": {
+  "f": "shld_basl_s02_pl02"
+ },
+ "Citadel": {
+  "f": "shld_basl_s02_pl02"
+ },
+ "Aspis": {
+  "f": "shld_basl_s02_pl03"
+ },
+ "Armada": {
+  "f": "shld_basl_s02_pl04"
+ },
+ "7MA 'Lorica'": {
+  "f": "shld_behr_s02_pl01"
+ },
+ "6MA 'Kozane'": {
+  "f": "shld_behr_s02_pl02"
+ },
+ "5MA 'Chimalli'": {
+  "f": "shld_behr_s02_pl03"
+ },
+ "FR-76": {
+  "f": "shld_godi_s02_pl01"
+ },
+ "CoverAll": {
+  "f": "shld_godi_s02_pl02"
+ },
+ "FullStop": {
+  "f": "shld_godi_s02_pl03"
+ },
+ "SecureShield": {
+  "f": "shld_godi_s02_pl04"
+ },
+ "BLOC": {
+  "f": "shld_seco_s02_pl02"
+ },
+ "RPEL": {
+  "f": "shld_seco_s02_pl03"
+ },
+ "STOP": {
+  "f": "shld_seco_s02_pl03"
+ },
+ "Haltur": {
+  "f": "shld_yorm_s02_pl02"
+ },
+ "Trenta": {
+  "f": "shld_yorm_s02_pl03"
+ },
+ "Bamoty": {
+  "f": "shld_yorm_s02_pl04"
+ },
+ "Mirage": {
+  "f": "shld_asas_s01_pl01"
+ },
+ "Cloak": {
+  "f": "shld_asas_s01_pl03"
+ },
+ "Shimmer": {
+  "f": "asas_shld_asas_s01_pl03"
+ },
+ "Veil": {
+  "f": "asas_shld_asas_s01_pl03"
+ },
+ "Palisade": {
+  "f": "shld_basl_s01_pl01"
+ },
+ "Steward": {
+  "f": "shld_basl_s01_pl01"
+ },
+ "Guardian": {
+  "f": "shld_basl_s01_pl02"
+ },
+ "Bulwark": {
+  "f": "shld_basl_s01_pl03"
+ },
+ "7SA 'Concord'": {
+  "f": "shld_behr_s01_pl01"
+ },
+ "6SA 'Arbiter'": {
+  "f": "shld_behr_s01_pl02"
+ },
+ "5SA 'Rhada'": {
+  "f": "shld_behr_s01_pl03"
+ },
+ "FR-66": {
+  "f": "shld_godi_s01_pl01"
+ },
+ "ForceWall": {
+  "f": "shld_godi_s01_pl02"
+ },
+ "AllStop": {
+  "f": "shld_godi_s01_pl03"
+ },
+ "SecureHyde": {
+  "f": "shld_godi_s01_pl04"
+ },
+ "HEX": {
+  "f": "shld_seco_s01_pl02"
+ },
+ "WEB": {
+  "f": "shld_seco_s01_pl03"
+ },
+ "INK": {
+  "f": "shld_seco_s01_pl04"
+ },
+ "Jaghte": {
+  "f": "shld_yorm_s01_pl02"
+ },
+ "Targa": {
+  "f": "shld_yorm_s01_pl03"
+ },
+ "Falco": {
+  "f": "shld_yorm_s01_pl04"
+ },
+ "Castra": {
+  "f": "shld_basl_v01_pl03"
+ },
+ "PIN": {
+  "f": "shld_seco_v01_pl03"
+ },
+ "Exotherm": {
+  "f": "er_midceiling"
+ },
+ "Frontline": {
+  "f": "hangar_wall_component"
+ },
+ "Holdstrong": {
+  "f": "hangar_wall_component"
+ },
+ "Drake Ore Pod": {
+  "f": "drak_golem_cargo"
+ },
+ "GOLEM MC-4 Ore Pod": {
+  "f": "drak_golem_cargo"
+ },
+ "Pitman Mining Laser": {
+  "f": "drak_golem_mining_arm_head"
+ },
+ "Norfield": {
+  "f": "misc_starlite_fuel_nozzle"
+ },
+ "Marlin": {
+  "f": "misc_starlite_fuel_nozzle"
+ },
+ "Lindstrom": {
+  "f": "misc_starlite_fuel_nozzle"
+ },
+ "Harkin": {
+  "f": "misc_starlite_fuel_nozzle"
+ },
+ "RN-7s": {
+  "f": "misc_starlite_fuel_nozzle"
+ },
+ "Bendix": {
+  "f": "misc_starlite_fuel_nozzle"
+ },
+ "Torrez": {
+  "f": "misc_starlite_fuel_nozzle"
+ },
+ "Ezra": {
+  "f": "misc_starlite_fuel_nozzle"
+ },
+ "Main Powerplant (Idris)": {
+  "f": "rsi_polaris_power_plant"
+ },
+ "Main Powerplant (Reclaimer)": {
+  "f": "rsi_polaris_power_plant"
+ },
+ "Stellate (Polaris)": {
+  "f": "rsi_polaris_power_plant"
+ },
+ "Serac (Polaris)": {
+  "f": "rsi_polaris_capital_components_cooler"
+ },
+ "Deterrent": {
+  "f": "rsi_polaris_capital_components_shield_generator"
+ },
+ "Trawler Scraper Module": {
+  "f": "subi_como_wlop_s01_pl01"
+ },
+ "Abrade Scraper Module": {
+  "f": "subi_como_wlop_s01_pl01"
+ },
+ "Comer Scraper Module": {
+  "f": "subi_como_wlop_s01_pl01"
+ },
+ "Hart Scraper Module": {
+  "f": "subi_como_wlop_s01_pl01"
+ },
+ "Cinch Scraper Module": {
+  "f": "subi_como_wlop_s01_pl01"
+ },
+ "Algid": {
+  "f": "coolers_capital"
+ },
+ "BroadSpec-Max": {
+  "f": "radars_capital"
+ },
+ "RS-Barrier": {
+  "f": "shield_generators_capital"
+ },
+ "SureGrip S1 Tractor Beam": {
+  "f": "grin_tractor_beam_s1"
+ },
+ "ViseLock S1 Tractor Beam": {
+  "f": "grin_tractor_beam_s1"
+ },
+ "SureGrip HV-S1 Tractor Beam": {
+  "f": "grin_tractor_beam_s1"
+ },
+ "SureGrip PR-S1 Tractor Beam": {
+  "f": "grin_tractor_beam_s1"
+ },
+ "SureGrip S2 Tractor Beam": {
+  "f": "grin_tractor_beam_s2"
+ },
+ "ViseLock S2 Tractor Beam": {
+  "f": "grin_tractor_beam_s2"
+ },
+ "SureGrip HV-S2 Tractor Beam": {
+  "f": "grin_tractor_beam_s2"
+ },
+ "SureGrip PR-S2 Tractor Beam": {
+  "f": "grin_tractor_beam_s2"
+ },
+ "SureGrip S3 Tractor Beam": {
+  "f": "grin_tractor_beam_s3"
+ },
+ "ViseLock S3 Tractor Beam": {
+  "f": "grin_tractor_beam_s3"
+ },
+ "SureGrip HV-S3 Tractor Beam": {
+  "f": "grin_tractor_beam_s3"
+ },
+ "SureGrip PR-S3 Tractor Beam": {
+  "f": "grin_tractor_beam_s3"
+ },
+ "Omnisky III Cannon": {
+  "f": "amrs_las_can_s1_l1"
+ },
+ "Omnisky VI Cannon": {
+  "f": "amrs_las_can_s2_l1"
+ },
+ "Omnisky IX Cannon": {
+  "f": "amrs_las_can_s3_l1"
+ },
+ "Omnisky XII Cannon": {
+  "f": "amrs_las_can_s4_l1"
+ },
+ "Omnisky XV Cannon": {
+  "f": "amrs_las_can_s5_l1"
+ },
+ "Omnisky XVIII Cannon": {
+  "f": "amrs_las_can_s6_l1"
+ },
+ "PyroBurst Scattergun": {
+  "f": "amrs_plasmashotgun_s3"
+ },
+ "Revenant Gatling": {
+  "f": "apar_ballisticgatling_s4"
+ },
+ "Draugar Gatling": {
+  "f": "apar_ballisticgatling_s4"
+ },
+ "Strife Mass Driver Cannon": {
+  "f": "apar_massdriver_s2"
+ },
+ "Havoc Scattergun": {
+  "f": "apar_bal_sca_s1_l1"
+ },
+ "Hellion Scattergun": {
+  "f": "apar_bal_sca_s2_l1"
+ },
+ "Predator Scattergun": {
+  "f": "apar_bal_sca_s3_l1"
+ },
+ "DR Model-XJ1 Repeater": {
+  "f": "asad_dis_rep_s1_bas"
+ },
+ "DR Model-XJ2 Repeater": {
+  "f": "asad_dis_rep_s2_bas"
+ },
+ "DR Model-XJ3 Repeater": {
+  "f": "asad_dis_rep_s3_bas"
+ },
+ "Singe Cannon (S1)": {
+  "f": "banu_tac_can_s1_bas"
+ },
+ "Singe Cannon (S2)": {
+  "f": "banu_tac_can_s2_bas"
+ },
+ "Singe Cannon (S3)": {
+  "f": "banu_tac_can_s3_bas"
+ },
+ "AD4B Ballistic Gatling": {
+  "f": "behr_bal_gat_s4_bas"
+ },
+ "AD5B Ballistic Gatling": {
+  "f": "behr_bal_gat_s5_bas"
+ },
+ "AD6B Ballistic Gatling": {
+  "f": "behr_bal_gat_s6_bas"
+ },
+ "SW16BR1 “Buzzsaw” Repeater": {
+  "f": "behr_bal_rep_s1_bas"
+ },
+ "SW16BR2 “Sawbuck” Repeater": {
+  "f": "behr_bal_rep_s2_bas"
+ },
+ "SW16BR3 “Shredder” Repeater": {
+  "f": "behr_bal_rep_s3_bas"
+ },
+ "C-788 Cannon": {
+  "f": "behr_ballisticcannon_s4"
+ },
+ "M3A Cannon": {
+  "f": "behr_lasercannon_s1"
+ },
+ "M3A Cannon Raider Camo": {
+  "f": "behr_lasercannon_s1__BEHR_LaserCannon_S1_mr02"
+ },
+ "M4A Cannon": {
+  "f": "behr_lasercannon_s2"
+ },
+ "M4A Cannon Raider Camo": {
+  "f": "behr_lasercannon_s2__BEHR_LaserCannon_S2_mr02"
+ },
+ "M5A Cannon": {
+  "f": "behr_lasercannon_s3"
+ },
+ "M5A Cannon Raider Camo": {
+  "f": "behr_lasercannon_s3__BEHR_LaserCannon_S3_mr02"
+ },
+ "M6A Cannon": {
+  "f": "behr_lasercannon_s4"
+ },
+ "M7A Cannon": {
+  "f": "behr_lasercannon_s5"
+ },
+ "M8A Cannon": {
+  "f": "behr_lasercannon_s5"
+ },
+ "Deadbolt I Cannon": {
+  "f": "espr_bal_can_s1_bas"
+ },
+ "Deadbolt II Cannon": {
+  "f": "espr_bal_can_s2_bas"
+ },
+ "Deadbolt III Cannon": {
+  "f": "espr_bal_can_s3_bas"
+ },
+ "Deadbolt IV Cannon": {
+  "f": "espr_bal_can_s4_bas"
+ },
+ "Deadbolt V Cannon": {
+  "f": "espr_bal_can_s5_bas"
+ },
+ "Deadbolt VI Cannon": {
+  "f": "espr_bal_can_s6_bas"
+ },
+ "Lightstrike I Cannon": {
+  "f": "espr_las_can_s1_bas"
+ },
+ "Lightstrike II Cannon": {
+  "f": "espr_las_can_s2_bas"
+ },
+ "Lightstrike III Cannon": {
+  "f": "espr_las_can_s3_bas"
+ },
+ "Lightstrike IV Cannon": {
+  "f": "espr_las_can_s4_bas"
+ },
+ "Lightstrike V Cannon": {
+  "f": "espr_las_can_s5_bas"
+ },
+ "Lightstrike VI Cannon": {
+  "f": "espr_las_can_s6_bas"
+ },
+ "Tarantula GT-870 Mark 1 Cannon": {
+  "f": "gats_bal_can_s1_bas"
+ },
+ "Tarantula GT-870 Mark 2 Cannon": {
+  "f": "gats_bal_can_s2_bas"
+ },
+ "Tarantula GT-870 Mark 3 Cannon": {
+  "f": "gats_bal_can_s3_bas"
+ },
+ "YellowJacket GT-210 Gatling": {
+  "f": "gats_bal_gat_s1_bas"
+ },
+ "Scorpion GT-215 Gatling": {
+  "f": "gats_bal_gat_s2_bas"
+ },
+ "Mantis GT-220 Gatling": {
+  "f": "gats_bal_gat_s3_bas"
+ },
+ "Arbor MHV Mining Laser": {
+  "f": "grin_min_hed_s0_1"
+ },
+ "S00 Hofstede": {
+  "f": "grin_min_hed_s0_1"
+ },
+ "Lawson Mining Laser": {
+  "f": "grin_min_hed_s0_1"
+ },
+ "S0 Helix": {
+  "f": "grin_min_hed_s0_1"
+ },
+ "Lancet MH1 Mining Laser": {
+  "f": "grin_min_hed_s1_1"
+ },
+ "Lancet MH2 Mining Laser": {
+  "f": "grin_min_hed_s1_1"
+ },
+ "Arbor MH1 Mining Laser": {
+  "f": "grin_min_hed_s1_2"
+ },
+ "Arbor MH2 Mining Laser": {
+  "f": "grin_min_hed_s1_2"
+ },
+ "Attrition-1 Repeater": {
+  "f": "hrst_las_rep_s1_bas"
+ },
+ "Attrition-2 Repeater": {
+  "f": "hrst_las_rep_s2_bas"
+ },
+ "Attrition-3 Repeater": {
+  "f": "hrst_las_rep_s3_bas"
+ },
+ "Attrition-4 Repeater": {
+  "f": "hrst_las_rep_s4_bas"
+ },
+ "Attrition-5 Repeater": {
+  "f": "hrst_las_rep_s5_bas"
+ },
+ "Attrition-6 Repeater": {
+  "f": "hrst_las_rep_s6_bas"
+ },
+ "Dominance-1 Scattergun": {
+  "f": "hrst_las_sca_s1_bas"
+ },
+ "Dominance-2 Scattergun": {
+  "f": "hrst_las_sca_s2_bas"
+ },
+ "Dominance-3 Scattergun": {
+  "f": "hrst_las_sca_s3_bas"
+ },
+ "Suckerpunch Cannon": {
+  "f": "jokr_dis_can_s1_bas"
+ },
+ "Suckerpunch-L Cannon": {
+  "f": "jokr_dis_can_s2_bas"
+ },
+ "Suckerpunch-XL Cannon": {
+  "f": "jokr_dis_can_s3_bas"
+ },
+ "9-Series Longsword Cannon": {
+  "f": "kbar_bal_can_s1_l1"
+ },
+ "10-Series Greatsword Cannon": {
+  "f": "kbar_bal_can_s2_l1"
+ },
+ "11-Series Broadsword Cannon": {
+  "f": "kbar_bal_can_s3_l1"
+ },
+ "Sledge I Mass Driver Cannon": {
+  "f": "klwe_bal_mas_s1_bas"
+ },
+ "Sledge II Mass Driver Cannon": {
+  "f": "klwe_bal_mas_s2_bas"
+ },
+ "Sledge III Mass Driver Cannon": {
+  "f": "klwe_bal_mas_s3_bas"
+ },
+ "CF-117 Bulldog Repeater": {
+  "f": "klwe_las_rep_s1_l1"
+ },
+ "CF-117 Bulldog \"Hazard-Zone\" Repeater": {
+  "f": "klwe_las_rep_s1_l1"
+ },
+ "CF-227 Badger Repeater": {
+  "f": "klwe_las_rep_s2_l1"
+ },
+ "CF-227 Badger \"Hazard-Zone\" Repeater": {
+  "f": "klwe_las_rep_s2_l1"
+ },
+ "CF-337 Panther Repeater": {
+  "f": "klwe_las_rep_s3_l1"
+ },
+ "CF-337 Panther \"Hazard-Zone\" Repeater": {
+  "f": "klwe_las_rep_s3_l1"
+ },
+ "CF-447 Rhino Repeater": {
+  "f": "klwe_las_rep_s4_l1"
+ },
+ "CF-557 Galdereen Repeater": {
+  "f": "klwe_las_rep_s5_l1"
+ },
+ "CF-667 Mammoth Repeater": {
+  "f": "klwe_las_rep_s6_l1"
+ },
+ "Tigerstrike T-19P": {
+  "f": "krig_ballisticgatling_s2"
+ },
+ "Quarreler Cannon": {
+  "f": "krig_lasercannon_s3"
+ },
+ "FL-11 Cannon": {
+  "f": "kron_las_can_s1_bas"
+ },
+ "FL-22 Cannon": {
+  "f": "kron_las_can_s2_bas"
+ },
+ "FL-33 Cannon": {
+  "f": "kron_las_can_s3_bas"
+ },
+ "NN-13 Cannon": {
+  "f": "mxox_neu_can_s1_01_a"
+ },
+ "NN-14 Cannon": {
+  "f": "mxox_neu_can_s2_01_a"
+ },
+ "NN-15 Cannon": {
+  "f": "mxox_neu_can_s3_01_a"
+ },
+ "NDB-26 Repeater": {
+  "f": "mxox_neu_rep_s1_bas"
+ },
+ "NDB-28 Repeater": {
+  "f": "mxox_neu_rep_s2_bas"
+ },
+ "NDB-30 Repeater": {
+  "f": "mxox_neu_rep_s3_bas"
+ },
+ "Hofstede-S1 Mining Laser": {
+  "f": "shin_min_hed_s1_1"
+ },
+ "Hofstede-S2 Mining Laser": {
+  "f": "shin_min_hed_s1_1"
+ },
+ "Klein-S1 Mining Laser": {
+  "f": "shin_min_hed_s1_2"
+ },
+ "Klein-S2 Mining Laser": {
+  "f": "shin_min_hed_s1_2"
+ },
+ "Impact I Mining Laser": {
+  "f": "thcn_min_hed_s1_1"
+ },
+ "Impact II Mining Laser": {
+  "f": "thcn_min_hed_s1_1"
+ },
+ "Helix I Mining Laser": {
+  "f": "thcn_min_hed_s1_2"
+ },
+ "Helix II Mining Laser": {
+  "f": "thcn_min_hed_s1_2"
+ },
+ "Thlilye Laser Gatling": {
+  "f": "toag_las_gat_bas"
+ },
+ "CVSA Cannon": {
+  "f": "behr_bal_can_s2"
+ },
+ "BRVS Repeater": {
+  "f": "behr_bal_rep_s2"
+ },
+ "EVSD Cannon": {
+  "f": "behr_dis_can_s2"
+ },
+ "ATVS Repeater": {
+  "f": "behr_dis_rep_s2"
+ },
+ "MVSA Cannon": {
+  "f": "behr_las_can_s2"
+ },
+ "GVSR Repeater": {
+  "f": "behr_las_rep_s2"
+ },
+ "Reign-3 Repeater": {
+  "f": "hrst_storm_las_rep_s3_bas"
  },
  "Radar S4 (Polaris)": {
   "f": "rsi_polaris_rear_eng_data_collector"
