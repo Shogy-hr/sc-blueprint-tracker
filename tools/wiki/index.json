@@ -1809,6 +1809,10 @@
 "checked": 1797343855,
 "s": 1797343855
 },
+"BoreMax": {
+"checked": 1797667429,
+"s": 1797667429
+},
 "Boreal": {
 "checked": 1797514129,
 "s": 1797514129
@@ -2096,6 +2100,13 @@
 "Calva Racing Helmet": {
 "checked": 1797258698,
 "s": 1797258698
+},
+"Cambio SRT Canister": {
+"checked": 1797667429,
+"f": "a9b6983a655f0b6d",
+"file": "Cambio-Lite_SRT_Canister.png",
+"page": "Cambio SRT Canister",
+"url": "https://media.starcitizen.tools/thumb/6/69/Cambio-Lite_SRT_Canister.png/640px-Cambio-Lite_SRT_Canister.png.webp?0seex"
 },
 "Capston": {
 "checked": 1797258698,
@@ -2862,6 +2873,13 @@
 "checked": 1797514129,
 "s": 1797514129
 },
+"Delta LL (1x Reflex)": {
+"checked": 1797667429,
+"f": "c23207732f501722",
+"file": "Delta_ll_x1.png",
+"page": "Delta LL (1x Reflex)",
+"url": "https://media.starcitizen.tools/2/20/Delta_ll_x1.png?msdv7"
+},
 "DeltaMax": {
 "checked": 1797258698,
 "s": 1797258698
@@ -3130,6 +3148,20 @@
 "checked": 1797514129,
 "s": 1797514129
 },
+"EE08 (8x Telescopic)": {
+"checked": 1797667429,
+"f": "62d95d704193cc5c",
+"file": "Behring_S3_X8_Telescopic_sight_-_SCT_Mesh_BG.jpg",
+"page": "EE08 (8x Telescopic)",
+"url": "https://media.starcitizen.tools/thumb/5/5c/Behring_S3_X8_Telescopic_sight_-_SCT_Mesh_BG.jpg/640px-Behring_S3_X8_Telescopic_sight_-_SCT_Mesh_BG.jpg.webp?q4k1y"
+},
+"EE16 (16x Telescopic)": {
+"checked": 1797667429,
+"f": "5d23123793159c13",
+"file": "EE16_16x_Telescopic_-_InGame_Cutout_-_Mesh_BG.jpg",
+"page": "EE16 (16x Telescopic)",
+"url": "https://media.starcitizen.tools/thumb/1/17/EE16_16x_Telescopic_-_InGame_Cutout_-_Mesh_BG.jpg/640px-EE16_16x_Telescopic_-_InGame_Cutout_-_Mesh_BG.jpg.webp?qm71c"
+},
 "EVSD Cannon": {
 "checked": 1796139197,
 "f": "790628e7ea4e3bb6",
@@ -3162,6 +3194,20 @@
 "Elsen": {
 "checked": 1797258698,
 "s": 1797258698
+},
+"Emod Stabilizer1": {
+"checked": 1797667429,
+"f": "bd388f3202de2514",
+"file": "Emod_Stabilizer_1.png",
+"page": "Emod Stabilizer1",
+"url": "https://media.starcitizen.tools/c/cd/Emod_Stabilizer_1.png?k5oj6"
+},
+"Emod Stabilizer2": {
+"checked": 1797667429,
+"f": "8107323973c820ff",
+"file": "Emod_Stabilizer_2.jpg",
+"page": "Emod Stabilizer2",
+"url": "https://media.starcitizen.tools/thumb/f/f9/Emod_Stabilizer_2.jpg/640px-Emod_Stabilizer_2.jpg.webp?i0zsu"
 },
 "Endo": {
 "checked": 1796139197,
@@ -3347,6 +3393,13 @@
 "page": "FS-9 Magazine (75 cap)",
 "url": "https://media.starcitizen.tools/thumb/5/58/FS-9_Magazine_-_Cutout_-_Mesh_BG.png/600px-FS-9_Magazine_-_Cutout_-_Mesh_BG.png.webp?cu3q0"
 },
+"FSK-8 \"Ghost\" Combat Knife": {
+"checked": 1797667429,
+"f": "1e26ceac5fcc5e9c",
+"file": "FSK-8-Ghost-Combat-Knife.jpg",
+"page": "FSK-8 \"Ghost\" Combat Knife",
+"url": "https://media.starcitizen.tools/thumb/c/c1/FSK-8-Ghost-Combat-Knife.jpg/640px-FSK-8-Ghost-Combat-Knife.jpg.webp?mvrsv"
+},
 "Fabian": {
 "checked": 1797258698,
 "s": 1797258698
@@ -3354,6 +3407,10 @@
 "Falco": {
 "checked": 1797514129,
 "s": 1797514129
+},
+"FarSight (8x Telescopic)": {
+"checked": 1797667429,
+"s": 1797667429
 },
 "Fawad": {
 "checked": 1797258698,
@@ -3384,6 +3441,13 @@
 "file": "FieldReconSet.png",
 "page": "Field Recon Suit Legs",
 "url": "https://media.starcitizen.tools/thumb/1/1d/FieldReconSet.png/600px-FieldReconSet.png.webp?hwpg6"
+},
+"FieldLite Flashlight Yellow": {
+"checked": 1797667429,
+"f": "0bc60fe214d3c381",
+"file": "FieldLite_Yellow.jpg",
+"page": "FieldLite Flashlight Yellow",
+"url": "https://media.starcitizen.tools/thumb/e/e1/FieldLite_Yellow.jpg/640px-FieldLite_Yellow.jpg.webp?mhuj3"
 },
 "Fierell Cascade": {
 "checked": 1797514129,
@@ -3678,6 +3742,13 @@
 "checked": 1797258698,
 "s": 1797258698
 },
+"GP-33 MOD Grenade Launcher": {
+"checked": 1797667429,
+"f": "635ed75731db7384",
+"file": "Behr-GP-33.jpg",
+"page": "GP-33 MOD Grenade Launcher",
+"url": "https://media.starcitizen.tools/thumb/6/6d/Behr-GP-33.jpg/640px-Behr-GP-33.jpg.webp?l12v4"
+},
 "GUARD": {
 "checked": 1797258698,
 "s": 1797258698
@@ -3755,6 +3826,13 @@
 "file": "Gallant_Rifle_Magazine_800x400.png",
 "page": "Gallant Rifle Battery (45 cap)",
 "url": "https://media.starcitizen.tools/thumb/7/7d/Gallant_Rifle_Magazine_800x400.png/600px-Gallant_Rifle_Magazine_800x400.png.webp?aucwz"
+},
+"Gamma Plus (3x Holographic)": {
+"checked": 1797667429,
+"f": "375207085378c627",
+"file": "Gamma_Plus_-_Shop_display.jpg",
+"page": "Gamma Plus (3x Holographic)",
+"url": "https://media.starcitizen.tools/thumb/5/5a/Gamma_Plus_-_Shop_display.jpg/640px-Gamma_Plus_-_Shop_display.jpg.webp?tfdh7"
 },
 "GammaMax": {
 "checked": 1796139197,
@@ -4071,6 +4149,45 @@
 "file": "Helix_I_-_Terminal_Display_-_3.10.2.png",
 "page": "Helix II Mining Laser",
 "url": "https://media.starcitizen.tools/thumb/2/20/Helix_I_-_Terminal_Display_-_3.10.2.png/640px-Helix_I_-_Terminal_Display_-_3.10.2.png.webp?gu1ol"
+},
+"Hellion \"Adder Camo\" Pistol": {
+"checked": 1797667429,
+"s": 1797667429
+},
+"Hellion \"Copse Camo\" Pistol": {
+"checked": 1797667429,
+"s": 1797667429
+},
+"Hellion \"Dire Camo\" Pistol": {
+"checked": 1797667429,
+"s": 1797667429
+},
+"Hellion \"Esquire\" Pistol": {
+"checked": 1797667429,
+"s": 1797667429
+},
+"Hellion \"Goodnite\" Pistol": {
+"checked": 1797667429,
+"s": 1797667429
+},
+"Hellion \"Primetime\" Pistol": {
+"checked": 1797667429,
+"s": 1797667429
+},
+"Hellion \"Urban Camo\" Pistol": {
+"checked": 1797667429,
+"s": 1797667429
+},
+"Hellion Pistol": {
+"checked": 1797667429,
+"f": "d89d78450e3bba04",
+"file": "KSAR-Hellion-Pistol.jpg",
+"page": "Hellion Pistol",
+"url": "https://media.starcitizen.tools/thumb/1/14/KSAR-Hellion-Pistol.jpg/640px-KSAR-Hellion-Pistol.jpg.webp?c75sm"
+},
+"Hellion Pistol Plasma Round": {
+"checked": 1797667429,
+"s": 1797667429
 },
 "Hellion Scattergun": {
 "checked": 1794185695,
@@ -4802,6 +4919,13 @@
 "page": "LH86 \"Stormfall\" Pistol",
 "url": "https://media.starcitizen.tools/thumb/e/e3/LH86_-_Stormfall_-_InGame_Cutout_-_Mesh_BG.jpg/600px-LH86_-_Stormfall_-_InGame_Cutout_-_Mesh_BG.jpg.webp?jmj3m"
 },
+"LH86 \"Voyager\" Pistol": {
+"checked": 1797667429,
+"f": "98d4b836fc9dea84",
+"file": "LH86_-_Voyager_-_InGame_Cutout_-_Mesh_BG.jpg",
+"page": "LH86 \"Voyager\" Pistol",
+"url": "https://media.starcitizen.tools/thumb/2/20/LH86_-_Voyager_-_InGame_Cutout_-_Mesh_BG.jpg/640px-LH86_-_Voyager_-_InGame_Cutout_-_Mesh_BG.jpg.webp?trinp"
+},
 "LH86 \"Warhawk\" Pistol": {
 "checked": 1794185695,
 "f": "868c870e275df8d1",
@@ -4858,6 +4982,13 @@
 "file": "Levin_undersuit_base.png",
 "page": "Levin Undersuit (Refurbished)",
 "url": "https://media.starcitizen.tools/f/f6/Levin_undersuit_base.png?husjx"
+},
+"LifeGuard Refill": {
+"checked": 1797667429,
+"f": "d71b25cd458bb614",
+"file": "LifeGuard_Refill.jpg",
+"page": "LifeGuard Refill",
+"url": "https://media.starcitizen.tools/8/8d/LifeGuard_Refill.jpg?1lxbj"
 },
 "LightBlossom": {
 "checked": 1797514129,
@@ -4939,6 +5070,10 @@
 "file": "Lumin_magazine_800x400.png",
 "page": "Lumin V SMG Battery (45 cap)",
 "url": "https://media.starcitizen.tools/thumb/2/26/Lumin_magazine_800x400.png/600px-Lumin_magazine_800x400.png.webp?9pgz2"
+},
+"Lux Flashlight": {
+"checked": 1797667429,
+"s": 1797667429
 },
 "LuxCore": {
 "checked": 1797514129,
@@ -5114,6 +5249,13 @@
 "checked": 1797258698,
 "s": 1797258698
 },
+"MaxLift Tractor Beam": {
+"checked": 1797667429,
+"f": "eed3d8b6efc1f4a4",
+"file": "MaxLift_on_display_rack.jpg",
+"page": "MaxLift Tractor Beam",
+"url": "https://media.starcitizen.tools/thumb/3/3d/MaxLift_on_display_rack.jpg/640px-MaxLift_on_display_rack.jpg.webp?r8zzo"
+},
 "MegaFlux": {
 "checked": 1796139197,
 "f": "f90b1b30cd84638f",
@@ -5132,6 +5274,30 @@
 "Metamaterial Test #152": {
 "checked": 1797258698,
 "s": 1797258698
+},
+"Metamaterial Test #173": {
+"checked": 1797667429,
+"s": 1797667429
+},
+"Metamaterial Test #174": {
+"checked": 1797667429,
+"s": 1797667429
+},
+"Metamaterial Test #176": {
+"checked": 1797667429,
+"s": 1797667429
+},
+"Metamaterial Test #188": {
+"checked": 1797667429,
+"s": 1797667429
+},
+"Metamaterial Test #191": {
+"checked": 1797667429,
+"s": 1797667429
+},
+"Metamaterial Test #192": {
+"checked": 1797667429,
+"s": 1797667429
 },
 "Metis": {
 "checked": 1797258698,
@@ -5168,6 +5334,46 @@
 "Mirage": {
 "checked": 1797514129,
 "s": 1797514129
+},
+"Model-K2 \"Adder Camo\" Rifle": {
+"checked": 1797667429,
+"s": 1797667429
+},
+"Model-K2 \"Copse Camo\" Rifle": {
+"checked": 1797667429,
+"s": 1797667429
+},
+"Model-K2 \"Dark Gray\" Rifle": {
+"checked": 1797667429,
+"s": 1797667429
+},
+"Model-K2 \"Dark Matter\" Rifle": {
+"checked": 1797667429,
+"s": 1797667429
+},
+"Model-K2 \"Dire Camo\" Rifle": {
+"checked": 1797667429,
+"s": 1797667429
+},
+"Model-K2 \"Metallic Gray\" Rifle": {
+"checked": 1797667429,
+"s": 1797667429
+},
+"Model-K2 \"Red and Black\" Rifle": {
+"checked": 1797667429,
+"s": 1797667429
+},
+"Model-K2 \"Urban Camo\" Rifle": {
+"checked": 1797667429,
+"s": 1797667429
+},
+"Model-K2 Rifle": {
+"checked": 1797667429,
+"s": 1797667429
+},
+"Model-K2 Rifle Battery (40 cap)": {
+"checked": 1797667429,
+"s": 1797667429
 },
 "Monde Arms": {
 "checked": 1796153570,
@@ -5598,6 +5804,13 @@
 "page": "Morozov-SH Legs Thule",
 "url": "https://media.starcitizen.tools/thumb/e/e7/Morozov-SH_Legs_Thule_-_Store_image.jpg/600px-Morozov-SH_Legs_Thule_-_Store_image.jpg.webp?f05zj"
 },
+"Myers (4x Telescopic)": {
+"checked": 1797667429,
+"f": "b5ded343f6513bc8",
+"file": "S2-Optics-Arlington-410.jpg",
+"page": "Myers (4x Telescopic)",
+"url": "https://media.starcitizen.tools/thumb/f/f4/S2-Optics-Arlington-410.jpg/640px-S2-Optics-Arlington-410.jpg.webp?ldfen"
+},
 "NDB-26 Repeater": {
 "checked": 1794672041,
 "f": "d50b045f9e83a6e9",
@@ -5644,8 +5857,8 @@
 "s": 1797514129
 },
 "Neutrino Racing Flight Suit Mirai\\n": {
-"checked": 1795872359,
-"s": 1795872359
+"checked": 1797667429,
+"s": 1797667429
 },
 "Neutrino Racing Flight Suit WhiteHot": {
 "checked": 1797258698,
@@ -6432,6 +6645,13 @@
 "page": "ORC-mkX Legs Woodland",
 "url": "https://media.starcitizen.tools/thumb/3/35/ORC-mkXSetBase.png/600px-ORC-mkXSetBase.png.webp?rb86w"
 },
+"OT4-RF (4x Telescopic)": {
+"checked": 1797667429,
+"f": "cd174ad3a809cbb3",
+"file": "OT4-RF_(4x)_Telescopic_sight_-_SCT_Mesh_BG.png",
+"page": "OT4-RF (4x Telescopic)",
+"url": "https://media.starcitizen.tools/thumb/6/6f/OT4-RF_%284x%29_Telescopic_sight_-_SCT_Mesh_BG.png/640px-OT4-RF_%284x%29_Telescopic_sight_-_SCT_Mesh_BG.png.webp?nfexn"
+},
 "Obscura": {
 "checked": 1797258698,
 "s": 1797343855
@@ -6472,6 +6692,17 @@
 "file": "Undersuit-RSI-OdysseyII-Alpha.jpg",
 "page": "Odyssey II Undersuit Alpha",
 "url": "https://media.starcitizen.tools/5/5e/Undersuit-RSI-OdysseyII-Alpha.jpg?rbv03"
+},
+"Okunis": {
+"checked": 1797667429,
+"s": 1797667429
+},
+"Omarof (16x Telescopic)": {
+"checked": 1797667429,
+"f": "c466bfa87b812066",
+"file": "Omarof_(16x)_Telescopic_sight_-_SCT_Mesh_BG.png",
+"page": "Omarof (16x Telescopic)",
+"url": "https://media.starcitizen.tools/thumb/e/e2/Omarof_%2816x%29_Telescopic_sight_-_SCT_Mesh_BG.png/640px-Omarof_%2816x%29_Telescopic_sight_-_SCT_Mesh_BG.png.webp?si5ay"
 },
 "Omnisky III Cannon": {
 "checked": 1796139197,
@@ -6514,6 +6745,10 @@
 "file": "Omnisky_Size_4-6_-_Cutout_Left.jpg",
 "page": "Omnisky XVIII Cannon",
 "url": "https://media.starcitizen.tools/thumb/4/42/Omnisky_Size_4-6_-_Cutout_Left.jpg/640px-Omnisky_Size_4-6_-_Cutout_Left.jpg.webp?bv4ea"
+},
+"OptiMax": {
+"checked": 1797667429,
+"s": 1797667429
 },
 "Oracle Helmet": {
 "checked": 1794185695,
@@ -7081,6 +7316,13 @@
 "checked": 1797514129,
 "s": 1797514129
 },
+"PT1 (1x Holographic)": {
+"checked": 1797667429,
+"f": "d600c99133a466d1",
+"file": "S1_-_01x_-_Holo_-_PT1_-_DAY.png",
+"page": "PT1 (1x Holographic)",
+"url": "https://media.starcitizen.tools/thumb/a/a8/S1_-_01x_-_Holo_-_PT1_-_DAY.png/640px-S1_-_01x_-_Holo_-_PT1_-_DAY.png.webp?9w1fq"
+},
 "Palatino Arms": {
 "checked": 1796153570,
 "f": "5b03ef1178baa4c0",
@@ -7280,6 +7522,13 @@
 "Palisade": {
 "checked": 1797514129,
 "s": 1797514129
+},
+"ParaMed Refill": {
+"checked": 1797667429,
+"f": "ff63bb4ea3508a83",
+"file": "Curelife_medgun_vial_01.png",
+"page": "ParaMed Refill",
+"url": "https://media.starcitizen.tools/thumb/8/84/Curelife_medgun_vial_01.png/640px-Curelife_medgun_vial_01.png.webp?onoh2"
 },
 "Parallax \"Sanguine\" Energy Assault Rifle": {
 "checked": 1794185695,
@@ -7573,12 +7822,16 @@
 "url": "https://media.starcitizen.tools/thumb/a/a4/R97_Shotgun_Magazine_-_CutOut_-_Mesh_BG.png/600px-R97_Shotgun_Magazine_-_CutOut_-_Mesh_BG.png.webp?k84ct"
 },
 "RADR_GNRP_S03_Idris_TEMP": {
-"checked": 1795872359,
-"s": 1795872359
+"checked": 1797667429,
+"s": 1797667429
 },
 "RADR_RSI_S04_Polaris": {
-"checked": 1795872359,
-"s": 1795872359
+"checked": 1797667429,
+"s": 1797667429
+},
+"RD-1 Jaeger (1x Red Dot)": {
+"checked": 1797667429,
+"s": 1797667429
 },
 "RN-7s": {
 "checked": 1797258698,
@@ -7789,6 +8042,10 @@
 "page": "Sabine Undersuit",
 "url": "https://media.starcitizen.tools/thumb/b/b4/Sabine-flight-suit-Calva-helmet-02.jpg/640px-Sabine-flight-suit-Calva-helmet-02.jpg.webp?m942u"
 },
+"Sabir": {
+"checked": 1797667429,
+"s": 1797667429
+},
 "Salvo Esteban Frag Pistol": {
 "checked": 1796104150,
 "f": "977d0c40550c7344",
@@ -7802,6 +8059,13 @@
 "file": "Salvo_Frag_-_Lying_flat_with_clip.jpg",
 "page": "Salvo Frag Pistol",
 "url": "https://media.starcitizen.tools/thumb/b/b5/Salvo_Frag_-_Lying_flat_with_clip.jpg/640px-Salvo_Frag_-_Lying_flat_with_clip.jpg.webp?8msxx"
+},
+"Salvo Frag Pistol Magazine (8 cap)": {
+"checked": 1797667429,
+"f": "7705e291a212e96c",
+"file": "Salvo_Frag_Pistol_Magazine_-_Cutout_-_Mesh_BG.png",
+"page": "Salvo Frag Pistol Magazine (8 cap)",
+"url": "https://media.starcitizen.tools/thumb/c/c5/Salvo_Frag_Pistol_Magazine_-_Cutout_-_Mesh_BG.png/640px-Salvo_Frag_Pistol_Magazine_-_Cutout_-_Mesh_BG.png.webp?mjuzu"
 },
 "Savoir": {
 "checked": 1797258698,
@@ -7926,13 +8190,47 @@
 "page": "Sinkhole Backpack",
 "url": "https://media.starcitizen.tools/thumb/8/86/Sinkhole_Backpack.png/640px-Sinkhole_Backpack.png.webp?7pdpd"
 },
+"Sion Compensator1": {
+"checked": 1797667429,
+"f": "3f7dd1e1a587f709",
+"file": "Sion_Compensator_1.png",
+"page": "Sion Compensator1",
+"url": "https://media.starcitizen.tools/a/a2/Sion_Compensator_1.png?4c4cw"
+},
+"Sion Compensator2": {
+"checked": 1797667429,
+"s": 1797667429
+},
+"Sion Compensator3": {
+"checked": 1797667429,
+"s": 1797667429
+},
 "Siren": {
 "checked": 1797514129,
 "s": 1797514129
 },
+"Skarnov \"Ferrite\" Rifle": {
+"checked": 1797667429,
+"s": 1797667429
+},
 "Skarnov \"Raider Camo\" Rifle": {
 "checked": 1797631912,
 "s": 1797631912
+},
+"Skarnov \"Relay\" Rifle": {
+"checked": 1797667429,
+"s": 1797667429
+},
+"Skarnov \"Sparkplug\" Rifle": {
+"checked": 1797667429,
+"s": 1797667429
+},
+"Skarnov Rifle": {
+"checked": 1797667429,
+"f": "14ada918265591a3",
+"file": "LBC-Skarnov-DMR.jpg",
+"page": "Skarnov Rifle",
+"url": "https://media.starcitizen.tools/thumb/6/65/LBC-Skarnov-DMR.jpg/640px-LBC-Skarnov-DMR.jpg.webp?ftyos"
 },
 "Skarnov Rifle Battery (30 cap)": {
 "checked": 1797631912,
@@ -8029,6 +8327,10 @@
 "checked": 1797258698,
 "s": 1797343855
 },
+"Stalwart": {
+"checked": 1797667429,
+"s": 1797667429
+},
 "Stampede Module": {
 "checked": 1794185695,
 "f": "5cb29bebc9530c65",
@@ -8079,6 +8381,18 @@
 "file": "Stirling_Exploration_Suit_-_infobox.png",
 "page": "Stirling Exploration Suit",
 "url": "https://media.starcitizen.tools/4/48/Stirling_Exploration_Suit_-_infobox.png?grgwu"
+},
+"Stoic Suppressor1": {
+"checked": 1797667429,
+"s": 1797667429
+},
+"Stoic Suppressor2": {
+"checked": 1797667429,
+"s": 1797667429
+},
+"Stoic Suppressor3": {
+"checked": 1797667429,
+"s": 1797667429
 },
 "Strata Arms": {
 "checked": 1794666206,
@@ -8407,6 +8721,13 @@
 "file": "QuantumDrive-WETK-TS2.jpg",
 "page": "TS-2",
 "url": "https://media.starcitizen.tools/6/6b/QuantumDrive-WETK-TS2.jpg?7zbyt"
+},
+"TS-25 Basara (2.5x Telescopic)": {
+"checked": 1797667429,
+"f": "cd05ff971fbf8838",
+"file": "Basara.png",
+"page": "TS-25 Basara (2.5x Telescopic)",
+"url": "https://media.starcitizen.tools/thumb/5/5d/Basara.png/640px-Basara.png.webp?e542r"
 },
 "Taiga": {
 "checked": 1797258698,
@@ -8823,6 +9144,27 @@
 "checked": 1797258698,
 "s": 1797343855
 },
+"Touchstone (8x Monitor)": {
+"checked": 1797667429,
+"f": "47e4798ec3c73fc5",
+"file": "Touchstone_(8x)_Monitor_sight_-_SCT_Mesh_BG.png",
+"page": "Touchstone (8x Monitor)",
+"url": "https://media.starcitizen.tools/thumb/1/1e/Touchstone_%288x%29_Monitor_sight_-_SCT_Mesh_BG.png/640px-Touchstone_%288x%29_Monitor_sight_-_SCT_Mesh_BG.png.webp?lngcf"
+},
+"Tracer Laser Pointer Green": {
+"checked": 1797667429,
+"f": "57e9b2082678138d",
+"file": "Tracer_Laser_Sight_Green.jpg",
+"page": "Tracer Laser Pointer Green",
+"url": "https://media.starcitizen.tools/thumb/e/eb/Tracer_Laser_Sight_Green.jpg/640px-Tracer_Laser_Sight_Green.jpg.webp?kuv0g"
+},
+"Tracer Laser Pointer Orange": {
+"checked": 1797667429,
+"f": "500cb54d5453e0d0",
+"file": "Klwe-tracer-laser-pointer-orange.jpg",
+"page": "Tracer Laser Pointer Orange",
+"url": "https://media.starcitizen.tools/thumb/d/d1/Klwe-tracer-laser-pointer-orange.jpg/640px-Klwe-tracer-laser-pointer-orange.jpg.webp?4vkam"
+},
 "Trawler Scraper Module": {
 "checked": 1797258698,
 "s": 1797343855
@@ -9185,6 +9527,24 @@
 "checked": 1797514129,
 "s": 1797514129
 },
+"Veil Flash Hider1": {
+"checked": 1797667429,
+"s": 1797667429
+},
+"Veil Flash Hider2": {
+"checked": 1797667429,
+"f": "12fe5ce732e9d6a2",
+"file": "Veil_Flash_Hider_2.jpg",
+"page": "Veil Flash Hider2",
+"url": "https://media.starcitizen.tools/thumb/e/e2/Veil_Flash_Hider_2.jpg/640px-Veil_Flash_Hider_2.jpg.webp?lfvtj"
+},
+"Veil Flash Hider3": {
+"checked": 1797667429,
+"f": "248561c6970eec62",
+"file": "Veil_Flash_Hider_3.png",
+"page": "Veil Flash Hider3",
+"url": "https://media.starcitizen.tools/thumb/d/d5/Veil_Flash_Hider_3.png/640px-Veil_Flash_Hider_3.png.webp?jra35"
+},
 "Vendetta \"Snow Camo\" HMG": {
 "checked": 1797258698,
 "s": 1797343855
@@ -9221,6 +9581,49 @@
 "file": "Venture_US_Alpha_-_SCT_BG.jpg",
 "page": "Venture Undersuit Base",
 "url": "https://media.starcitizen.tools/thumb/5/5f/Venture_US_Alpha_-_SCT_BG.jpg/600px-Venture_US_Alpha_-_SCT_BG.jpg.webp?41us5"
+},
+"Verdict \"Adder Camo\" LMG": {
+"checked": 1797667429,
+"s": 1797667429
+},
+"Verdict \"Barricade\" LMG": {
+"checked": 1797667429,
+"s": 1797667429
+},
+"Verdict \"Copse Camo\" LMG": {
+"checked": 1797667429,
+"s": 1797667429
+},
+"Verdict \"Derivation\" LMG": {
+"checked": 1797667429,
+"s": 1797667429
+},
+"Verdict \"Dire Camo\" LMG": {
+"checked": 1797667429,
+"s": 1797667429
+},
+"Verdict \"Memoir\" LMG": {
+"checked": 1797667429,
+"s": 1797667429
+},
+"Verdict \"Rancor\" LMG": {
+"checked": 1797667429,
+"s": 1797667429
+},
+"Verdict \"Urban Camo\" LMG": {
+"checked": 1797667429,
+"s": 1797667429
+},
+"Verdict LMG": {
+"checked": 1797667429,
+"f": "c8980a39384830d9",
+"file": "KSAR-Verdict-LMG.jpg",
+"page": "Verdict LMG",
+"url": "https://media.starcitizen.tools/thumb/c/c2/KSAR-Verdict-LMG.jpg/640px-KSAR-Verdict-LMG.jpg.webp?68cf4"
+},
+"Verdict LMG Battery (75 cap)": {
+"checked": 1797667429,
+"s": 1797667429
 },
 "Vesta": {
 "checked": 1797258698,
@@ -9283,6 +9686,10 @@
 "file": "WardenPurgatoryCamo.png",
 "page": "Warden Backpack Purgatory Camo",
 "url": "https://media.starcitizen.tools/thumb/c/c8/WardenPurgatoryCamo.png/600px-WardenPurgatoryCamo.png.webp?qhis7"
+},
+"Waveshift": {
+"checked": 1797667429,
+"s": 1797667429
 },
 "Wayfare": {
 "checked": 1797258698,
@@ -9489,6 +9896,14 @@
 "page": "Carinite",
 "url": "https://media.starcitizen.tools/thumb/6/6b/Carinite.png/600px-Carinite.png.webp?6wega"
 },
+"mat:Carinite (Pure)": {
+"checked": 1797667429,
+"f": "6877d4e96717598d",
+"file": "Pure_carnite.jpg",
+"page": "Carinite (Pure)",
+"url": "https://media.starcitizen.tools/b/b2/Pure_carnite.jpg?1zsr1",
+"v": 2
+},
 "mat:Copper": {
 "checked": 1797258698,
 "v": 2
@@ -9497,12 +9912,24 @@
 "checked": 1797258698,
 "v": 2
 },
+"mat:Degnous Root": {
+"checked": 1797667429,
+"f": "8ea891381afe1a6a",
+"file": "DegnousRoot-Closeup-Alpha3.16.jpg",
+"page": "Degnous Root",
+"url": "https://media.starcitizen.tools/thumb/7/79/DegnousRoot-Closeup-Alpha3.16.jpg/640px-DegnousRoot-Closeup-Alpha3.16.jpg.webp?ivwpl",
+"v": 2
+},
 "mat:Dolivine": {
 "checked": 1794185695,
 "f": "f2c285db22c794b0",
 "file": "Dolivine-in-space-3.10.jpg",
 "page": "Dolivine",
 "url": "https://media.starcitizen.tools/thumb/b/b2/Dolivine-in-space-3.10.jpg/600px-Dolivine-in-space-3.10.jpg.webp?8mqjz"
+},
+"mat:Elespo": {
+"checked": 1797667429,
+"v": 2
 },
 "mat:Feynmaline": {
 "checked": 1794185695,
@@ -9556,6 +9983,10 @@
 "checked": 1797258698,
 "v": 2
 },
+"mat:Pouchweed": {
+"checked": 1797667429,
+"v": 2
+},
 "mat:Pressurized Ice": {
 "checked": 1797258698,
 "v": 2
@@ -9566,6 +9997,14 @@
 },
 "mat:Quartz": {
 "checked": 1797258698,
+"v": 2
+},
+"mat:Recycled Material Composite": {
+"checked": 1797667429,
+"f": "054c96d86ef99392",
+"file": "RMC_Container.png",
+"page": "Recycled Material Composite",
+"url": "https://media.starcitizen.tools/thumb/7/7d/RMC_Container.png/640px-RMC_Container.png.webp?bnj8l",
 "v": 2
 },
 "mat:Riccite": {
@@ -9610,6 +10049,18 @@
 },
 "mat:Tungsten": {
 "checked": 1797258698,
+"v": 2
+},
+"mat:Valakkar Fang (Apex)": {
+"checked": 1797667429,
+"v": 2
+},
+"mat:WiDoW": {
+"checked": 1797667429,
+"f": "f6fde1901e378f73",
+"file": "Widowdrug.png",
+"page": "WiDoW",
+"url": "https://media.starcitizen.tools/1/15/Widowdrug.png?4yqe6",
 "v": 2
 },
 "mat:Yormandi Eye": {
