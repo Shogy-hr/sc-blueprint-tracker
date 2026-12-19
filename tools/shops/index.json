@@ -408,11 +408,11 @@
 "shops": []
 },
 "00752222-956f-4dbc-8d56-66ad980327fd": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Argus Helmet Yellow/Black",
 "shops": [
 {
-"d": "2026-11-30",
+"d": "2026-12-11",
 "l": "Seraphim Station",
 "p": 1472,
 "s": "Stanton",
@@ -503,7 +503,7 @@
 ]
 },
 "00ab31a0-7de2-44f7-a567-7ff88fdbad49": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "'WEAK' Repeater",
 "shops": []
 },
@@ -743,7 +743,7 @@
 "shops": []
 },
 "01785efd-b9d8-49fb-a634-3aab7b7cb115": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "ADP Core Grey",
 "shops": [
 {
@@ -754,7 +754,7 @@
 "t": "Tammany and Sons - Metro Center - Lorville"
 },
 {
-"d": "2026-11-30",
+"d": "2026-12-11",
 "l": "Seraphim Station",
 "p": 5693,
 "s": "Stanton",
@@ -830,7 +830,7 @@
 ]
 },
 "01ad699f-cf07-4775-b363-75b915094740": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Lux Flashlight",
 "shops": []
 },
@@ -876,7 +876,7 @@
 ]
 },
 "01d37caa-d580-4443-b3bd-c1f856ec5bf6": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "SNS-R7x",
 "shops": [
 {
@@ -1226,7 +1226,7 @@
 ]
 },
 "02934e18-0210-4789-887c-1efcc8fc5008": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "WillsOp Long Look Radar",
 "shops": []
 },
@@ -1527,7 +1527,7 @@
 "shops": []
 },
 "02c2ca44-c632-4db8-b969-be44a8562f1b": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Antium Core Storm",
 "shops": []
 },
@@ -1584,7 +1584,7 @@
 "shops": []
 },
 "02e060ad-4f3e-49a0-89af-8ec7de30a59a": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Pulse \"Pyrotechnic\" Laser Pistol",
 "shops": []
 },
@@ -1630,7 +1630,7 @@
 ]
 },
 "02e848a0-d729-4826-a780-8506a2ae4a89": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Pulse Laser Pistol",
 "shops": []
 },
@@ -4131,7 +4131,7 @@
 ]
 },
 "046ced2a-fe82-46f9-b5cf-c3d0942ab4a5": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Balor HCH Helmet White",
 "shops": [
 {
@@ -4149,18 +4149,18 @@
 "t": "Armor - Everus Harbor"
 },
 {
+"d": "2026-12-11",
+"l": "Seraphim Station",
+"p": 5306,
+"s": "Stanton",
+"t": "Armor - Seraphim"
+},
+{
 "d": "2026-12-04",
 "l": "Terra Gateway",
 "p": 5306,
 "s": "Stanton",
 "t": "Armor - Terra Gateway (Stanton)"
-},
-{
-"d": "2026-11-30",
-"l": "Seraphim Station",
-"p": 5306,
-"s": "Stanton",
-"t": "Armor - Seraphim"
 },
 {
 "d": "2026-11-18",
@@ -4263,7 +4263,7 @@
 "shops": []
 },
 "04a30642-3fe6-4552-811d-05e0770111fd": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "UTV Bonanza Livery",
 "shops": []
 },
@@ -4686,7 +4686,7 @@
 ]
 },
 "05304794-a87c-4a00-8517-6a0470c898f9": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Antium Arms Storm",
 "shops": []
 },
@@ -5315,7 +5315,7 @@
 ]
 },
 "065dbfdb-63dc-4a30-9f50-80e540eb5696": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Fresnel \"Rockfall\" Energy LMG",
 "shops": []
 },
@@ -5375,7 +5375,7 @@
 ]
 },
 "065e4a72-1226-42d7-8be0-62865c8b6ebc": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Liberator",
 "shops": []
 },
@@ -7004,7 +7004,7 @@
 "shops": []
 },
 "089c5d5f-c3ea-456d-a35f-72bed985dbaf": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "FSK-8 \"Ghost\" Combat Knife",
 "shops": []
 },
@@ -7014,7 +7014,7 @@
 "shops": []
 },
 "089f7dc6-8ff1-415b-832d-7a96b92afdfc": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Comer Scraper Module",
 "shops": []
 },
@@ -7333,7 +7333,7 @@
 "shops": []
 },
 "090ad136-ea1a-4381-a21b-fdfbc85ed273": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Durango",
 "shops": [
 {
@@ -7508,7 +7508,7 @@
 ]
 },
 "097ee243-84b4-4f9e-8e33-07ad43efdc88": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Oracle Helmet Cold Steel",
 "shops": [
 {
@@ -8392,7 +8392,7 @@
 "shops": []
 },
 "09cfd63f-25e8-46cb-ba5f-843faf4f1c33": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Zeus Hurston Livery",
 "shops": []
 },
@@ -8427,7 +8427,7 @@
 "shops": []
 },
 "09e4e202-fce6-435f-9a4c-6daa76c8fd5f": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Wolf Allegro Livery",
 "shops": []
 },
@@ -8860,7 +8860,7 @@
 ]
 },
 "0a735517-a6ac-4a9a-98cb-2f5b71f12cc4": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Talon Wanderer Livery",
 "shops": []
 },
@@ -9055,7 +9055,7 @@
 ]
 },
 "0aeaa1c2-31c0-46e3-9957-05c83ec48d14": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "ADP Core Tan",
 "shops": [
 {
@@ -9380,7 +9380,7 @@
 ]
 },
 "0baaf20a-460e-4668-84f2-d09f9d31b492": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "FR-66",
 "shops": []
 },
@@ -9668,11 +9668,11 @@
 "shops": []
 },
 "0c18e5a2-e0c4-4e9b-855a-e9dfea9525d2": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "G-2 Helmet White",
 "shops": [
 {
-"d": "2026-11-30",
+"d": "2026-12-11",
 "l": "Seraphim Station",
 "p": 3247,
 "s": "Stanton",
@@ -9698,7 +9698,7 @@
 "shops": []
 },
 "0c37582b-ab78-440d-911e-c39322bccf1f": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Zenith Laser Sniper Rifle",
 "shops": []
 },
@@ -9775,7 +9775,7 @@
 "shops": []
 },
 "0c52ceb6-d267-4dd5-abd0-d546c4cca9f9": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Vulture Longhorn Livery",
 "shops": []
 },
@@ -9873,7 +9873,7 @@
 "shops": []
 },
 "0c8ccdef-4636-4519-b1c8-906766274fff": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "TrueDef-Pro Legs Black/Silver/Yellow",
 "shops": [
 {
@@ -10218,7 +10218,7 @@
 "shops": []
 },
 "0d335e5f-94ea-4d27-a608-6024e588e131": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "RPEL",
 "shops": [
 {
@@ -10332,7 +10332,7 @@
 "shops": []
 },
 "0d58aa05-4235-40a5-b6bf-9fa31c59f749": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Vanduul Mauler 'ANNIHILATOR' Cannon",
 "shops": []
 },
@@ -10342,7 +10342,7 @@
 "shops": []
 },
 "0d59459b-a1bc-4922-8531-169f271013f5": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "ADP Core Green",
 "shops": [
 {
@@ -10582,12 +10582,12 @@
 "shops": []
 },
 "0db6c2fd-28ca-420d-9a06-687a4d68a795": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Defiance Core Firestarter",
 "shops": []
 },
 "0dd2bd1b-09b3-4a95-b0f3-7aeef645ee53": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Parallax \"Fun Kopion Tooth\" Energy Assault Rifle",
 "shops": []
 },
@@ -11606,7 +11606,7 @@
 ]
 },
 "0eec337e-d8e4-402c-98dd-c7c16bea2e1d": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Killshot \"Dominion Camo\" Rifle",
 "shops": []
 },
@@ -11758,7 +11758,7 @@
 "shops": []
 },
 "0fb5aa5a-21e0-44fb-a41b-d01287b41dc5": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Pulse \"ArcCorp\" Laser Pistol",
 "shops": []
 },
@@ -11768,7 +11768,7 @@
 "shops": []
 },
 "0fc8d058-2c9f-41c8-b0f3-5dc62718dea3": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Pulse \"Greycat\" Laser Pistol",
 "shops": []
 },
@@ -11972,7 +11972,7 @@
 "shops": []
 },
 "101a4ebc-8611-4895-9731-0bb492d15a12": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Pulse \"Shubin\" Laser Pistol",
 "shops": []
 },
@@ -12138,7 +12138,7 @@
 ]
 },
 "1044884e-a1df-4694-8242-b9b97a363033": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Balor HCH Helmet Aqua",
 "shops": [
 {
@@ -12319,7 +12319,7 @@
 "shops": []
 },
 "11183b53-4e06-40f8-a645-0e6c6ae848f2": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "ADP Core Dark Red",
 "shops": [
 {
@@ -12386,7 +12386,7 @@
 "shops": []
 },
 "1133333b-84f7-43bb-a833-e2581bbdbe4c": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "VCK-1 \"Maul\" Blade",
 "shops": []
 },
@@ -12496,7 +12496,7 @@
 "shops": []
 },
 "119c6f43-c538-427a-869e-3713d900d7c3": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "CDF F8C Certification Pass (Gold)",
 "shops": []
 },
@@ -12647,7 +12647,7 @@
 "shops": []
 },
 "11c7bd0d-8194-4c77-841f-154bf7cb3e7a": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Antium Helmet Storm",
 "shops": []
 },
@@ -13195,7 +13195,7 @@
 "shops": []
 },
 "122c86dc-9d78-445d-9ebe-d2194ab94d4c": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Reliance",
 "shops": []
 },
@@ -13205,7 +13205,7 @@
 "shops": []
 },
 "123f7dff-f340-48f9-af35-86f986ec86d2": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Fresnel \"Deepwater\" Energy LMG",
 "shops": []
 },
@@ -14469,7 +14469,7 @@
 "shops": []
 },
 "138c137e-9678-40ed-824e-eafeee5ef410": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Balor HCH Helmet Orange",
 "shops": [
 {
@@ -14480,18 +14480,18 @@
 "t": "Armor - Pyro Gateway (Stanton)"
 },
 {
+"d": "2026-12-11",
+"l": "Seraphim Station",
+"p": 5306,
+"s": "Stanton",
+"t": "Armor - Seraphim"
+},
+{
 "d": "2026-12-04",
 "l": "Terra Gateway",
 "p": 5306,
 "s": "Stanton",
 "t": "Armor - Terra Gateway (Stanton)"
-},
-{
-"d": "2026-11-30",
-"l": "Seraphim Station",
-"p": 5306,
-"s": "Stanton",
-"t": "Armor - Seraphim"
 },
 {
 "d": "2026-11-18",
@@ -14612,7 +14612,7 @@
 ]
 },
 "13a62c08-7324-47ac-be0d-885b6ef8a07d": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Xanthule Flight Helmet",
 "shops": []
 },
@@ -16190,7 +16190,7 @@
 ]
 },
 "14e936e1-938c-46d6-8552-4958b43e33d2": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Strata Helmet Calico",
 "shops": [
 {
@@ -16247,7 +16247,7 @@
 "shops": []
 },
 "15074483-7839-4581-a257-e8a367bf81b2": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Antium Arms Moss Camo",
 "shops": []
 },
@@ -17013,11 +17013,11 @@
 "shops": []
 },
 "16139d5f-fce5-4ed6-90fe-9c813e51e08c": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "TrueDef-Pro Legs Aqua/Black",
 "shops": [
 {
-"d": "2026-11-30",
+"d": "2026-12-11",
 "l": "Seraphim Station",
 "p": 1035,
 "s": "Stanton",
@@ -17421,7 +17421,7 @@
 "shops": []
 },
 "167138ef-b585-4a7b-8808-a70ba93d0390": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Anvil Hornet Ghost Mk II Center Cap",
 "shops": []
 },
@@ -17441,7 +17441,7 @@
 "shops": []
 },
 "169f4e21-4b7b-42ba-ba7d-16edd1f5a4bf": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "TrueDef-Pro Legs Black/Grey",
 "shops": [
 {
@@ -17748,7 +17748,7 @@
 "shops": []
 },
 "1705a08b-b6d5-44ad-8265-8671d12fe3c0": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Ursa Aja Livery",
 "shops": []
 },
@@ -17801,7 +17801,7 @@
 "shops": []
 },
 "17417770-00b7-4de9-b693-dd266c4f6fc5": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Prism \"Crusader\" Laser Shotgun",
 "shops": []
 },
@@ -17811,7 +17811,7 @@
 "shops": []
 },
 "1743f1e2-0558-45f6-bc80-d604daf97123": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Hart Scraper Module",
 "shops": []
 },
@@ -17953,7 +17953,7 @@
 "shops": []
 },
 "1766a362-90a2-45a0-a9de-ee3825ed2adc": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Artimex Helmet Hurston Dynamics Executive Security",
 "shops": []
 },
@@ -18021,7 +18021,7 @@
 "shops": []
 },
 "179656e2-e05b-4c16-b85a-50b4f6dc086e": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Calico Helmet Desert",
 "shops": [
 {
@@ -18097,7 +18097,7 @@
 ]
 },
 "17aae62d-5415-4bae-9d06-b991860dd156": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "CBH-3 Helmet Blue",
 "shops": [
 {
@@ -18205,7 +18205,7 @@
 ]
 },
 "181f969a-41da-455b-9366-c68899d3631f": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Balor HCH Helmet Crusader Edition",
 "shops": []
 },
@@ -18220,7 +18220,7 @@
 "shops": []
 },
 "185b2797-25e9-48be-9d43-0182162461b3": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Pulse \"microTech\" Laser Pistol",
 "shops": []
 },
@@ -18372,7 +18372,7 @@
 ]
 },
 "188ec15a-2fc2-46f4-9679-2b78c86a8a7d": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Resolu",
 "shops": [
 {
@@ -20207,7 +20207,7 @@
 ]
 },
 "1af13570-3256-4baf-bb4d-f8de7785054c": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "TrueDef-Pro Core White/Silver/Grey",
 "shops": []
 },
@@ -21000,7 +21000,7 @@
 "shops": []
 },
 "1b833280-efb7-4a2e-a34d-d4431c097289": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Quartz \"Cobalt Camo\" Energy SMG",
 "shops": []
 },
@@ -22234,7 +22234,7 @@
 "shops": []
 },
 "1c6c2145-5f0f-4a69-adf6-82339a0b2559": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Abetti",
 "shops": [
 {
@@ -22280,7 +22280,7 @@
 "shops": []
 },
 "1caee206-2648-4fd5-89d8-7887d3f92e92": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "ADP Core Dark Green",
 "shops": [
 {
@@ -23261,7 +23261,7 @@
 ]
 },
 "1da1d8a0-c37c-47b2-b826-b60f2fdfa410": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Zeus Keelback Livery",
 "shops": []
 },
@@ -23422,7 +23422,7 @@
 ]
 },
 "1deec5ee-7490-41d0-aa7d-cbf8b7e1ebda": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Defiance Core Charcoal",
 "shops": []
 },
@@ -23808,7 +23808,7 @@
 "shops": []
 },
 "1e12fe16-0a1e-40c0-96d3-e35d915219bd": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "STV Electric Green Livery",
 "shops": []
 },
@@ -23873,7 +23873,7 @@
 ]
 },
 "1e41df3e-f9ee-4ec5-8cfd-80c344772723": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Parallax \"Piconalia\" Energy Assault Rifle",
 "shops": []
 },
@@ -24129,7 +24129,7 @@
 ]
 },
 "1e860b7b-cfcc-4b94-9e87-f4052a5f68f6": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Fresnel \"Yormandi\" Energy LMG",
 "shops": []
 },
@@ -24745,7 +24745,7 @@
 "shops": []
 },
 "1f535425-a24a-4c6f-9274-0534bfeda63e": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Ramming Blade",
 "shops": []
 },
@@ -24765,12 +24765,12 @@
 "shops": []
 },
 "1f5be5de-b5ea-42c7-879f-289c4bf64f19": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Cooler S4 (Javelin)",
 "shops": []
 },
 "1f5e4a0d-ca1b-449b-b2ad-f165df283c91": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Antium Legs Moss Camo",
 "shops": []
 },
@@ -24833,7 +24833,7 @@
 ]
 },
 "1f740502-818f-4b29-837d-24fdbc846791": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Zeus Lovestruck Livery",
 "shops": []
 },
@@ -24870,7 +24870,7 @@
 "shops": []
 },
 "1f799599-a91a-410f-848e-eca2bd41ae5d": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "FocalWave-30 (3x Holographic)",
 "shops": []
 },
@@ -26504,7 +26504,7 @@
 "shops": []
 },
 "201f58e3-7c17-4217-8edf-6f6a097e5ff8": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "FarSight \"Golden Blossom\" (8x Telescopic)",
 "shops": []
 },
@@ -26579,7 +26579,7 @@
 "shops": []
 },
 "2085a682-db46-4fa4-a00c-16925aaa26a4": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Prism \"Bonedust\" Laser Shotgun",
 "shops": []
 },
@@ -27671,7 +27671,7 @@
 ]
 },
 "22121214-6333-4edd-826a-0d06c15b5636": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Capston",
 "shops": [
 {
@@ -28012,7 +28012,7 @@
 ]
 },
 "229cab57-75ea-49b2-b637-ebc7ccf140c4": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Balor HCH Helmet Dark Green",
 "shops": [
 {
@@ -28067,7 +28067,7 @@
 "shops": []
 },
 "22bf25f6-00a4-458d-b3df-32a346f0268c": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "X1 Blueshift Livery",
 "shops": []
 },
@@ -28082,7 +28082,7 @@
 "shops": []
 },
 "22ca3ca2-1bdc-48a7-8689-a0f8259a5441": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Bolide",
 "shops": []
 },
@@ -28299,7 +28299,7 @@
 ]
 },
 "23195726-303a-436b-a3e6-55e6b82f7419": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Palatino Core Raider Camo",
 "shops": []
 },
@@ -28499,12 +28499,12 @@
 "shops": []
 },
 "23934f46-5787-4594-8215-4ffe019345a2": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "VCK-1 \"Payback\" Blade",
 "shops": []
 },
 "239a48af-d767-4a0f-a3da-8840901eac38": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "MRX \"Torrent\"",
 "shops": []
 },
@@ -28553,7 +28553,7 @@
 "shops": []
 },
 "23b81875-0c0d-44c2-a4cd-d0b1dba85380": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Vulture Carnival Livery",
 "shops": []
 },
@@ -28576,12 +28576,12 @@
 ]
 },
 "23d8bd97-375e-4aca-b380-4b86ad0e8417": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Ursa Fortuna Livery",
 "shops": []
 },
 "23dba495-9b54-4a33-be6a-365ff8eebb14": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Antium Legs Storm",
 "shops": []
 },
@@ -28614,7 +28614,7 @@
 "shops": []
 },
 "2445465a-d906-4e06-9a02-7eaead122bf7": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Vendetta \"Snow Camo\" HMG",
 "shops": []
 },
@@ -28637,7 +28637,7 @@
 "shops": []
 },
 "2458d55f-a9cb-4281-adb9-2c73f2a1961b": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Zeus Mk II Monteverde Livery",
 "shops": []
 },
@@ -29191,7 +29191,7 @@
 "shops": []
 },
 "25c8f0c0-c9f4-48a2-a2f0-c224ddce3eeb": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Vanduul Mauler 'RAGE' Cannon",
 "shops": []
 },
@@ -31560,7 +31560,7 @@
 "shops": []
 },
 "289d12fc-29a6-4399-8f2f-68bd53d4a76d": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Parallax \"Fun Military Tooth\" Energy Assault Rifle",
 "shops": []
 },
@@ -31703,7 +31703,7 @@
 ]
 },
 "28bfe788-0d3d-41f5-a749-d35bf7f7fa0d": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Overlord Core Supernova",
 "shops": []
 },
@@ -31777,7 +31777,7 @@
 ]
 },
 "28c7f719-37c3-432e-ab94-59dab4c3a0f7": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Observer-Lite",
 "shops": [
 {
@@ -32225,7 +32225,7 @@
 ]
 },
 "29026bad-ef1d-4a72-8059-f1fe2c397603": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "WhiteOut",
 "shops": [
 {
@@ -32313,7 +32313,7 @@
 ]
 },
 "29b03c7a-8dbf-4411-8f2c-226266b94a31": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Defiance Helmet (Modified)",
 "shops": []
 },
@@ -32363,7 +32363,7 @@
 ]
 },
 "2a0bcc2c-769a-4689-a9bc-dde5516c6d1b": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Ward",
 "shops": [
 {
@@ -32497,12 +32497,12 @@
 "shops": []
 },
 "2a3285d9-438a-4ead-ada7-66d45abb7174": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Artimex Core Wildwood",
 "shops": []
 },
 "2a3d6a82-b18f-4475-a4f4-85c5b6019ed1": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Orange QuikFlarePro",
 "shops": []
 },
@@ -33262,7 +33262,7 @@
 ]
 },
 "2b8d69d2-1aa9-4198-96af-5065ef3bda88": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Morozov-SH Core Snowdrift",
 "shops": [
 {
@@ -33294,7 +33294,7 @@
 "shops": []
 },
 "2ba5d32b-f2cc-48cf-a853-2476a30b84c9": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Vanduul Mauler 'IGNITER' Beam",
 "shops": []
 },
@@ -33456,7 +33456,7 @@
 "shops": []
 },
 "2cb38f8b-1e7a-4be9-b5b0-000fc1e5bd28": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "ORC-mkV Core (Modified)",
 "shops": []
 },
@@ -33549,7 +33549,7 @@
 "shops": []
 },
 "2d446580-f196-416a-806a-c35065c305a9": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Parallax \"Downburst Camo\" Energy Assault Rifle",
 "shops": []
 },
@@ -33795,7 +33795,7 @@
 ]
 },
 "2d58d6d7-d116-4f26-b62b-3c77c39d027c": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "ADP Core Olive",
 "shops": [
 {
@@ -34025,7 +34025,7 @@
 "shops": []
 },
 "2d8be48b-0cb7-4402-b7b6-20b46dc187f5": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Zeus MK II Starscape Livery",
 "shops": []
 },
@@ -34127,7 +34127,7 @@
 "shops": []
 },
 "2de33b34-afaf-40ec-ab30-0a5039946866": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "HEX",
 "shops": [
 {
@@ -34135,105 +34135,105 @@
 "l": "Port Tressler",
 "p": 30000,
 "s": "Stanton",
-"t": "Platinum Bay - Port Tressler"
+"t": "Platinum Tressler"
 },
 {
 "d": "2026-11-30",
 "l": "CRU-L5 Beautiful Glen Station",
 "p": 30000,
 "s": "Stanton",
-"t": "Platinum Bay - CRU-L5"
+"t": "Platinum CRU-L5"
 },
 {
 "d": "2026-11-18",
 "l": "New Babbage",
 "p": 30000,
 "s": "Stanton",
-"t": "Omega Pro - New Babbage"
+"t": "Omega New Babbage"
 },
 {
 "d": "2026-09-19",
 "l": "HUR-L5 High Course Station",
 "p": 30000,
 "s": "Stanton",
-"t": "Platinum Bay - HUR-L5"
+"t": "Platinum HUR-L5"
 },
 {
 "d": "2026-09-05",
 "l": "Sunset Mesa",
 "p": 36966,
 "s": "Pyro",
-"t": "Shop Terminal - Sunset Mesa"
+"t": "Shop Sunset Mesa"
 },
 {
 "d": "2026-09-05",
 "l": "Jackson's Swap",
 "p": 36966,
 "s": "Pyro",
-"t": "Shop Terminal - Jackson's Swap"
+"t": "Shop Jackson's Swap"
 },
 {
 "d": "2026-09-03",
 "l": "Rustville",
 "p": 36966,
 "s": "Pyro",
-"t": "Shop Terminal - Rustville"
+"t": "Shop Rustville"
 },
 {
 "d": "2026-09-02",
 "l": "Chawla's Beach",
 "p": 36966,
 "s": "Pyro",
-"t": "Shop Terminal - Chawla's Beach"
+"t": "Shop Chawla's Beach"
 },
 {
 "d": "2026-09-02",
 "l": "Sacren's Plot",
 "p": 36966,
 "s": "Pyro",
-"t": "Shop Terminal - Sacren's Plot"
+"t": "Shop Sacren's Plot"
 },
 {
 "d": "2026-09-02",
 "l": "Fallow Field",
 "p": 36966,
 "s": "Pyro",
-"t": "Shop Terminal - Fallow Field"
+"t": "Shop Fallow Field"
 },
 {
 "d": "2026-09-02",
 "l": "Ashland",
 "p": 36966,
 "s": "Pyro",
-"t": "Shop Terminal - Ashland"
+"t": "Shop Ashland"
 },
 {
 "d": "2026-09-01",
 "l": "Last Landings",
 "p": 36966,
 "s": "Pyro",
-"t": "Shop Terminal - Last Landings"
+"t": "Shop Last Landings"
 },
 {
 "d": "2026-09-01",
 "l": "Canard View",
 "p": 36966,
 "s": "Pyro",
-"t": "Shop Terminal - Canard View"
+"t": "Shop Canard View"
 },
 {
 "d": "2026-08-30",
 "l": "Seer's Canyon",
 "p": 36966,
 "s": "Pyro",
-"t": "Shop Terminal - Seer's Canyon"
+"t": "Shop Seer's Canyon"
 },
 {
 "d": "2026-08-30",
 "l": "Kabir's Post",
 "p": 36966,
 "s": "Pyro",
-"t": "Shop Terminal - Kabir's Post"
+"t": "Shop Kabir's Post"
 }
 ]
 },
@@ -34273,7 +34273,7 @@
 "shops": []
 },
 "2e4c100a-66ab-40ec-8c60-7d9db7cac3c1": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "TrueDef-Pro Core Gold/Grey/Black",
 "shops": [
 {
@@ -34459,7 +34459,7 @@
 ]
 },
 "2f0875e4-bb6c-4a07-90a3-7a5f49a7f043": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Balor HCH Helmet Blue",
 "shops": [
 {
@@ -34561,7 +34561,7 @@
 ]
 },
 "2f4b842b-6261-402d-ab6d-f49c2770c011": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Yaluk",
 "shops": [
 {
@@ -34885,7 +34885,7 @@
 ]
 },
 "2fbfdba3-54dc-4c7a-945e-f88eb254127f": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Vulture Outcast Livery (Modified)",
 "shops": []
 },
@@ -34908,7 +34908,7 @@
 "shops": []
 },
 "2fc900c8-625b-4cff-b634-ef9e221aec86": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Talon Crimson Livery",
 "shops": []
 },
@@ -34989,7 +34989,7 @@
 "shops": []
 },
 "2fefe4af-48ca-4044-bb89-11cbdab74bbb": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "SecureScreen",
 "shops": []
 },
@@ -35069,7 +35069,7 @@
 "shops": []
 },
 "3032438e-76c3-4fe9-a25f-2e59013b5904": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "ADP Core Orange",
 "shops": [
 {
@@ -35080,7 +35080,7 @@
 "t": "Armor - Everus Harbor"
 },
 {
-"d": "2026-11-30",
+"d": "2026-12-11",
 "l": "Seraphim Station",
 "p": 5693,
 "s": "Stanton",
@@ -35186,7 +35186,7 @@
 "shops": []
 },
 "305ab561-6edf-48f0-9c49-c987e911e9ed": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "G-2 Helmet Twilight",
 "shops": [
 {
@@ -35852,7 +35852,7 @@
 "shops": []
 },
 "30f07ea7-ccd2-4afd-8c20-11c6cb660d1f": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "G-2 Helmet Dark Red",
 "shops": [
 {
@@ -35894,7 +35894,7 @@
 "shops": []
 },
 "31013aa3-8656-4974-a2ae-fa2ae34dacee": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Vulture Assembly Livery",
 "shops": []
 },
@@ -36167,7 +36167,7 @@
 ]
 },
 "314d09da-1190-4d3c-a73a-657a4db36b32": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Tiburon Enforcer Livery",
 "shops": []
 },
@@ -36261,7 +36261,7 @@
 ]
 },
 "316244e4-dd72-4435-8000-a3cca0952a54": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Zeus microTech Livery",
 "shops": []
 },
@@ -36371,7 +36371,7 @@
 "shops": []
 },
 "319b0548-e9a5-44f5-b912-9029f39bd12e": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Argus Helmet Gold/Grey/Black",
 "shops": []
 },
@@ -37207,7 +37207,7 @@
 ]
 },
 "3226d127-fc32-4ebb-83b8-1864b6f42c6d": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Artimex Core Lodestone",
 "shops": []
 },
@@ -37237,7 +37237,7 @@
 "shops": []
 },
 "3241f47d-7df6-4141-8b71-3574bbb33b0b": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Storm Frost Line Livery",
 "shops": []
 },
@@ -37260,7 +37260,7 @@
 "shops": []
 },
 "324e5ee4-12b4-4f41-bccc-b3b001398a74": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "ARMOR",
 "shops": [
 {
@@ -37334,23 +37334,23 @@
 "t": "Platinum Bay - Stanton Gateway (Nyx)"
 },
 {
+"d": "2026-12-10",
+"l": "Nyx Gateway",
+"p": 120000,
+"s": "Pyro",
+"t": "Platinum Bay - Nyx Gateway (Pyro)"
+},
+{
 "d": "2026-09-06",
 "l": "Stanton Gateway",
 "p": 120000,
 "s": "Pyro",
 "t": "Platinum Bay - Stanton Gateway (Pyro)"
-},
-{
-"d": "2026-09-05",
-"l": "Nyx Gateway",
-"p": 120000,
-"s": "Pyro",
-"t": "Platinum Bay - Nyx Gateway (Pyro)"
 }
 ]
 },
 "3260e018-64ca-42e9-b85a-8b80d24d5375": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Surveyor",
 "shops": [
 {
@@ -37518,7 +37518,7 @@
 "shops": []
 },
 "32eba44b-1373-4843-b797-d19f4d28b539": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "FarSight \"Landslide\" (8x Telescopic)",
 "shops": [
 {
@@ -38474,7 +38474,7 @@
 "shops": []
 },
 "337689dd-6227-41e9-b826-81e25cd19fdd": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Stingray Protocol Livery",
 "shops": []
 },
@@ -38653,7 +38653,7 @@
 "shops": []
 },
 "33c31f29-03e7-4a23-a26c-5d625d48c1bc": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Trenta",
 "shops": [
 {
@@ -39053,7 +39053,7 @@
 ]
 },
 "342413af-8554-4c32-af63-1690dc948883": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "BR-2 \"Purgatory Camo\" Shotgun",
 "shops": []
 },
@@ -39842,7 +39842,7 @@
 "shops": []
 },
 "348830d6-ba18-4efd-bb2d-73e126f66057": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Morozov-SH Core Thule",
 "shops": [
 {
@@ -40042,7 +40042,7 @@
 ]
 },
 "34ca03ed-aaf7-405d-98b8-6cf03cd9165e": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Stinger Insularis Livery",
 "shops": []
 },
@@ -40223,7 +40223,7 @@
 "shops": []
 },
 "350277c7-d1a4-485f-9046-a99cfcaa1611": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Vulture Foundation Guide Livery",
 "shops": []
 },
@@ -40246,7 +40246,7 @@
 ]
 },
 "351db7bd-7a74-4be9-be02-49708063860b": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Syulen Ocellus Livery",
 "shops": []
 },
@@ -40979,7 +40979,7 @@
 ]
 },
 "3595671c-b920-4394-9146-336e6d1d4e15": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Syulen Harmony Livery",
 "shops": []
 },
@@ -41223,7 +41223,7 @@
 "shops": []
 },
 "3651e503-7472-4fdf-910b-9c824be497be": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Artimex Core Canuto",
 "shops": []
 },
@@ -41367,7 +41367,7 @@
 ]
 },
 "367cd862-1a03-426b-b297-d6d02615ca24": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Wolf Nighttide Camo Livery",
 "shops": []
 },
@@ -41412,7 +41412,7 @@
 "shops": []
 },
 "36e45d1d-3390-4614-b0f0-9bb7179663a2": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "UTV Resistor Camo Livery",
 "shops": []
 },
@@ -42453,7 +42453,7 @@
 ]
 },
 "383f323b-62ab-4322-9583-5f86c223daaf": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Syulen Xy'kara Livery",
 "shops": []
 },
@@ -42849,7 +42849,7 @@
 "shops": []
 },
 "396f283b-d98e-4601-96b0-678d046a557a": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Tyilui Agapanthia Livery",
 "shops": []
 },
@@ -42859,12 +42859,12 @@
 "shops": []
 },
 "397b9aab-4bde-4aae-a70d-d6604a69aa01": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Quartz \"Lumen\" Energy SMG",
 "shops": []
 },
 "397bd43e-fdbf-45b3-ba56-79647656f23e": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "NewDawn",
 "shops": [
 {
@@ -42884,7 +42884,7 @@
 ]
 },
 "398a3688-07c5-4c2b-8d0e-736979ba2834": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "DustUp Core Desert",
 "shops": [
 {
@@ -43154,7 +43154,7 @@
 ]
 },
 "39e271e4-e9f4-421d-9673-063726b72c8b": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "SmartGen",
 "shops": []
 },
@@ -43281,12 +43281,12 @@
 "shops": []
 },
 "3a513286-3524-439c-adca-0b15f4b7c575": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Stingray Marina Livery",
 "shops": []
 },
 "3a5723b0-17f6-4741-b421-43ed7cb7dd29": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Tempest",
 "shops": []
 },
@@ -43664,7 +43664,7 @@
 ]
 },
 "3ac9916b-3670-4a2e-8cbe-435f7676dbc2": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Green QuikFlarePro",
 "shops": []
 },
@@ -44263,7 +44263,7 @@
 "shops": []
 },
 "3b2ad422-e01d-4f09-b69b-25e93bf987ad": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "G-2 Helmet Green",
 "shops": [
 {
@@ -44782,7 +44782,7 @@
 "shops": []
 },
 "3c58e888-f2f9-4cfa-bcef-50e768aefc35": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Wolf Riftwalker Livery",
 "shops": []
 },
@@ -46481,7 +46481,7 @@
 ]
 },
 "3e58c8fd-19ff-47b6-9b3a-333addb2573d": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Parallax \"Sunstone\" Energy Assault Rifle",
 "shops": []
 },
@@ -46528,7 +46528,7 @@
 ]
 },
 "3e73a2a2-bba5-4483-8415-95b6643c57d3": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "PAB-1 Core Yellow",
 "shops": []
 },
@@ -46563,7 +46563,7 @@
 "shops": []
 },
 "3e98c2a9-4edb-4501-ab3d-99c2c54d1d26": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Red QuikFlarePro",
 "shops": []
 },
@@ -48811,7 +48811,7 @@
 ]
 },
 "3ffde285-d545-4e28-9fe9-b624e128be4f": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Storm Darkside Livery",
 "shops": []
 },
@@ -48910,7 +48910,7 @@
 "shops": []
 },
 "406bf227-e61e-488e-a41e-f81e6b3279b5": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Morozov-SH Arms (Modified)",
 "shops": []
 },
@@ -49564,7 +49564,7 @@
 "shops": []
 },
 "41ac4e69-f4f8-4efe-b499-0257bdf1aba3": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Ice-Flush",
 "shops": [
 {
@@ -49647,7 +49647,7 @@
 "shops": []
 },
 "422759f7-0db9-41bf-83ae-eb818565e26a": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Vanguard Frostbite Camo Livery",
 "shops": []
 },
@@ -49727,7 +49727,7 @@
 "shops": []
 },
 "429514fc-786a-4f18-935d-bacbe838bddd": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Stor*All Big Box Model H",
 "shops": []
 },
@@ -50641,7 +50641,7 @@
 ]
 },
 "43ba9e3a-ed00-42db-95ac-dd7e14f3cb18": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Balor HCH Helmet Yellow",
 "shops": [
 {
@@ -50755,7 +50755,7 @@
 ]
 },
 "441e0d9d-f432-4e7a-825f-6c4c5e10d9da": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "BroadSpec-Max",
 "shops": []
 },
@@ -50966,7 +50966,7 @@
 "shops": []
 },
 "44512a35-3a37-48b9-bf0e-c1bf87b4503b": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Stor*All 1 SCU Self-Storage Container",
 "shops": [
 {
@@ -50996,6 +50996,20 @@
 "p": 1995,
 "s": "Stanton",
 "t": "Cargo Center Supplies - Everus Harbor"
+},
+{
+"d": "2026-12-11",
+"l": "Seraphim Station",
+"p": 2100,
+"s": "Stanton",
+"t": "Cargo Center Supplies - Seraphim"
+},
+{
+"d": "2026-12-09",
+"l": "Port Tressler",
+"p": 2100,
+"s": "Stanton",
+"t": "Platinum Bay - Port Tressler"
 },
 {
 "d": "2026-12-04",
@@ -51031,13 +51045,6 @@
 "p": 2100,
 "s": "Stanton",
 "t": "Platinum Bay - CRU-L1"
-},
-{
-"d": "2026-11-22",
-"l": "Seraphim Station",
-"p": 2100,
-"s": "Stanton",
-"t": "Cargo Center Supplies - Seraphim"
 },
 {
 "d": "2026-11-19",
@@ -51157,13 +51164,6 @@
 "p": 2100,
 "s": "Stanton",
 "t": "Platinum Bay - HUR-L5"
-},
-{
-"d": "2026-09-16",
-"l": "Port Tressler",
-"p": 2100,
-"s": "Stanton",
-"t": "Platinum Bay - Port Tressler"
 },
 {
 "d": "2026-09-16",
@@ -51292,6 +51292,20 @@
 "t": "Refinery Shop - Stanton Gateway (Nyx)"
 },
 {
+"d": "2026-12-10",
+"l": "Nyx Gateway",
+"p": 2100,
+"s": "Pyro",
+"t": "Platinum Bay - Nyx Gateway (Pyro)"
+},
+{
+"d": "2026-12-10",
+"l": "Nyx Gateway",
+"p": 2100,
+"s": "Pyro",
+"t": "Cargo Services - Nyx Gateway (Pyro)"
+},
+{
 "d": "2026-10-13",
 "l": "Orbituary",
 "p": 2100,
@@ -51325,20 +51339,6 @@
 "p": 2100,
 "s": "Pyro",
 "t": "Refinery Shop - Nyx Gateway (Pyro)"
-},
-{
-"d": "2026-09-06",
-"l": "Nyx Gateway",
-"p": 2100,
-"s": "Pyro",
-"t": "Cargo Services - Nyx Gateway (Pyro)"
-},
-{
-"d": "2026-09-05",
-"l": "Nyx Gateway",
-"p": 2100,
-"s": "Pyro",
-"t": "Platinum Bay - Nyx Gateway (Pyro)"
 },
 {
 "d": "2026-09-03",
@@ -51392,7 +51392,7 @@
 ]
 },
 "445ab204-d97a-4745-9cf5-8006f2da7005": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Artimex Core Hurston Dynamics Executive Security",
 "shops": []
 },
@@ -51974,12 +51974,12 @@
 "shops": []
 },
 "4534b4a3-6427-490a-a557-9e7a8114c3e9": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "FSK-8 \"Mirage\" Combat Knife",
 "shops": []
 },
 "453d25d5-0ecf-33b7-2a34-0c4d0bb5a49c": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Terrapin Seabed Livery",
 "shops": []
 },
@@ -52111,7 +52111,7 @@
 "shops": []
 },
 "458ad6a8-b422-412b-b2f4-10ee2a9f5f3b": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Spyglass",
 "shops": [
 {
@@ -52504,7 +52504,7 @@
 "shops": []
 },
 "462c1e37-6259-4942-91e1-9c4de47ef0e4": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Lephari",
 "shops": [
 {
@@ -53785,7 +53785,7 @@
 ]
 },
 "481b8386-80b5-4cde-b081-8e236c59f461": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Wolf Lycan Livery",
 "shops": []
 },
@@ -53820,7 +53820,7 @@
 "shops": []
 },
 "485001d5-fbba-4135-8f52-2ed401a673ea": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Wolf Rosso Livery",
 "shops": []
 },
@@ -53881,7 +53881,7 @@
 ]
 },
 "485c299b-8784-4f3f-9253-0eb66fcd9e68": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Tyilui Uamchuai Livery",
 "shops": []
 },
@@ -54821,7 +54821,7 @@
 ]
 },
 "49dd9b84-23cd-45de-abcf-63170b082b11": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "ADP Core Blue",
 "shops": []
 },
@@ -55003,7 +55003,7 @@
 "shops": []
 },
 "4a372618-6776-4993-ace0-d0614b5672e4": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Vanduul Mauler 'STRIKER' Repeater",
 "shops": []
 },
@@ -55598,7 +55598,7 @@
 ]
 },
 "4acefded-90e4-4308-a923-1f364dc135f9": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "X1 Supersonic Livery",
 "shops": []
 },
@@ -55608,12 +55608,12 @@
 "shops": []
 },
 "4ad97a25-df39-41b3-b31e-405c2b6ba601": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Stingray Manta Livery",
 "shops": []
 },
 "4ada1c1b-ed19-106c-013a-5b487905caaf": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Terrapin Felicity Livery",
 "shops": []
 },
@@ -56118,7 +56118,7 @@
 "shops": []
 },
 "4cbdcb40-b22e-4418-a2c0-858d9fff8482": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "G-2 Helmet Violet",
 "shops": [
 {
@@ -56778,7 +56778,7 @@
 ]
 },
 "4ddd8283-1b5c-422b-825d-5dee1e776fcf": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Antium Core Jet",
 "shops": []
 },
@@ -56811,7 +56811,7 @@
 "shops": []
 },
 "4df44fd1-acd3-4bb4-bc56-eee0cccc4834": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "FarSight \"Thunderstrike\" (8x Telescopic)",
 "shops": [
 {
@@ -56934,11 +56934,11 @@
 ]
 },
 "4e100a6f-eb3a-4b0d-8662-bfb25a45b2bc": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "TrueDef-Pro Core Black/Aqua/Silver",
 "shops": [
 {
-"d": "2026-11-30",
+"d": "2026-12-11",
 "l": "Seraphim Station",
 "p": 2324,
 "s": "Stanton",
@@ -57254,7 +57254,7 @@
 ]
 },
 "4e802779-f88e-41d0-b3ba-4dcdd352cd75": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "FullSpec",
 "shops": [
 {
@@ -57732,7 +57732,7 @@
 ]
 },
 "4f305eb1-38c3-4d5c-ba7e-ab6eebc8d27f": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Zeus ArcCorp Livery",
 "shops": []
 },
@@ -57750,7 +57750,7 @@
 ]
 },
 "4f40a177-91d9-4a93-b2bb-c076938c6f0b": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "S71 \"Purgatory Camo\" Rifle",
 "shops": []
 },
@@ -57810,7 +57810,7 @@
 ]
 },
 "4f585d9e-37bc-24f4-887e-09b325df3783": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Terrapin Vitality Livery",
 "shops": []
 },
@@ -58035,11 +58035,11 @@
 ]
 },
 "4f71177d-43c7-4347-9f85-763560a56395": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Argus Helmet Red/Silver",
 "shops": [
 {
-"d": "2026-11-30",
+"d": "2026-12-11",
 "l": "Seraphim Station",
 "p": 1472,
 "s": "Stanton",
@@ -58062,7 +58062,7 @@
 ]
 },
 "4f74af9f-c629-4ee8-adcd-2baf969bb93d": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "TrueDef-Pro Core Black/Silver/Yellow",
 "shops": [
 {
@@ -58159,7 +58159,7 @@
 "shops": []
 },
 "4f90232a-2a34-45d4-bf47-1985139de61d": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Valkyrie Foundation Guide Livery",
 "shops": []
 },
@@ -58891,7 +58891,7 @@
 "shops": []
 },
 "506e8192-ca9c-4c3a-8115-36e90e432148": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Fresnel \"Icebox\" Energy LMG",
 "shops": []
 },
@@ -58938,7 +58938,7 @@
 "shops": []
 },
 "50993a8a-a31a-4e41-8616-0839be025e50": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Wolf HighSec Livery",
 "shops": []
 },
@@ -59017,11 +59017,11 @@
 "shops": []
 },
 "510ece79-69ee-4fe2-905e-4b1a7fab4b21": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "TrueDef-Pro Legs Black/White/Violet",
 "shops": [
 {
-"d": "2026-11-30",
+"d": "2026-12-11",
 "l": "Seraphim Station",
 "p": 1035,
 "s": "Stanton",
@@ -59061,7 +59061,7 @@
 "shops": []
 },
 "5114824e-5a3a-4708-b7ac-1e8a6d892667": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Ursa Deck the Hull Livery",
 "shops": []
 },
@@ -59191,7 +59191,7 @@
 "shops": []
 },
 "51e87c01-182f-4276-bc8c-149c31846def": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Balor HCH Helmet Grey",
 "shops": [
 {
@@ -59209,18 +59209,18 @@
 "t": "Tammany and Sons - Metro Center - Lorville"
 },
 {
+"d": "2026-12-11",
+"l": "Seraphim Station",
+"p": 5306,
+"s": "Stanton",
+"t": "Armor - Seraphim"
+},
+{
 "d": "2026-12-04",
 "l": "Terra Gateway",
 "p": 5306,
 "s": "Stanton",
 "t": "Armor - Terra Gateway (Stanton)"
-},
-{
-"d": "2026-11-30",
-"l": "Seraphim Station",
-"p": 5306,
-"s": "Stanton",
-"t": "Armor - Seraphim"
 },
 {
 "d": "2026-11-18",
@@ -59793,7 +59793,7 @@
 "shops": []
 },
 "52fe2c27-32f5-4a17-82fe-5fce8c8fbe41": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Lynx Core",
 "shops": []
 },
@@ -59808,7 +59808,7 @@
 "shops": []
 },
 "5319c0a9-ec91-44e5-9e44-1f1c3a1770b0": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Quartz \"Clawed Steel\" Energy SMG",
 "shops": []
 },
@@ -59845,7 +59845,7 @@
 "shops": []
 },
 "5341b8bb-ad4e-4f4a-9a33-d5dc03b77cea": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "CBH-3 Helmet Yellow",
 "shops": [
 {
@@ -59927,7 +59927,7 @@
 "shops": []
 },
 "53740116-8e1e-44eb-9e61-8b9f28bb35a5": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Terrapin IceBreak Livery",
 "shops": []
 },
@@ -61751,7 +61751,7 @@
 "shops": []
 },
 "54e02a42-5165-423e-b19d-6f964555f4c4": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "CBH-3 Helmet Orange",
 "shops": [
 {
@@ -61762,18 +61762,18 @@
 "t": "Armor - Pyro Gateway (Stanton)"
 },
 {
+"d": "2026-12-11",
+"l": "Seraphim Station",
+"p": 1626,
+"s": "Stanton",
+"t": "Armor - Seraphim"
+},
+{
 "d": "2026-12-04",
 "l": "Terra Gateway",
 "p": 1626,
 "s": "Stanton",
 "t": "Armor - Terra Gateway (Stanton)"
-},
-{
-"d": "2026-11-30",
-"l": "Seraphim Station",
-"p": 1626,
-"s": "Stanton",
-"t": "Armor - Seraphim"
 },
 {
 "d": "2026-11-18",
@@ -63085,7 +63085,7 @@
 ]
 },
 "55a63f5c-3406-48ef-97fb-b3ced8858069": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "SNS-R5x",
 "shops": [
 {
@@ -63288,7 +63288,7 @@
 "shops": []
 },
 "565d53c3-7152-4562-b8eb-437ce7018cc2": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Antium Core Sand",
 "shops": []
 },
@@ -63870,7 +63870,7 @@
 "shops": []
 },
 "56cd8ed6-8780-442a-a7a6-100c87dd0056": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "TrueDef-Pro Core Black/Grey",
 "shops": [
 {
@@ -64049,7 +64049,7 @@
 "shops": []
 },
 "57386b72-68c8-4d08-ab87-2e2c9e1380e5": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Calva Racing Helmet",
 "shops": []
 },
@@ -64118,7 +64118,7 @@
 "shops": []
 },
 "57579003-0269-4112-9a96-0b37a2514066": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Terrapin Deck the Hull Livery",
 "shops": []
 },
@@ -64598,7 +64598,7 @@
 "shops": []
 },
 "58401159-8339-4e4c-828e-c8765a6faeed": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Thorshu Grey",
 "shops": []
 },
@@ -65319,7 +65319,7 @@
 "shops": []
 },
 "595b8f46-2037-43f8-bfb8-6cbd984f2212": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "San'tok.yāi Gimbal Mount",
 "shops": []
 },
@@ -65431,7 +65431,7 @@
 ]
 },
 "59a459cf-9cbd-4c6f-8cb5-4b5013cf205f": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "X1 2954 Auspicious Red Dragon Livery",
 "shops": []
 },
@@ -65993,7 +65993,7 @@
 ]
 },
 "5a63d2c5-508b-4c3e-8dbb-524ceb09a771": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Talon Harmony Livery",
 "shops": []
 },
@@ -66395,7 +66395,7 @@
 ]
 },
 "5aeaab89-2fe3-4efd-bada-83c9bea6f343": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Argus Helmet Yellow/Grey",
 "shops": [
 {
@@ -66484,7 +66484,7 @@
 ]
 },
 "5afd39f5-4d20-4d2c-a137-ed06f4aa736e": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Tiburon Pinnacle Livery",
 "shops": []
 },
@@ -66694,7 +66694,7 @@
 "shops": []
 },
 "5b0d1308-b34a-4b55-94f5-7270e03ca82a": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Chernykh",
 "shops": [
 {
@@ -66734,7 +66734,7 @@
 ]
 },
 "5b19ed1b-c24b-45ef-975a-70630519ea22": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Vogel",
 "shops": [
 {
@@ -66856,7 +66856,7 @@
 ]
 },
 "5b31eacf-b3dd-492c-acd3-c1b3d0adfdb5": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Talon Cobalt Livery",
 "shops": []
 },
@@ -66876,7 +66876,7 @@
 "shops": []
 },
 "5b4e5231-1e81-4914-b096-a0c1861034d6": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Vanguard Solar Winds Livery",
 "shops": []
 },
@@ -67001,7 +67001,7 @@
 ]
 },
 "5b5f24e2-c088-4fb6-9ca8-3d7f194fd620": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Vanduul Noise Launcher",
 "shops": []
 },
@@ -67011,7 +67011,7 @@
 "shops": []
 },
 "5b8750fa-a271-4b5a-a8fd-53c8d06841c9": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Fleming",
 "shops": [
 {
@@ -67803,7 +67803,7 @@
 "shops": []
 },
 "5d040910-6c55-453e-970d-842d4b4fd710": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Fabian",
 "shops": [
 {
@@ -68100,7 +68100,7 @@
 "shops": []
 },
 "5d4c2654-3e4b-4a13-8d1b-cd3efcd32c0e": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "G-2 Helmet Black",
 "shops": [
 {
@@ -68649,7 +68649,7 @@
 "shops": []
 },
 "5e6640fc-f841-4335-b09a-2e95633a5f69": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Parallax \"Hurston\" Energy Assault Rifle",
 "shops": []
 },
@@ -68659,7 +68659,7 @@
 "shops": []
 },
 "5e8af166-4930-4fbc-be29-881fc605f067": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Permafrost",
 "shops": []
 },
@@ -68776,7 +68776,7 @@
 ]
 },
 "5ed1f1ec-6ebc-463b-9529-83382e20624d": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Liberator Prime",
 "shops": []
 },
@@ -69128,7 +69128,7 @@
 "shops": []
 },
 "5f3fced2-3c4a-4a50-8a3e-4ba36064854c": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Obscura",
 "shops": [
 {
@@ -69183,7 +69183,7 @@
 "shops": []
 },
 "5f6c37ae-8654-4d36-880b-2fae2813790d": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "ADP Core Violet",
 "shops": [
 {
@@ -69285,7 +69285,7 @@
 "shops": []
 },
 "5fa67088-9677-40c4-b552-46c16bd7162e": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "FR-86",
 "shops": []
 },
@@ -69346,7 +69346,7 @@
 "shops": []
 },
 "5fc35e71-19ff-4e2a-9f82-f9c968721838": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Balor HCH Helmet Red",
 "shops": [
 {
@@ -69357,7 +69357,7 @@
 "t": "Armor - Everus Harbor"
 },
 {
-"d": "2026-11-30",
+"d": "2026-12-11",
 "l": "Seraphim Station",
 "p": 5306,
 "s": "Stanton",
@@ -69388,7 +69388,7 @@
 "shops": []
 },
 "5fd1c4a5-853e-4643-ae44-606d03a8edd8": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "V880",
 "shops": [
 {
@@ -69401,7 +69401,7 @@
 ]
 },
 "5fd25232-339f-4a6b-beba-5e0ee1d83cc8": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Backlund",
 "shops": [
 {
@@ -69501,7 +69501,7 @@
 ]
 },
 "60047bc9-a814-4966-b074-58e46bd0dc0a": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Banded Fessle",
 "shops": []
 },
@@ -69538,7 +69538,7 @@
 "shops": []
 },
 "601a0c77-6e96-4bbd-ae76-15c0fa1e5928": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Zenith \"Snow Camo\" Laser Sniper Rifle",
 "shops": []
 },
@@ -69615,7 +69615,7 @@
 "shops": []
 },
 "609da45d-dff8-49e6-b740-11258df220ba": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Defiance Core Hailstorm",
 "shops": []
 },
@@ -69666,7 +69666,7 @@
 "shops": []
 },
 "60a7a08c-9450-421e-ae10-3acf1b0686f0": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Parallax \"ArcCorp\" Energy Assault Rifle",
 "shops": []
 },
@@ -69676,7 +69676,7 @@
 "shops": []
 },
 "60ad3ebc-07cb-4b1a-b8a0-fdbc7fcc4e47": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "PAB-1 Core Orange",
 "shops": [
 {
@@ -69687,7 +69687,7 @@
 "t": "Armor - Everus Harbor"
 },
 {
-"d": "2026-11-22",
+"d": "2026-12-11",
 "l": "Seraphim Station",
 "p": 1523,
 "s": "Stanton",
@@ -69754,7 +69754,7 @@
 ]
 },
 "60f46f40-e933-4a8e-a0c3-1c33b816903e": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Fresnel \"Elysium\" Energy LMG",
 "shops": []
 },
@@ -70100,11 +70100,11 @@
 "shops": []
 },
 "616f9de6-f29e-4de9-b827-1614a6fc0ff4": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "TrueDef-Pro Legs Black/Grey/Red",
 "shops": [
 {
-"d": "2026-11-30",
+"d": "2026-12-11",
 "l": "Seraphim Station",
 "p": 1035,
 "s": "Stanton",
@@ -70270,7 +70270,7 @@
 "shops": []
 },
 "61cdc857-57cf-4335-bca2-0fe4154c0b3d": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Defiance Arms (Modified)",
 "shops": []
 },
@@ -70538,7 +70538,7 @@
 ]
 },
 "62567423-2d97-4515-ab39-b90756c3fe54": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Pelerous",
 "shops": [
 {
@@ -70556,7 +70556,7 @@
 "shops": []
 },
 "6259d636-2086-4555-930f-883dcd491ccf": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Sens",
 "shops": [
 {
@@ -70594,7 +70594,7 @@
 ]
 },
 "62669187-1bcc-446f-881b-dd9ecd5f9704": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "P4-AR \"SecondWind\" Rifle",
 "shops": []
 },
@@ -70912,7 +70912,7 @@
 "shops": []
 },
 "62e76c40-c11e-4ed7-be4a-26e6847af960": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "CBH-3 Helmet Olive",
 "shops": [
 {
@@ -70930,7 +70930,7 @@
 "shops": []
 },
 "62ea6e32-bed9-4ce6-982c-d8a2a8ee328f": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "CBH-3 Helmet Grey",
 "shops": [
 {
@@ -70948,18 +70948,18 @@
 "t": "Tammany and Sons - Metro Center - Lorville"
 },
 {
+"d": "2026-12-11",
+"l": "Seraphim Station",
+"p": 1626,
+"s": "Stanton",
+"t": "Armor - Seraphim"
+},
+{
 "d": "2026-12-04",
 "l": "Terra Gateway",
 "p": 1626,
 "s": "Stanton",
 "t": "Armor - Terra Gateway (Stanton)"
-},
-{
-"d": "2026-11-30",
-"l": "Seraphim Station",
-"p": 1626,
-"s": "Stanton",
-"t": "Armor - Seraphim"
 },
 {
 "d": "2026-11-18",
@@ -71936,7 +71936,7 @@
 "shops": []
 },
 "63d5c4b1-7a41-42fc-b202-ea9b07fc6389": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "G-2 Helmet Desert",
 "shops": [
 {
@@ -71984,11 +71984,11 @@
 "shops": []
 },
 "64012c1d-d762-4e5c-86af-33da8d775c2c": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "TrueDef-Pro Legs Black/Gold/Silver",
 "shops": [
 {
-"d": "2026-11-30",
+"d": "2026-12-11",
 "l": "Seraphim Station",
 "p": 1035,
 "s": "Stanton",
@@ -72109,7 +72109,7 @@
 "shops": []
 },
 "64844114-2aaa-4292-9326-0e3ac941afd9": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Radiance",
 "shops": []
 },
@@ -72454,7 +72454,7 @@
 "shops": []
 },
 "6534d6d3-85dc-4c29-aa3d-80cab37c4fa5": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "6CA 'Bila'",
 "shops": []
 },
@@ -72715,7 +72715,7 @@
 "shops": []
 },
 "65c269cf-5094-4984-9dbf-d6675a4a785b": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "FrostBite",
 "shops": [
 {
@@ -72834,7 +72834,7 @@
 ]
 },
 "66033ed4-504c-4824-bf45-be6cfc5ac40e": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "STV Finish Line Livery",
 "shops": []
 },
@@ -72947,7 +72947,7 @@
 "shops": []
 },
 "6645ee2e-5a58-4db0-a3d7-5cdad7bf8d8a": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "FarSight \"Snow Camo\" (8x Telescopic)",
 "shops": []
 },
@@ -73194,7 +73194,7 @@
 ]
 },
 "66c4ebd3-3053-4d71-aabd-6d55a81987b9": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Syulen Tao'moa Livery",
 "shops": []
 },
@@ -73832,7 +73832,7 @@
 "shops": []
 },
 "6728738c-6b2f-487f-a71c-11005f1144ab": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Morozov-SH Helmet Snowdrift",
 "shops": [
 {
@@ -74244,7 +74244,7 @@
 "shops": []
 },
 "67b55d61-4b48-441f-9c17-4f5429466e09": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Zeus XenoThreat Purge Livery",
 "shops": []
 },
@@ -74874,7 +74874,7 @@
 "shops": []
 },
 "68d8a024-9d3b-4d9b-8746-8e7ae25b4475": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "DustUp Helmet Tactical",
 "shops": [
 {
@@ -74998,7 +74998,7 @@
 ]
 },
 "68f9c769-41da-45bb-abfb-f76b8e35e497": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "ORC-mkX Helmet Autumn",
 "shops": [
 {
@@ -75258,7 +75258,7 @@
 "shops": []
 },
 "698e8cec-2e45-406d-86b1-b9855440d48d": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Quartz \"Jungle Camo\" Energy SMG",
 "shops": []
 },
@@ -75268,7 +75268,7 @@
 "shops": []
 },
 "699b532b-69bc-4c1f-885f-7a82ff97e3c1": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Antium Arms Sand",
 "shops": []
 },
@@ -75288,7 +75288,7 @@
 "shops": []
 },
 "69b8ba78-889f-4547-97eb-1d477002fedc": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "V801-12",
 "shops": [
 {
@@ -75360,7 +75360,7 @@
 "shops": []
 },
 "69e5c3b0-90d7-4269-a664-553169988519": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Calico Helmet Tactical",
 "shops": [
 {
@@ -76418,7 +76418,7 @@
 "shops": []
 },
 "6af44286-2198-4da6-8461-d6658a256bc8": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Tiburon Colmillos Livery",
 "shops": []
 },
@@ -76518,7 +76518,7 @@
 ]
 },
 "6b1ecb0a-5142-49b1-8eb5-2ae9257d09bc": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Ursa Starwalker Livery",
 "shops": []
 },
@@ -76611,7 +76611,7 @@
 "shops": []
 },
 "6b390f80-d93e-47c7-9ca4-717dd388be4c": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Parallax \"microTech\" Energy Assault Rifle",
 "shops": []
 },
@@ -76655,7 +76655,7 @@
 ]
 },
 "6b6bb110-e497-4d5e-807d-27e77a9f6682": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Storm Landfall Livery",
 "shops": []
 },
@@ -76757,7 +76757,7 @@
 "shops": []
 },
 "6bac597c-1848-42c2-9aa1-d7d7e109d5d1": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "ORC-mkX Core Twilight",
 "shops": [
 {
@@ -76803,7 +76803,7 @@
 "t": "Armor - Port Tressler"
 },
 {
-"d": "2026-11-22",
+"d": "2026-12-11",
 "l": "Seraphim Station",
 "p": 3207,
 "s": "Stanton",
@@ -76909,7 +76909,7 @@
 ]
 },
 "6bd2ac52-cb7d-43b8-8f92-efe11079d914": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "FullSpec-Max",
 "shops": [
 {
@@ -77142,7 +77142,7 @@
 "shops": []
 },
 "6c8e29e3-a183-443f-9b8f-47275b689600": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Balor HCH Helmet Tan",
 "shops": [
 {
@@ -77890,7 +77890,7 @@
 "shops": []
 },
 "6daa8955-750e-4c47-bbb7-7f9882c33513": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Vulture Skullcrusher Livery",
 "shops": []
 },
@@ -78299,7 +78299,7 @@
 "shops": []
 },
 "6e002e16-8e0f-41d0-8793-d9b25889ee2c": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "PAB-1 Core Dark Red",
 "shops": [
 {
@@ -78529,11 +78529,11 @@
 ]
 },
 "6e252804-db64-4ea6-a0c9-9b82034100d5": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Argus Helmet Aqua/Black",
 "shops": [
 {
-"d": "2026-11-30",
+"d": "2026-12-11",
 "l": "Seraphim Station",
 "p": 1472,
 "s": "Stanton",
@@ -78563,7 +78563,7 @@
 ]
 },
 "6e27e43c-d5df-4012-9de5-ce101ef83c43": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Vanguard New Dawn Livery",
 "shops": []
 },
@@ -78837,7 +78837,7 @@
 ]
 },
 "6e98c7be-f047-4d1e-b830-605d5036874a": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Artimex Helmet Canuto",
 "shops": []
 },
@@ -79389,7 +79389,7 @@
 "shops": []
 },
 "6f3a2cdc-4230-4fc4-b4a1-f26317cf63d4": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "PAB-1 Core Green",
 "shops": [
 {
@@ -80272,7 +80272,7 @@
 ]
 },
 "6fc982c0-2747-42b7-a628-7c76ecedf732": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Glacis",
 "shops": []
 },
@@ -80390,7 +80390,7 @@
 ]
 },
 "70163f66-522d-4161-824e-18eb08299258": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Allegro",
 "shops": []
 },
@@ -81698,7 +81698,7 @@
 "shops": []
 },
 "713bc5fa-4092-47f6-b07d-88f34c9e57f9": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "CDF F8C Certification Pass (Platinum)",
 "shops": []
 },
@@ -82300,7 +82300,7 @@
 "shops": []
 },
 "71f5e2d7-bc27-4b65-95d3-c3e928f7d44c": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Antium Helmet Sand",
 "shops": []
 },
@@ -82310,7 +82310,7 @@
 "shops": []
 },
 "720afa6e-075d-43a1-882c-1724d56c047e": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "ADP Core Crusader Edition",
 "shops": []
 },
@@ -82352,7 +82352,7 @@
 ]
 },
 "7221fd5d-2ac3-4dd9-a735-0b5fafe7f587": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Prism \"Hazard\" Laser Shotgun",
 "shops": []
 },
@@ -82828,7 +82828,7 @@
 ]
 },
 "72333c0c-277e-4483-b6b7-a2bdcf7e8e6f": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Citadel Core (Modified)",
 "shops": []
 },
@@ -82877,17 +82877,17 @@
 ]
 },
 "725b2bc7-57b5-49cd-806c-0110433eab65": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "X1 Scarlet Livery",
 "shops": []
 },
 "726f9f92-e050-4879-b3b8-15de487a256b": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Vanguard Timberline Livery",
 "shops": []
 },
 "72717f0f-ff1c-4194-bca5-9899f0d4502d": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Artimex Helmet Wildwood",
 "shops": []
 },
@@ -82897,7 +82897,7 @@
 "shops": []
 },
 "727599b7-effe-411a-b848-3eb596389ef3": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Syulen Thlun Livery",
 "shops": []
 },
@@ -83873,7 +83873,7 @@
 "shops": []
 },
 "730c213b-ce3b-4286-a9fc-08cc10c6d8ad": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Palatino Helmet Raider Camo",
 "shops": []
 },
@@ -83893,9 +83893,30 @@
 "shops": []
 },
 "73267ade-62c9-4ea3-9aaf-9469bf878d31": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Novian Bolt Magazine (5 Cap)",
 "shops": [
+{
+"d": "2026-12-11",
+"l": "Seraphim Station",
+"p": 622,
+"s": "Stanton",
+"t": "Live Fire Seraphim"
+},
+{
+"d": "2026-12-11",
+"l": "Seraphim Station",
+"p": 622,
+"s": "Stanton",
+"t": "FPS Armor Seraphim"
+},
+{
+"d": "2026-12-06",
+"l": "ARC-L4 Faint Glen Station",
+"p": 622,
+"s": "Stanton",
+"t": "FPS Armor ARC-L4"
+},
 {
 "d": "2026-12-04",
 "l": "Terra Gateway",
@@ -83975,13 +83996,6 @@
 },
 {
 "d": "2026-11-30",
-"l": "Seraphim Station",
-"p": 622,
-"s": "Stanton",
-"t": "Live Fire Seraphim"
-},
-{
-"d": "2026-11-30",
 "l": "CRU-L1 Ambitious Dream Station",
 "p": 622,
 "s": "Stanton",
@@ -84000,13 +84014,6 @@
 "p": 622,
 "s": "Stanton",
 "t": "Kel-To Cloudview Center"
-},
-{
-"d": "2026-11-22",
-"l": "Seraphim Station",
-"p": 622,
-"s": "Stanton",
-"t": "FPS Armor Seraphim"
 },
 {
 "d": "2026-11-21",
@@ -84114,13 +84121,6 @@
 "t": "Live Fire ARC-L1"
 },
 {
-"d": "2026-09-08",
-"l": "ARC-L4 Faint Glen Station",
-"p": 622,
-"s": "Stanton",
-"t": "FPS Armor ARC-L4"
-},
-{
 "d": "2026-09-04",
 "l": "Frostbite",
 "p": 622,
@@ -84212,6 +84212,27 @@
 "t": "Weapons & Armor PSSA"
 },
 {
+"d": "2026-12-10",
+"l": "Nyx Gateway",
+"p": 622,
+"s": "Pyro",
+"t": "FPS Armor Nyx Gateway (Pyro)"
+},
+{
+"d": "2026-12-10",
+"l": "Nyx Gateway",
+"p": 622,
+"s": "Pyro",
+"t": "Live Fire Nyx Gateway (Pyro)"
+},
+{
+"d": "2026-12-09",
+"l": "Checkmate",
+"p": 622,
+"s": "Pyro",
+"t": "Shooters Checkmate"
+},
+{
 "d": "2026-11-19",
 "l": "Dudley & Daughters",
 "p": 622,
@@ -84238,20 +84259,6 @@
 "p": 622,
 "s": "Pyro",
 "t": "Live Fire Stanton Gateway (Pyro)"
-},
-{
-"d": "2026-09-05",
-"l": "Nyx Gateway",
-"p": 622,
-"s": "Pyro",
-"t": "Live Fire Nyx Gateway (Pyro)"
-},
-{
-"d": "2026-09-05",
-"l": "Nyx Gateway",
-"p": 622,
-"s": "Pyro",
-"t": "FPS Armor Nyx Gateway (Pyro)"
 },
 {
 "d": "2026-09-05",
@@ -84294,13 +84301,6 @@
 "p": 622,
 "s": "Pyro",
 "t": "Guns Orbituary"
-},
-{
-"d": "2026-09-03",
-"l": "Checkmate",
-"p": 622,
-"s": "Pyro",
-"t": "Shooters Checkmate"
 },
 {
 "d": "2026-09-03",
@@ -84896,7 +84896,7 @@
 "shops": []
 },
 "74051a0e-e812-47ac-88eb-bf85c8f47038": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Reliant Utility Mount Cap",
 "shops": []
 },
@@ -85143,7 +85143,7 @@
 "shops": []
 },
 "7431edb4-b0f1-4e2e-a42c-6a1fc05477a5": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Balor HCH Helmet Sienna",
 "shops": [
 {
@@ -85760,7 +85760,7 @@
 ]
 },
 "74a449c4-e358-4f00-8fa9-531ede632ee5": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "G-2 Helmet Orange",
 "shops": [
 {
@@ -85771,7 +85771,7 @@
 "t": "Armor - Everus Harbor"
 },
 {
-"d": "2026-11-30",
+"d": "2026-12-11",
 "l": "Seraphim Station",
 "p": 3247,
 "s": "Stanton",
@@ -85965,7 +85965,7 @@
 ]
 },
 "751a666e-fb4b-49db-b90e-c9e50b5e0315": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Calico Core Tactical",
 "shops": [
 {
@@ -86691,7 +86691,7 @@
 ]
 },
 "758cb316-8138-49cd-86ef-9621cb13e507": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Syulen Ch.iing Livery",
 "shops": []
 },
@@ -86817,7 +86817,7 @@
 "shops": []
 },
 "75ca08ba-6edc-46ed-a13c-56d788e258f9": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Parallax \"Sanguine\" Energy Assault Rifle",
 "shops": []
 },
@@ -87549,7 +87549,7 @@
 "shops": []
 },
 "777110d2-78f4-48db-a306-ca005e515d0b": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Novian \"Shroud\" Crossbow",
 "shops": []
 },
@@ -87564,7 +87564,7 @@
 "shops": []
 },
 "779a3412-7278-4ba7-9074-94cb7f541edc": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Pulse \"Piconalia\" Laser Pistol",
 "shops": []
 },
@@ -87742,7 +87742,7 @@
 "shops": []
 },
 "78177158-4b2e-4d90-b1ff-b2173529697d": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Balor HCH Helmet Green",
 "shops": [
 {
@@ -89062,7 +89062,7 @@
 "shops": []
 },
 "7a1e134a-6322-4035-ae65-10af4b0bb545": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "SNSR5",
 "shops": [
 {
@@ -89135,12 +89135,12 @@
 ]
 },
 "7a614151-6b3f-4119-9cba-9df617e7dce0": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Vanguard Invictus Blue and Gold Livery",
 "shops": []
 },
 "7a646838-b4cc-4e39-85e7-744a6465fde3": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "UTV Wilderness Camo Livery",
 "shops": []
 },
@@ -89375,7 +89375,7 @@
 ]
 },
 "7ae99572-7b4a-4281-9296-f29d64723786": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Conference Table",
 "shops": []
 },
@@ -89443,7 +89443,7 @@
 "shops": []
 },
 "7b02ea9f-ba9a-48a9-89c4-e557155bd471": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "FarSight (8x Telescopic)",
 "shops": [
 {
@@ -89684,11 +89684,11 @@
 "shops": []
 },
 "7ba7671d-977d-4909-9a26-2448308291b6": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "TrueDef-Pro Core Black/Pink/Purple",
 "shops": [
 {
-"d": "2026-11-30",
+"d": "2026-12-11",
 "l": "Seraphim Station",
 "p": 2324,
 "s": "Stanton",
@@ -89969,7 +89969,7 @@
 "shops": []
 },
 "7c18157e-6b94-4f5a-a6a6-bd6b0718257c": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "ADP Core Aqua",
 "shops": [
 {
@@ -90012,11 +90012,11 @@
 ]
 },
 "7c2b7cfe-1dfc-405c-804b-72503d2ebfed": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "ADP Core Seagreen",
 "shops": [
 {
-"d": "2026-11-30",
+"d": "2026-12-11",
 "l": "Seraphim Station",
 "p": 5693,
 "s": "Stanton",
@@ -90267,7 +90267,7 @@
 "shops": []
 },
 "7c7c5413-cef8-46ac-ac72-bc625e9493cd": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "ADP Core (Modified)",
 "shops": []
 },
@@ -90328,7 +90328,7 @@
 "shops": []
 },
 "7cc35dc1-d184-4d5b-a397-8d62fc351890": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "CBH-3 Helmet Purple",
 "shops": [
 {
@@ -90636,7 +90636,7 @@
 ]
 },
 "7d32e5cc-e45e-4165-9e95-97fc6f02a3ed": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Argus Helmet Grey/Green",
 "shops": [
 {
@@ -91768,7 +91768,7 @@
 ]
 },
 "7d5de3f3-47be-4e2a-af46-40cc2abecf8c": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Valkyrie 2950 Best In Show Livery",
 "shops": []
 },
@@ -92278,7 +92278,7 @@
 "shops": []
 },
 "7db13b34-c8b1-4e1a-9aba-3dcd7087e995": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Cryo-Star SL",
 "shops": [
 {
@@ -92310,7 +92310,7 @@
 "t": "Teach's Item Shop - Levski"
 },
 {
-"d": "2026-12-09",
+"d": "2026-12-17",
 "l": "Checkmate",
 "p": 8000,
 "s": "Pyro",
@@ -92407,7 +92407,7 @@
 "shops": []
 },
 "7dd1988f-77cf-40f0-a29e-dac5e2186aad": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Prism Laser Shotgun",
 "shops": []
 },
@@ -92491,7 +92491,7 @@
 "shops": []
 },
 "7e03acd0-edbf-4d74-9477-3b011cb7dad6": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "TrueDef-Pro Core Black/Silver/Blue",
 "shops": [
 {
@@ -92562,7 +92562,7 @@
 "shops": []
 },
 "7e37741d-8090-48b3-ab84-b60fd138761d": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Zenith \"Darkwave\" Laser Sniper Rifle",
 "shops": []
 },
@@ -92708,7 +92708,7 @@
 ]
 },
 "7edb4266-770c-4e29-8881-36d5b90637aa": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Why Not? Flight Helmet",
 "shops": [
 {
@@ -93122,7 +93122,7 @@
 "shops": []
 },
 "7f5ecbb4-330d-4f1f-acf1-4ab436153916": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Artimex Arms (Modified)",
 "shops": []
 },
@@ -93471,7 +93471,7 @@
 "shops": []
 },
 "7fb34c27-aea7-4d46-8998-ac101ab606a4": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "TrueDef-Pro Core Black/Silver (v2)",
 "shops": [
 {
@@ -93577,7 +93577,7 @@
 ]
 },
 "7ffc92db-5f68-40a2-9709-227a7e00a9aa": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Antium Core Jet",
 "shops": []
 },
@@ -93789,7 +93789,7 @@
 "shops": []
 },
 "805e384f-750d-4ead-9e3d-419274577e87": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "PAB-1 Core Red",
 "shops": [
 {
@@ -93800,18 +93800,18 @@
 "t": "Armor - Pyro Gateway (Stanton)"
 },
 {
+"d": "2026-12-11",
+"l": "Seraphim Station",
+"p": 1523,
+"s": "Stanton",
+"t": "Armor - Seraphim"
+},
+{
 "d": "2026-12-04",
 "l": "Terra Gateway",
 "p": 1523,
 "s": "Stanton",
 "t": "Armor - Terra Gateway (Stanton)"
-},
-{
-"d": "2026-11-22",
-"l": "Seraphim Station",
-"p": 1523,
-"s": "Stanton",
-"t": "Armor - Seraphim"
 },
 {
 "d": "2026-11-18",
@@ -93893,7 +93893,7 @@
 "shops": []
 },
 "8081e519-0575-4510-81e3-ecf96ccb7f02": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "PAB-1 Core Sienna",
 "shops": [
 {
@@ -93916,7 +93916,7 @@
 "shops": []
 },
 "809c5792-ae9b-4a09-8fd2-0001296dfc9b": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "SNS-R6",
 "shops": [
 {
@@ -93929,7 +93929,7 @@
 ]
 },
 "80ab18bb-9bc2-4e4f-a407-06c28e69bea7": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "'WASP' Repeater",
 "shops": []
 },
@@ -94155,7 +94155,7 @@
 "shops": []
 },
 "81074500-7427-4f31-b109-2d78405b64da": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "PAB-1 Core Dark Green",
 "shops": [
 {
@@ -94333,7 +94333,7 @@
 ]
 },
 "811dad07-e8f7-4efd-8631-2c73fe3fe51a": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Prism \"Hurston\" Laser Shotgun",
 "shops": []
 },
@@ -94468,7 +94468,7 @@
 "shops": []
 },
 "816aa854-7615-4add-a2ca-2d39ada7fea7": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "'WAR' Cannon",
 "shops": []
 },
@@ -95475,7 +95475,7 @@
 "shops": []
 },
 "81cd000c-69a7-4125-848a-e91c649a61c1": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Quartz \"Crusader\" Energy SMG",
 "shops": []
 },
@@ -95717,7 +95717,7 @@
 "shops": []
 },
 "82070439-9c9d-46a5-9328-3c197b00bed7": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "CBH-3 Helmet Black",
 "shops": [
 {
@@ -95821,7 +95821,7 @@
 "shops": []
 },
 "821a307e-63e9-4021-8d55-52ec35c9e592": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Morozov-SH Helmet Aftershock",
 "shops": [
 {
@@ -95832,7 +95832,7 @@
 "t": "Armor - Everus Harbor"
 },
 {
-"d": "2026-11-22",
+"d": "2026-12-11",
 "l": "Seraphim Station",
 "p": 10945,
 "s": "Stanton",
@@ -96101,7 +96101,7 @@
 ]
 },
 "82d9d4a8-d9b1-4502-88bc-17efeb1182c2": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Vulture Pyrite Livery",
 "shops": []
 },
@@ -96119,7 +96119,7 @@
 ]
 },
 "82f191d3-0619-4d22-8b80-bba00e084e20": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Vulture IceBreak Livery",
 "shops": []
 },
@@ -96485,7 +96485,7 @@
 "shops": []
 },
 "83ac5196-05d0-45a1-8982-aa549650f9d9": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Quartz Energy SMG Battery (45 cap)",
 "shops": [
 {
@@ -96515,6 +96515,34 @@
 "p": 473,
 "s": "Stanton",
 "t": "Tammany and Sons"
+},
+{
+"d": "2026-12-15",
+"l": "Area18",
+"p": 495,
+"s": "Stanton",
+"t": "CenterMass Area 18"
+},
+{
+"d": "2026-12-11",
+"l": "Seraphim Station",
+"p": 495,
+"s": "Stanton",
+"t": "Live Fire Seraphim"
+},
+{
+"d": "2026-12-11",
+"l": "Seraphim Station",
+"p": 495,
+"s": "Stanton",
+"t": "FPS Armor Seraphim"
+},
+{
+"d": "2026-12-06",
+"l": "ARC-L4 Faint Glen Station",
+"p": 495,
+"s": "Stanton",
+"t": "FPS Armor ARC-L4"
 },
 {
 "d": "2026-12-04",
@@ -96557,20 +96585,6 @@
 "p": 495,
 "s": "Stanton",
 "t": "Kel-To Cloudview Center"
-},
-{
-"d": "2026-11-22",
-"l": "Seraphim Station",
-"p": 495,
-"s": "Stanton",
-"t": "Live Fire Seraphim"
-},
-{
-"d": "2026-11-22",
-"l": "Seraphim Station",
-"p": 495,
-"s": "Stanton",
-"t": "FPS Armor Seraphim"
 },
 {
 "d": "2026-11-18",
@@ -96699,13 +96713,6 @@
 "t": "Live Fire ARC-L1"
 },
 {
-"d": "2026-09-08",
-"l": "ARC-L4 Faint Glen Station",
-"p": 495,
-"s": "Stanton",
-"t": "FPS Armor ARC-L4"
-},
-{
 "d": "2026-09-04",
 "l": "Frostbite",
 "p": 495,
@@ -96718,13 +96725,6 @@
 "p": 495,
 "s": "Stanton",
 "t": "Live Fire CRU-L5"
-},
-{
-"d": "2026-08-29",
-"l": "Area18",
-"p": 495,
-"s": "Stanton",
-"t": "CenterMass Area 18"
 },
 {
 "d": "2026-08-28",
@@ -96818,6 +96818,20 @@
 "t": "Live Fire Stanton Gateway (Nyx)"
 },
 {
+"d": "2026-12-10",
+"l": "Nyx Gateway",
+"p": 495,
+"s": "Pyro",
+"t": "FPS Armor Nyx Gateway (Pyro)"
+},
+{
+"d": "2026-12-10",
+"l": "Nyx Gateway",
+"p": 495,
+"s": "Pyro",
+"t": "Live Fire Nyx Gateway (Pyro)"
+},
+{
 "d": "2026-11-19",
 "l": "Dudley & Daughters",
 "p": 495,
@@ -96844,20 +96858,6 @@
 "p": 495,
 "s": "Pyro",
 "t": "Live Fire Stanton Gateway (Pyro)"
-},
-{
-"d": "2026-09-05",
-"l": "Nyx Gateway",
-"p": 495,
-"s": "Pyro",
-"t": "Live Fire Nyx Gateway (Pyro)"
-},
-{
-"d": "2026-09-05",
-"l": "Nyx Gateway",
-"p": 495,
-"s": "Pyro",
-"t": "FPS Armor Nyx Gateway (Pyro)"
 },
 {
 "d": "2026-09-05",
@@ -97073,7 +97073,7 @@
 "shops": []
 },
 "83b6c014-63a2-4516-b2bd-36b762d208f4": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Anvil Hornet Ghost Center Cap",
 "shops": []
 },
@@ -97341,7 +97341,7 @@
 ]
 },
 "84451f94-fc31-41c4-ba0f-77f671a6e99c": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Wolf Sylvan Camo Livery",
 "shops": []
 },
@@ -97497,7 +97497,7 @@
 "shops": []
 },
 "848737df-1725-4bf3-90a1-7fcbfaae7785": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "ADP Core Sienna",
 "shops": [
 {
@@ -98041,7 +98041,7 @@
 "shops": []
 },
 "850d09ee-c2c0-4a78-b14c-db5db1f54d66": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "G-2 Helmet Grey",
 "shops": [
 {
@@ -98059,7 +98059,7 @@
 "t": "Tammany and Sons - Metro Center - Lorville"
 },
 {
-"d": "2026-11-30",
+"d": "2026-12-11",
 "l": "Seraphim Station",
 "p": 3247,
 "s": "Stanton",
@@ -98262,7 +98262,7 @@
 "shops": []
 },
 "85941c34-18b3-4142-92a5-e574180ffa28": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "CBH-3 Helmet Twilight",
 "shops": [
 {
@@ -98482,7 +98482,7 @@
 ]
 },
 "85b964bb-8c5f-4641-8fb1-526cf59dfb1c": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "PAB-1 Core Twilight",
 "shops": [
 {
@@ -98537,7 +98537,7 @@
 "shops": []
 },
 "85d23bcf-e781-4321-a4ed-f8cc3e36e299": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Agrippa",
 "shops": [
 {
@@ -98804,7 +98804,7 @@
 ]
 },
 "86323e60-13a2-40c9-a3bc-3c164ffc1e99": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Strata Helmet Piston",
 "shops": [
 {
@@ -98992,7 +98992,7 @@
 ]
 },
 "86762ab1-359e-4afb-bc9e-e37cacc4ba6c": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "PAB-1 Core Grey",
 "shops": [
 {
@@ -99010,18 +99010,18 @@
 "t": "Tammany and Sons - Metro Center - Lorville"
 },
 {
+"d": "2026-12-11",
+"l": "Seraphim Station",
+"p": 1523,
+"s": "Stanton",
+"t": "Armor - Seraphim"
+},
+{
 "d": "2026-12-04",
 "l": "Terra Gateway",
 "p": 1523,
 "s": "Stanton",
 "t": "Armor - Terra Gateway (Stanton)"
-},
-{
-"d": "2026-11-22",
-"l": "Seraphim Station",
-"p": 1523,
-"s": "Stanton",
-"t": "Armor - Seraphim"
 },
 {
 "d": "2026-11-18",
@@ -99206,7 +99206,7 @@
 ]
 },
 "86a2ad62-8eab-4601-b972-a2ca92b5ff93": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "X1 2954 Auspicious Red Dog Livery",
 "shops": []
 },
@@ -99347,7 +99347,7 @@
 ]
 },
 "86c8ec89-6fa6-4bbe-852c-d9e98bb41325": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Savoir",
 "shops": [
 {
@@ -99961,7 +99961,7 @@
 ]
 },
 "87008b2d-438a-4091-8ae4-303be47190d8": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Surveyor-Lite",
 "shops": [
 {
@@ -100091,7 +100091,7 @@
 "shops": []
 },
 "87710dba-dd06-41b4-974e-475ee7d36055": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "GUARD",
 "shops": [
 {
@@ -100266,7 +100266,7 @@
 ]
 },
 "87cbf984-fd76-40cf-9921-1ee92945de3d": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Artimex Core (Modified)",
 "shops": []
 },
@@ -100286,12 +100286,12 @@
 "shops": []
 },
 "87e6dac9-8efa-4f1f-8078-3dcf2754e0b8": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Ursa Skullcrusher Livery",
 "shops": []
 },
 "87e8b78b-91e0-40d3-9f42-b406df1e7fbb": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "TrueDef-Pro Core Yellow/Grey",
 "shops": [
 {
@@ -100949,7 +100949,7 @@
 ]
 },
 "8872fed7-09bc-4334-9f7f-7958d6f512a1": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Pulse \"Hurston\" Laser Pistol",
 "shops": []
 },
@@ -100964,7 +100964,7 @@
 "shops": []
 },
 "88894db8-945b-4027-a82c-66ab2beac4ac": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "PAB-1 Core Aqua",
 "shops": [
 {
@@ -101223,7 +101223,7 @@
 ]
 },
 "88f0530e-44de-4df5-a722-a615d1c3de9f": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "CitizenCon 2955 Trophy",
 "shops": []
 },
@@ -102223,11 +102223,11 @@
 "shops": []
 },
 "8b66c6fa-7d79-4df8-aa07-21f423aba990": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "TrueDef-Pro Core Red/Silver",
 "shops": [
 {
-"d": "2026-11-30",
+"d": "2026-12-11",
 "l": "Seraphim Station",
 "p": 2324,
 "s": "Stanton",
@@ -102257,7 +102257,7 @@
 ]
 },
 "8b70a1a7-d685-4645-b05e-f3baa49e6e66": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "TrueDef-Pro Core Black/Silver (v1)",
 "shops": []
 },
@@ -102546,7 +102546,7 @@
 ]
 },
 "8b93bc9b-8881-410c-9ac2-9df2ee7aebb3": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "ORC-mkX Core Woodland",
 "shops": [
 {
@@ -102578,7 +102578,7 @@
 "t": "Armor - Port Tressler"
 },
 {
-"d": "2026-11-22",
+"d": "2026-12-11",
 "l": "Seraphim Station",
 "p": 3207,
 "s": "Stanton",
@@ -103636,7 +103636,7 @@
 "shops": []
 },
 "8c7efc81-3742-4539-8dc4-102a25032c57": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Zeus Headhunters Trauma Livery",
 "shops": []
 },
@@ -103843,7 +103843,7 @@
 "shops": []
 },
 "8ca8d79b-1672-4213-a1f8-d063b0752e47": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Antium Legs Jet",
 "shops": []
 },
@@ -104721,7 +104721,7 @@
 "shops": []
 },
 "8d0556f4-b325-4a00-b901-9835f8ee163d": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Parapet",
 "shops": [
 {
@@ -105089,7 +105089,7 @@
 "shops": []
 },
 "8db259bf-a608-4187-8d3e-ab3f11b54582": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "PAB-1 Core Black",
 "shops": [
 {
@@ -105237,7 +105237,7 @@
 "shops": []
 },
 "8de73e6a-c0ad-4cc9-931b-3f65c0d25da7": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Storm Summit Livery",
 "shops": []
 },
@@ -105247,7 +105247,7 @@
 "shops": []
 },
 "8df5d8a3-8052-4504-91ff-4a4c9d33218d": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Zenith \"Thunderstrike\" Laser Sniper Rifle",
 "shops": []
 },
@@ -105306,7 +105306,7 @@
 ]
 },
 "8e38d63c-a639-4976-abe6-0dc2b260ad06": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "TrueDef-Pro Legs Black/Silver (v2)",
 "shops": [
 {
@@ -105597,7 +105597,7 @@
 "shops": []
 },
 "8e6d2e32-dce8-4762-9fc5-b9def5e1e2ac": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Predator",
 "shops": [
 {
@@ -105803,7 +105803,7 @@
 "shops": []
 },
 "8eabeef4-5d8d-4db4-a4df-9fa151062b42": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "ADP-mk4 Core Woodland",
 "shops": [
 {
@@ -105828,7 +105828,7 @@
 "t": "Armor - Port Tressler"
 },
 {
-"d": "2026-11-30",
+"d": "2026-12-11",
 "l": "Seraphim Station",
 "p": 5599,
 "s": "Stanton",
@@ -106457,7 +106457,7 @@
 "shops": []
 },
 "8f0ae299-4a81-4f28-8d0c-fd03badec3f4": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Defiance Core Sunchaser",
 "shops": []
 },
@@ -106774,7 +106774,7 @@
 "shops": []
 },
 "8fbead8a-4e5b-4d63-bb80-442151e29094": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Metamaterial Test #152",
 "shops": []
 },
@@ -107140,7 +107140,7 @@
 "shops": []
 },
 "903b3f33-f3de-412f-8804-19090436c525": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Yeager",
 "shops": []
 },
@@ -107150,7 +107150,7 @@
 "shops": []
 },
 "905ba346-0202-4ee4-853e-cfdb2350b195": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Metamaterial Test #146",
 "shops": []
 },
@@ -108526,7 +108526,7 @@
 ]
 },
 "9103a4a7-4ab1-4a18-aec0-e5442f65766d": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Vulture Oriole Livery",
 "shops": []
 },
@@ -108695,7 +108695,7 @@
 "shops": []
 },
 "913c5d24-0a71-4c92-b94d-73da62915af7": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Battani",
 "shops": [
 {
@@ -108718,7 +108718,7 @@
 "shops": []
 },
 "914d2896-860d-425a-891c-30e338eb1723": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "PAB-1 Core Seagreen",
 "shops": [
 {
@@ -108743,7 +108743,7 @@
 "t": "FPS Armor Nyx Gateway (Stanton)"
 },
 {
-"d": "2026-11-22",
+"d": "2026-12-11",
 "l": "Seraphim Station",
 "p": 1527,
 "s": "Stanton",
@@ -108918,7 +108918,7 @@
 "shops": []
 },
 "91ce5cb3-3a52-49b1-a37a-511004973dbe": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Wolf Ranger Camo Livery",
 "shops": []
 },
@@ -109597,7 +109597,7 @@
 "shops": []
 },
 "91f45c5e-0509-4e82-821c-f522a5a475e7": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Vanguard True Valor Livery",
 "shops": []
 },
@@ -110409,7 +110409,7 @@
 ]
 },
 "925ec9df-cd0d-4c40-a5ad-6d22bdbfdeaa": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "SureStop",
 "shops": []
 },
@@ -110477,7 +110477,7 @@
 "shops": []
 },
 "92ce36b2-b41c-4e2f-bc61-29db7086c7e8": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Balor HCH Helmet Twilight",
 "shops": [
 {
@@ -110833,7 +110833,7 @@
 "shops": []
 },
 "9302d7d7-f9c0-469a-ac31-f2339b8f991a": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Inquisitor Core Olive (v2)",
 "shops": []
 },
@@ -111205,7 +111205,7 @@
 "shops": []
 },
 "93913c87-7031-4058-844b-21e6c4b00d7e": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Strata Helmet Onyx",
 "shops": [
 {
@@ -111218,7 +111218,7 @@
 ]
 },
 "93ae8a77-efd2-4eb1-933f-f436a5789bb6": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Fresnel \"Shadow Gild\" Energy LMG",
 "shops": []
 },
@@ -111228,7 +111228,7 @@
 "shops": []
 },
 "93cfbe4d-b598-43a8-9ec7-a054a64edb68": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "PAB-1 Core White",
 "shops": [
 {
@@ -111246,18 +111246,18 @@
 "t": "Armor - Everus Harbor"
 },
 {
+"d": "2026-12-11",
+"l": "Seraphim Station",
+"p": 1523,
+"s": "Stanton",
+"t": "Armor - Seraphim"
+},
+{
 "d": "2026-12-04",
 "l": "Terra Gateway",
 "p": 1523,
 "s": "Stanton",
 "t": "Armor - Terra Gateway (Stanton)"
-},
-{
-"d": "2026-11-22",
-"l": "Seraphim Station",
-"p": 1523,
-"s": "Stanton",
-"t": "Armor - Seraphim"
 },
 {
 "d": "2026-11-18",
@@ -111638,7 +111638,7 @@
 ]
 },
 "944a73bb-974c-4e4c-ab0f-6f9cd062c5a5": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Radar S3 (Idris)",
 "shops": []
 },
@@ -111789,7 +111789,7 @@
 ]
 },
 "94b56098-d5c0-4796-a502-790cbccf34c6": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Zephyr",
 "shops": [
 {
@@ -112967,7 +112967,7 @@
 ]
 },
 "94e97499-375e-4c63-a2ea-c605a4d3f461": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Agure",
 "shops": [
 {
@@ -113060,7 +113060,7 @@
 ]
 },
 "9568282c-af1c-4b74-a6ed-e1b638c9f67b": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Vanguard Clawed Steel Livery",
 "shops": []
 },
@@ -113216,7 +113216,7 @@
 "shops": []
 },
 "95a78bfa-b2f0-430a-85ff-7ac35c3c93c9": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Balor HCH Helmet Imperial",
 "shops": [
 {
@@ -113283,7 +113283,7 @@
 "shops": []
 },
 "95c672b4-b598-40b3-a009-c7db703ae332": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Vulture Abomination Livery",
 "shops": []
 },
@@ -113652,29 +113652,29 @@
 "shops": []
 },
 "963a2e3b-7a40-4678-83a9-3638a72e177a": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "CBH-3 Helmet Seagreen",
 "shops": [
 {
-"d": "2026-11-30",
+"d": "2026-12-11",
 "l": "Seraphim Station",
 "p": 1626,
 "s": "Stanton",
-"t": "Armor - Seraphim"
+"t": "FPS Armor Seraphim"
 },
 {
 "d": "2026-11-18",
 "l": "MIC-L4 Red Crossroads Station",
 "p": 1626,
 "s": "Stanton",
-"t": "Armor - MIC-L4"
+"t": "FPS Armor MIC-L4"
 },
 {
 "d": "2026-09-16",
 "l": "Port Tressler",
 "p": 1626,
 "s": "Stanton",
-"t": "Armor - Port Tressler"
+"t": "FPS Armor Tressler"
 }
 ]
 },
@@ -113969,7 +113969,7 @@
 "shops": []
 },
 "9713a915-4920-4298-8f2e-903f06d6901f": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Vulture Deck the Hull Livery",
 "shops": []
 },
@@ -114233,7 +114233,7 @@
 "shops": []
 },
 "972a37f2-e4b2-4ae2-8e56-e2d43692eb0e": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Valkyrie Light Grey Livery",
 "shops": [
 {
@@ -114605,7 +114605,7 @@
 "shops": []
 },
 "9793a9fd-a521-48be-92fe-86da036b8e2a": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Capsulo",
 "shops": [
 {
@@ -114618,7 +114618,7 @@
 ]
 },
 "979be032-a7e7-472c-9322-dbde7537ac25": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Prism \"Irradiated\" Laser Shotgun",
 "shops": []
 },
@@ -114882,22 +114882,22 @@
 ]
 },
 "97ea41f0-52d1-4360-b466-9340efd9c394": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "TrueDef-Pro Core Aqua/Black",
 "shops": [
+{
+"d": "2026-12-11",
+"l": "Seraphim Station",
+"p": 2324,
+"s": "Stanton",
+"t": "FPS Armor Seraphim"
+},
 {
 "d": "2026-11-30",
 "l": "CRU-L4 Shallow Fields Station",
 "p": 2324,
 "s": "Stanton",
 "t": "FPS Armor CRU-L4"
-},
-{
-"d": "2026-11-30",
-"l": "Seraphim Station",
-"p": 2324,
-"s": "Stanton",
-"t": "FPS Armor Seraphim"
 },
 {
 "d": "2026-11-30",
@@ -115828,7 +115828,7 @@
 "shops": []
 },
 "985c8040-1405-45ca-85e8-cbc3a2d26827": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Balor HCH Helmet Purple",
 "shops": [
 {
@@ -116220,7 +116220,7 @@
 ]
 },
 "98efd8ff-b0ba-48cf-bb48-3ff4e1bd3b3f": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Parallax \"Shock Trooper\" Energy Assault Rifle",
 "shops": []
 },
@@ -116235,7 +116235,7 @@
 "shops": []
 },
 "99026e33-0597-4ba1-acf1-493f2ae3d8de": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Citadel Arms (Modified)",
 "shops": []
 },
@@ -117153,7 +117153,7 @@
 "shops": []
 },
 "9963a40c-cc78-4121-b0f5-d7fd204be497": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Morozov-SH Legs (Modified)",
 "shops": []
 },
@@ -117191,11 +117191,11 @@
 ]
 },
 "999a3b12-ee02-49bc-9f78-d944fa9dbdc8": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "TrueDef-Pro Core Black/White/Violet",
 "shops": [
 {
-"d": "2026-11-30",
+"d": "2026-12-11",
 "l": "Seraphim Station",
 "p": 2324,
 "s": "Stanton",
@@ -117425,7 +117425,7 @@
 ]
 },
 "9a26bc89-a35b-4317-adfd-ec4a285d7e72": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "A23 Flight Helmet Woodland",
 "shops": [
 {
@@ -117471,7 +117471,7 @@
 "t": "Armor - Nyx Gateway (Stanton)"
 },
 {
-"d": "2026-11-30",
+"d": "2026-12-11",
 "l": "Seraphim Station",
 "p": 1293,
 "s": "Stanton",
@@ -117774,7 +117774,7 @@
 "shops": []
 },
 "9a87b121-6acb-40c8-a40e-303e2f4d2fe4": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Antium Helmet Maroon",
 "shops": []
 },
@@ -118206,7 +118206,7 @@
 "shops": []
 },
 "9b653d3a-0a02-4a80-8a2f-b0e620cd8900": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "CBH-3 Helmet Dark Red",
 "shops": [
 {
@@ -118357,7 +118357,7 @@
 "shops": []
 },
 "9bf5b169-b3cb-4c34-bbad-6faf1bfc2e29": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "7CA 'Nargun'",
 "shops": [
 {
@@ -118547,7 +118547,7 @@
 "shops": []
 },
 "9c28f894-4079-4ed0-8f5f-40741c47d138": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "G-2 Helmet Tan",
 "shops": [
 {
@@ -118731,7 +118731,7 @@
 "shops": []
 },
 "9c86b8cf-28de-49fc-aded-5b1a5bff2d42": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "FSK-8 Combat Knife",
 "shops": []
 },
@@ -118899,7 +118899,7 @@
 ]
 },
 "9d2f06d6-44c7-49d9-a4d6-ee74bfcd299f": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Monolith Helmet Shadowflux",
 "shops": []
 },
@@ -119812,7 +119812,7 @@
 ]
 },
 "9dede6cd-110d-45a9-aeeb-7dffe89883a9": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "CBH-3 Helmet Red",
 "shops": [
 {
@@ -119823,7 +119823,7 @@
 "t": "Armor - Everus Harbor"
 },
 {
-"d": "2026-11-30",
+"d": "2026-12-11",
 "l": "Seraphim Station",
 "p": 1626,
 "s": "Stanton",
@@ -120347,7 +120347,7 @@
 ]
 },
 "9f14eb92-c6fb-4b79-92ab-306a0a309503": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "PAB-1 Core Imperial",
 "shops": [
 {
@@ -120766,7 +120766,7 @@
 "shops": []
 },
 "a0916eed-a3b0-4e6f-9c32-f1b95fb6bbfb": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "G-2 Helmet Yellow",
 "shops": [
 {
@@ -121270,7 +121270,7 @@
 "shops": []
 },
 "a134062c-f767-4872-bef5-56d171db3665": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Zeus Mk II Firmament Livery",
 "shops": []
 },
@@ -121290,7 +121290,7 @@
 "shops": []
 },
 "a144a4b6-ad84-489c-8607-313b614350d7": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Valkyrie Sage Livery",
 "shops": [
 {
@@ -121310,7 +121310,7 @@
 ]
 },
 "a147bd26-7e93-410f-95f4-166da8d79a9c": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Tailwind Flight Suit Raider Camo",
 "shops": []
 },
@@ -121368,7 +121368,7 @@
 "shops": []
 },
 "a173cc6f-4c6d-4f31-8ce7-67b9b6a0fe37": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Overlord Helmet Supernova",
 "shops": []
 },
@@ -121759,7 +121759,7 @@
 "shops": []
 },
 "a212bfbf-a0d3-439e-86c9-c97078bd0720": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Fidele",
 "shops": [
 {
@@ -121839,7 +121839,7 @@
 ]
 },
 "a297ea4e-6b1e-4192-bf97-b8dc18408949": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "STV Cobalt Grey Livery",
 "shops": []
 },
@@ -121854,7 +121854,7 @@
 "shops": []
 },
 "a2b14491-b76e-4cb2-bab2-7a0bed66481f": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Parallax \"Crusader\" Energy Assault Rifle",
 "shops": []
 },
@@ -122073,7 +122073,7 @@
 "shops": []
 },
 "a2d90b2a-7f1a-4ab9-9b02-f7f1c88be2cf": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "X1 Shadow Livery",
 "shops": []
 },
@@ -122776,7 +122776,7 @@
 "shops": []
 },
 "a4297f14-1746-4050-b93d-50fd87eb5819": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Talon Luminary Livery",
 "shops": []
 },
@@ -122794,7 +122794,7 @@
 ]
 },
 "a4412aa5-2593-4139-b2d8-88b6bd05df07": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "FullSpec-Go",
 "shops": [
 {
@@ -123197,7 +123197,7 @@
 "shops": []
 },
 "a501cbcc-781c-4fbf-bb66-73a3f8b18522": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "ORC-mkX Helmet Twilight",
 "shops": [
 {
@@ -123229,7 +123229,7 @@
 "t": "Armor - Nyx Gateway (Stanton)"
 },
 {
-"d": "2026-11-22",
+"d": "2026-12-11",
 "l": "Seraphim Station",
 "p": 2869,
 "s": "Stanton",
@@ -124488,7 +124488,7 @@
 "shops": []
 },
 "a6b254ad-61b9-4893-b4ea-33dba18a1976": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "UTV Keystone Livery",
 "shops": []
 },
@@ -124906,11 +124906,11 @@
 "shops": []
 },
 "a798e7ef-f394-4e10-8432-0c4145627238": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Morozov-SH Helmet Terracotta",
 "shops": [
 {
-"d": "2026-11-22",
+"d": "2026-12-11",
 "l": "Seraphim Station",
 "p": 7939,
 "s": "Stanton",
@@ -125192,7 +125192,7 @@
 ]
 },
 "a7e0b9c6-dabe-4052-bc51-241c057a9427": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "TrueDef-Pro Core Black/Silver/Green",
 "shops": [
 {
@@ -125485,7 +125485,7 @@
 ]
 },
 "a834a5db-1ff6-46e5-a336-39c06ad32e25": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Balor HCH Helmet Violet",
 "shops": [
 {
@@ -125556,7 +125556,7 @@
 ]
 },
 "a84e7c2d-ced5-4ea0-bbb4-0acf81b0d096": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Wolf Iceflash Livery",
 "shops": []
 },
@@ -125747,7 +125747,7 @@
 ]
 },
 "a8be87b7-182c-4429-b19c-4809f3e3a74e": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "G-2 Helmet Seagreen",
 "shops": [
 {
@@ -125758,7 +125758,7 @@
 "t": "Armor - Everus Harbor"
 },
 {
-"d": "2026-11-30",
+"d": "2026-12-11",
 "l": "Seraphim Station",
 "p": 3254,
 "s": "Stanton",
@@ -126431,7 +126431,7 @@
 ]
 },
 "a9780953-9488-4644-9b56-61464e9dd6b9": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Yeng’tu Repeater",
 "shops": []
 },
@@ -127039,7 +127039,7 @@
 ]
 },
 "a9d685fe-785d-4de7-985b-0a5073bc78b7": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "TrueDef-Pro Legs Black/Silver (v1)",
 "shops": []
 },
@@ -128544,7 +128544,7 @@
 "shops": []
 },
 "aaaccbc3-aa86-4107-a249-152bb1313e32": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "ADP Core White",
 "shops": [
 {
@@ -128555,7 +128555,7 @@
 "t": "Armor - Everus Harbor"
 },
 {
-"d": "2026-11-30",
+"d": "2026-12-11",
 "l": "Seraphim Station",
 "p": 5693,
 "s": "Stanton",
@@ -128586,7 +128586,7 @@
 "shops": []
 },
 "aadb0b21-366b-41e5-94ad-3727235c2b36": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Balor HCH Helmet Dark Red",
 "shops": [
 {
@@ -128629,7 +128629,7 @@
 "shops": []
 },
 "aae90c25-7b6a-44ca-a586-d7ea60324d78": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Ursa Respite Livery",
 "shops": []
 },
@@ -128932,7 +128932,7 @@
 "shops": []
 },
 "ab93ef85-493c-4fb7-a9ff-bfc790f46ae3": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Quartz \"Hunter Camo\" Energy SMG",
 "shops": []
 },
@@ -129171,7 +129171,7 @@
 "shops": []
 },
 "ac3cc8f1-c96f-4f1a-aedc-500f97a8c29a": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Zeus Citizens for Prosperity Garnet Livery",
 "shops": []
 },
@@ -129305,7 +129305,7 @@
 ]
 },
 "aca07eeb-b79e-4707-9215-c56a9a588021": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Vulture Heartthrob Livery",
 "shops": []
 },
@@ -129857,7 +129857,7 @@
 ]
 },
 "ad311d60-9923-4d97-b336-1f325153f73b": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Syulen Purple Haze Livery",
 "shops": []
 },
@@ -129872,7 +129872,7 @@
 "shops": []
 },
 "ad48b8cb-b0a1-41c9-b72b-70d8f865903d": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "UTV Reckoner Livery",
 "shops": []
 },
@@ -129882,7 +129882,7 @@
 "shops": []
 },
 "ad4f59d3-1fca-470a-bece-a14484e9ff61": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "V60-26",
 "shops": [
 {
@@ -130061,7 +130061,7 @@
 ]
 },
 "ad6617d1-ccbf-45e4-9ac3-8bd0bc6b8ff5": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "BroadSpec-Go",
 "shops": [
 {
@@ -130506,7 +130506,7 @@
 ]
 },
 "adc38a8e-1972-4632-97ec-c9eb067490f1": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Zeus Mk II Solstice Livery",
 "shops": []
 },
@@ -130556,7 +130556,7 @@
 ]
 },
 "ae0a922e-7cd6-4bd2-9da0-23c0f575a3af": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "IonSurge Pro",
 "shops": [
 {
@@ -130760,7 +130760,7 @@
 "shops": []
 },
 "ae38dde9-256e-4431-8dc7-a6f2ca1e26b5": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Pink QuikFlare",
 "shops": []
 },
@@ -130792,7 +130792,7 @@
 ]
 },
 "ae505920-b4f2-4a3e-b1fd-ec46fa35ac51": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Observer-Max",
 "shops": [
 {
@@ -130853,7 +130853,7 @@
 "shops": []
 },
 "ae9081fd-58c2-4346-a71e-bb834d00df89": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Quartz \"New Dawn\" Energy SMG",
 "shops": []
 },
@@ -130883,7 +130883,7 @@
 "shops": []
 },
 "aebbc33c-5a32-43c7-8646-f3373466c68f": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "HAVEN",
 "shops": [
 {
@@ -130943,18 +130943,18 @@
 "t": "Platinum Bay - Stanton Gateway (Nyx)"
 },
 {
+"d": "2026-12-10",
+"l": "Nyx Gateway",
+"p": 30000,
+"s": "Pyro",
+"t": "Platinum Bay - Nyx Gateway (Pyro)"
+},
+{
 "d": "2026-09-06",
 "l": "Stanton Gateway",
 "p": 30000,
 "s": "Pyro",
 "t": "Platinum Bay - Stanton Gateway (Pyro)"
-},
-{
-"d": "2026-09-05",
-"l": "Nyx Gateway",
-"p": 30000,
-"s": "Pyro",
-"t": "Platinum Bay - Nyx Gateway (Pyro)"
 }
 ]
 },
@@ -130997,7 +130997,7 @@
 "shops": []
 },
 "af446ac1-0502-4b18-b7be-850fb8ea8cd1": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Quartz \"Piconalia\" Energy SMG",
 "shops": []
 },
@@ -131109,7 +131109,7 @@
 "shops": []
 },
 "af55f514-d7fd-49fd-89c8-6aee01f25859": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Fresnel Energy LMG",
 "shops": []
 },
@@ -131144,7 +131144,7 @@
 "shops": []
 },
 "af9650d0-2688-4118-992f-224d511c005b": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "TrueDef-Pro Legs Yellow/Grey",
 "shops": [
 {
@@ -131300,7 +131300,7 @@
 ]
 },
 "afea861e-01c3-433a-8f7a-56b655b05ffc": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Zeus Crusader Livery",
 "shops": []
 },
@@ -131310,7 +131310,7 @@
 "shops": []
 },
 "aff1d3cf-2e01-48a1-8ce3-47fbdbeceb16": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Cirrus",
 "shops": [
 {
@@ -132636,7 +132636,7 @@
 "shops": []
 },
 "b144a16c-bba4-427e-9f78-bd379f9509f8": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Parallax Energy Assault Rifle",
 "shops": []
 },
@@ -132835,7 +132835,7 @@
 ]
 },
 "b14fb966-10f0-4207-8a41-2317798deccc": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "CoverAll",
 "shops": []
 },
@@ -133151,7 +133151,7 @@
 "shops": []
 },
 "b1662474-624e-453d-93fa-64638bcf9317": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Zenith \"Landslide\" Laser Sniper Rifle",
 "shops": []
 },
@@ -133194,7 +133194,7 @@
 "shops": []
 },
 "b1a26026-5993-4b16-bf17-8bd9070853cb": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Quartz \"Black Op\" Energy SMG",
 "shops": []
 },
@@ -134002,7 +134002,7 @@
 "shops": []
 },
 "b3417970-c0e5-48fa-b568-4d070da3995d": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "CBH-3 Helmet White",
 "shops": [
 {
@@ -134013,18 +134013,18 @@
 "t": "Armor - Pyro Gateway (Stanton)"
 },
 {
+"d": "2026-12-11",
+"l": "Seraphim Station",
+"p": 1626,
+"s": "Stanton",
+"t": "Armor - Seraphim"
+},
+{
 "d": "2026-12-04",
 "l": "Terra Gateway",
 "p": 1626,
 "s": "Stanton",
 "t": "Armor - Terra Gateway (Stanton)"
-},
-{
-"d": "2026-11-30",
-"l": "Seraphim Station",
-"p": 1626,
-"s": "Stanton",
-"t": "Armor - Seraphim"
 },
 {
 "d": "2026-11-18",
@@ -134102,7 +134102,7 @@
 ]
 },
 "b368883e-722d-4f11-a139-681612067aeb": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "VCK-1 \"Carver\" Blade",
 "shops": []
 },
@@ -134179,7 +134179,7 @@
 ]
 },
 "b3755c3d-08cc-4b7d-b13b-5b331efa1671": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Quartz \"ArcCorp\" Energy SMG",
 "shops": []
 },
@@ -134225,7 +134225,7 @@
 "shops": []
 },
 "b3b162b0-e1ac-433c-961b-9494790344d4": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Devoue",
 "shops": [
 {
@@ -139151,22 +139151,22 @@
 "shops": []
 },
 "b69eaf10-1f7c-4444-96d3-9a11acfeac5a": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "TrueDef-Pro Core Yellow/Black",
 "shops": [
+{
+"d": "2026-12-11",
+"l": "Seraphim Station",
+"p": 2324,
+"s": "Stanton",
+"t": "FPS Armor Seraphim"
+},
 {
 "d": "2026-11-30",
 "l": "CRU-L4 Shallow Fields Station",
 "p": 2324,
 "s": "Stanton",
 "t": "FPS Armor CRU-L4"
-},
-{
-"d": "2026-11-30",
-"l": "Seraphim Station",
-"p": 2324,
-"s": "Stanton",
-"t": "FPS Armor Seraphim"
 },
 {
 "d": "2026-11-30",
@@ -139204,7 +139204,7 @@
 "shops": []
 },
 "b6ad06f5-4e7d-4d16-9d8e-45a4bebe84fc": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Wolf Antilles Livery",
 "shops": []
 },
@@ -139224,7 +139224,7 @@
 "shops": []
 },
 "b6dd5e0a-202c-4385-88f7-284583cd6528": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Parallax \"GCD-Army\" Rifle",
 "shops": []
 },
@@ -140286,7 +140286,7 @@
 ]
 },
 "b792f73f-d0c7-4651-b546-3127835aa1e5": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Vanduul Decoy Launcher",
 "shops": []
 },
@@ -141247,7 +141247,7 @@
 ]
 },
 "b82a3996-9e29-4839-8177-00a44ee57710": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Stor*All 8 SCU Self-Storage Container",
 "shops": []
 },
@@ -141625,7 +141625,7 @@
 ]
 },
 "b8e3170d-d108-4511-bf32-136935743e1f": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "TrueDef-Pro Core Grey/Green",
 "shops": [
 {
@@ -141865,7 +141865,7 @@
 "shops": []
 },
 "b9778ac5-26bf-4876-ae49-deabf83ab9ff": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "STV Blue Carbon Livery",
 "shops": []
 },
@@ -141994,7 +141994,7 @@
 "shops": []
 },
 "b9fab048-54ca-4a3a-8658-b2320dd1de30": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Wolf Frost Camo Livery",
 "shops": []
 },
@@ -142580,7 +142580,7 @@
 "shops": []
 },
 "bad0bae6-013e-4528-9088-58f62ff57645": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Palatino Arms Raider Camo",
 "shops": []
 },
@@ -142707,7 +142707,7 @@
 "shops": []
 },
 "bb665a28-e501-411c-b806-8dcc5edd08fb": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Zeus Best in Show 2955 Livery",
 "shops": []
 },
@@ -142717,7 +142717,7 @@
 "shops": []
 },
 "bb7c704d-b9e0-4748-ab18-3ceb602a1788": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "CBH-3 Helmet Dark Green",
 "shops": [
 {
@@ -142875,7 +142875,7 @@
 "shops": []
 },
 "bbc4d982-f0ea-45f8-888d-a38111787a2c": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "TrueDef-Pro Legs Grey/Green",
 "shops": [
 {
@@ -143240,12 +143240,12 @@
 "shops": []
 },
 "bc328b41-ebc6-4d85-aba1-9e04cb752fa7": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Prism \"Firesteel\" Laser Shotgun",
 "shops": []
 },
 "bc38563b-284d-4437-8095-9088073236ad": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Zeus Mk II Sunswept Livery",
 "shops": []
 },
@@ -144325,7 +144325,7 @@
 "shops": []
 },
 "bd38baac-4671-4e84-afb5-6b79f62dfaec": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Tige",
 "shops": [
 {
@@ -144574,7 +144574,7 @@
 "shops": []
 },
 "bd9a0eba-9da9-46a6-a100-318e9f8c1da2": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Balor HCH Helmet Olive",
 "shops": [
 {
@@ -144601,7 +144601,7 @@
 ]
 },
 "bda1a03c-589e-4b09-a621-5a46feb3851a": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "G-2 Helmet Blue",
 "shops": [
 {
@@ -144838,7 +144838,7 @@
 ]
 },
 "be1cbd86-b611-46a8-b055-217484c95e59": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "ORC-mkX Arms (Modified)",
 "shops": []
 },
@@ -144871,7 +144871,7 @@
 ]
 },
 "be40eecd-427b-485c-8010-83ef35e52386": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "G-2 Helmet Dark Green",
 "shops": [
 {
@@ -145344,7 +145344,7 @@
 ]
 },
 "bec88ea5-1dc1-4c87-836c-e9b9026369be": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "SolarFlare",
 "shops": [
 {
@@ -145397,18 +145397,18 @@
 "t": "Platinum Bay - Stanton Gateway (Nyx)"
 },
 {
+"d": "2026-12-10",
+"l": "Nyx Gateway",
+"p": 121000,
+"s": "Pyro",
+"t": "Platinum Bay - Nyx Gateway (Pyro)"
+},
+{
 "d": "2026-09-06",
 "l": "Stanton Gateway",
 "p": 121000,
 "s": "Pyro",
 "t": "Platinum Bay - Stanton Gateway (Pyro)"
-},
-{
-"d": "2026-09-05",
-"l": "Nyx Gateway",
-"p": 121000,
-"s": "Pyro",
-"t": "Platinum Bay - Nyx Gateway (Pyro)"
 }
 ]
 },
@@ -145603,7 +145603,7 @@
 ]
 },
 "bf262b5e-71dc-4376-8afb-48eafe885d6d": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Quartz Energy SMG",
 "shops": []
 },
@@ -145654,7 +145654,7 @@
 ]
 },
 "bf787055-6969-4215-a507-2a3b1dc00eac": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Observer",
 "shops": [
 {
@@ -145667,7 +145667,7 @@
 ]
 },
 "bf7b7917-961c-42df-b8a0-cde68286250b": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Antium Legs Maroon",
 "shops": []
 },
@@ -145940,7 +145940,7 @@
 ]
 },
 "bfa300f0-cd7c-4ba4-b786-b3da26932622": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "FocalWave-20 (2x Holographic)",
 "shops": []
 },
@@ -146049,7 +146049,7 @@
 "shops": []
 },
 "bfe3e855-20f2-4712-b949-26904f03b16d": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "ORC-mkX Helmet Desert",
 "shops": [
 {
@@ -146187,7 +146187,7 @@
 ]
 },
 "c00521d8-7551-4c26-889f-30bf09d9a821": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Epier",
 "shops": [
 {
@@ -146562,7 +146562,7 @@
 "shops": []
 },
 "c0cf2b46-a1d9-4f8c-8ff4-1c8550dbe7e4": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Voir",
 "shops": [
 {
@@ -146575,7 +146575,7 @@
 ]
 },
 "c0d24124-2f68-4799-a2d8-00e72ef148f3": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "ADP Core Hurston Edition",
 "shops": []
 },
@@ -148410,7 +148410,7 @@
 ]
 },
 "c200f971-9e42-4f95-bdfb-498b493d13f2": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Morozov-SH Core (Modified)",
 "shops": []
 },
@@ -148462,7 +148462,7 @@
 ]
 },
 "c245b408-006d-4b3a-8dc9-0dc5b26b672a": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "SparkJet",
 "shops": [
 {
@@ -148732,7 +148732,7 @@
 "shops": []
 },
 "c2ee37cb-4267-4075-9f50-104c4781e7c6": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Socoria",
 "shops": [
 {
@@ -149027,7 +149027,7 @@
 ]
 },
 "c384575f-a3f8-4a1d-84a4-1fe467093004": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Parallax \"Fun Military Skull\" Energy Assault Rifle",
 "shops": []
 },
@@ -149487,12 +149487,12 @@
 "shops": []
 },
 "c3e7a9e5-9782-4fdb-849f-86f8eb40e1a0": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Wolf Heatsink Livery",
 "shops": []
 },
 "c3f4df2e-b978-47e9-b56c-7a27773d733b": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Storm GCD-Army Livery",
 "shops": []
 },
@@ -150340,7 +150340,7 @@
 "shops": []
 },
 "c43bd2f8-3c3f-4d65-a60b-d47decd619bc": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "CBH-3 Helmet Violet",
 "shops": [
 {
@@ -150348,14 +150348,14 @@
 "l": "Everus Harbor",
 "p": 1545,
 "s": "Stanton",
-"t": "FPS Armor Everus"
+"t": "Armor - Everus Harbor"
 },
 {
 "d": "2026-11-15",
 "l": "Area18",
 "p": 1626,
 "s": "Stanton",
-"t": "Cubby Area 18"
+"t": "Cubby Blast - Area 18"
 }
 ]
 },
@@ -150480,7 +150480,7 @@
 ]
 },
 "c49c3aab-3499-4029-94d8-d305e542939a": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Stor*All 1/8 SCU Storage Box",
 "shops": [
 {
@@ -150547,7 +150547,7 @@
 "t": "Dumper's Depot - Area 18"
 },
 {
-"d": "2026-11-22",
+"d": "2026-12-11",
 "l": "Seraphim Station",
 "p": 1250,
 "s": "Stanton",
@@ -150603,6 +150603,13 @@
 "t": "Cargo Services - Stanton Gateway (Nyx)"
 },
 {
+"d": "2026-12-10",
+"l": "Nyx Gateway",
+"p": 1237,
+"s": "Pyro",
+"t": "Cargo Services - Nyx Gateway (Pyro)"
+},
+{
 "d": "2026-10-13",
 "l": "Orbituary",
 "p": 1237,
@@ -150615,13 +150622,6 @@
 "p": 1237,
 "s": "Pyro",
 "t": "Cargo Center Supplies - Stanton Gateway (Pyro)"
-},
-{
-"d": "2026-09-06",
-"l": "Nyx Gateway",
-"p": 1237,
-"s": "Pyro",
-"t": "Cargo Services - Nyx Gateway (Pyro)"
 },
 {
 "d": "2026-09-03",
@@ -150806,12 +150806,12 @@
 "shops": []
 },
 "c51a2f70-145d-4a28-83f3-c9262dc963f7": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Zeus MK II Solar Livery",
 "shops": []
 },
 "c51d801c-a4f2-4f3d-b5c3-77ddcc6167dd": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "PAB-1 Core Blue",
 "shops": [
 {
@@ -151170,7 +151170,7 @@
 ]
 },
 "c57281a9-b879-47f5-b7b5-16929d79ee5d": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Parallax \"Fun Kopion Skull\" Energy Assault Rifle",
 "shops": []
 },
@@ -151313,7 +151313,7 @@
 "shops": []
 },
 "c5dbb105-ac5c-42b1-b8d4-22b6099ac5cf": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "PAB-1 Core Purple",
 "shops": [
 {
@@ -151597,7 +151597,7 @@
 "shops": []
 },
 "c6708253-bef5-480b-ad18-90a25c8f5f08": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Syulen Chui'a Livery",
 "shops": []
 },
@@ -151702,11 +151702,11 @@
 ]
 },
 "c6afc69d-44d0-4ce9-990f-9fb22b58ec7f": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Morozov-SH Core Terracotta",
 "shops": [
 {
-"d": "2026-11-22",
+"d": "2026-12-11",
 "l": "Seraphim Station",
 "p": 9572,
 "s": "Stanton",
@@ -152822,7 +152822,7 @@
 "shops": []
 },
 "c802e513-66a1-462f-bfef-a4faa1ab5f1a": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "BroadSpec",
 "shops": []
 },
@@ -153339,7 +153339,7 @@
 "shops": []
 },
 "c8b42a1b-2000-4d7e-8888-208480c739b6": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "SecureShield",
 "shops": []
 },
@@ -153362,7 +153362,7 @@
 "shops": []
 },
 "c8c2e14b-5263-44f4-add3-bf70055976a3": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "S-38 \"SecondWind\" Pistol",
 "shops": []
 },
@@ -153486,7 +153486,7 @@
 "shops": []
 },
 "c91b0d85-f839-4450-95a4-f98c00ea5e37": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "SNSR7",
 "shops": [
 {
@@ -154262,7 +154262,7 @@
 "shops": []
 },
 "ca19298f-a111-46ed-bc88-870148c6d2b7": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Prism \"Deep Sea\" Laser Shotgun",
 "shops": []
 },
@@ -154373,7 +154373,7 @@
 ]
 },
 "ca3c32d9-9575-482a-914d-17f5200de89b": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Defiance Helmet Tactical",
 "shops": []
 },
@@ -154480,7 +154480,7 @@
 ]
 },
 "ca6ecaf1-c4ef-4324-8584-9d16e54f9d71": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "G-2 Helmet Red",
 "shops": [
 {
@@ -154491,18 +154491,18 @@
 "t": "Armor - Pyro Gateway (Stanton)"
 },
 {
+"d": "2026-12-11",
+"l": "Seraphim Station",
+"p": 3247,
+"s": "Stanton",
+"t": "Armor - Seraphim"
+},
+{
 "d": "2026-12-04",
 "l": "Terra Gateway",
 "p": 3247,
 "s": "Stanton",
 "t": "Armor - Terra Gateway (Stanton)"
-},
-{
-"d": "2026-11-30",
-"l": "Seraphim Station",
-"p": 3247,
-"s": "Stanton",
-"t": "Armor - Seraphim"
 },
 {
 "d": "2026-11-18",
@@ -154554,7 +154554,7 @@
 "shops": []
 },
 "caa2922b-8512-4430-9980-6238747acaab": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Antium Arms Jet",
 "shops": []
 },
@@ -154769,7 +154769,7 @@
 "shops": []
 },
 "cb3c6f8d-a856-4c65-86c0-7fa9271a5cfa": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Zeus Mk II Obsidian Livery",
 "shops": []
 },
@@ -154789,7 +154789,7 @@
 "shops": []
 },
 "cb57dee1-c2f2-4328-bd7f-8ff1c8481008": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Novian Crossbow",
 "shops": []
 },
@@ -154821,7 +154821,7 @@
 ]
 },
 "cb5bca92-7d32-40db-8f11-1fe9fdae9f6f": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Zeus Mk II Frontier Livery",
 "shops": []
 },
@@ -154901,7 +154901,7 @@
 "shops": []
 },
 "cbccd69b-b3af-40a4-b71e-4d85a36923d4": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Morozov-SH Helmet Thule",
 "shops": [
 {
@@ -154909,21 +154909,21 @@
 "l": "Everus Harbor",
 "p": 7555,
 "s": "Stanton",
-"t": "Armor - Everus Harbor"
+"t": "FPS Armor Everus"
 },
 {
 "d": "2026-11-18",
 "l": "New Babbage",
 "p": 7952,
 "s": "Stanton",
-"t": "Shubin Interstellar - Commons - New Babbage"
+"t": "Shubin New Babbage"
 },
 {
 "d": "2026-09-16",
 "l": "Port Tressler",
 "p": 7952,
 "s": "Stanton",
-"t": "Armor - Port Tressler"
+"t": "FPS Armor Tressler"
 }
 ]
 },
@@ -154985,11 +154985,11 @@
 "shops": []
 },
 "cc01c925-9323-4150-aa7b-0538511b499b": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Argus Helmet Black/White/Violet",
 "shops": [
 {
-"d": "2026-11-30",
+"d": "2026-12-11",
 "l": "Seraphim Station",
 "p": 1472,
 "s": "Stanton",
@@ -155503,7 +155503,7 @@
 ]
 },
 "cd1ed528-ce0f-4aaa-8ae3-370c48f97d9f": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "BLOC",
 "shops": [
 {
@@ -155604,7 +155604,7 @@
 ]
 },
 "cd3e2da2-98cc-48a3-9f75-9bc0ea075858": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Antium Core Moss Camo",
 "shops": []
 },
@@ -155622,7 +155622,7 @@
 ]
 },
 "cd4f7742-6ce7-4879-9c91-051ab292ba4c": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Prism \"microTech\" Laser Shotgun",
 "shops": []
 },
@@ -156881,7 +156881,7 @@
 "shops": []
 },
 "ced4ab55-c8d0-42d9-86d9-71f97eb38872": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Stor*All 4 SCU Self-Storage Container",
 "shops": [
 {
@@ -156899,7 +156899,7 @@
 "t": "Cargo Center Supplies - Everus Harbor"
 },
 {
-"d": "2026-11-22",
+"d": "2026-12-11",
 "l": "Seraphim Station",
 "p": 8500,
 "s": "Stanton",
@@ -156955,6 +156955,13 @@
 "t": "Cargo Services - Stanton Gateway (Nyx)"
 },
 {
+"d": "2026-12-10",
+"l": "Nyx Gateway",
+"p": 8500,
+"s": "Pyro",
+"t": "Cargo Services - Nyx Gateway (Pyro)"
+},
+{
 "d": "2026-10-13",
 "l": "Orbituary",
 "p": 8500,
@@ -156967,13 +156974,6 @@
 "p": 8500,
 "s": "Pyro",
 "t": "Cargo Center Supplies - Stanton Gateway (Pyro)"
-},
-{
-"d": "2026-09-06",
-"l": "Nyx Gateway",
-"p": 8500,
-"s": "Pyro",
-"t": "Cargo Services - Nyx Gateway (Pyro)"
 },
 {
 "d": "2026-09-03",
@@ -158666,7 +158666,7 @@
 ]
 },
 "cfe4539d-2066-4317-8d52-cba38ac3767e": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Celestial",
 "shops": [
 {
@@ -158693,7 +158693,7 @@
 ]
 },
 "cfeabbfd-7a4b-4bdf-a24d-7cb752be03d8": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Defiance Core Scorched",
 "shops": []
 },
@@ -159143,7 +159143,7 @@
 ]
 },
 "d048771d-6001-4176-9b48-2788927f5d30": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "SNS-R6x",
 "shops": [
 {
@@ -159166,7 +159166,7 @@
 "shops": []
 },
 "d055fbff-ec64-4a81-8d0b-c6ffcbd2b83e": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Surveyor-Max",
 "shops": [
 {
@@ -159512,11 +159512,11 @@
 ]
 },
 "d16a5ad4-b30c-4abf-bd6d-be888658830a": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "TrueDef-Pro Core Black/Grey/Red",
 "shops": [
 {
-"d": "2026-11-30",
+"d": "2026-12-11",
 "l": "Seraphim Station",
 "p": 2324,
 "s": "Stanton",
@@ -159773,7 +159773,7 @@
 "shops": []
 },
 "d18fdc66-e468-409f-8349-9fc547c60158": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Quartz \"GCD-Army\" SMG",
 "shops": []
 },
@@ -159985,7 +159985,7 @@
 "shops": []
 },
 "d1b9fbc4-797b-4777-a9da-f2e58c095922": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Torrent",
 "shops": [
 {
@@ -160005,7 +160005,7 @@
 ]
 },
 "d1be54f2-e270-4aa1-8b14-9560711a39ae": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "ADP Core Red",
 "shops": [
 {
@@ -160016,18 +160016,18 @@
 "t": "Armor - Pyro Gateway (Stanton)"
 },
 {
+"d": "2026-12-11",
+"l": "Seraphim Station",
+"p": 5693,
+"s": "Stanton",
+"t": "Armor - Seraphim"
+},
+{
 "d": "2026-12-04",
 "l": "Terra Gateway",
 "p": 5693,
 "s": "Stanton",
 "t": "Armor - Terra Gateway (Stanton)"
-},
-{
-"d": "2026-11-30",
-"l": "Seraphim Station",
-"p": 5693,
-"s": "Stanton",
-"t": "Armor - Seraphim"
 },
 {
 "d": "2026-11-18",
@@ -160359,7 +160359,7 @@
 ]
 },
 "d2399780-8e0e-4557-b038-b379e5c312d5": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Ursa Oasis Livery",
 "shops": []
 },
@@ -160684,7 +160684,7 @@
 ]
 },
 "d2a646ec-e3ad-4b97-9903-0f0510dbf840": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "DustUp Core Tactical",
 "shops": [
 {
@@ -160865,7 +160865,7 @@
 "shops": []
 },
 "d2e37335-ba9d-429b-9854-b4d93e43e19b": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Cyan QuikFlarePro",
 "shops": []
 },
@@ -161091,7 +161091,7 @@
 ]
 },
 "d36feefd-7377-4188-9271-355709039a39": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Cryo-Star XL",
 "shops": [
 {
@@ -161176,7 +161176,7 @@
 "shops": []
 },
 "d395fb78-542f-4cb2-afa4-8e787ec15635": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Vigilance",
 "shops": [
 {
@@ -161294,7 +161294,7 @@
 "shops": []
 },
 "d3b9d505-5bbc-48cc-b6e3-2ca49ac4a390": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Anysta",
 "shops": [
 {
@@ -161546,7 +161546,7 @@
 "shops": []
 },
 "d45f021f-a65e-4b67-9ed7-eaa998fe7a1b": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "ORC-mkX Core Autumn",
 "shops": [
 {
@@ -161765,7 +161765,7 @@
 ]
 },
 "d48da057-c82c-468a-83c2-837579f4b43d": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Stingray Domain Camo Livery",
 "shops": []
 },
@@ -162880,7 +162880,7 @@
 "shops": []
 },
 "d6ebfa6f-082c-46a3-bb3a-3afeed9f94a3": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Prism \"Disrupt Camo\" Laser Shotgun",
 "shops": []
 },
@@ -162890,7 +162890,7 @@
 "shops": []
 },
 "d6f1b600-353d-42d7-a592-450172889f00": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Stor*All 2 SCU Self-Storage Container",
 "shops": [
 {
@@ -162920,6 +162920,20 @@
 "p": 4038,
 "s": "Stanton",
 "t": "Cargo Center Supplies - Everus Harbor"
+},
+{
+"d": "2026-12-11",
+"l": "Seraphim Station",
+"p": 4250,
+"s": "Stanton",
+"t": "Cargo Center Supplies - Seraphim"
+},
+{
+"d": "2026-12-09",
+"l": "Port Tressler",
+"p": 4250,
+"s": "Stanton",
+"t": "Platinum Bay - Port Tressler"
 },
 {
 "d": "2026-12-04",
@@ -162955,13 +162969,6 @@
 "p": 4250,
 "s": "Stanton",
 "t": "Platinum Bay - CRU-L1"
-},
-{
-"d": "2026-11-22",
-"l": "Seraphim Station",
-"p": 4250,
-"s": "Stanton",
-"t": "Cargo Center Supplies - Seraphim"
 },
 {
 "d": "2026-11-19",
@@ -163080,13 +163087,6 @@
 "l": "Port Tressler",
 "p": 4250,
 "s": "Stanton",
-"t": "Platinum Bay - Port Tressler"
-},
-{
-"d": "2026-09-16",
-"l": "Port Tressler",
-"p": 4250,
-"s": "Stanton",
 "t": "Cargo Center Supplies - Port Tressler"
 },
 {
@@ -163195,6 +163195,20 @@
 "t": "Refinery Shop - Stanton Gateway (Nyx)"
 },
 {
+"d": "2026-12-10",
+"l": "Nyx Gateway",
+"p": 4250,
+"s": "Pyro",
+"t": "Platinum Bay - Nyx Gateway (Pyro)"
+},
+{
+"d": "2026-12-10",
+"l": "Nyx Gateway",
+"p": 4250,
+"s": "Pyro",
+"t": "Cargo Services - Nyx Gateway (Pyro)"
+},
+{
 "d": "2026-10-13",
 "l": "Orbituary",
 "p": 4250,
@@ -163228,20 +163242,6 @@
 "p": 4250,
 "s": "Pyro",
 "t": "Refinery Shop - Nyx Gateway (Pyro)"
-},
-{
-"d": "2026-09-06",
-"l": "Nyx Gateway",
-"p": 4250,
-"s": "Pyro",
-"t": "Cargo Services - Nyx Gateway (Pyro)"
-},
-{
-"d": "2026-09-05",
-"l": "Nyx Gateway",
-"p": 4250,
-"s": "Pyro",
-"t": "Platinum Bay - Nyx Gateway (Pyro)"
 },
 {
 "d": "2026-09-03",
@@ -163720,7 +163720,7 @@
 ]
 },
 "d759133b-94ff-4076-a302-16bc7f41d561": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Ursa IceBreak Livery",
 "shops": []
 },
@@ -163748,7 +163748,7 @@
 ]
 },
 "d7806607-bf24-4de4-b452-d87abd8e9219": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Balor HCH Helmet Hurston Edition",
 "shops": []
 },
@@ -163836,7 +163836,7 @@
 "shops": []
 },
 "d7a7cb0a-c39c-41a9-bb8e-fbbb555b1cf8": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "TrueDef-Pro Legs Gold/Grey/Black",
 "shops": [
 {
@@ -164719,7 +164719,7 @@
 "shops": []
 },
 "d867b41f-23ad-44dc-b0ea-686d287b1f9a": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "GEO Resource Pod",
 "shops": [
 {
@@ -164749,6 +164749,20 @@
 "p": 1188,
 "s": "Stanton",
 "t": "Cargo Supplies Pyro Gateway (Stanton)"
+},
+{
+"d": "2026-12-11",
+"l": "Seraphim Station",
+"p": 1250,
+"s": "Stanton",
+"t": "Cargo Seraphim"
+},
+{
+"d": "2026-12-09",
+"l": "Port Tressler",
+"p": 1250,
+"s": "Stanton",
+"t": "Platinum Tressler"
 },
 {
 "d": "2026-12-04",
@@ -164812,13 +164826,6 @@
 "p": 1250,
 "s": "Stanton",
 "t": "Platinum CRU-L4"
-},
-{
-"d": "2026-11-30",
-"l": "Seraphim Station",
-"p": 1250,
-"s": "Stanton",
-"t": "Cargo Seraphim"
 },
 {
 "d": "2026-11-30",
@@ -164944,13 +164951,6 @@
 "l": "Port Tressler",
 "p": 1250,
 "s": "Stanton",
-"t": "Platinum Tressler"
-},
-{
-"d": "2026-09-16",
-"l": "Port Tressler",
-"p": 1250,
-"s": "Stanton",
 "t": "Cargo Tressler"
 },
 {
@@ -165045,6 +165045,34 @@
 "t": "Platinum Stanton Gateway (Nyx)"
 },
 {
+"d": "2026-12-10",
+"l": "Nyx Gateway",
+"p": 1250,
+"s": "Pyro",
+"t": "Platinum Nyx Gateway (Pyro)"
+},
+{
+"d": "2026-12-10",
+"l": "Nyx Gateway",
+"p": 1250,
+"s": "Pyro",
+"t": "Cargo Services Nyx Gateway (Pyro)"
+},
+{
+"d": "2026-12-09",
+"l": "Checkmate",
+"p": 1250,
+"s": "Pyro",
+"t": "Refinery Checkmate"
+},
+{
+"d": "2026-12-09",
+"l": "Checkmate",
+"p": 1250,
+"s": "Pyro",
+"t": "Cargo Checkmate"
+},
+{
 "d": "2026-10-13",
 "l": "Orbituary",
 "p": 1250,
@@ -165080,39 +165108,11 @@
 "t": "Refinery Nyx Gateway (Pyro)"
 },
 {
-"d": "2026-09-06",
-"l": "Nyx Gateway",
-"p": 1250,
-"s": "Pyro",
-"t": "Cargo Services Nyx Gateway (Pyro)"
-},
-{
-"d": "2026-09-05",
-"l": "Nyx Gateway",
-"p": 1250,
-"s": "Pyro",
-"t": "Platinum Nyx Gateway (Pyro)"
-},
-{
 "d": "2026-09-05",
 "l": "Jackson's Swap",
 "p": 1250,
 "s": "Pyro",
 "t": "Shop Jackson's Swap"
-},
-{
-"d": "2026-09-03",
-"l": "Checkmate",
-"p": 1250,
-"s": "Pyro",
-"t": "Refinery Checkmate"
-},
-{
-"d": "2026-09-03",
-"l": "Checkmate",
-"p": 1250,
-"s": "Pyro",
-"t": "Cargo Checkmate"
 },
 {
 "d": "2026-09-02",
@@ -165233,7 +165233,7 @@
 "shops": []
 },
 "d89b535f-8187-4840-b5f4-3230c789dfd1": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "QuadraCell",
 "shops": []
 },
@@ -165258,7 +165258,7 @@
 ]
 },
 "d8a9b395-4438-4995-a797-9d984c7fd4c0": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Prevenir",
 "shops": [
 {
@@ -165291,7 +165291,7 @@
 "shops": []
 },
 "d8c15fce-d188-4ce4-b303-196bc733b5d7": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Sheut",
 "shops": []
 },
@@ -165713,7 +165713,7 @@
 "shops": []
 },
 "d960452f-a083-40ed-8e68-2150f13ede31": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "CBH-3 Helmet Imperial",
 "shops": [
 {
@@ -166473,7 +166473,7 @@
 ]
 },
 "da14a7b1-daa4-4109-8684-54be0d13bb61": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Lumin V \"SecondWind\" SMG",
 "shops": []
 },
@@ -167316,7 +167316,7 @@
 "shops": []
 },
 "da5e04ed-dfc4-4877-98ef-8c5c1776de79": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Antium Legs Sand",
 "shops": []
 },
@@ -168115,7 +168115,7 @@
 "shops": []
 },
 "dadc9318-d0f2-48c2-aad4-f2dd0c5f7fd3": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "FoxFire",
 "shops": [
 {
@@ -168466,7 +168466,7 @@
 ]
 },
 "dbae4e2e-410d-4d60-a5a4-a484a33c61cb": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "PAB-1 Core Violet",
 "shops": [
 {
@@ -169211,7 +169211,7 @@
 "shops": []
 },
 "dc04cecd-1e9d-4e9d-b64e-8b1c5867de1c": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Antium Core Maroon",
 "shops": []
 },
@@ -169292,7 +169292,7 @@
 "shops": []
 },
 "dc56860d-0727-4c69-883c-0606f5307822": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Fawad",
 "shops": [
 {
@@ -169333,7 +169333,7 @@
 "shops": []
 },
 "dc893f37-783a-4c3f-8416-c748043fc5cd": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Defiance Core Desert",
 "shops": [
 {
@@ -169415,7 +169415,7 @@
 ]
 },
 "dc9d5f24-013f-4925-b06d-4a4102956e69": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "VCK-1 Blade",
 "shops": []
 },
@@ -169540,7 +169540,7 @@
 ]
 },
 "dcec542b-8973-4ad1-99ad-a138f4d61ca5": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Probe",
 "shops": []
 },
@@ -170279,7 +170279,7 @@
 "shops": []
 },
 "dd61e1f6-26cb-439e-b8a5-63d1c5225e9f": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "ORC-mkV Legs (Modified)",
 "shops": []
 },
@@ -170319,7 +170319,7 @@
 "shops": []
 },
 "dd8aadee-2831-4bc3-9c1a-7c8a497f0204": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Tyilui Tatomidae Livery",
 "shops": []
 },
@@ -170480,7 +170480,7 @@
 "shops": []
 },
 "ddb8eb6e-a55d-4846-90f3-5adda9ea8e9d": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "F55 \"Shadowflux\" LMG",
 "shops": []
 },
@@ -170516,7 +170516,7 @@
 ]
 },
 "ddcb5aa0-f3f7-4a18-80a1-840e13ba5b1c": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Vulture 2953 Best in Show Livery",
 "shops": []
 },
@@ -170708,7 +170708,7 @@
 "shops": []
 },
 "de76d4a8-c71c-4368-8b57-1474b4a4a3a6": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Liberator Ultra",
 "shops": []
 },
@@ -170972,7 +170972,7 @@
 ]
 },
 "def46478-4494-44f9-9f2c-e516a8780a95": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "G-2 Helmet Imperial",
 "shops": [
 {
@@ -171039,7 +171039,7 @@
 "shops": []
 },
 "df034c8f-f65f-48b6-9870-1fe4b4f9f12a": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Syulen Luminary Livery",
 "shops": []
 },
@@ -171195,7 +171195,7 @@
 "shops": []
 },
 "df14dca8-9592-46b7-b934-98145f8ce593": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Tiburon Vermillion Livery",
 "shops": []
 },
@@ -171920,7 +171920,7 @@
 "shops": []
 },
 "e05f523f-2879-46a1-9d8e-5f236d18d46d": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Artimex Helmet Lodestone",
 "shops": []
 },
@@ -171930,7 +171930,7 @@
 "shops": []
 },
 "e0750711-1aba-4141-8470-090b1dfc4a6e": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "V801-11",
 "shops": [
 {
@@ -172271,7 +172271,7 @@
 "shops": []
 },
 "e0c7ae94-0428-4236-90da-3e9900e7d4d9": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Palatino Legs Raider Camo",
 "shops": []
 },
@@ -173392,7 +173392,7 @@
 "shops": []
 },
 "e1704491-defc-4b51-ac66-341f9a157767": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "FSK-8 \"Bloodline\" Combat Knife",
 "shops": []
 },
@@ -173531,7 +173531,7 @@
 "shops": []
 },
 "e1e59a86-ec92-4c20-a33c-e5a2834af2c4": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Tumbril Storm Turret",
 "shops": []
 },
@@ -173574,7 +173574,7 @@
 "shops": []
 },
 "e1f0bdd3-c8e4-4e8a-b722-ec112f16f712": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Quartz \"Deadfall\" Energy SMG",
 "shops": []
 },
@@ -173643,7 +173643,7 @@
 "shops": []
 },
 "e22bcfed-04be-4d66-9bb1-28f0164b4145": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Vulture Carbonide Livery",
 "shops": []
 },
@@ -173862,7 +173862,7 @@
 "shops": []
 },
 "e2dc5036-24ea-4b85-ab00-34c179ac2e04": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Bamoty",
 "shops": [
 {
@@ -173927,7 +173927,7 @@
 "shops": []
 },
 "e336099a-97ec-4f22-8530-1382a89e07db": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Morozov-SH Core Aftershock",
 "shops": [
 {
@@ -173938,7 +173938,7 @@
 "t": "Armor - Everus Harbor"
 },
 {
-"d": "2026-11-22",
+"d": "2026-12-11",
 "l": "Seraphim Station",
 "p": 12958,
 "s": "Stanton",
@@ -175215,7 +175215,7 @@
 "shops": []
 },
 "e538a97f-d9cd-4997-9f43-11450e364af1": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Barbican",
 "shops": [
 {
@@ -175314,7 +175314,7 @@
 "shops": []
 },
 "e5bccaed-85de-483b-b4b8-dfb62f085b43": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Surveyor-Go",
 "shops": [
 {
@@ -175790,7 +175790,7 @@
 "shops": []
 },
 "e60f2abe-99b4-4343-adcc-ebb58da27873": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "ADP Core Twilight",
 "shops": [
 {
@@ -175997,7 +175997,7 @@
 ]
 },
 "e64ea21f-bb7d-465c-bd8e-ca16825c3fda": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Artimex Core Red Alert",
 "shops": []
 },
@@ -176081,7 +176081,7 @@
 "shops": []
 },
 "e66ef17b-0a71-4885-b0ac-fd6025ea0347": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Zeus Frontier Fighters Camo Livery",
 "shops": []
 },
@@ -176360,7 +176360,7 @@
 "shops": []
 },
 "e6d3ccde-1a9d-4a10-965a-202982afc778": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Zenith \"Golden Blossom\" Laser Sniper Rifle",
 "shops": []
 },
@@ -177349,7 +177349,7 @@
 "shops": []
 },
 "e7e1286b-3c7f-47c8-a2f2-9bdf0054d46c": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "ORC-mkX Core Arctic",
 "shops": [
 {
@@ -177418,7 +177418,7 @@
 ]
 },
 "e7e359cc-abb6-4efb-8c92-2fdc1bdbdcb3": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Valkyrie Splinter Livery",
 "shops": [
 {
@@ -177438,7 +177438,7 @@
 ]
 },
 "e7eee612-ee83-4a90-be4c-c587f915d2b3": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Zeus MK II Purple Haze Livery",
 "shops": []
 },
@@ -177712,7 +177712,7 @@
 "shops": []
 },
 "e8d1c8b4-bfd1-4b89-a435-1cbac4717161": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Terrapin 2954 Best in Show Livery",
 "shops": []
 },
@@ -178798,7 +178798,7 @@
 "shops": []
 },
 "ec0a0668-d3aa-4665-b6b6-8b76a1c0aaf1": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Balor HCH Helmet Seagreen",
 "shops": [
 {
@@ -178809,18 +178809,18 @@
 "t": "Armor - Pyro Gateway (Stanton)"
 },
 {
+"d": "2026-12-11",
+"l": "Seraphim Station",
+"p": 5306,
+"s": "Stanton",
+"t": "Armor - Seraphim"
+},
+{
 "d": "2026-12-04",
 "l": "Terra Gateway",
 "p": 5306,
 "s": "Stanton",
 "t": "Armor - Terra Gateway (Stanton)"
-},
-{
-"d": "2026-11-30",
-"l": "Seraphim Station",
-"p": 5306,
-"s": "Stanton",
-"t": "Armor - Seraphim"
 },
 {
 "d": "2026-11-18",
@@ -179061,17 +179061,17 @@
 ]
 },
 "ec698d54-84bb-434e-859a-0fff62426618": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Artimex Helmet Red Alert",
 "shops": []
 },
 "ec6dab4e-a4c2-4e4e-ab23-d9b573bd0b76": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Yellow QuikFlarePro",
 "shops": []
 },
 "ec7eb40a-d88c-44f8-8f3b-0f20025adbd2": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "FarSight \"Darkwave\" (8x Telescopic)",
 "shops": [
 {
@@ -179156,7 +179156,7 @@
 "shops": []
 },
 "ecbad13b-d965-4852-8e4c-6c7a813f6241": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Tyilui Insularis Livery",
 "shops": []
 },
@@ -179821,11 +179821,11 @@
 ]
 },
 "edf582be-07dc-4b2e-b1fa-5cae7f025854": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "TrueDef-Pro Core Black/Gold/Silver",
 "shops": [
 {
-"d": "2026-11-30",
+"d": "2026-12-11",
 "l": "Seraphim Station",
 "p": 2324,
 "s": "Stanton",
@@ -179853,7 +179853,7 @@
 "shops": []
 },
 "ee2a6fca-ceb9-4b4b-80ab-560a1a1f4e8d": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Defiance Helmet Desert",
 "shops": [
 {
@@ -180084,7 +180084,7 @@
 "shops": []
 },
 "eeee907e-c697-49f3-9308-e916a7209975": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "ORC-mkX Core Desert",
 "shops": [
 {
@@ -180712,7 +180712,7 @@
 "shops": []
 },
 "f0139701-4e14-46c1-a92a-e79a768dc788": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Antium Helmet Moss Camo",
 "shops": []
 },
@@ -180795,7 +180795,7 @@
 ]
 },
 "f0429b13-6f0d-4ffb-9160-6ae0df03b5cb": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Snowfall",
 "shops": []
 },
@@ -181061,7 +181061,7 @@
 "shops": []
 },
 "f0ea7fd5-ad93-4ac7-9c63-66399bc3110f": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Prism \"ArcCorp\" Laser Shotgun",
 "shops": []
 },
@@ -181666,7 +181666,7 @@
 "shops": []
 },
 "f2120aaa-2b36-4d5c-9e08-8a5ab0a2802a": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Cassandra",
 "shops": [
 {
@@ -182014,7 +182014,7 @@
 "shops": []
 },
 "f28b4e31-b9a2-4b39-8ede-7023985e6cf9": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Observer-Go",
 "shops": [
 {
@@ -182173,12 +182173,12 @@
 "shops": []
 },
 "f2fa54ca-345b-4542-b62f-c3cb692b1c93": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "STV Whirlwind Livery",
 "shops": []
 },
 "f3188dc4-264e-433e-93dc-e244e0e3ddf1": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Quartz \"True Valor\" Energy SMG",
 "shops": []
 },
@@ -182188,7 +182188,7 @@
 "shops": []
 },
 "f3213ddb-0cf8-41ea-bd56-30de1ff8fd6e": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "ADP Core Yellow",
 "shops": [
 {
@@ -182211,7 +182211,7 @@
 "shops": []
 },
 "f33036f7-1764-46d2-be5b-c1d80e85ebc2": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Vulture Dying Star Livery (Modified)",
 "shops": []
 },
@@ -182241,7 +182241,7 @@
 "shops": []
 },
 "f35fa325-9bb1-4895-bfd6-cf3f36a3141b": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "ADP Core Imperial",
 "shops": [
 {
@@ -182608,7 +182608,7 @@
 ]
 },
 "f44a56dd-522f-404f-800c-c501407252e8": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Balor HCH Helmet Black",
 "shops": [
 {
@@ -182628,7 +182628,7 @@
 ]
 },
 "f45c120b-a5a1-437d-8ebc-804a9993aa7d": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Wolf Nightbreak Livery",
 "shops": []
 },
@@ -183241,7 +183241,7 @@
 "shops": []
 },
 "f541c6f3-3e97-4dd0-b919-6bb2c763f317": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Vulture Ghoulish Green Livery",
 "shops": []
 },
@@ -183583,7 +183583,7 @@
 "shops": []
 },
 "f5b4bf5c-5cf4-48e3-b421-f592f6cecff5": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "CBH-3 Helmet Tan",
 "shops": [
 {
@@ -184017,7 +184017,7 @@
 "shops": []
 },
 "f7005fb4-3c8c-42df-b759-f41b10948e71": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "G-2 Helmet Sienna",
 "shops": []
 },
@@ -184462,7 +184462,7 @@
 ]
 },
 "f7552eb5-407f-4390-ac65-62ae63549ec8": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Defiance Core Tactical",
 "shops": []
 },
@@ -184841,7 +184841,7 @@
 "shops": []
 },
 "f7dde345-0bf3-4313-8105-d2d164f1eacf": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Pulse \"Crusader\" Laser Pistol",
 "shops": []
 },
@@ -184937,7 +184937,7 @@
 "shops": []
 },
 "f83e18d1-981a-47ac-b875-1feac8361a8c": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "PAB-1 Core Tan",
 "shops": [
 {
@@ -185075,7 +185075,7 @@
 "shops": []
 },
 "f86c916f-751d-4c69-9926-0066621acb1b": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "G-2 Helmet Purple",
 "shops": [
 {
@@ -185194,7 +185194,7 @@
 "shops": []
 },
 "f8b6355d-cae4-4b8c-bfdb-1176cbcde43c": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Vanguard Fortuna Livery",
 "shops": []
 },
@@ -185526,7 +185526,7 @@
 ]
 },
 "f94242b2-ff4d-4330-ad9f-4fbb95b6efb6": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "CBH-3 Helmet Green",
 "shops": [
 {
@@ -185746,7 +185746,7 @@
 "shops": []
 },
 "f9a6a6b9-4ff0-4670-a8c6-3aa2f34f7e01": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Ursa Red Livery",
 "shops": []
 },
@@ -185920,7 +185920,7 @@
 "shops": []
 },
 "fa12a7a5-6fdd-4e7b-9237-1f2e131a43c4": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Zenith Laser Sniper Rifle Battery (22 Cap)",
 "shops": [
 {
@@ -185952,6 +185952,34 @@
 "t": "Tammany and Sons"
 },
 {
+"d": "2026-12-15",
+"l": "Area18",
+"p": 347,
+"s": "Stanton",
+"t": "CenterMass Area 18"
+},
+{
+"d": "2026-12-11",
+"l": "Seraphim Station",
+"p": 347,
+"s": "Stanton",
+"t": "Live Fire Seraphim"
+},
+{
+"d": "2026-12-11",
+"l": "Seraphim Station",
+"p": 347,
+"s": "Stanton",
+"t": "FPS Armor Seraphim"
+},
+{
+"d": "2026-12-06",
+"l": "ARC-L4 Faint Glen Station",
+"p": 347,
+"s": "Stanton",
+"t": "FPS Armor ARC-L4"
+},
+{
 "d": "2026-12-01",
 "l": "ARC-L1 Wide Forest Station",
 "p": 347,
@@ -185964,20 +185992,6 @@
 "p": 347,
 "s": "Stanton",
 "t": "FPS Armor CRU-L4"
-},
-{
-"d": "2026-11-22",
-"l": "Seraphim Station",
-"p": 347,
-"s": "Stanton",
-"t": "Live Fire Seraphim"
-},
-{
-"d": "2026-11-22",
-"l": "Seraphim Station",
-"p": 347,
-"s": "Stanton",
-"t": "FPS Armor Seraphim"
 },
 {
 "d": "2026-11-15",
@@ -186127,13 +186141,6 @@
 "t": "Live Fire ARC-L1"
 },
 {
-"d": "2026-09-08",
-"l": "ARC-L4 Faint Glen Station",
-"p": 347,
-"s": "Stanton",
-"t": "FPS Armor ARC-L4"
-},
-{
 "d": "2026-09-04",
 "l": "Frostbite",
 "p": 347,
@@ -186160,13 +186167,6 @@
 "p": 347,
 "s": "Stanton",
 "t": "Live Fire CRU-L5"
-},
-{
-"d": "2026-08-29",
-"l": "Area18",
-"p": 347,
-"s": "Stanton",
-"t": "CenterMass Area 18"
 },
 {
 "d": "2026-08-28",
@@ -186218,6 +186218,20 @@
 "t": "Live Fire Stanton Gateway (Nyx)"
 },
 {
+"d": "2026-12-10",
+"l": "Nyx Gateway",
+"p": 347,
+"s": "Pyro",
+"t": "FPS Armor Nyx Gateway (Pyro)"
+},
+{
+"d": "2026-12-10",
+"l": "Nyx Gateway",
+"p": 347,
+"s": "Pyro",
+"t": "Live Fire Nyx Gateway (Pyro)"
+},
+{
 "d": "2026-11-19",
 "l": "Dudley & Daughters",
 "p": 347,
@@ -186244,20 +186258,6 @@
 "p": 347,
 "s": "Pyro",
 "t": "Live Fire Stanton Gateway (Pyro)"
-},
-{
-"d": "2026-09-05",
-"l": "Nyx Gateway",
-"p": 347,
-"s": "Pyro",
-"t": "Live Fire Nyx Gateway (Pyro)"
-},
-{
-"d": "2026-09-05",
-"l": "Nyx Gateway",
-"p": 347,
-"s": "Pyro",
-"t": "FPS Armor Nyx Gateway (Pyro)"
 },
 {
 "d": "2026-09-05",
@@ -186812,7 +186812,7 @@
 ]
 },
 "fadb8d2f-ae39-4ca1-8d64-3fc7423d2154": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "FocalWave-10 (1x Holographic)",
 "shops": []
 },
@@ -187144,12 +187144,12 @@
 "shops": []
 },
 "fb335d47-b37b-44a8-9d1a-8384f2d828ba": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Terrapin Purple Haze Livery",
 "shops": []
 },
 "fb4c8baa-4d8e-4a2e-8102-675d3bd72640": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Prophet",
 "shops": [
 {
@@ -187172,12 +187172,12 @@
 "shops": []
 },
 "fb61c814-8033-469a-899e-63bd585b1336": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "Defiance Helmet Hailstorm",
 "shops": []
 },
 "fb620c92-58b8-428b-be1f-fea4b15b1ff8": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "ORC-mkX Helmet SecondWind",
 "shops": []
 },
@@ -187972,7 +187972,7 @@
 "shops": []
 },
 "fcec7a3c-6ae7-4c11-9710-145b7978e690": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Vanduul Mauler 'ERADICATOR' Cannon",
 "shops": []
 },
@@ -188208,12 +188208,12 @@
 ]
 },
 "fd1869d9-d88c-4a1c-84b4-27bd473d2ade": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Quartz \"microTech\" Energy SMG",
 "shops": []
 },
 "fd24fbf9-d204-4230-952e-4e7b89154c91": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "PAB-1 Core Desert",
 "shops": [
 {
@@ -188562,7 +188562,7 @@
 ]
 },
 "fdd6e566-eb08-4669-9994-2c33ed3f3a70": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "CBH-3 Helmet Sienna",
 "shops": [
 {
@@ -188598,7 +188598,7 @@
 "shops": []
 },
 "fde9335b-a9b7-4d7d-a4a4-69b1158de320": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "'WRATH' Cannon",
 "shops": []
 },
@@ -188648,11 +188648,11 @@
 ]
 },
 "fe103ec5-a4aa-4bf8-af45-f4f1b0256341": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "TrueDef-Pro Legs Black/Pink/Purple",
 "shops": [
 {
-"d": "2026-11-30",
+"d": "2026-12-11",
 "l": "Seraphim Station",
 "p": 1035,
 "s": "Stanton",
@@ -188899,7 +188899,7 @@
 "shops": []
 },
 "fe6dadf7-e2e0-4004-8925-c84483454e8a": {
-"checked": 1797002674,
+"checked": 1797658114,
 "n": "ADP Core Purple",
 "shops": [
 {
@@ -188907,14 +188907,14 @@
 "l": "Area18",
 "p": 5693,
 "s": "Stanton",
-"t": "Cubby Blast - Area 18"
+"t": "Cubby Area 18"
 },
 {
 "d": "2026-09-16",
 "l": "Port Tressler",
 "p": 5693,
 "s": "Stanton",
-"t": "Armor - Port Tressler"
+"t": "FPS Armor Tressler"
 }
 ]
 },
@@ -189167,7 +189167,7 @@
 ]
 },
 "fec0eafa-22d7-4494-a74e-1f385a488371": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Stinger Meridian Livery",
 "shops": []
 },
@@ -189433,7 +189433,7 @@
 "shops": []
 },
 "ff0d9d08-6852-41d0-b30d-8dd60b0b43a0": {
-"checked": 1796780706,
+"checked": 1797658114,
 "n": "Talon Ocellus Livery",
 "shops": []
 },
