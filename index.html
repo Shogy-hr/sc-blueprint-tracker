@@ -154,7 +154,18 @@ footer b{color:var(--dim);font-weight:600}
  .card h2{font-size:24px}
  .card p{font-size:16px}
 }
-.pv-coin{display:flex;align-items:center;justify-content:center;gap:4px}.pv-coin img{width:30%;height:auto;max-width:96px;filter:drop-shadow(0 6px 10px #0008)}</style>
+.pv-coin{display:flex;align-items:center;justify-content:center;gap:4px}.pv-coin img{width:30%;height:auto;max-width:96px;filter:drop-shadow(0 6px 10px #0008)}.s42{display:block;margin:0 auto 24px;max-width:760px;text-align:center;padding:14px 18px 12px;border:1px solid #6b5a22;border-radius:8px;background:linear-gradient(180deg,#2a2610 0,#14150c 100%);box-shadow:0 0 0 1px #000,0 6px 22px rgba(0,0,0,.45),inset 0 0 40px rgba(226,207,120,.06)}
+.s42 .k42{font:700 13px/1 var(--ff);letter-spacing:.28em;color:var(--gold);text-transform:uppercase}
+.s42 .t42{margin:6px 0 10px;font:600 18px/1.2 var(--ff);color:#f1fbf9;letter-spacing:.04em}
+.s42 .cd{display:flex;justify-content:center;gap:10px;flex-wrap:wrap}
+.s42 .u{min-width:84px;padding:8px 6px 6px;border:1px solid #4a4220;border-radius:6px;background:#0d0e08}
+.s42 .u b{display:block;font:700 40px/1 var(--ff);color:#f0d264;font-variant-numeric:tabular-nums;letter-spacing:.02em}
+.s42 .u span{display:block;margin-top:4px;font:600 12px/1 var(--ff);letter-spacing:.16em;color:var(--dim);text-transform:uppercase}
+.s42 .d42{margin:10px 0 0;color:var(--dim);font-size:15px}.s42 .d42 b{color:#f1fbf9}
+.s42 .n42{margin:3px 0 0;color:var(--mut);font-size:13px}
+.s42.out .cd{display:none}
+@media (max-width:560px){.s42 .u{min-width:64px}.s42 .u b{font-size:30px}.s42 .cd{gap:6px}}
+</style>
 </head>
 <body>
 <div class="frame">
@@ -168,6 +179,13 @@ footer b{color:var(--dim);font-weight:600}
   <div class="flags" id="flags"></div>
  </header>
  <main>
+  <section class="s42" id="s42" aria-live="off">
+   <div class="k42">Squadron 42</div>
+   <div class="t42" data-t="s42T"></div>
+   <div class="cd"><div class="u"><b id="c42d">–</b><span data-t="s42d"></span></div><div class="u"><b id="c42h">–</b><span data-t="s42h"></span></div><div class="u"><b id="c42m">–</b><span data-t="s42m"></span></div><div class="u"><b id="c42s">–</b><span data-t="s42s"></span></div></div>
+   <p class="d42" data-th="s42D"></p>
+   <p class="n42" data-t="s42N"></p>
+  </section>
   <div class="hello"><h1 data-t="h1"></h1><p data-t="lead"></p>
    <div class="sstat" id="sstat" hidden></div></div>
   <div class="cards">
@@ -232,6 +250,14 @@ var FLAGS={
 
 var LANGS=["en","hr","de","pl","fr","es"],NAMES={en:"English",hr:"Hrvatski",de:"Deutsch",pl:"Polski",fr:"Français",es:"Español"};
 var TX={
+ s42T:["Launches in","Izlazi za","Erscheint in","Premiera za","Sortie dans","Sale en"],
+ s42Out:["Squadron 42 is out!","Squadron 42 je izašao!","Squadron 42 ist erschienen!","Squadron 42 już jest!","Squadron 42 est sorti !","¡Squadron 42 ya está aquí!"],
+ s42d:["days","dana","Tage","dni","jours","días"],
+ s42h:["hours","sati","Std.","godz.","heures","horas"],
+ s42m:["min","min","Min.","min","min","min"],
+ s42s:["sec","sek","Sek.","sek","s","s"],
+ s42D:["Wednesday, <b>30 June 2027</b> · PC (Steam and RSI)","Srijeda, <b>30. lipnja 2027.</b> · PC (Steam i RSI)","Mittwoch, <b>30. Juni 2027</b> · PC (Steam und RSI)","Środa, <b>30 czerwca 2027</b> · PC (Steam i RSI)","Mercredi <b>30 juin 2027</b> · PC (Steam et RSI)","Miércoles, <b>30 de junio de 2027</b> · PC (Steam y RSI)"],
+ s42N:["Counting to midnight in your time zone: the exact launch hour has not been announced yet.","Odbrojava do ponoći po tvom vremenu: točan sat izlaska još nije objavljen.","Gezählt bis Mitternacht deiner Zeitzone: die genaue Uhrzeit ist noch nicht bekannt.","Odliczanie do północy w twojej strefie czasowej: dokładna godzina premiery nie została jeszcze ogłoszona.","Compte à rebours jusqu'à minuit dans ton fuseau horaire : l'heure exacte n'a pas encore été annoncée.","Cuenta atrás hasta la medianoche de tu zona horaria: la hora exacta aún no se ha anunciado."],
  sub:["Star Citizen tools","Star Citizen alati","Star Citizen Tools","Narzędzia Star Citizen","Outils Star Citizen","Herramientas de Star Citizen"],
  h1:["Choose a tool","Odaberi alat","Werkzeug wählen","Wybierz narzędzie","Choisis un outil","Elige una herramienta"],
  lead:["Fan-made helpers for Star Citizen pilots","Pomagala za Star Citizen pilote, napravljena od zajednice","Von Fans gemachte Helfer für Star-Citizen-Piloten","Pomocnicy dla pilotów Star Citizen, stworzeni przez fanów","Des outils faits par des fans pour les pilotes de Star Citizen","Ayudas hechas por fans para pilotos de Star Citizen"],
@@ -302,6 +328,7 @@ function t(k){var r=TX[k];return r?(r[LANGS.indexOf(LANG)]||r[0]):k}
 function render(){
  document.documentElement.lang=LANG;
  document.querySelectorAll("[data-t]").forEach(function(e){e.textContent=t(e.getAttribute("data-t"))});
+ document.querySelectorAll("[data-th]").forEach(function(e){e.innerHTML=t(e.getAttribute("data-th"))});   /* fixed texts from TX only */
  document.querySelectorAll("[data-ta]").forEach(function(e){e.title=t(e.getAttribute("data-ta"));e.setAttribute("aria-label",t(e.getAttribute("data-ta")))});
  document.getElementById("flags").innerHTML=LANGS.map(function(l){return '<button type="button" data-l="'+l+'" class="'+(l===LANG?"on":"")+'" title="'+NAMES[l]+'" aria-label="'+NAMES[l]+'">'+FLAGS[l]+'</button>'}).join("");
  document.getElementById("kver").textContent=VER?t("data")+": "+VER:"";
@@ -309,6 +336,16 @@ function render(){
 }
 document.getElementById("flags").addEventListener("click",function(ev){var b=ev.target.closest("button[data-l]");if(!b)return;LANG=b.getAttribute("data-l");try{localStorage.setItem("scbp-lang",LANG)}catch(e){}render()});
 render();
+/* Squadron 42 countdown: 30 June 2027 (official, CIG 16 Dec 2026); no launch hour announced, so it counts to
+   midnight of that day in the visitor's own time zone */
+(function(){var box=document.getElementById("s42"),T42=new Date(2027,5,30,0,0,0).getTime(),
+ el={d:document.getElementById("c42d"),h:document.getElementById("c42h"),m:document.getElementById("c42m"),s:document.getElementById("c42s")},tm=0;
+ function p2(n){return n<10?"0"+n:String(n)}
+ function tick(){var ms=T42-Date.now();
+  if(ms<=0){box.classList.add("out");box.querySelector(".t42").setAttribute("data-t","s42Out");box.querySelector(".t42").textContent=t("s42Out");box.querySelector(".n42").hidden=true;return}
+  var x=Math.floor(ms/1000);el.d.textContent=Math.floor(x/86400);el.h.textContent=p2(Math.floor(x%86400/3600));el.m.textContent=p2(Math.floor(x%3600/60));el.s.textContent=p2(x%60);
+  tm=setTimeout(tick,1000-Date.now()%1000+5)}
+ tick();})();
 (function(){var b=document.getElementById("rfCode"),sp=b.querySelector("span"),code=sp.textContent,tm=0;
  b.addEventListener("click",function(){var done=function(){sp.textContent=t("copied");b.classList.add("ok");clearTimeout(tm);tm=setTimeout(function(){sp.textContent=code;b.classList.remove("ok")},1600)};
   try{navigator.clipboard.writeText(code).then(done,function(){fb()})}catch(e){fb()}
