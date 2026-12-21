@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>HandDeck editor · ShoGy-HR</title>
+<meta name="description" content="Build your own HandDeck pages: put any of Star Citizen's 190+ telemetry actions on a key, with your label and icon, and download layout.json.">
+<meta name="theme-color" content="#0c2a29">
+<link rel="icon" href="../../favicon.ico" sizes="any">
+<link rel="icon" href="../../favicon-32.png" type="image/png" sizes="32x32">
+<style>
+@font-face{font-family:'Rajdhani';font-style:normal;font-display:swap;font-weight:500;src:url(../../assets/fonts/rajdhani-500-latin.woff2) format('woff2')}
+@font-face{font-family:'Rajdhani';font-style:normal;font-display:swap;font-weight:600;src:url(../../assets/fonts/rajdhani-600-latin.woff2) format('woff2')}
+@font-face{font-family:'Rajdhani';font-style:normal;font-display:swap;font-weight:700;src:url(../../assets/fonts/rajdhani-700-latin.woff2) format('woff2')}
+:root{--ff:Rajdhani,"Barlow Semi Condensed","Arial Narrow",system-ui,sans-serif;--tx:#d5ece8;--dim:#7fa7a2;--mut:#55807b;--line:#24504c;--gold:#e2cf78;--ok:#79e0b4;--bg:#071413;--pan:#0b1f1e;--key:#13302f;--keyon:#1a5c3c}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:radial-gradient(1200px 600px at 70% -10%,#123a37 0,transparent 60%),var(--bg);color:var(--tx);font:500 17px/1.45 var(--ff);min-height:100vh}
+a{color:var(--gold)}
+header{display:flex;align-items:center;gap:16px;padding:14px 22px;border-bottom:1px solid var(--line)}
+header .back{color:var(--dim);text-decoration:none;font-weight:600}
+header h1{margin:0;font-size:26px;font-weight:600}
+header h1 small{display:block;font-size:13px;color:var(--dim);letter-spacing:1px;text-transform:uppercase}
+main{max-width:1200px;margin:0 auto;padding:18px 22px 40px}
+.intro{color:#b9d6d1;margin:0 0 16px;max-width:900px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.tabs button,.btn{font:700 15px var(--ff);letter-spacing:.08em;text-transform:uppercase;color:var(--tx);background:#12302e;border:1px solid var(--line);border-radius:6px;padding:8px 14px;cursor:pointer;min-height:40px}
+.tabs button.on{background:#2a2b12;color:var(--gold);border-color:var(--gold)}
+.tabs button .dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--gold);margin-left:6px;vertical-align:2px}
+.btn:hover,.tabs button:hover{border-color:var(--gold)}
+.btn.gold{background:linear-gradient(#3b3c1c,#2a2b12);border:2px solid #d6c56b;color:#f6ecb2}
+.work{display:grid;grid-template-columns:minmax(0,560px) minmax(0,1fr);gap:22px;align-items:start}
+@media(max-width:900px){.work{grid-template-columns:1fr}}
+.deck{background:#081818;border:2px solid var(--line);border-radius:16px;padding:14px;display:grid;grid-template-columns:repeat(4,1fr);gap:10px;aspect-ratio:768/600}
+.key{position:relative;border:2px solid var(--line);border-radius:12px;background:var(--key);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;cursor:pointer;padding:6px;text-align:center;user-select:none}
+.key img{width:34px;height:34px}
+.key b{font:700 15px/1.1 var(--ff);letter-spacing:.04em;overflow-wrap:anywhere}
+.key small{font-size:12px;color:var(--dim)}
+.key.empty{background:transparent;border-style:dashed;color:var(--mut)}
+.key.sel{border-color:var(--gold);box-shadow:0 0 0 2px var(--gold) inset}
+.key.toggle{background:var(--keyon)}
+.key.hold{border-color:#e65a46}
+.key.over{outline:2px dashed var(--gold)}
+.side{background:var(--pan);border:1px solid var(--line);border-radius:12px;padding:16px}
+.side h2{margin:0 0 10px;font:700 22px var(--ff);letter-spacing:.06em;text-transform:uppercase;color:#f1fbf9}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:8px 0}
+label{font-weight:600;color:var(--dim);font-size:15px;letter-spacing:.06em;text-transform:uppercase}
+input[type=text],input[type=search],select{font:600 16px var(--ff);color:var(--tx);background:#06181a;border:1px solid var(--line);border-radius:6px;padding:8px 10px;min-height:40px}
+input[type=text]{width:12em;text-transform:uppercase}
+.list{max-height:300px;overflow:auto;border:1px solid var(--line);border-radius:8px;background:#06181a}
+.list .grp{position:sticky;top:0;background:#0d2826;color:var(--gold);font:700 13px var(--ff);letter-spacing:.12em;text-transform:uppercase;padding:4px 10px}
+.list button{display:flex;gap:8px;align-items:center;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid #0f2a28;color:var(--tx);font:600 15px var(--ff);padding:6px 10px;cursor:pointer}
+.list button:hover,.list button.on{background:#173b38}
+.list button img{width:22px;height:22px}
+.list button code{margin-left:auto;font:12px ui-monospace,Consolas,monospace;color:var(--mut)}
+.icons{display:grid;grid-template-columns:repeat(auto-fill,minmax(42px,1fr));gap:6px;max-height:170px;overflow:auto;border:1px solid var(--line);border-radius:8px;padding:6px;background:#06181a}
+.icons button{background:#0f2826;border:1px solid transparent;border-radius:6px;padding:4px;cursor:pointer}
+.icons button.on{border-color:var(--gold)}
+.icons img{width:28px;height:28px;display:block;margin:auto}
+.bar{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0}
+.how{background:#0c2b2a;border:2px solid #3fb6a4;border-radius:8px;padding:12px 16px;margin-top:8px;color:#cfe5e1}
+.note{color:var(--mut);font-size:14px;margin-top:22px}
+.hidden{display:none}
+</style>
+</head>
+<body>
+<header>
+ <a class="back" href="../">‹ HandDeck</a>
+ <h1><small>HandDeck · test</small>Key editor</h1>
+</header>
+<main>
+<p class="intro">Build your own pages, like StarDeck's key editor: tap a key, give it one of Star Citizen's game actions, a label and an icon. Drag a key onto another to swap them. Then download <b>layout.json</b>. Your work stays in this browser until you clear it.</p>
+<div class="tabs" id="tabs"></div>
+<div class="work">
+ <div>
+  <div class="deck" id="deck"></div>
+  <div class="bar">
+   <button class="btn" id="resetPage">Default page</button>
+   <button class="btn" id="clearPage">Empty page</button>
+   <button class="btn" id="importBtn">Open layout.json</button><input type="file" id="importFile" accept=".json,application/json" class="hidden">
+   <button class="btn gold" id="exportBtn">Download layout.json</button>
+  </div>
+  <div class="how"><b>Into HandDeck:</b> put <code>layout.json</code> in the <b>HandDeck</b> folder (next to <code>config.ini</code>), then in VR SET › <b>RESTART HANDDECK</b>. Pages you didn't change stay as they are. The <b>MY</b> page is empty until you fill it.</div>
+ </div>
+ <div class="side" id="side">
+  <h2 id="sideTitle">Tap a key</h2>
+  <div id="editor" class="hidden">
+   <div class="row"><label for="kind">Key type</label>
+    <select id="kind">
+     <option value="">Empty</option>
+     <option value="trigger">Game action</option>
+     <option value="toggle">Switch (shows on / off)</option>
+     <option value="master_mode">NAV / SCM</option>
+     <option value="quantum">Quantum drive</option>
+     <option value="goto">Open a page</option>
+    </select></div>
+   <div id="pickAction">
+    <div class="row"><input type="search" id="q" placeholder="Search actions…" aria-label="Search actions" style="flex:1"></div>
+    <div class="list" id="actions"></div>
+    <div class="row"><label><input type="checkbox" id="hold"> Hold to confirm (1.5 s)</label>
+     <label><input type="checkbox" id="held"> Hold the action down (like SCAN)</label></div>
+   </div>
+   <div id="pickToggle" class="hidden"><div class="list" id="toggles"></div></div>
+   <div id="pickPage" class="hidden"><div class="row"><select id="target"></select></div></div>
+   <div class="row"><label for="label">Label</label><input type="text" id="label" maxlength="12"></div>
+   <div><label>Icon</label><div class="icons" id="icons"></div></div>
+  </div>
+ </div>
+</div>
+<p class="note">Unofficial fan tool by ShoGy-HR, not made, endorsed or supported by Cloud Imperium Games or RSI. The game action names and short labels come from CIG's StarDeck catalogue, used under the <a href="LICENSE-CIG-Developer-Terms.txt">Star Citizen Developer Terms and Licence</a> (adapted: HandDeck's own labels, layouts and icons); a key can only send actions the game offers through its telemetry, and only when you press it. Icons are HandDeck's own.</p>
+</main>
+<script>
+"use strict";
+const PAGE_NAMES={PILOT:"PILOT",SHIP:"SHIP",MINE:"MINE",SALV:"SALVAGE",SCAN:"SCAN",FOOT:"FOOT",SOCIAL1:"SOCIAL 1",SOCIAL2:"SOCIAL 2",SOCIAL3:"SOCIAL 3",MY:"MY"};
+let C=null,L={},page="PILOT",sel=null;
+const $=id=>document.getElementById(id);
+const store={get(){try{return JSON.parse(localStorage.getItem("hd_layout")||"null")}catch(e){return null}},set(v){try{localStorage.setItem("hd_layout",JSON.stringify(v))}catch(e){}}};
+const clone=o=>JSON.parse(JSON.stringify(o));
+const pageKeys=p=>L[p]||C.defaults[p];
+const changed=p=>!!L[p]&&JSON.stringify(L[p])!==JSON.stringify(C.defaults[p]);
+function iconOf(k){if(!k)return null;if(k.icon)return k.icon;
+ if(k.kind==="goto")return "goto_"+k.target.replace(/[123]$/,"").toLowerCase();
+ if(k.kind==="trigger"){if(k.action.startsWith("emote_"))return "emote";const a=C.actions.find(a=>a.action===k.action);return a&&a.icon}
+ if(k.kind==="toggle")return k.field;return k.kind}
+function iconUrl(n){return n&&C.icons.includes(n)?"icons/"+n+".png":null}
+function tabs(){const t=$("tabs");t.innerHTML="";for(const p of C.pages){const b=document.createElement("button");b.type="button";b.textContent=PAGE_NAMES[p]||p;
+ if(changed(p)){const d=document.createElement("span");d.className="dot";d.title="changed";b.appendChild(d)}
+ b.className=p===page?"on":"";b.onclick=()=>{page=p;sel=null;draw()};t.appendChild(b)}}
+function deck(){const d=$("deck");d.innerHTML="";pageKeys(page).forEach((k,i)=>{const e=document.createElement("div");
+ e.className="key"+(k?"":" empty")+(k&&k.kind==="toggle"?" toggle":"")+(k&&k.hold?" hold":"")+(i===sel?" sel":"");
+ e.tabIndex=0;e.setAttribute("role","button");e.draggable=true;
+ if(k){const u=iconUrl(iconOf(k));if(u){const im=document.createElement("img");im.src=u;im.alt="";e.appendChild(im)}
+  const b=document.createElement("b");b.textContent=k.label||"";e.appendChild(b);
+  if(k.kind==="trigger"){const s=document.createElement("small");s.textContent=k.hold?"HOLD":k.hold_ms?"HELD":"";if(s.textContent)e.appendChild(s)}}
+ else{e.textContent="+"}
+ e.onclick=()=>{sel=i;draw()};e.onkeydown=ev=>{if(ev.key==="Enter"||ev.key===" "){ev.preventDefault();sel=i;draw()}};
+ e.ondragstart=ev=>{ev.dataTransfer.setData("text/plain",String(i))};
+ e.ondragover=ev=>{ev.preventDefault();e.classList.add("over")};e.ondragleave=()=>e.classList.remove("over");
+ e.ondrop=ev=>{ev.preventDefault();const j=+ev.dataTransfer.getData("text/plain");if(isNaN(j)||j===i)return;const ks=edit();[ks[i],ks[j]]=[ks[j],ks[i]];sel=i;save()};
+ d.appendChild(e)})}
+function edit(){if(!L[page])L[page]=clone(C.defaults[page]);return L[page]}
+function save(){store.set(L);draw()}
+function setKey(k){const ks=edit();ks[sel]=k;save()}
+function side(){const k=sel===null?null:pageKeys(page)[sel];$("editor").classList.toggle("hidden",sel===null);
+ $("sideTitle").textContent=sel===null?"Tap a key":"Key "+(sel+1)+" on "+(PAGE_NAMES[page]||page);
+ if(sel===null)return;const kind=k?k.kind:"";$("kind").value=kind;
+ $("pickAction").classList.toggle("hidden",kind!=="trigger");$("pickToggle").classList.toggle("hidden",kind!=="toggle");$("pickPage").classList.toggle("hidden",kind!=="goto");
+ $("label").value=k?k.label||"":"";$("label").disabled=!k;$("hold").checked=!!(k&&k.hold);$("held").checked=!!(k&&k.hold_ms);
+ if(kind==="trigger")actions(k.action);if(kind==="toggle")toggles(k.field);if(kind==="goto")$("target").value=k.target;
+ iconsPick(k)}
+function actions(cur){const q=$("q").value.trim().toLowerCase(),box=$("actions");box.innerHTML="";let grp="";
+ for(const a of C.actions.slice().sort((x,y)=>x.group.localeCompare(y.group)||x.label.localeCompare(y.label))){
+  if(q&&!(a.label.toLowerCase().includes(q)||a.action.toLowerCase().includes(q)||a.group.toLowerCase().includes(q)))continue;
+  if(a.group!==grp){grp=a.group;const g=document.createElement("div");g.className="grp";g.textContent=grp;box.appendChild(g)}
+  const b=document.createElement("button");b.type="button";b.className=a.action===cur?"on":"";const u=iconUrl(a.icon);
+  if(u){const im=document.createElement("img");im.src=u;im.alt="";b.appendChild(im)}
+  b.appendChild(document.createTextNode(a.label));const c=document.createElement("code");c.textContent=a.action;b.appendChild(c);
+  b.onclick=()=>{const k=pageKeys(page)[sel]||{};setKey({kind:"trigger",action:a.action,label:a.label,hold:a.hold||undefined,hold_ms:k.hold_ms,icon:k.icon})};box.appendChild(b)}}
+function toggles(cur){const box=$("toggles");box.innerHTML="";for(const t of C.toggles){const b=document.createElement("button");b.type="button";b.className=t.field===cur?"on":"";
+ const u=iconUrl(t.icon);if(u){const im=document.createElement("img");im.src=u;im.alt="";b.appendChild(im)}b.appendChild(document.createTextNode(t.label));
+ b.onclick=()=>setKey({kind:"toggle",field:t.field,label:t.label});box.appendChild(b)}}
+function iconsPick(k){const box=$("icons");box.innerHTML="";const cur=k?iconOf(k):null;
+ const auto=document.createElement("button");auto.type="button";auto.textContent="AUTO";auto.style.font="700 12px var(--ff)";auto.style.color="var(--tx)";auto.className=k&&!k.icon?"on":"";
+ auto.onclick=()=>{const c=pageKeys(page)[sel];if(!c)return;const n=clone(c);delete n.icon;setKey(n)};box.appendChild(auto);
+ for(const n of C.icons){const b=document.createElement("button");b.type="button";b.title=n;b.className=k&&k.icon===n?"on":"";
+  const im=document.createElement("img");im.src="icons/"+n+".png";im.alt=n;b.appendChild(im);b.onclick=()=>{const c=pageKeys(page)[sel];if(!c)return;setKey(Object.assign(clone(c),{icon:n}))};box.appendChild(b)}}
+function draw(){tabs();deck();side()}
+$("kind").onchange=()=>{const v=$("kind").value;const old=pageKeys(page)[sel];
+ if(!v)return setKey(null);if(v==="master_mode")return setKey({kind:v,label:"NAV / SCM"});if(v==="quantum")return setKey({kind:v,label:"QUANTUM"});
+ if(v==="goto")return setKey({kind:"goto",target:"MY",label:"MY"});
+ if(v==="toggle")return setKey({kind:"toggle",field:"gear",label:"GEAR"});
+ if(v==="trigger")return setKey(old&&old.kind==="trigger"?old:{kind:"trigger",action:"v_invoke_ping",label:"PING"})};
+$("q").oninput=()=>{const k=pageKeys(page)[sel];actions(k&&k.action)};
+$("label").oninput=()=>{const k=pageKeys(page)[sel];if(!k)return;const n=clone(k);n.label=$("label").value.toUpperCase().slice(0,12);const ks=edit();ks[sel]=n;store.set(L);deck();tabs()};
+$("hold").onchange=()=>{const k=pageKeys(page)[sel];if(!k)return;const n=clone(k);if($("hold").checked)n.hold=true;else delete n.hold;setKey(n)};
+$("held").onchange=()=>{const k=pageKeys(page)[sel];if(!k)return;const n=clone(k);if($("held").checked)n.hold_ms=1500;else delete n.hold_ms;setKey(n)};
+$("target").onchange=()=>{const t=$("target").value;setKey({kind:"goto",target:t,label:(PAGE_NAMES[t]||t).slice(0,12)})};
+$("resetPage").onclick=()=>{delete L[page];sel=null;save()};
+$("clearPage").onclick=()=>{L[page]=Array(16).fill(null);sel=null;save()};
+$("exportBtn").onclick=()=>{const pages={};for(const p of C.pages)if(changed(p))pages[p]=L[p];
+ const blob=new Blob([JSON.stringify({version:1,made_with:"HandDeck editor (shogy-hr.com/handdeck/editor)",pages},null,1)],{type:"application/json"});
+ const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="layout.json";document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},500)};
+$("importBtn").onclick=()=>$("importFile").click();
+$("importFile").onchange=async()=>{const f=$("importFile").files[0];if(!f)return;try{const d=JSON.parse(await f.text());
+ for(const [p,ks] of Object.entries(d.pages||{}))if(C.pages.includes(p)&&Array.isArray(ks))L[p]=(ks.concat(Array(16).fill(null))).slice(0,16);save()}catch(e){alert("That file is not a HandDeck layout.json")}$("importFile").value=""};
+fetch("catalog.json").then(r=>r.json()).then(c=>{C=c;L=store.get()||{};
+ const t=$("target");for(const p of C.pages){const o=document.createElement("option");o.value=p;o.textContent=PAGE_NAMES[p]||p;t.appendChild(o)}draw()});
+</script>
+</body>
+</html>
