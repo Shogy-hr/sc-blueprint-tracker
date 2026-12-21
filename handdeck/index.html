@@ -57,13 +57,14 @@ main{max-width:1120px;margin:0 auto;padding:22px}
 <section class="hero">
  <div>
   <h2><img src="img/icon-96.webp" alt="" width="58" height="58">HandDeck</h2>
-  <div class="badges"><span>Steam Frame</span><span>Star Citizen 5.0+</span><span class="b2">Test 0.1</span></div>
+  <div class="badges"><span>Steam Frame</span><span>SteamVR headsets</span><span>Star Citizen 5.0+</span><span class="b2">Test 0.2</span></div>
   <p>A button panel that floats in your cockpit. Touch a button with your finger and Star Citizen does it: no hunting for keys with the headset on, hands stay free for your HOTAS.</p>
   <ul>
-   <li><b>Pilot page:</b> landing gear, VTOL, lights, NAV/SCM, decoupled, cruise, power, quantum, doors, ATC, ping, hail.</li>
-   <li><b>Switches show the real state</b> of your ship: gear up or down, lights on or off.</li>
-   <li><b>Pages follow you:</b> pilot seat, crew seat, on foot.</li>
-   <li><b>Your settings in VR:</b> opacity, size, tilt, main hand and more on the SET page or in the SteamVR dashboard. Grab the handle to move the panel.</li>
+   <li><b>Press with your finger or the controller laser.</b> Hold-to-confirm for EJECT and EXIT SEAT.</li>
+   <li><b>Pages like StarDeck's:</b> PILOT, SHIP, WORK (mining, salvage, scanning), FOOT and SOCIAL with 34 emotes. They switch by themselves with your seat and job.</li>
+   <li><b>Switches show the real state</b> of your ship: gear up or down, lights on or off, quantum ready.</li>
+   <li><b>In front of you or on your forearm:</b> raise your arm and press it with the other hand.</li>
+   <li><b>11 themes</b> and all settings in VR, on the SET page or in HandDeck's SteamVR dashboard tab.</li>
    <li>Talks to the game only through its official telemetry, on your own PC.</li>
   </ul>
  </div>
@@ -87,7 +88,42 @@ main{max-width:1120px;margin:0 auto;padding:22px}
 .opt{display:inline-block;font:700 12px var(--ff);letter-spacing:.1em;text-transform:uppercase;color:var(--dim);border:1px solid var(--line);padding:2px 8px;border-radius:3px;margin-left:6px;vertical-align:4px}
 @media(max-width:820px){.steps{grid-template-columns:1fr;gap:30px}}
 </style>
-<h2 style="font:700 30px var(--ff);letter-spacing:.06em;text-transform:uppercase;margin:16px 0 16px;color:#f1fbf9">Set it up in two steps</h2>
+<style>
+.gal h2{font:700 30px var(--ff);letter-spacing:.06em;text-transform:uppercase;margin:40px 0 6px;color:#f1fbf9}
+.gal p.lead{margin:0 0 18px;color:#b9d6d1}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:16px}
+.grid figure{margin:0;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#06181a}
+.grid img{display:block;width:100%;height:auto}
+.grid figcaption{padding:8px 12px;font:700 15px var(--ff);letter-spacing:.1em;text-transform:uppercase;color:var(--gold)}
+.grid figcaption small{display:block;font:500 13px var(--ff);letter-spacing:.02em;text-transform:none;color:var(--dim)}
+.pages{grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
+</style>
+<section class="gal">
+ <h2>Pages</h2>
+ <p class="lead">The same game actions StarDeck uses: pick a page with the tabs, or let HandDeck switch when you sit down, start mining or salvaging, or step out.</p>
+ <div class="grid pages">
+  <figure><img src="img/panel.webp" alt="PILOT page: gear, VTOL, lights, NAV/SCM, decouple, cruise, power, quantum, doors, door lock, flight ready, ping, ATC, hail, night vision, exit seat" width="768" height="720" loading="lazy"><figcaption>Pilot<small>Flying: gear, power, quantum, doors and more</small></figcaption></figure>
+  <figure><img src="img/page-work.webp" alt="WORK page, mining: modules 1 to 3, permanent modifier, fracture or extract, scan, jettison" width="384" height="360" loading="lazy"><figcaption>Work<small>Mining, salvage and scanning</small></figcaption></figure>
+  <figure><img src="img/page-social.webp" alt="SOCIAL page: wave, salute, greet, agree, cheer, clap, dance and more emotes" width="384" height="360" loading="lazy"><figcaption>Social<small>34 emotes on three pages</small></figcaption></figure>
+  <figure><img src="img/page-set.webp" alt="SET page: theme, panel place, opacity and more settings with minus and plus keys" width="384" height="360" loading="lazy"><figcaption>Set<small>All settings, changed in VR</small></figcaption></figure>
+ </div>
+ <h2>Themes</h2>
+ <p class="lead">Pick one on the SET page. The company themes use the colours of the Strata armour editions (colours only, no logos).</p>
+ <div class="grid">
+  <figure><img src="img/themes/handdeck.webp" alt="HandDeck panel in the HandDeck theme" width="384" height="360" loading="lazy"><figcaption>HandDeck<small>Teal and gold</small></figcaption></figure>
+  <figure><img src="img/themes/military.webp" alt="HandDeck panel in the Military theme" width="384" height="360" loading="lazy"><figcaption>Military<small>Olive green</small></figcaption></figure>
+  <figure><img src="img/themes/navy.webp" alt="HandDeck panel in the Navy theme" width="384" height="360" loading="lazy"><figcaption>Navy<small>Deep blue and brass</small></figcaption></figure>
+  <figure><img src="img/themes/pirate.webp" alt="HandDeck panel in the Pirate theme" width="384" height="360" loading="lazy"><figcaption>Pirate<small>Red and black</small></figcaption></figure>
+  <figure><img src="img/themes/alien.webp" alt="HandDeck panel in the Alien theme" width="384" height="360" loading="lazy"><figcaption>Alien<small>Violet and neon green</small></figcaption></figure>
+  <figure><img src="img/themes/argo.webp" alt="HandDeck panel in the Argo theme" width="384" height="360" loading="lazy"><figcaption>Argo<small>Work orange</small></figcaption></figure>
+  <figure><img src="img/themes/arccorp.webp" alt="HandDeck panel in the ArcCorp theme" width="384" height="360" loading="lazy"><figcaption>ArcCorp<small>Red with yellow</small></figcaption></figure>
+  <figure><img src="img/themes/crusader.webp" alt="HandDeck panel in the Crusader theme" width="384" height="360" loading="lazy"><figcaption>Crusader<small>Blue with white</small></figcaption></figure>
+  <figure><img src="img/themes/hurston.webp" alt="HandDeck panel in the Hurston theme" width="384" height="360" loading="lazy"><figcaption>Hurston<small>Grey with yellow</small></figcaption></figure>
+  <figure><img src="img/themes/microtech.webp" alt="HandDeck panel in the microTech theme" width="384" height="360" loading="lazy"><figcaption>microTech<small>White with blue</small></figcaption></figure>
+  <figure><img src="img/themes/greycat.webp" alt="HandDeck panel in the Greycat theme" width="384" height="360" loading="lazy"><figcaption>Greycat<small>Yellow-orange metallic</small></figcaption></figure>
+ </div>
+</section>
+<h2 style="font:700 30px var(--ff);letter-spacing:.06em;text-transform:uppercase;margin:40px 0 16px;color:#f1fbf9">Set it up in two steps</h2>
 <style>
 .pcnote{display:flex;gap:14px;align-items:center;margin:0 0 30px;padding:14px 18px;border:2px solid #3fb6a4;border-radius:8px;background:#0c2b2a}
 .pcnote svg{flex:0 0 38px;width:38px;height:38px;color:#79e0b4}
@@ -107,7 +143,7 @@ main{max-width:1120px;margin:0 auto;padding:22px}
    <li>Restart SteamVR on the PC. Put a controller down: that hand becomes your tracked hand.</li>
   </ol>
   <a class="dl" href="download/SC-HandDeck-HandTracking-Setup.zip">Download setup 1 <small>· 6 KB</small></a>
-  <p class="note">Skip it to use HandDeck with the Frame controllers: point your index finger off the controller.</p>
+  <p class="note">Skip it to use HandDeck with the controllers: the laser, or the Frame controllers' finger tracking (point your index finger off the controller).</p>
  </article>
  <article class="step">
   <span class="n">Setup 2</span>
@@ -117,7 +153,8 @@ main{max-width:1120px;margin:0 auto;padding:22px}
    <li>In Star Citizen: <b>Options › Comms, FOIP, VR &amp; Head Tracking</b> › <b>Game Telemetry</b> and <b>Game Telemetry Actions</b> = Yes.</li>
    <li>On your <b>Windows PC</b>: download and unzip into the same folder as setup 1 (or anywhere).</li>
    <li>Start SteamVR with the headset on, then double-click <code>SC-HANDDECK.bat</code>. It also puts an <b>SC HandDeck</b> shortcut on your desktop.</li>
-   <li>Hold <b>RECENTER</b> to move the panel in front of you. <code>SC-HANDDECK-DEMO.bat</code> tries it without the game.</li>
+   <li>Hold <b>RECENTER</b> (the headset key next to SET) to bring the panel in front of you, or grab its handle to move it. <code>SC-HANDDECK-DEMO.bat</code> tries it without the game.</li>
+   <li>Optional: turn on <b>START WITH STEAMVR</b> on the SET page, and HandDeck starts by itself next time. <b>RESTART</b> and <b>QUIT</b> are there too, so you never have to restart SteamVR (or the game).</li>
   </ol>
   <a class="dl" href="download/SC-HandDeck.zip">Download setup 2 <small>· 26 MB</small></a>
   <p class="note">Includes setup 1. Windows may ask whether to run a downloaded .bat file: choose Run.</p>
@@ -134,7 +171,7 @@ main{max-width:1120px;margin:0 auto;padding:22px}
 <section class="facts">
  <div><h4>How it talks to the game</h4><p>Only through Star Citizen's official telemetry interface on your own PC (127.0.0.1), the same one CIG's StarDeck uses. An action is sent only when you touch a button; nothing happens by itself. Combat actions aren't available through it: fly and fight with your HOTAS.</p></div>
  <div><h4>Data and privacy</h4><p>Telemetry stays on your PC; HandDeck sends nothing to the internet. Hand tracking runs on the Frame and only hand poses reach the PC. HandDeck keeps a log file in its own folder.</p></div>
- <div><h4>Limits (beta)</h4><p>Hand tracking quality depends on light and on the community tracker. The panel is drawn over the game. Pages for copilot, turrets, mining and FPS come later. Requires Windows 10/11, SteamVR and Star Citizen 5.0 or newer.</p></div>
+ <div><h4>Limits (beta)</h4><p>Built and tested on the Steam Frame. It should work with any headset that runs Star Citizen through SteamVR (laser and controller finger tracking), not when the game runs without SteamVR (e.g. Meta Link). Bare-hand tracking depends on light and on the community tracker. Requires Windows 10/11, SteamVR and Star Citizen 5.0 or newer.</p></div>
 </section>
 <p class="note" style="margin-top:22px">Support and privacy questions: <a href="https://github.com/Shogy-hr/HandDeck/issues" target="_blank" rel="noopener noreferrer">GitHub issues</a> · <a href="https://github.com/Shogy-hr/HandDeck" target="_blank" rel="noopener noreferrer">source code (GPL-3.0)</a>. HandDeck is a free, non-commercial, unofficial fan tool, not made, endorsed or supported by Cloud Imperium Games, RSI or Valve. It uses CIG's telemetry protocol under the Star Citizen Developer Terms and Licence. UmeFrame is by Minty and Lumince (MIT); it builds Meta's public UmeTrack model on your PC (CC BY-NC 4.0).</p>
 </main>
