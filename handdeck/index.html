@@ -100,6 +100,9 @@ main{max-width:1120px;margin:0 auto;padding:22px}
 .grid figcaption{padding:8px 12px;font:700 15px var(--ff);letter-spacing:.1em;text-transform:uppercase;color:var(--gold)}
 .grid figcaption small{display:block;font:500 13px var(--ff);letter-spacing:.02em;text-transform:none;color:var(--dim)}
 .pages{grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
+.rs{border:1px solid var(--line);border-radius:8px;padding:14px 16px;background:#0c1f1f}
+.rs h4{margin:0 0 8px;font:700 17px var(--ff);letter-spacing:.1em;text-transform:uppercase;color:var(--gold)}
+.rs p{margin:0 0 8px;color:#b9d6d1;font-size:16px}
 </style>
 <section class="gal">
  <h2>Pages</h2>
@@ -122,6 +125,13 @@ main{max-width:1120px;margin:0 auto;padding:22px}
   <figure><img src="img/sd-plus-self.webp" alt="Stream Deck + layout, SELF: health, oxygen ring, breath, radiation, mobiGlas, starmap, flashlight, operator mode, and the touch strip with a game panel" width="575" height="531" loading="lazy"><figcaption>Stream Deck + · Self<small>On foot: health, oxygen, air, radiation</small></figcaption></figure>
   <figure><img src="img/sd-xl-pilot.webp" alt="Stream Deck XL layout: 32 keys with page keys, gauges, warning lights and switches" width="977" height="570" loading="lazy"><figcaption>Stream Deck XL<small>32 keys, 9 pages and 4 folders</small></figcaption></figure>
  </div>
+ <h2>Recording and streaming</h2>
+ <p class="lead">There are two ways to capture what you see in VR. Which one you use decides one setting: <b>HANDS FOR OBS</b> on the SET page.</p>
+ <div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(320px,1fr))">
+  <div class="rs"><h4>On the Steam Frame itself</h4><p>A recorder running on the headset, for example the community tool <a href="https://github.com/MWGIH/SFRecorder" target="_blank" rel="noopener noreferrer">SFRecorder</a>, records exactly what is on the Frame's screens: the game, HandDeck and the hands the Frame draws.</p><p><b>HANDS FOR OBS: OFF</b> (the default). Your hands are already in the video.</p></div>
+  <div class="rs"><h4>On the PC with OBS</h4><p>OBS (OpenVR Capture or SteamVR's VR View) only sees what the PC draws: the game and HandDeck. The hands are drawn by the Frame, so OBS can't see them.</p><p><b>HANDS FOR OBS: ON</b>. HandDeck then also draws your tracked hands as light finger bones, so they show up in OBS (and in your headset). The <b>REC</b> key in HandDeck's SteamVR dashboard tab starts and stops OBS recording.</p></div>
+ </div>
+ <p class="lead" style="margin-top:18px"><b>CALIBRATE FINGER</b> (SET page): put your index fingertip on three gold dots in turn and hold still. HandDeck learns where your fingertip really is, so the gold dot sits on it. Do it again after changing hand-tracking models.</p>
  <h2>Themes</h2>
  <p class="lead">Pick one on the SET page. The company themes use the colours of the Strata armour editions (colours only, no logos).</p>
  <div class="grid">
