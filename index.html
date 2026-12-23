@@ -149,7 +149,7 @@ footer b{color:var(--dim);font-weight:600}
  .bmc.hd{display:none}
  .support{flex-direction:column}.refer{align-items:center;text-align:center}.rf-code{font-size:17px;padding:11px 14px 13px}.rf-code i{left:14px;right:14px}.rf-go{padding:0 14px}
  .card{min-height:0;padding:20px 18px 18px}
- .pv{height:120px;margin:-20px -18px 4px}.pv-gal{--sw:1260px}
+ .pv{height:120px;margin:-20px -18px 4px}.pv.pv-hand{height:190px}.pv-gal{--sw:1260px}
  .card .ic{width:48px;height:48px}
  .card h2{font-size:24px}
  .card p{font-size:16px}
@@ -165,7 +165,7 @@ footer b{color:var(--dim);font-weight:600}
 .s42 .n42{margin:3px 0 0;color:var(--mut);font-size:13px}
 .s42.out .cd{display:none}
 @media (max-width:560px){.s42 .u{min-width:64px}.s42 .u b{font-size:30px}.s42 .cd{gap:6px}}
-.pv-hand{display:flex;align-items:center;justify-content:center;background:radial-gradient(260px 140px at 50% 60%,#14403c,#06181a)}.pv-hand img:first-child{width:auto;height:180px;margin-top:40px;border-radius:6px;box-shadow:0 6px 24px rgba(0,0,0,.6)}.pv-hand .hic{position:absolute;left:16px;top:14px;width:52px;height:52px}
+.pv.pv-hand{height:230px;background:#06181a}.pv-hand .hb{position:absolute;inset:-20px;width:calc(100% + 40px);height:calc(100% + 40px);object-fit:cover;filter:blur(14px) brightness(.55)}.pv-hand .hp{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;transition:opacity .9s ease}.pv-hand .hts{position:absolute;inset:0;opacity:0;transition:opacity .9s ease;background:radial-gradient(260px 140px at 50% 60%,#14403c,#06181a)}.pv-hand .ht{position:absolute;left:50%;top:12px;height:calc(100% - 24px);width:auto;transform:translateX(-50%);opacity:0;transition:opacity 1.2s ease;border-radius:6px;box-shadow:0 6px 24px rgba(0,0,0,.6)}.pv-hand .ht.on{opacity:1}.pv-hand .hic{position:absolute;left:16px;top:14px;width:52px;height:52px}.pv-hand .hn{position:absolute;left:18px;bottom:14px;font:700 15px var(--ff,inherit);letter-spacing:.14em;text-transform:uppercase;color:#e2cf78}.pv-hand.show .hp{opacity:0}.pv-hand.show .hts{opacity:1}
 </style>
 </head>
 <body>
@@ -214,7 +214,7 @@ footer b{color:var(--dim);font-weight:600}
    </a>
    <a class="card" href="handdeck/" id="cHand">
     <span class="tag soon" data-t="betaT"></span>
-    <div class="pv pv-hand" aria-hidden="true"><img src="handdeck/img/panel.webp" alt="" width="768" height="720" loading="lazy"><img class="hic" src="handdeck/img/icon-96.webp" alt="" width="96" height="96" loading="lazy"></div>
+    <div class="pv pv-hand" aria-hidden="true"><img class="hb" src="handdeck/img/hero/promo-800.webp" alt="" width="800" height="450" loading="lazy"><img class="hp" src="handdeck/img/hero/promo-800.webp" alt="" width="800" height="450" loading="lazy"><div class="hts"><img class="ht" src="handdeck/img/themes/handdeck.webp" alt="" width="384" height="360" loading="lazy" data-name="HandDeck"><img class="ht" src="handdeck/img/themes/military.webp" alt="" width="384" height="360" loading="lazy" data-name="Military"><img class="ht" src="handdeck/img/themes/navy.webp" alt="" width="384" height="360" loading="lazy" data-name="Navy"><img class="ht" src="handdeck/img/themes/pirate.webp" alt="" width="384" height="360" loading="lazy" data-name="Pirate"><img class="ht" src="handdeck/img/themes/alien.webp" alt="" width="384" height="360" loading="lazy" data-name="Alien"><img class="ht" src="handdeck/img/themes/argo.webp" alt="" width="384" height="360" loading="lazy" data-name="Argo"><img class="ht" src="handdeck/img/themes/arccorp.webp" alt="" width="384" height="360" loading="lazy" data-name="ArcCorp"><img class="ht" src="handdeck/img/themes/crusader.webp" alt="" width="384" height="360" loading="lazy" data-name="Crusader"><img class="ht" src="handdeck/img/themes/hurston.webp" alt="" width="384" height="360" loading="lazy" data-name="Hurston"><img class="ht" src="handdeck/img/themes/microtech.webp" alt="" width="384" height="360" loading="lazy" data-name="microTech"><img class="ht" src="handdeck/img/themes/greycat.webp" alt="" width="384" height="360" loading="lazy" data-name="Greycat"><img class="hic" src="handdeck/img/icon-96.webp" alt="" width="96" height="96" loading="lazy"><span class="hn">HandDeck</span></div></div>
     <h2><small>VR · Steam Frame</small>HandDeck</h2>
     <p data-t="hdD"></p>
     <span class="go"><span data-t="open"></span> ›</span>
@@ -363,6 +363,26 @@ render();
 try{fetch("blueprints/data/status.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.json():null}).then(function(s){if(s){STAT=s;if(s.data&&s.data.version)VER=String(s.data.version).replace(/-LIVE\.\d+$/," LIVE");render()}}).catch(function(){})}catch(e){}
 /* video facade: nothing is loaded from YouTube until the visitor clicks */
 document.getElementById("vFac").addEventListener("click",function(){if(this.querySelector("iframe"))return;const f=document.createElement("iframe");f.src="https://www.youtube-nocookie.com/embed/Qzf4-WhVY3k?autoplay=1&rel=0&modestbranding=1";f.title="Fabrication Kiosk tutorial";f.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";f.allowFullscreen=true;this.innerHTML="";this.appendChild(f)});
+</script>
+<script>
+(function(){
+ var c=document.getElementById('cHand'); if(!c) return; var pv=c.querySelector('.pv-hand');
+ var ps=[].slice.call(pv.querySelectorAll('.ht')), nm=pv.querySelector('.hn'), i=0, hover=false, step=0;
+ function theme(n){ps.forEach(function(p,k){p.classList.toggle('on',k===n)}); nm.textContent=ps[n].dataset.name}
+ function show(on){pv.classList.toggle('show',on); if(on) theme(i)}
+ theme(0);
+ c.addEventListener('mouseenter',function(){hover=true;show(true)});
+ c.addEventListener('mouseleave',function(){hover=false;step=0;show(false)});
+ if(matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+ setInterval(function(){
+  if(document.hidden) return;
+  var on=pv.classList.contains('show');
+  if(hover){i=(i+1)%ps.length;theme(i);return}
+  step++;
+  if(!on&&step>=3){step=0;show(true)}
+  else if(on){i=(i+1)%ps.length; if(i===0){show(false);step=0} else theme(i)}
+ },2600);
+})();
 </script>
 </body>
 </html>
