@@ -20,7 +20,7 @@ async function discord(env, id, kind, f) {
     { name: "Presses with", value: f.hands || "-", inline: true },
     { name: "Version", value: f.version || "-", inline: true },
     { name: "From", value: f.name || "anonymous", inline: true },
-    { name: "Log", value: f.log ? "attached (" + Math.round(f.log.length / 1024) + " KB)" : "none", inline: true },
+    { name: "Log", value: f.log ? "attached (" + Math.max(1, Math.round(f.log.length / 1024)) + " KB)" : "none", inline: true },
     { name: "Contact", value: f.contact ? "given" : "none", inline: true },
   ];
   if (f.steps) fields.push({ name: "Steps", value: cut(f.steps, 500) });
