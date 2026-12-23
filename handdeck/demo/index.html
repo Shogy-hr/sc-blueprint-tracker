@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>HandDeck demo · ShoGy-HR</title>
+<meta name="description" content="Try the HandDeck panel in your browser: every page, both layouts and themes. A demo, not connected to Star Citizen.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ShoGy-HR">
+<meta property="og:title" content="HandDeck demo: try the VR touch deck in your browser">
+<meta property="og:description" content="A button panel in VR that you press with your finger. Free, unofficial fan tool, made for the Steam Frame.">
+<meta property="og:url" content="https://shogy-hr.com/handdeck/demo/">
+<meta property="og:image" content="https://shogy-hr.com/handdeck/img/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A gloved VR hand presses POWER on the HandDeck panel, in front of a gas giant and a ship.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://shogy-hr.com/handdeck/img/share.jpg">
+<meta name="theme-color" content="#0c2a29">
+<link rel="icon" href="../../favicon.ico" sizes="any">
+<link rel="icon" href="../../favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<style>
+@font-face{font-family:'Rajdhani';font-style:normal;font-display:swap;font-weight:500;src:url(../../assets/fonts/rajdhani-500-latin.woff2) format('woff2')}
+@font-face{font-family:'Rajdhani';font-style:normal;font-display:swap;font-weight:600;src:url(../../assets/fonts/rajdhani-600-latin.woff2) format('woff2')}
+@font-face{font-family:'Rajdhani';font-style:normal;font-display:swap;font-weight:700;src:url(../../assets/fonts/rajdhani-700-latin.woff2) format('woff2')}
+:root{--ff:Rajdhani,"Barlow Semi Condensed","Arial Narrow",system-ui,sans-serif;--tx:#d5ece8;--dim:#7fa7a2;--mut:#55807b;--line:#24504c;--gold:#e2cf78;--ok:#79e0b4;--warn:#f0a35a;--bg:#071413;--pan:#0b1f1e}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:radial-gradient(1200px 600px at 70% -10%,#123a37 0,transparent 60%),var(--bg);color:var(--tx);font:500 17px/1.5 var(--ff);min-height:100vh}
+a{color:var(--gold)}
+header{display:flex;align-items:center;gap:16px;padding:14px 22px;border-bottom:1px solid var(--line)}
+header .back{color:var(--dim);text-decoration:none;font-weight:600}
+header .back:hover{color:var(--tx)}
+header h1{margin:0;font-size:26px;letter-spacing:.5px;font-weight:600}
+header h1 small{display:block;font-size:13px;color:var(--dim);font-weight:500;letter-spacing:1px;text-transform:uppercase}
+main{max-width:1120px;margin:0 auto;padding:22px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<style>
+h2{font:700 38px/1.1 var(--ff);letter-spacing:.04em;text-transform:uppercase;margin:4px 0 6px;color:#f1fbf9}
+.lead{color:#b9d6d1;font-size:19px;margin:0 0 16px;max-width:820px}
+.bar{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;margin:0 0 12px}
+.bar span{font:600 14px var(--ff);letter-spacing:.1em;text-transform:uppercase;color:var(--dim);margin-right:2px}
+.seg{display:inline-flex;flex-wrap:wrap;border:1px solid var(--line);border-radius:8px;overflow:hidden;vertical-align:middle}
+.seg button{background:var(--pan);color:var(--tx);border:0;border-right:1px solid var(--line);font:700 15px var(--ff);letter-spacing:.08em;text-transform:uppercase;padding:8px 14px;cursor:pointer;min-height:40px}
+.seg button:last-child{border-right:0}
+.seg button[aria-pressed=true]{background:#3b3c1c;color:var(--gold)}
+.seg button:focus-visible{outline:2px solid var(--gold);outline-offset:-2px}
+.stage{position:relative;width:fit-content;max-width:100%;margin:0 auto;user-select:none;-webkit-user-select:none;touch-action:manipulation}
+.stage img{display:block;max-width:100%;max-height:calc(100vh - 110px);width:auto;height:auto;cursor:pointer;filter:drop-shadow(0 12px 34px rgba(0,0,0,.5))}
+.fx{position:absolute;inset:0;pointer-events:none}
+.fx i{position:absolute;border-radius:1.6%/2%;box-sizing:border-box}
+.fx .hov{border:3px solid rgba(226,207,120,.95)}
+.fx .prs{background:rgba(245,236,180,.55);border:3px solid #fff;animation:fl .45s ease-out forwards}
+@keyframes fl{to{opacity:0}}
+.toast{min-height:52px;margin:12px auto 0;max-width:1100px;display:flex;align-items:center;gap:12px;padding:10px 16px;border:1px solid var(--line);border-radius:10px;background:var(--pan);color:#b9d6d1;font-size:18px}
+.toast b{color:var(--gold);letter-spacing:.06em;text-transform:uppercase}
+.tag{flex:0 0 auto;font:700 12px var(--ff);letter-spacing:.12em;text-transform:uppercase;padding:3px 8px;border-radius:3px;border:1px solid #2b7a5f;background:#103c30;color:var(--ok)}
+.after{display:flex;flex-wrap:wrap;gap:14px;margin:22px 0 0;align-items:center}
+.dl{display:inline-flex;align-items:center;gap:10px;border:2px solid #d6c56b;background:linear-gradient(#3b3c1c,#2a2b12);color:#f6ecb2;font:700 19px var(--ff);letter-spacing:.08em;padding:10px 22px;text-transform:uppercase;text-decoration:none;clip-path:polygon(0 0,92% 0,100% 30%,100% 100%,0 100%);min-height:44px}
+.note{color:var(--dim);font-size:15px;margin:14px 0 0}
+@media(max-width:700px){h2{font-size:30px}.toast{font-size:16px}.seg button{padding:8px 10px;font-size:14px}}
+</style>
+</head>
+<body>
+<header>
+ <a class="back" href="../">‹ HandDeck</a>
+ <h1><small>Star Citizen · VR</small>HandDeck demo</h1>
+</header>
+<main>
+<h2>Try the panel</h2>
+<p class="lead">This is the real HandDeck panel, drawn by HandDeck itself with sample data from a demo ship. Click or tap the keys and tabs. In VR you press them with your finger or a laser; here nothing is sent to Star Citizen.</p>
+<div class="bar">
+ <div><span>Layout</span> <div class="seg" id="segStyle"><button data-v="handdeck">HandDeck</button><button data-v="streamdeck">Stream Deck + XL</button></div></div>
+ <div><span>Theme</span> <div class="seg" id="segTheme"></div></div>
+</div>
+<div class="stage" id="stage"><img id="pic" alt="The HandDeck panel" width="768" height="720"><div class="fx" id="fx"></div></div>
+<div class="toast" id="toast" role="status" aria-live="polite"><span class="tag">Demo</span><span id="tt">Pick a page at the top of the panel, or press a key.</span></div>
+<div class="after">
+ <a class="dl" href="../#download">Get HandDeck</a>
+ <a href="../feedback/">Found a bug or have an idea? Tell us</a>
+</div>
+<p class="note">All 11 themes, your own Stream Deck pages and the touch strip views are in the app. HandDeck is a free, unofficial fan tool; it talks to the game only through Star Citizen's official telemetry on your own PC.</p>
+</main>
+<footer style="border-top:1px solid var(--line);padding:18px 22px;color:var(--mut);font-size:14px;text-align:center">
+ <p class="cig-note" style="font-size:14px;color:#c9e3de;margin:6px 0 0"><img src="../../assets/fankit/made-by-the-community-black.png" alt="Made by the Community" width="44" height="44" style="width:44px;height:44px;vertical-align:middle;margin-right:10px">This is an unofficial Star Citizen fansite, not affiliated with the Cloud Imperium group of companies. Star Citizen®, Roberts Space Industries® and Cloud Imperium® are registered trademarks of Cloud Imperium Rights LLC. Official site: <a href="https://robertsspaceindustries.com" target="_blank" rel="noopener noreferrer">robertsspaceindustries.com</a></p>
+</footer>
+<script>
+(function(){
+ var D, style='handdeck', theme='handdeck', page=null, setPage=0, hist=[], pic=document.getElementById('pic'), fx=document.getElementById('fx'), tt=document.getElementById('tt');
+ var TN={handdeck:'HandDeck',crusader:'Crusader',pirate:'Pirate',microtech:'microTech'};
+ function S(){return D.styles[style]}
+ function url(p){return style+'/'+theme+'/'+p+'.webp'}
+ function file(){return page==='SET'?'set-'+setPage:S().pages[page].file}
+ function draw(){pic.src=url(file()); pic.width=S().W; pic.height=S().H; fx.innerHTML='';
+  [].forEach.call(document.querySelectorAll('#segStyle button'),function(b){b.setAttribute('aria-pressed',b.dataset.v===style)});
+  [].forEach.call(document.querySelectorAll('#segTheme button'),function(b){b.setAttribute('aria-pressed',b.dataset.v===theme)});}
+ function say(html){tt.innerHTML=html}
+ function esc(t){return String(t).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+ function goPage(p){ if(p===page) return; if(page) hist.push(page); page=p; draw(); }
+ function box(b,cls){var s=S(),i=document.createElement('i'); i.className=cls;
+  i.style.left=(b[0]/s.W*100)+'%'; i.style.top=(b[1]/s.H*100)+'%'; i.style.width=((b[2]-b[0])/s.W*100)+'%'; i.style.height=((b[3]-b[1])/s.H*100)+'%';
+  fx.appendChild(i); return i}
+ function inside(b,u,v){return u>=b[0]&&u<=b[2]&&v>=b[1]&&v<=b[3]}
+ function hit(u,v){var s=S();
+  if(inside(s.handle,u,v)) return {k:'move',b:s.handle};
+  for(var n in s.tabs) if(inside(s.tabs[n].box,u,v)) return {k:'tab',n:n,b:s.tabs[n].box};
+  var cells=page==='SET'?s.set.cells:s.pages[page].cells;
+  for(var i=0;i<cells.length;i++) if(inside(cells[i],u,v)) return {k:'btn',i:i,b:cells[i]};
+  return null}
+ function uv(e){var r=pic.getBoundingClientRect(),s=S();return [(e.clientX-r.left)/r.width*s.W,(e.clientY-r.top)/r.height*s.H]}
+ var hovEl=null;
+ pic.addEventListener('mousemove',function(e){var p=uv(e),h=hit(p[0],p[1]); if(hovEl){hovEl.remove();hovEl=null}
+  if(h&&!(h.k==='btn'&&!act(h.i))) hovEl=box(h.b,'hov')});
+ pic.addEventListener('mouseleave',function(){if(hovEl){hovEl.remove();hovEl=null}});
+ function act(i){ if(page==='SET'){var a=S().set.act[setPage%S().set_pages][i]; return a} return S().pages[page].act[i] }
+ function flash(b){var el=box(b,'prs'); setTimeout(function(){el.remove()},500)}
+ pic.addEventListener('click',function(e){var p=uv(e),h=hit(p[0],p[1]); if(!h) return;
+  if(h.k==='move'){flash(h.b);say('<b>Hold &amp; move</b> In VR: close your hand into a fist on the panel (or hold this handle) and move it where you like.');return}
+  if(h.k==='tab'){flash(h.b);
+   if(h.n==='SET'){setPage=0;goPage('SET');say('<b>Settings</b> Use &lt; and &gt;; THEME and LAYOUT work here too.');return}
+   if(h.n==='RECENTER'){say('<b>Recenter</b> Brings the panel back in front of you (or onto your arm).');return}
+   var g=S().groups[h.n]; goPage(g?g[0]:h.n); say('<b>'+esc(S().tabs[h.n].label)+'</b> page.'); return}
+  var a=act(h.i); if(!a) return; flash(h.b);
+  if(a.setpage){setPage=(setPage+a.setpage+S().set_pages)%S().set_pages;draw();return}
+  if(a.set){
+   if(a.set==='theme'){var t=D.themes,k=(t.indexOf(theme)+a.dir+t.length)%t.length;theme=t[k];draw();say('<b>Theme</b> '+TN[theme]+' (the app has 11).');return}
+   if(a.set==='layout'){style=style==='handdeck'?'streamdeck':'handdeck';page='SET';setPage=0;hist=[];draw();say('<b>Layout</b> '+(style==='handdeck'?'HandDeck pages':'Stream Deck + XL pages')+'.');return}
+   say('<b>'+esc(a.label)+'</b> In the app this changes it right away and saves it.');return}
+  if(a.go){var tg=a.go; if(S().pages[tg]){goPage(tg);say('<b>'+esc(tg)+'</b>')} return}
+  if(a.back){if(hist.length){page=hist.pop();draw()}return}
+  if(a.send){say('<b>'+esc(a.send)+'</b> '+(a.hold?'Hold the key: in the game this is sent after the hold bar fills.':'In the game this would now be sent to your ship.'));return}
+  if(a.mode){say('<b>'+esc(a.mode)+'</b> Steps to the next mode in the game.');return}
+  if(a.show){say('<b>'+esc(a.show)+'</b> Shows the game\'s live state'+(page&&S().pages[page].cells.length>16?'; tap a panel for its next view.':'.'));return}
+ });
+ function seg(id,items,cb){var el=document.getElementById(id); el.innerHTML=''; items.forEach(function(it){var b=document.createElement('button');b.type='button';b.dataset.v=it[0];b.textContent=it[1];b.onclick=function(){cb(it[0])};el.appendChild(b)})}
+ fetch('demo.json').then(function(r){return r.json()}).then(function(d){D=d;
+  seg('segTheme',D.themes.map(function(t){return [t,TN[t]||t]}),function(v){theme=v;draw()});
+  [].forEach.call(document.querySelectorAll('#segStyle button'),function(b){b.onclick=function(){if(style===b.dataset.v)return;style=b.dataset.v;page=S().first;hist=[];draw()}});
+  page=S().first; draw();
+ });
+})();
+</script>
+</body>
+</html>

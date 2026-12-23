@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>HandDeck feedback · ShoGy-HR</title>
+<meta name="description" content="Send a bug report, an idea or feedback for HandDeck, the free touch deck for Star Citizen in VR.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ShoGy-HR">
+<meta property="og:title" content="HandDeck: bug report and feedback">
+<meta property="og:description" content="A button panel in VR that you press with your finger. Free, unofficial fan tool, made for the Steam Frame.">
+<meta property="og:url" content="https://shogy-hr.com/handdeck/feedback/">
+<meta property="og:image" content="https://shogy-hr.com/handdeck/img/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A gloved VR hand presses POWER on the HandDeck panel, in front of a gas giant and a ship.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://shogy-hr.com/handdeck/img/share.jpg">
+<meta name="theme-color" content="#0c2a29">
+<link rel="icon" href="../../favicon.ico" sizes="any">
+<link rel="icon" href="../../favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<style>
+@font-face{font-family:'Rajdhani';font-style:normal;font-display:swap;font-weight:500;src:url(../../assets/fonts/rajdhani-500-latin.woff2) format('woff2')}
+@font-face{font-family:'Rajdhani';font-style:normal;font-display:swap;font-weight:600;src:url(../../assets/fonts/rajdhani-600-latin.woff2) format('woff2')}
+@font-face{font-family:'Rajdhani';font-style:normal;font-display:swap;font-weight:700;src:url(../../assets/fonts/rajdhani-700-latin.woff2) format('woff2')}
+:root{--ff:Rajdhani,"Barlow Semi Condensed","Arial Narrow",system-ui,sans-serif;--tx:#d5ece8;--dim:#7fa7a2;--mut:#55807b;--line:#24504c;--gold:#e2cf78;--ok:#79e0b4;--warn:#f0a35a;--bg:#071413;--pan:#0b1f1e}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:radial-gradient(1200px 600px at 70% -10%,#123a37 0,transparent 60%),var(--bg);color:var(--tx);font:500 17px/1.5 var(--ff);min-height:100vh}
+a{color:var(--gold)}
+header{display:flex;align-items:center;gap:16px;padding:14px 22px;border-bottom:1px solid var(--line)}
+header .back{color:var(--dim);text-decoration:none;font-weight:600}
+header .back:hover{color:var(--tx)}
+header h1{margin:0;font-size:26px;letter-spacing:.5px;font-weight:600}
+header h1 small{display:block;font-size:13px;color:var(--dim);font-weight:500;letter-spacing:1px;text-transform:uppercase}
+main{max-width:1120px;margin:0 auto;padding:22px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<style>
+.wrap{max-width:860px;margin:0 auto}
+h2{font:700 38px/1.1 var(--ff);letter-spacing:.04em;text-transform:uppercase;margin:4px 0 6px;color:#f1fbf9}
+.lead{color:#b9d6d1;font-size:19px;margin:0 0 20px}
+.pick{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:0 0 26px}
+.pick a,.pick button{display:block;text-align:left;border:1px solid var(--line);border-radius:12px;background:var(--pan);color:var(--tx);padding:18px 20px;text-decoration:none;font:inherit;cursor:pointer}
+.pick a:hover,.pick button:hover,.pick a:focus-visible,.pick button:focus-visible{border-color:var(--gold);outline:none}
+.pick b{display:block;font:700 22px var(--ff);letter-spacing:.06em;text-transform:uppercase;color:var(--gold)}
+.pick span{display:block;color:var(--dim);font-size:16px;margin-top:4px}
+.pick .on{border-color:var(--gold);box-shadow:0 0 0 1px var(--gold) inset}
+form{border:1px solid var(--line);border-radius:12px;background:var(--pan);padding:20px 22px}
+.kinds{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px;border:0;padding:0}
+.kinds legend{font:600 15px var(--ff);color:var(--dim);letter-spacing:.08em;text-transform:uppercase;margin-bottom:6px}
+.kinds label{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:20px;padding:6px 14px;cursor:pointer;font-weight:600}
+.kinds input{accent-color:#e2cf78}
+.kinds label:has(input:checked){border-color:var(--gold);color:var(--gold)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+label.f{display:block;margin:0 0 14px;font:600 15px var(--ff);color:var(--dim);letter-spacing:.06em;text-transform:uppercase}
+label.f small{text-transform:none;letter-spacing:0;font-weight:500;color:var(--mut)}
+input[type=text],select,textarea{display:block;width:100%;margin-top:5px;background:#061514;color:var(--tx);border:1px solid #2c5a56;border-radius:8px;padding:10px 12px;font:500 17px var(--ff)}
+textarea{min-height:120px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--gold);outline-offset:1px}
+.file{border:1px dashed #2c5a56;border-radius:8px;padding:12px;color:var(--dim);font-size:16px;margin:0 0 14px}
+.file b{color:var(--tx)}
+.hp{position:absolute;left:-5000px;width:1px;height:1px;overflow:hidden}
+.send{display:inline-flex;align-items:center;gap:10px;border:2px solid #d6c56b;background:linear-gradient(#3b3c1c,#2a2b12);color:#f6ecb2;font:700 19px var(--ff);letter-spacing:.08em;padding:10px 26px;text-transform:uppercase;cursor:pointer;clip-path:polygon(0 0,92% 0,100% 30%,100% 100%,0 100%);min-height:44px}
+.send[disabled]{opacity:.5;cursor:wait}
+.msg{margin:14px 0 0;padding:12px 14px;border-radius:8px;display:none}
+.msg.ok{display:block;background:#103c30;border:1px solid #2b7a5f;color:var(--ok)}
+.msg.err{display:block;background:#3c1a10;border:1px solid #8a4a26;color:#ffb48a}
+.priv{color:var(--mut);font-size:15px;margin:14px 0 0}
+@media(max-width:700px){.pick,.row{grid-template-columns:1fr}h2{font-size:30px}}
+</style>
+</head>
+<body>
+<header>
+ <a class="back" href="../">‹ HandDeck</a>
+ <h1><small>Star Citizen · VR</small>HandDeck feedback</h1>
+</header>
+<main><div class="wrap">
+<h2>Tell us what you found</h2>
+<p class="lead">Testing HandDeck? Thank you! A bug, an idea, a question or just what you think: every report helps. Pick the way you like.</p>
+<div class="pick">
+ <button type="button" id="pForm" class="on"><b>Use the form</b><span>No account needed. Goes straight to the HandDeck team.</span></button>
+ <a href="https://github.com/Shogy-hr/HandDeck/issues/new/choose" target="_blank" rel="noopener noreferrer"><b>Open a GitHub issue</b><span>Public, with a GitHub account. Good for discussing a bug with others.</span></a>
+</div>
+<form id="fb" novalidate>
+ <fieldset class="kinds"><legend>What is it?</legend>
+  <label><input type="radio" name="kind" value="bug" checked> Bug</label>
+  <label><input type="radio" name="kind" value="idea"> Idea</label>
+  <label><input type="radio" name="kind" value="feedback"> Feedback</label>
+  <label><input type="radio" name="kind" value="question"> Question</label>
+ </fieldset>
+ <label class="f">Short title <small>(optional)</small><input type="text" name="title" maxlength="140" placeholder="e.g. The panel hides when I press with my left hand"></label>
+ <label class="f">What happened, or your idea<textarea name="body" maxlength="6000" required placeholder="What did you do, what did you expect, what happened instead?"></textarea></label>
+ <label class="f" id="stepsL">Steps to make it happen again <small>(optional)</small><textarea name="steps" maxlength="4000" style="min-height:80px" placeholder="1. Raise the left arm  2. Tap SET  3. ..."></textarea></label>
+ <div class="row">
+  <label class="f">Headset<select name="headset">
+   <option>Steam Frame</option><option>Valve Index</option><option>Quest 3 / 3S (Link, Air Link, Virtual Desktop, Steam Link)</option><option>Pico</option><option>Pimax</option><option>Other</option></select></label>
+  <label class="f">You press the panel with<select name="hands">
+   <option>Hand tracking (bare hands)</option><option>Controllers (laser)</option><option>Both</option></select></label>
+ </div>
+ <div class="row">
+  <label class="f">Name or nickname <small>(optional)</small><input type="text" name="name" maxlength="60" autocomplete="nickname"></label>
+  <label class="f">How can we reach you? <small>(optional: Discord, Reddit or e-mail)</small><input type="text" name="contact" maxlength="120"></label>
+ </div>
+ <div class="file" id="logBox">
+  <b>HandDeck_log.txt</b> <small>(optional, helps a lot with bugs)</small><br>
+  It is in your HandDeck folder. <input type="file" id="log" accept=".txt,text/plain" aria-label="Attach HandDeck_log.txt">
+  <div id="logInfo" class="priv" style="margin-top:6px"></div>
+ </div>
+ <div class="hp" aria-hidden="true"><label>Website <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+ <button class="send" type="submit" id="send">Send</button>
+ <div class="msg" id="msg" role="status" aria-live="polite"></div>
+ <p class="priv">What we keep: what you write here and the log, if you attach one. Your Windows user name is removed from the log's folder paths before it is sent. Your IP address is not stored, only a one-way code of it to stop spam. Reports are read by the HandDeck developer and only used to improve HandDeck.</p>
+</form>
+</div></main>
+<footer style="border-top:1px solid var(--line);padding:18px 22px;color:var(--mut);font-size:14px;text-align:center">
+ <p class="cig-note" style="font-size:14px;color:#c9e3de;margin:6px 0 0"><img src="../../assets/fankit/made-by-the-community-black.png" alt="Made by the Community" width="44" height="44" style="width:44px;height:44px;vertical-align:middle;margin-right:10px">This is an unofficial Star Citizen fansite, not affiliated with the Cloud Imperium group of companies. Star Citizen®, Roberts Space Industries® and Cloud Imperium® are registered trademarks of Cloud Imperium Rights LLC. Official site: <a href="https://robertsspaceindustries.com" target="_blank" rel="noopener noreferrer">robertsspaceindustries.com</a></p>
+</footer>
+<script>
+(function(){
+ var f=document.getElementById('fb'), msg=document.getElementById('msg'), send=document.getElementById('send'), logText='';
+ var scrub=function(t){return String(t||'').replace(/([A-Za-z]:[\\/]+Users[\\/]+)[^\\/\r\n"']+/gi,'$1<user>')};
+ function kind(){return (f.querySelector('input[name=kind]:checked')||{}).value||'feedback'}
+ function sync(){var b=kind()==='bug';document.getElementById('stepsL').style.display=b?'':'none';document.getElementById('logBox').style.display=(b||kind()==='question')?'':'none'}
+ [].forEach.call(f.querySelectorAll('input[name=kind]'),function(r){r.addEventListener('change',sync)}); sync();
+ document.getElementById('log').addEventListener('change',function(e){
+  var file=e.target.files[0], info=document.getElementById('logInfo'); logText='';
+  if(!file){info.textContent='';return}
+  var rd=new FileReader(); rd.onload=function(){var t=scrub(rd.result); if(t.length>150000)t=t.slice(-150000); logText=t;
+   info.textContent='Attached: the last '+Math.round(t.length/1024)+' KB of '+file.name+' (user names removed).'}; rd.readAsText(file);
+ });
+ function show(ok,t){msg.className='msg '+(ok?'ok':'err');msg.textContent=t}
+ f.addEventListener('submit',function(e){
+  e.preventDefault();
+  var d={kind:kind(),page:location.pathname,log:logText};
+  ['title','body','steps','headset','hands','name','contact','website'].forEach(function(k){var el=f.elements[k]; d[k]=el?el.value:''});
+  if(d.kind!=='bug') d.steps='';
+  if((d.body||'').trim().length<5){show(false,'Please write a few words about it.');f.elements.body.focus();return}
+  send.disabled=true; send.textContent='Sending...';
+  fetch('/api/feedback',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(d)})
+   .then(function(r){return r.json().catch(function(){return {ok:false,error:'The server did not answer properly.'}})})
+   .then(function(r){ if(r.ok){show(true,'Thank you! Your report arrived (#'+r.id+').');f.reset();logText='';document.getElementById('logInfo').textContent='';sync()}
+     else show(false,r.error||'Something went wrong. Please try again, or open a GitHub issue.')})
+   .catch(function(){show(false,'Could not send it right now. Please try again later, or open a GitHub issue.')})
+   .then(function(){send.disabled=false;send.textContent='Send'});
+ });
+})();
+</script>
+</body>
+</html>
