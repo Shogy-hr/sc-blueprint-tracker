@@ -95,7 +95,7 @@ main{max-width:1120px;margin:0 auto;padding:22px}
    <li><b>11 themes</b> and all settings in VR, on the SET page or in HandDeck's SteamVR dashboard tab.</li>
    <li>Talks to the game only through its official telemetry, on your own PC.</li>
   </ul>
-  <p class="try"><a class="tbtn" href="demo/">Try the demo</a> <a class="tbtn t2" href="feedback/">Feedback &amp; bug report</a></p>
+  <p class="try"><a class="tbtn" href="demo/">Try the demo</a> <a class="tbtn t2" href="feedback/">Feedback &amp; bug report</a> <a class="bmc sm" href="#support"><svg class="cup" viewBox="0 0 32 32" aria-hidden="true"><g class="steam" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path class="s1" d="M11 10c-1.6-1.6 1.6-3.2 0-5"/><path class="s2" d="M16 10c-1.6-1.6 1.6-3.2 0-5"/><path class="s3" d="M21 10c-1.6-1.6 1.6-3.2 0-5"/></g><path class="mug" d="M6 13h19v6.5a7.5 7.5 0 0 1-7.5 7.5h-4A7.5 7.5 0 0 1 6 19.5z" fill="currentColor"/><path d="M25 15h1.6a3.2 3.2 0 0 1 0 6.4H24.6" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M4 29h23" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Support</span></a></p>
  </div>
  <figure class="shot hs" style="margin:0" tabindex="0" aria-label="HandDeck: the promo picture, and the panel in every theme">
   <div class="hs-stage">
@@ -324,6 +324,26 @@ main{max-width:1120px;margin:0 auto;padding:22px}
  <div><h4>How it talks to the game</h4><p>Only through Star Citizen's official telemetry interface on your own PC (127.0.0.1), the same one CIG's StarDeck uses. An action is sent only when you touch a button; nothing happens by itself. Combat actions aren't available through it: fly and fight with your HOTAS.</p></div>
  <div><h4>Data and privacy</h4><p>Telemetry stays on your PC. The only internet use is an update check (one small version file from this site, nothing is sent; it can be turned off in VR). Hand tracking runs on the Frame and only hand poses reach the PC. HandDeck keeps a log file in its own folder.</p></div>
  <div><h4>Limits (beta)</h4><p>Built and tested on the Steam Frame. It should work with any headset that runs Star Citizen through SteamVR (laser and controller finger tracking), not when the game runs without SteamVR (e.g. Meta Link). Bare-hand tracking depends on light and on the community tracker. Requires Windows 10/11, SteamVR and Star Citizen 5.0 or newer.</p></div>
+</section>
+<style>
+.bmc{display:inline-flex;align-items:center;gap:8px;text-decoration:none;white-space:nowrap;color:#2a1a0c;background:linear-gradient(#ffd96b,#f2b33d);border:1px solid #ffe7a1;border-radius:24px;padding:8px 20px 8px 12px;font:700 18px/1 var(--ff);letter-spacing:.03em;animation:bmcGlow 3.2s ease-in-out infinite;transition:transform .15s,filter .15s}
+.bmc:hover,.bmc:focus-visible{transform:translateY(-1px) scale(1.04);filter:brightness(1.08);outline:none}
+.bmc .cup{width:30px;height:30px;color:#4a2a12;overflow:visible;transform-origin:50% 90%;animation:bmcTilt 3.2s ease-in-out infinite}
+.bmc .cup .mug{color:#5b3416}
+.bmc .steam path{opacity:0;animation:bmcSteam 2.4s ease-in-out infinite}
+.bmc .steam .s2{animation-delay:.5s}.bmc .steam .s3{animation-delay:1s}
+@keyframes bmcSteam{0%{opacity:0;transform:translateY(3px)}35%{opacity:.9}100%{opacity:0;transform:translateY(-4px)}}
+@keyframes bmcTilt{0%,70%,100%{transform:rotate(0)}78%{transform:rotate(-9deg)}86%{transform:rotate(6deg)}93%{transform:rotate(-3deg)}}
+@keyframes bmcGlow{0%,100%{box-shadow:0 0 0 0 rgba(255,205,90,0)}50%{box-shadow:0 0 14px 2px rgba(255,205,90,.35)}}
+@media (prefers-reduced-motion:reduce){.bmc,.bmc .cup,.bmc .steam path{animation:none}.bmc .steam path{opacity:.7}}
+.bmc.sm{font-size:15px;min-height:44px;box-sizing:border-box;padding:6px 16px 6px 10px;vertical-align:middle}.bmc.sm .cup{width:22px;height:22px}
+.support{display:flex;flex-wrap:wrap;align-items:center;gap:14px 26px;margin:34px 0 6px;padding:20px 22px;border:1px solid var(--line);border-radius:14px}
+.support p{margin:0;flex:1 1 320px;color:#b9d6d1;font-size:16px}
+.support p small{display:block;margin-top:6px;color:var(--mut);font-size:14px}
+</style>
+<section class="support" id="support">
+ <a class="bmc" href="https://buymeacoffee.com/shogy_hr" target="_blank" rel="noopener noreferrer"><svg class="cup" viewBox="0 0 32 32" aria-hidden="true"><g class="steam" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path class="s1" d="M11 10c-1.6-1.6 1.6-3.2 0-5"/><path class="s2" d="M16 10c-1.6-1.6 1.6-3.2 0-5"/><path class="s3" d="M21 10c-1.6-1.6 1.6-3.2 0-5"/></g><path class="mug" d="M6 13h19v6.5a7.5 7.5 0 0 1-7.5 7.5h-4A7.5 7.5 0 0 1 6 19.5z" fill="currentColor"/><path d="M25 15h1.6a3.2 3.2 0 0 1 0 6.4H24.6" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M4 29h23" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Buy me a coffee</span></a>
+ <p>HandDeck is free and stays free, with every feature for everyone. If it makes your flights better and you'd like to support its development, you can buy me a coffee.<small>Donations are voluntary and go to ShoGy-HR, the maker of HandDeck. Roberts Space Industries / Cloud Imperium neither collect nor endorse them. Donors get nothing extra: no early access, no priority support.</small></p>
 </section>
 <p class="note" style="margin-top:22px">Bugs, ideas and questions: the <a href="feedback/">feedback form</a> or <a href="https://github.com/Shogy-hr/HandDeck/issues" target="_blank" rel="noopener noreferrer">GitHub issues</a> · <a href="https://github.com/Shogy-hr/HandDeck" target="_blank" rel="noopener noreferrer">source code (GPL-3.0)</a>. HandDeck is a free, non-commercial, unofficial fan tool, not made, endorsed or supported by Cloud Imperium Games, RSI or Valve. It uses CIG's telemetry protocol under the Star Citizen Developer Terms and Licence. UmeFrame is by Minty and Lumince (MIT); it builds Meta's public UmeTrack model on your PC (CC BY-NC 4.0).</p>
 </main>
