@@ -166,6 +166,15 @@ footer b{color:var(--dim);font-weight:600}
 .s42.out .cd{display:none}
 @media (max-width:560px){.s42 .u{min-width:64px}.s42 .u b{font-size:30px}.s42 .cd{gap:6px}}
 .pv.pv-hand{height:230px;background:#06181a}.pv-hand .hb{position:absolute;inset:-20px;width:calc(100% + 40px);height:calc(100% + 40px);object-fit:cover;filter:blur(14px) brightness(.55)}.pv-hand .hp{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;transition:opacity .9s ease}.pv-hand .hts{position:absolute;inset:0;opacity:0;transition:opacity .9s ease;background:radial-gradient(260px 140px at 50% 60%,#14403c,#06181a)}.pv-hand .ht{position:absolute;left:50%;top:12px;height:calc(100% - 24px);width:auto;transform:translateX(-50%);opacity:0;transition:opacity 1.2s ease;border-radius:6px;box-shadow:0 6px 24px rgba(0,0,0,.6)}.pv-hand .ht.on{opacity:1}.pv-hand .hic{position:absolute;left:16px;top:14px;width:52px;height:52px}.pv-hand .hn{position:absolute;left:18px;bottom:14px;font:700 15px var(--ff,inherit);letter-spacing:.14em;text-transform:uppercase;color:#e2cf78}.pv-hand.show .hp{opacity:0}.pv-hand.show .hts{opacity:1}
+/* Squadron 42 key art at the top of the countdown, fading into the box colour */
+.s42{position:relative;max-width:860px !important;padding:0 18px 14px !important;overflow:hidden;isolation:isolate;background:linear-gradient(180deg,#2a2610 0,#24210f 60%,#191a0d 100%) !important}
+.s42::before{content:"";position:absolute;z-index:-1;left:0;right:0;top:0;aspect-ratio:460/215;background:url(assets/sq42-keyart.webp) top center/100% auto no-repeat;-webkit-mask-image:linear-gradient(180deg,#000 0,#000 52%,rgba(0,0,0,.55) 74%,transparent 100%);mask-image:linear-gradient(180deg,#000 0,#000 52%,rgba(0,0,0,.55) 74%,transparent 100%)}
+.s42 .sp42{aspect-ratio:460/142;margin:0 -18px}
+.s42 .k42{display:none}
+.s42 .t42{position:relative;margin:0 0 10px;font-size:20px;text-shadow:0 2px 8px #000,0 0 2px #000}
+.s42 .u{background:rgba(10,11,6,.82)}
+.s42 .c42{margin:6px 0 0;font-size:11px;color:#8a8f86;text-align:right}
+@media (max-width:560px){.s42 .sp42{aspect-ratio:460/150}}
 </style>
 </head>
 <body>
@@ -181,11 +190,13 @@ footer b{color:var(--dim);font-weight:600}
  </header>
  <main>
   <section class="s42" id="s42" aria-live="off">
+   <div class="sp42" role="img" aria-label="Squadron 42"></div>
    <div class="k42">Squadron 42</div>
    <div class="t42" data-t="s42T"></div>
    <div class="cd"><div class="u"><b id="c42d">–</b><span data-t="s42d"></span></div><div class="u"><b id="c42h">–</b><span data-t="s42h"></span></div><div class="u"><b id="c42m">–</b><span data-t="s42m"></span></div><div class="u"><b id="c42s">–</b><span data-t="s42s"></span></div></div>
    <p class="d42" data-th="s42D"></p>
    <p class="n42" data-t="s42N"></p>
+   <p class="c42">Key art © Cloud Imperium Games</p>
   </section>
   <div class="hello"><h1 data-t="h1"></h1><p data-t="lead"></p>
    <div class="sstat" id="sstat" hidden></div></div>
