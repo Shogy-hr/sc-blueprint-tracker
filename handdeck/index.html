@@ -70,7 +70,7 @@ main{max-width:1120px;margin:0 auto;padding:22px}
 .tbtn:hover,.tbtn:focus-visible{border-color:var(--gold);outline:none}
 .hs{cursor:pointer;outline:none}
 .hs-stage{position:relative;aspect-ratio:16/9;background:radial-gradient(ellipse at 50% 55%,#0d2a2a,#04100f 75%)}
-.hs-stage>img,.hs-panels{position:absolute;inset:0;width:100%;height:100%}
+.hs-stage>img,.hs-stage>video,.hs-panels{position:absolute;inset:0;width:100%;height:100%}
 .hs-promo{object-fit:cover;transition:opacity .9s ease}
 .hs-panels{opacity:0;transition:opacity .9s ease}
 .hs-panels img{position:absolute;top:4%;left:26%;height:92%;width:auto;opacity:0;transition:opacity 1.2s ease}
@@ -99,10 +99,10 @@ main{max-width:1120px;margin:0 auto;padding:22px}
  </div>
  <figure class="shot hs" style="margin:0" tabindex="0" aria-label="HandDeck: the promo picture, and the panel in every theme">
   <div class="hs-stage">
-   <img class="hs-promo" src="img/hero/promo.webp" alt="A gloved VR hand presses POWER on the HandDeck panel: your touch deck in VR for Star Citizen" width="1600" height="900">
+   <video class="hs-promo" muted playsinline preload="auto" poster="img/hero/promo-video-poster.webp" width="1280" height="720" aria-label="Animated illustration: a gloved VR hand presses POWER and LIGHTS on the HandDeck panel, your touch deck in VR for Star Citizen"><source src="img/hero/promo.webm" type="video/webm"><source src="img/hero/promo.mp4" type="video/mp4"></video>
    <div class="hs-panels" aria-hidden="true"><img class="hs-p" src="img/hero/handdeck.webp" alt="" width="768" height="720" data-name="HandDeck"><img class="hs-p" src="img/hero/military.webp" alt="" width="768" height="720" data-name="Military"><img class="hs-p" src="img/hero/navy.webp" alt="" width="768" height="720" data-name="Navy" loading=lazy><img class="hs-p" src="img/hero/pirate.webp" alt="" width="768" height="720" data-name="Pirate" loading=lazy><img class="hs-p" src="img/hero/alien.webp" alt="" width="768" height="720" data-name="Alien" loading=lazy><img class="hs-p" src="img/hero/argo.webp" alt="" width="768" height="720" data-name="Argo" loading=lazy><img class="hs-p" src="img/hero/arccorp.webp" alt="" width="768" height="720" data-name="ArcCorp" loading=lazy><img class="hs-p" src="img/hero/crusader.webp" alt="" width="768" height="720" data-name="Crusader" loading=lazy><img class="hs-p" src="img/hero/hurston.webp" alt="" width="768" height="720" data-name="Hurston" loading=lazy><img class="hs-p" src="img/hero/microtech.webp" alt="" width="768" height="720" data-name="microTech" loading=lazy><img class="hs-p" src="img/hero/greycat.webp" alt="" width="768" height="720" data-name="Greycat" loading=lazy><span class="hs-name">HandDeck</span></div>
   </div>
-  <small><span class="hs-cap">The panel as you see it in VR (demo ship). <span class="hs-hint">Point at the picture to see it in every theme.</span></span></small>
+  <small><span class="hs-cap">Animated illustration of the panel in VR (demo ship). <span class="hs-hint">Point at the picture to see it in every theme.</span></span></small>
  </figure>
 </section>
 
@@ -337,7 +337,9 @@ main{max-width:1120px;margin:0 auto;padding:22px}
  var still=matchMedia('(prefers-reduced-motion: reduce)').matches, i=0, hover=false, step=0, base=cap.innerHTML;
  function theme(n){ps.forEach(function(p,k){p.classList.toggle('on',k===n)});name.textContent=ps[n].dataset.name;
   cap.textContent='The panel in VR, theme: '+ps[n].dataset.name+'. Pick one on the SET page.'}
- function show(on){f.classList.toggle('show',on); if(!on) cap.innerHTML=base; else theme(i)}
+ var vid=f.querySelector('video.hs-promo'); if(vid) vid.muted=true;
+ function play(){ if(!vid||still) return; try{vid.currentTime=0}catch(e){} var p=vid.play(); if(p&&p.catch) p.catch(function(){}) }
+ function show(on){f.classList.toggle('show',on); if(!on){cap.innerHTML=base; play()} else {theme(i); if(vid) vid.pause()}}
  theme(0); show(false);
  f.addEventListener('mouseenter',function(){hover=true;show(true)});
  f.addEventListener('mouseleave',function(){hover=false;step=0;show(false)});
