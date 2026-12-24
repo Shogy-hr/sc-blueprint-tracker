@@ -1,3 +1,9 @@
 {
- "stable": {"version": "0.9.2", "notes": "Test builds only so far; the first setup release will be listed here."}
+ "stable": {
+  "version": "0.9.3",
+  "url": "https://github.com/Shogy-hr/HandDeck/releases/download/v0.9.3/HandDeck-Setup-0.9.3.exe",
+  "sha256": "f38e199b09ed17ca592908f9df624d914f6d6f1cce822e7327662baa1ab02a83",
+  "size": 27422729,
+  "notes": "https://github.com/Shogy-hr/HandDeck/releases/tag/v0.9.3"
+ }
 }
