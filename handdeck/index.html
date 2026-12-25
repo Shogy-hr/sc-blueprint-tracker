@@ -300,17 +300,21 @@ main{max-width:1120px;margin:0 auto;padding:22px}
  <article class="step">
   <span class="n">Setup 2</span>
   <h3><small>Windows PC · SteamVR</small>HandDeck setup</h3>
-  <p>The panel itself. It brings everything it needs; the first start downloads Python (about 11 MB) into its own folder.</p>
+  <p>The panel itself: one setup file with everything it needs. It installs for your Windows user only (no administrator rights), and HandDeck then updates itself from VR.</p>
   <ol>
    <li>In Star Citizen: <b>Options › Comms, FOIP, VR &amp; Head Tracking</b> › <b>Game Telemetry</b> and <b>Game Telemetry Actions</b> = Yes.</li>
-   <li>On your <b>Windows PC</b>: download and unzip into the same folder as setup 1 (or anywhere).</li>
-   <li>Start SteamVR with the headset on, then double-click <code>SC-HANDDECK.bat</code>. It also puts an <b>SC HandDeck</b> shortcut on your desktop.</li>
-   <li>Hold <b>RECENTER</b> (the headset key next to SET) to bring the panel in front of you, or grab its handle to move it. <code>SC-HANDDECK-DEMO.bat</code> tries it without the game.</li>
-   <li>Optional: turn on <b>START WITH STEAMVR</b> on the SET page, and HandDeck starts by itself next time. <b>RESTART</b> and <b>QUIT</b> are there too, so you never have to restart SteamVR (or the game).</li>
+   <li>On your <b>Windows PC</b>: download <code class="hd-exe">HandDeck-Setup.exe</code> and double-click it. The setup isn't code-signed yet, so Windows may show "Windows protected your PC": click <b>More info › Run anyway</b>.</li>
+   <li>Start SteamVR with the headset on, then start <b>HandDeck</b> from the Start menu (or the <b>SC HandDeck</b> desktop shortcut).</li>
+   <li>Hold <b>RECENTER</b> (the headset key next to SET) to bring the panel in front of you, or grab its handle to move it. <b>HandDeck demo</b> in the Start menu tries it without the game.</li>
+   <li>Optional: turn on <b>START WITH STEAMVR</b> on the SET page, and HandDeck starts by itself next time. New versions install from <b>SET › UPDATES</b> or the icon next to the clock; SteamVR and the game keep running.</li>
   </ol>
-  <a class="dl" href="download/SC-HandDeck.zip">Download setup 2 <small>· 26 MB</small></a>
-  <p class="note">Includes setup 1. Windows may ask whether to run a downloaded .bat file: choose Run.</p>
+  <a class="dl" id="hd-setup" href="https://github.com/Shogy-hr/HandDeck/releases/download/v0.9.10/HandDeck-Setup-0.9.10.exe">Download setup 2 <small id="hd-setup-info">· HandDeck 0.9.10 · 26 MB</small></a>
+  <p class="note">From HandDeck's GitHub releases; the setup is checked with SHA-256 (<a id="hd-sha" href="https://github.com/Shogy-hr/HandDeck/releases/tag/v0.9.10" target="_blank" rel="noopener noreferrer">release notes and checksum</a>). <a href="download/SC-HandDeck.zip">Portable zip</a> instead (no install, <code>SC-HANDDECK.bat</code>): it can't update itself from VR.</p>
  </article>
+<script>
+/* the setup link always follows the newest version (version.json, the same file HandDeck's update check reads) */
+(function(){try{fetch("version.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.json()}).then(function(d){var s=d&&d.stable;if(!s||!s.url||!/^https:\/\/github\.com\/Shogy-hr\/HandDeck\//.test(s.url))return;var a=document.getElementById("hd-setup");a.href=s.url;var mb=s.size?Math.round(s.size/1048576)+" MB":"";document.getElementById("hd-setup-info").textContent="· HandDeck "+s.version+(mb?" · "+mb:"");if(s.notes)document.getElementById("hd-sha").href=s.notes;var c=document.querySelectorAll(".hd-exe");for(var i=0;i<c.length;i++)c[i].textContent="HandDeck-Setup-"+s.version+".exe"}).catch(function(){})}catch(e){}})();
+</script>
 </section>
 
 <style>
