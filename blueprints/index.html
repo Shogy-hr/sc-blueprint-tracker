@@ -513,7 +513,8 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
     <div class="hint" data-l10n="dropOr"></div>
   </div>
   <p class="hint dnote" data-l10n="dirNote"></p>
-  <input type="file" id="logfile" multiple accept=".log,.txt,text/plain" hidden>
+  <p class="hint dnote" data-l10n="hdNote"></p>
+  <input type="file" id="logfile" multiple accept=".log,.txt,.json,text/plain,application/json" hidden>
   <input type="file" id="logdir" webkitdirectory directory multiple hidden>
   <div class="res" id="logres"></div>
   <div class="mbtns"><button class="btn" data-close data-l10n="close"></button></div>
@@ -748,6 +749,7 @@ logOld:["Older sessions – choose the whole folder:","Stare sesije – odaberi 
 pickDir:["📁 Choose the logbackups folder","📁 Odaberi mapu logbackups","📁 Ordner logbackups wählen","📁 Wybierz folder logbackups","📁 Choisir le dossier logbackups","📁 Elegir la carpeta logbackups"],
 pickFiles:["📄 Choose files (Game.log)","📄 Odaberi datoteke (Game.log)","📄 Dateien wählen (Game.log)","📄 Wybierz pliki (Game.log)","📄 Choisir des fichiers (Game.log)","📄 Elegir archivos (Game.log)"],
 dropOr:["…or drop files or the whole folder here","…ili ovamo povuci datoteke ili cijelu mapu","…oder Dateien bzw. den ganzen Ordner hierher ziehen","…albo przeciągnij tu pliki lub cały folder","…ou glisse ici les fichiers ou le dossier entier","…o arrastra aquí los archivos o la carpeta entera"],
+hdNote:["Using HandDeck (the VR finger panel)? It keeps its own blueprint list: pick or drop blueprints_LIVE.json (or blueprints_PTU.json) from the HandDeck folder.","Koristiš HandDeck (VR panel za prste)? On vodi svoj popis blueprinta: odaberi ili ispusti blueprints_LIVE.json (ili blueprints_PTU.json) iz mape HandDeck.","Du nutzt HandDeck (das VR-Fingerpanel)? Es führt eine eigene Blueprint-Liste: wähle oder zieh blueprints_LIVE.json (oder blueprints_PTU.json) aus dem HandDeck-Ordner hierher.","Używasz HandDeck (panel VR na palce)? Prowadzi własną listę blueprintów: wybierz lub upuść blueprints_LIVE.json (lub blueprints_PTU.json) z folderu HandDeck.","Tu utilises HandDeck (le panneau VR au doigt) ? Il tient sa propre liste de blueprints : choisis ou dépose blueprints_LIVE.json (ou blueprints_PTU.json) depuis le dossier HandDeck.","¿Usas HandDeck (el panel VR para el dedo)? Lleva su propia lista de blueprints: elige o suelta blueprints_LIVE.json (o blueprints_PTU.json) de la carpeta de HandDeck."],
 dirNote:["Your browser may ask whether to “upload” the files – they never leave your computer, they are only read on this page.","Preglednik će možda pitati želiš li „uploadati” datoteke – one ne napuštaju tvoje računalo, samo se čitaju na ovoj stranici.","Dein Browser fragt evtl., ob die Dateien „hochgeladen“ werden sollen – sie verlassen deinen Computer nie, sie werden nur auf dieser Seite gelesen.","Przeglądarka może zapytać o „przesłanie” plików – nie opuszczają one komputera, są tylko odczytywane na tej stronie.","Ton navigateur peut demander s’il faut « importer » les fichiers – ils ne quittent jamais ton ordinateur, ils sont seulement lus sur cette page.","Tu navegador puede preguntar si quieres «subir» los archivos: nunca salen de tu ordenador, solo se leen en esta página."],
 scanTitle:["SCANNING YOUR BLUEPRINTS","SKENIRAM TVOJE BLUEPRINTE","SCANNE DEINE BLUEPRINTS","SKANUJĘ TWOJE BLUEPRINTY","ANALYSE DE TES BLUEPRINTS","ESCANEANDO TUS BLUEPRINTS"],
 scanProg:["File {0} / {1} · blueprints found: {2}","Datoteka {0} / {1} · pronađeno blueprinta: {2}","Datei {0} / {1} · gefundene Blueprints: {2}","Plik {0} / {1} · znalezione blueprinty: {2}","Fichier {0} / {1} · blueprints trouvés : {2}","Archivo {0} / {1} · blueprints encontrados: {2}"],
@@ -1525,7 +1527,7 @@ async function scanLog(f){
   return {head,bp,acct:h?h[1]:""}}
 async function readLogs(all,explicit){
   if(!all||!all.length)return;const res=$("#logres");
-  const files=explicit?all:all.filter(f=>/\.log$/i.test(f.name));
+  const files=explicit?all:all.filter(f=>/\.log$/i.test(f.name)||/^blueprints_[A-Z-]+\.json$/i.test(f.name));
   const manual=`<b>${T("manualT")}</b><p>${T("manualS",T("markOwn"))}</p>`;
   const fail=(msg,extra="")=>{res.innerHTML=`<div class="rbox bad"><h4>✕ ${T("failTitle")}</h4><p>${msg}</p>${extra}<div class="man">${manual}</div></div>`};
   if(!files.length){fail(T("noLogs"));return}
@@ -1535,6 +1537,12 @@ async function readLogs(all,explicit){
   const ui=()=>{bar.style.width=(100*fi/files.length).toFixed(1)+"%";txt.textContent=T("scanProg",fi,files.length,nbp)};ui();
   for(const f of files){fi++;
     if(Date.now()-lastUi>120){lastUi=Date.now();ui()}
+    if(/\.json$/i.test(f.name)){   // HandDeck's own list (blueprints_LIVE.json): {"handdeck_blueprints":1, branch, owned:[{n,t}]}
+      let d=null;try{d=JSON.parse(await f.text())}catch(e){}
+      if(!d||d.handdeck_blueprints!==1||!Array.isArray(d.owned))continue;nread++;
+      let a=accs.get("");if(!a){a={files:0,found:new Map()};accs.set("",a)}a.files++;
+      for(const o of d.owned){const name=String((o&&o.n)||"").trim();if(!name)continue;const ts=Date.parse(o.t)||Date.now();const k=name.toLowerCase(),x=a.found.get(k);if(!x){nbp++;a.found.set(k,{name,ts})}else if(ts<x.ts)x.ts=ts}
+      continue}
     let t;try{t=await scanLog(f)}catch(e){continue}nread++;
     const cl=/Changelist:\s*(\d+)/.exec(t.head),br=/Branch:\s*sc-alpha-([\d.]+)/.exec(t.head),env=/@env_session:\s*'[a-z]+-sc-alpha-[\d]+-(\d+)'/.exec(t.head),ex=/Executable:[^\n]*\\(LIVE|PTU|EPTU|HOTFIX|TECH-PREVIEW)\\Bin64/i.exec(t.head),ls=/Log started on ([^\n]+)/.exec(t.head);
     if(cl){const g={build:+cl[1],ver:br?br[1]:"",env:env?+env[1]:0,ch:ex?ex[1].toUpperCase():"LIVE",at:ls?Date.parse(ls[1])||0:0};if(!game||g.at>game.at||(!g.at&&g.build>game.build))game=g}
