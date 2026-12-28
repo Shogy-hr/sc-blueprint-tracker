@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HandDeck help · ShoGy-HR</title>
+<meta name="description" content="HandDeck help: common problems and fixes, what to send with a bug report (the log and the black box), the self-check, data and privacy, how HandDeck talks to Star Citizen, and its limits.">
+<link rel="canonical" href="https://shogy-hr.com/handdeck/help/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ShoGy-HR">
+<meta property="og:title" content="HandDeck help: problems, bug reports, privacy">
+<meta property="og:description" content="HandDeck help: common problems and fixes, what to send with a bug report (the log and the black box), the self-check, data and privacy, how HandDeck talks to Star Citizen, and its limits.">
+<meta property="og:url" content="https://shogy-hr.com/handdeck/help/">
+<meta property="og:image" content="https://shogy-hr.com/handdeck/img/share.jpg?v=2">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A gloved VR hand presses POWER on the HandDeck panel, in front of a gas giant and a ship.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://shogy-hr.com/handdeck/img/share.jpg?v=2">
+<meta name="theme-color" content="#0c2a29">
+<link rel="icon" href="../../favicon.ico" sizes="any">
+<link rel="icon" href="../../favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<link rel="stylesheet" href="../site.css?v=1">
+<script>document.documentElement.className+=" js"</script>
+<script src="../site.js?v=1" defer></script>
+<style>
+ul.lim li::before{border:0;width:7px;height:7px;border-radius:50%;background:var(--gold);transform:none;top:.62em;left:4px}
+</style>
+</head>
+<body data-root="../" data-page="help">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+ <div class="top-in">
+  <a class="home" href="../../">‹ ShoGy-HR</a>
+  <a class="brand" href="../"><img src="../img/icon-96.webp?v=2" alt="" width="32" height="32"><span>HandDeck</span></a>
+  <nav class="tabs" aria-label="HandDeck pages">
+   <a href="../">Overview</a>
+   <a href="../setup/">Setup</a>
+   <a href="../features/">Features</a>
+   <a href="../customize/">Customize</a>
+   <a href="../help/" aria-current="page">Help</a>
+  </nav>
+  <a class="btn gold sm get" data-dl href="https://github.com/Shogy-hr/HandDeck/releases/download/v0.9.18/HandDeck-Setup-0.9.18.exe"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg><span>Download<span class="long"> <span data-ver>0.9.18</span></span></span></a>
+ </div>
+</header>
+<main id="main">
+<h1>Help</h1>
+<p class="lead">Something not working, or an idea? Here's what to try first, and what to send so it can be fixed.</p>
+<div class="cards c3">
+ <a class="card" href="../feedback/"><span class="k">Feedback</span><h3>Bug report or idea</h3><p>The feedback form: no account needed, and you can attach your log.</p><span class="go">Open the form ›</span></a>
+ <a class="card" href="https://github.com/Shogy-hr/HandDeck/issues" target="_blank" rel="noopener noreferrer"><span class="k">GitHub</span><h3>Issues</h3><p>See what's known, follow a fix, or open an issue with a GitHub account.</p><span class="go">Open GitHub issues ›</span></a>
+ <a class="card" href="#problems"><span class="k">Common problems</span><h3>Try these first</h3><p>The panel doesn't show, keys do nothing, the dot is off your fingertip, and more.</p><span class="go">See below ›</span></a>
+</div>
+<nav class="subnav" aria-label="On this page" style="margin-top:18px"><a href="#problems">Common problems</a><a href="#report">What to send</a><a href="#self-check">Self-check</a><a href="#privacy">Data and privacy</a><a href="#game">How it talks to the game</a><a href="#limits">Limits</a><a href="#credits">Credits</a></nav>
+
+<h2 id="problems">Common problems</h2>
+<details class="more"><summary>The panel doesn't show</summary><div class="body">
+ <ul>
+  <li>Is SteamVR running, and is HandDeck's icon next to the clock? If not, start HandDeck from the Start menu.</li>
+  <li>Open the SteamVR dashboard: HandDeck's tab has SHOW / HIDE and RECENTER.</li>
+  <li>With START WITH STEAMVR on, the panel shows only while Star Citizen is running.</li>
+  <li>Meta Quest: in the Virtual Desktop Streamer on the PC, OpenXR Runtime must be SteamVR. With VDXR the game goes past SteamVR and HandDeck can't show in it.</li>
+ </ul>
+</div></details>
+<details class="more"><summary>Keys do nothing in the game</summary><div class="body">
+ <ul>
+  <li>In Star Citizen: Options › Comms, FOIP, VR &amp; Head Tracking › Game Telemetry and Game Telemetry Actions = Yes. The panel's header says LINKED when HandDeck talks to the game.</li>
+  <li>Combat actions aren't available through the game's telemetry: fly and fight with your HOTAS.</li>
+ </ul>
+</div></details>
+<details class="more"><summary>Windows says “Windows protected your PC”</summary><div class="body">
+ <p>The setup isn't code-signed yet: click <b>More info › Run anyway</b>. To be sure it's the real file, check its <a class="nw" href="../setup/#checksum">SHA-256</a>.</p>
+</div></details>
+<details class="more"><summary>The dot isn't on my fingertip</summary><div class="body">
+ <p>Run <b>CALIBRATE FINGER</b> on the SET page, or move the dot with <b>FINGER REACH</b>. Calibrate again after you change hand-tracking models.</p>
+</div></details>
+<details class="more"><summary>Meta Quest: my hand is taken for a controller</summary><div class="body">
+ <p>Move your fingers in front of you, or touch the panel: within half a second it's a hand again. If it keeps happening, set <b>QUEST HANDS</b> (SET page 7) to HANDS, and send the log: every switch is written to it, with the numbers HandDeck went by.</p>
+</div></details>
+<details class="more"><summary>The panel is somewhere I can't reach</summary><div class="body">
+ <p>Hold <b>RECENTER</b> to bring it in front of you. <b>RESET POSITION</b> (SET, or HandDeck's tab in the SteamVR dashboard) puts it back where it started.</p>
+</div></details>
+<details class="more"><summary>HandDeck seems stuck</summary><div class="body">
+ <p>Right-click its icon next to the clock › <b>Restart HandDeck</b>, or <b>Stop HandDeck</b> in the Start menu. HandDeck never needs SteamVR or the game restarted.</p>
+</div></details>
+
+<h2 id="report">What to send with a bug report</h2>
+<ol class="steps">
+ <li><h3>The log</h3><p><code>HandDeck_log.txt</code> from the HandDeck folder: Start menu › HandDeck folder, or right-click the icon next to the clock › Open HandDeck folder. The feedback form takes it as it is.</p></li>
+ <li><h3>The black box, if something moved oddly</h3><p>Right after it happens, right-click the HandDeck icon › <b>Save the last 2 minutes for a bug report</b>. The file goes into the <b>blackbox</b> folder in the HandDeck folder. It holds only tracking: where the headset, the panel and your hands or controllers were, and what HandDeck made of it. No picture of the game, no sound, no names.</p><p class="note">The feedback form takes the log only: zip the black box file and attach it to a <a href="https://github.com/Shogy-hr/HandDeck/issues" target="_blank" rel="noopener noreferrer">GitHub issue</a>.</p></li>
+ <li><h3>A few words</h3><p>Your headset, what you did, what you expected and what happened instead. Then the <a href="../feedback/">feedback form</a>.</p></li>
+</ol>
+<p class="note" style="margin-top:14px">HandDeck also saves a black box by itself when something odd happens (the laser switching on and off fast, for example), at most once in 5 minutes, and keeps the newest 10. Nothing is sent anywhere unless you send it.</p>
+
+<h2 id="self-check">Self-check</h2>
+<p>A few seconds after it starts, HandDeck tries each way it shows pictures in SteamVR and writes what works to its log (“self-check: 5 of 5 ok”). Only if something fails, the panel says <b>SELF-CHECK: 1 PROBLEM (SEE LOG)</b>: please send the log with a bug report.</p>
+
+<h2 id="privacy">Data and privacy</h2>
+<div class="cards c2">
+ <div class="card"><h3>Stays on your PC</h3><ul>
+  <li>The game's telemetry: HandDeck talks to the game on your own PC (127.0.0.1).</li>
+  <li>Its log and the black box files, unless you send one.</li>
+  <li>The Customize window, served to your PC only.</li>
+  <li>For BLUEPRINTS it reads only the “Received Blueprint” lines and the mission you take from the game's log files.</li>
+ </ul></div>
+ <div class="card"><h3>Goes over the internet</h3><ul>
+  <li>The update check: one small file, version.json, from this site. The site sees your IP address and HandDeck's version; nothing else is sent. SET › UPDATES = OFF turns it off.</li>
+  <li>For BLUEPRINTS, the mission table from this site, once.</li>
+  <li>An update you start: the new setup, from GitHub.</li>
+ </ul></div>
+</div>
+<p class="note" style="margin-top:14px">Hand tracking runs on your headset and SteamVR; HandDeck uses only the hand and finger positions it gets. The full note: <a href="https://github.com/Shogy-hr/HandDeck/blob/main/installer/PRIVACY.txt" target="_blank" rel="noopener noreferrer">PRIVACY.txt</a>.</p>
+
+<h2 id="game">How it talks to the game</h2>
+<p>Only through Star Citizen's official telemetry interface on your own PC, the same one CIG's StarDeck uses. An action is sent only when you press a key; nothing happens by itself, and what the panel shows never sends anything. Combat actions aren't available through it. HandDeck uses CIG's telemetry protocol under the Star Citizen Developer Terms and Licence.</p>
+
+<h2 id="limits">Limits</h2>
+<ul class="ticks lim">
+ <li>HandDeck is in its test phase: things can change between versions.</li>
+ <li>Built on the Steam Frame and tested with a Meta Quest through Virtual Desktop. Other headsets that run Star Citizen through SteamVR should work with their controllers.</li>
+ <li>HandDeck lives in SteamVR: when the game runs past SteamVR, it can't show.</li>
+ <li>Hand tracking depends on the headset, the tracker and the light. The panel is drawn on top of the game.</li>
+ <li>Needs Windows 10 or 11, SteamVR and Star Citizen 5.0 or newer.</li>
+</ul>
+
+<h2 id="credits">Credits and licences</h2>
+<p>HandDeck is free and open source (<a href="https://github.com/Shogy-hr/HandDeck" target="_blank" rel="noopener noreferrer">GPL-3.0</a>), made by ShoGy-HR. <a href="https://github.com/Minty245/UmeFrame" target="_blank" rel="noopener noreferrer">UmeFrame</a> is by Minty and Lumince (MIT); it builds Meta's public UmeTrack model on your PC (CC BY-NC 4.0). HandDeck is a free, non-commercial, unofficial fan tool, not made, endorsed or supported by Cloud Imperium Games, RSI or Valve.</p>
+</main>
+<footer class="foot">
+ <div class="foot-in">
+  <p class="foot-links">HandDeck is free and stays free <span class="sep">·</span> <a href="https://buymeacoffee.com/shogy_hr" target="_blank" rel="noopener noreferrer">Buy me a coffee</a> <span class="sep">·</span> <a href="../feedback/">Feedback &amp; bug report</a> <span class="sep">·</span> <a href="https://github.com/Shogy-hr/HandDeck" target="_blank" rel="noopener noreferrer">Source code (GPL-3.0)</a> <span class="sep">·</span> <a href="../../">ShoGy-HR</a></p>
+  <p class="note" style="margin:0">HandDeck is a free, non-commercial, unofficial fan tool, not made, endorsed or supported by Cloud Imperium Games, RSI or Valve.</p>
+  <p class="cig-note"><img src="../../assets/fankit/made-by-the-community-black.png" alt="Made by the Community" width="44" height="44"><span>This is an unofficial Star Citizen fansite, not affiliated with the Cloud Imperium group of companies. Star Citizen®, Roberts Space Industries® and Cloud Imperium® are registered trademarks of Cloud Imperium Rights LLC. Official site: <a href="https://robertsspaceindustries.com" target="_blank" rel="noopener noreferrer">robertsspaceindustries.com</a></span></p>
+ </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Set up HandDeck · ShoGy-HR</title>
+<meta name="description" content="Set up HandDeck for Star Citizen in about five minutes: the game's telemetry, the Windows setup, and the steps for the Steam Frame, a Meta Quest through Virtual Desktop or another SteamVR headset.">
+<link rel="canonical" href="https://shogy-hr.com/handdeck/setup/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ShoGy-HR">
+<meta property="og:title" content="Set up HandDeck: Steam Frame, Meta Quest, SteamVR">
+<meta property="og:description" content="Set up HandDeck for Star Citizen in about five minutes: the game's telemetry, the Windows setup, and the steps for the Steam Frame, a Meta Quest through Virtual Desktop or another SteamVR headset.">
+<meta property="og:url" content="https://shogy-hr.com/handdeck/setup/">
+<meta property="og:image" content="https://shogy-hr.com/handdeck/img/share.jpg?v=2">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A gloved VR hand presses POWER on the HandDeck panel, in front of a gas giant and a ship.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://shogy-hr.com/handdeck/img/share.jpg?v=2">
+<meta name="theme-color" content="#0c2a29">
+<link rel="icon" href="../../favicon.ico" sizes="any">
+<link rel="icon" href="../../favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<link rel="stylesheet" href="../site.css?v=1">
+<script>document.documentElement.className+=" js"</script>
+<script src="../site.js?v=1" defer></script>
+<style>
+.opt{display:inline-block;margin-left:8px;padding:1px 8px;border:1px solid var(--line);border-radius:3px;font:700 12px var(--ff);letter-spacing:.1em;text-transform:uppercase;color:var(--dim);vertical-align:3px}
+ol.plain{margin:6px 0 16px;padding-left:22px;color:var(--body)}
+ol.plain li{margin:7px 0;padding-left:4px}
+ol.plain li::marker{color:var(--gold);font-weight:700}
+.hs-panel .split>div>h3{margin-top:18px}
+.hs-panel .card h3{margin-bottom:8px}
+</style>
+</head>
+<body data-root="../" data-page="setup">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+ <div class="top-in">
+  <a class="home" href="../../">‹ ShoGy-HR</a>
+  <a class="brand" href="../"><img src="../img/icon-96.webp?v=2" alt="" width="32" height="32"><span>HandDeck</span></a>
+  <nav class="tabs" aria-label="HandDeck pages">
+   <a href="../">Overview</a>
+   <a href="../setup/" aria-current="page">Setup</a>
+   <a href="../features/">Features</a>
+   <a href="../customize/">Customize</a>
+   <a href="../help/">Help</a>
+  </nav>
+  <a class="btn gold sm get" data-dl href="https://github.com/Shogy-hr/HandDeck/releases/download/v0.9.18/HandDeck-Setup-0.9.18.exe"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg><span>Download<span class="long"> <span data-ver>0.9.18</span></span></span></a>
+ </div>
+</header>
+<main id="main">
+<h1>Set it up</h1>
+<p class="lead">Turn on the game's telemetry, install HandDeck on your Windows PC, then a few settings for your headset. About five minutes.</p>
+<div class="badges"><span>Windows 10/11</span><span>SteamVR</span><span>Star Citizen 5.0+</span></div>
+<nav class="subnav" aria-label="On this page"><a href="#install">Install</a><a href="#headset">Your headset</a><a href="#updates">Updates</a><a href="#more">Zip, checksum, uninstall</a></nav>
+
+<h2 id="install">On every headset</h2>
+<ol class="steps">
+ <li><h3>Turn on the game's telemetry</h3><p>In Star Citizen: <b>Options › Comms, FOIP, VR &amp; Head Tracking</b>, then <b>Game Telemetry</b> = Yes and <b>Game Telemetry Actions</b> = Yes.</p></li>
+ <li><h3>Install HandDeck on your PC</h3><p>Download <code data-exe>HandDeck-Setup-0.9.18.exe</code> and double-click it on your Windows PC. It installs for your Windows user only (no administrator rights), with everything it needs inside.</p>
+  <a class="btn gold" data-dl href="https://github.com/Shogy-hr/HandDeck/releases/download/v0.9.18/HandDeck-Setup-0.9.18.exe"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg><span>Download HandDeck <span data-ver>0.9.18</span> · <span data-size>26 MB</span></span></a>
+  <p class="note">The setup isn't code-signed yet, so Windows may say "Windows protected your PC": click <b>More info › Run anyway</b>. You can check the file against its <a class="nw" href="#checksum">SHA-256</a>.</p></li>
+ <li><h3>Start SteamVR, then HandDeck</h3><p>Start <b>HandDeck</b> from the Start menu or the <b>SC HandDeck</b> desktop shortcut. It runs without a window; its icon sits next to the clock. Hold <b>RECENTER</b> (the key with the headset, next to SET) and the panel stands in front of you.</p></li>
+ <li><h3>Let it start by itself <span class="opt">optional</span></h3><p>Turn on <b>START WITH STEAMVR</b> on the SET page: SteamVR then starts HandDeck by itself, and the panel shows only while Star Citizen is running.</p></li>
+</ol>
+<p class="note" style="margin-top:14px">No game at hand? <b>HandDeck demo</b> in the Start menu shows the panel in VR without Star Citizen, and the <a href="../demo/">web demo</a> shows it in your browser.</p>
+
+<h2 id="headset">Your headset</h2>
+<p class="sub">Pick yours: the steps and what works differ a little.</p>
+<div class="picker" role="tablist" aria-label="Your headset">
+ <button type="button" role="tab" id="t-frame" aria-controls="frame" aria-selected="true">Steam Frame</button>
+ <button type="button" role="tab" id="t-quest" aria-controls="quest" aria-selected="false" tabindex="-1">Meta Quest (Virtual Desktop)</button>
+ <button type="button" role="tab" id="t-steamvr" aria-controls="steamvr" aria-selected="false" tabindex="-1">Other SteamVR headset</button>
+</div>
+
+<section class="hs-panel" id="frame" role="tabpanel" aria-labelledby="t-frame">
+ <h3 class="hs-title">Steam Frame</h3>
+ <div class="split">
+  <div>
+   <p>HandDeck was built on the Steam Frame. The controllers work right away; for your bare hands, add the hand-tracking setup.</p>
+   <h3>Bare hands: the hand-tracking setup <span class="opt">optional</span></h3>
+   <p>The Frame has no bare-hand tracking from Valve yet. This small setup installs <a href="https://github.com/Minty245/UmeFrame" target="_blank" rel="noopener noreferrer">UmeFrame</a>, a free community hand tracker by Minty and Lumince, on your Frame and your PC, with UmeFrame's own installer.</p>
+   <ol class="plain">
+    <li>On the Frame: <b>Settings › System › Enable Developer Mode</b>, then <b>Settings › Developer › Set User Password</b>.</li>
+    <li>On your <b>Windows PC</b>, not on the Frame: download, unzip and double-click <code>SC-HANDDECK-SETUP.bat</code>. The Frame and the PC must be on the same network.</li>
+    <li>Type the Frame's password when asked, and answer <b>y</b> to the SSH key question. The first install takes a few minutes.</li>
+    <li>Restart SteamVR. Put a controller down: that hand becomes your tracked hand.</li>
+   </ol>
+   <p><a class="btn" href="../download/SC-HandDeck-HandTracking-Setup.zip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>Hand-tracking setup · 18 KB</a></p>
+   <p class="note">UmeFrame's own gestures (pinch to click, the dashboard, recenter) are on the <a href="../features/#umeframe">Features page</a>.</p>
+  </div>
+  <div class="card">
+   <h3>On the Steam Frame</h3>
+   <ul class="ticks">
+    <li>Touch the keys with your bare hands (with the hand-tracking setup)</li>
+    <li>Or with the Frame controllers' finger tracking: point your index finger off the controller</li>
+    <li>The laser: point a controller at a key and pull the trigger</li>
+    <li>The two-finger laser, and the watch on your wrist</li>
+    <li>Record on the Frame itself (for example with SFRecorder): your hands are already in the video</li>
+   </ul>
+  </div>
+ </div>
+</section>
+
+<section class="hs-panel" id="quest" role="tabpanel" aria-labelledby="t-quest">
+ <h3 class="hs-title">Meta Quest (Virtual Desktop)</h3>
+ <div class="split">
+  <div>
+   <p>Through Virtual Desktop your hands work like bare hands. Pick up the controllers and HandDeck uses them instead; put them down and your hands take over again.</p>
+   <h3>Virtual Desktop settings</h3>
+   <ol class="plain">
+    <li>In the headset, Virtual Desktop › <b>STREAMING</b>: <b>Forward tracking data to PC</b> on, and under it <b>Emulate Index controllers</b> (without it SteamVR gets hardly any finger data). <b>Track controllers in PCVR games</b> stays on.</li>
+    <li>Virtual Desktop › <b>INPUT</b>: <b>Hand tracking</b> on.</li>
+    <li>On the PC, Virtual Desktop Streamer › <b>OPTIONS</b>: <b>OpenXR Runtime</b> = SteamVR. With VDXR the game goes past SteamVR, and HandDeck can't show in it.</li>
+    <li>Restart SteamVR after changing these, then start the game and HandDeck.</li>
+   </ol>
+   <div class="callout"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M12 11v6"/><path d="M12 7.5v.01"/></svg><p>When HandDeck switches, the panel says <b>QUEST: HANDS</b> or <b>QUEST: CONTROLLER</b> for a moment. If it ever takes your bare hand for a controller, move your fingers in front of you. <b>QUEST HANDS</b> (SET page 7) can also fix it to HANDS or CONTROLLERS.</p></div>
+  </div>
+  <div class="card">
+   <h3>On a Meta Quest</h3>
+   <ul class="ticks">
+    <li>Touch the keys with your fingers, no controllers needed</li>
+    <li>The two-finger laser, and the watch on your wrist</li>
+    <li>Pick up the controllers: the laser, and the gold point at their front</li>
+    <li>No controllers drawn over your cockpit while you use your hands</li>
+    <li>SHOW HANDS: Star Citizen draws no hands, so HandDeck can draw yours as an outline</li>
+   </ul>
+  </div>
+ </div>
+</section>
+
+<section class="hs-panel" id="steamvr" role="tabpanel" aria-labelledby="t-steamvr">
+ <h3 class="hs-title">Other SteamVR headset</h3>
+ <div class="split">
+  <div>
+   <p>Any headset that runs Star Citizen through SteamVR should work with its controllers. We haven't tried every one: <a href="../feedback/">tell us how it goes</a>.</p>
+   <h3>With the controllers</h3>
+   <ol class="plain">
+    <li>Point a controller's laser at a key and pull the trigger. Hold the trigger on red-edged keys.</li>
+    <li>The gold point a little in front of a controller presses keys too, like a fingertip. To put it where you want it: <b>CALIBRATE FINGER</b> on the SET page, then hold the front of the controller still on each gold dot.</li>
+    <li>Controllers with finger tracking: point your index finger off the controller and press with the fingertip.</li>
+    <li>Put the controllers down: after about 3 seconds HandDeck turns SteamVR's laser off, so no controllers hang in your cockpit and the game gets their input again.</li>
+   </ol>
+  </div>
+  <div class="card">
+   <h3>On other SteamVR headsets</h3>
+   <ul class="ticks">
+    <li>The laser, and the gold point at the controller's front</li>
+    <li>The watch on your wrist while you hold a controller</li>
+    <li>CONTROLLER GHOST: a gold line, or a glowing outline of the controller</li>
+    <li>On foot with no hand tracking, the panel waits at your waist: look down to see it</li>
+    <li class="no">Bare hands: only if your headset's hand tracking reaches SteamVR (not tried yet)</li>
+   </ul>
+  </div>
+ </div>
+</section>
+
+<h2 id="updates">Updates</h2>
+<div class="cards c2">
+ <div class="card"><h3>From VR, in two taps</h3><p>When a new HandDeck is out, an orange <b>NEW</b> badge shows on the panel. Tap <b>INSTALL</b> twice on <b>SET › UPDATES</b>, or use the icon next to the clock: HandDeck downloads the new setup, checks it (SHA-256), installs it and starts again. SteamVR and the game keep running.</p></div>
+ <div class="card"><h3>Only when you say so</h3><p>Nothing is ever installed without your taps. To know about new versions, HandDeck downloads one small file from this site at start, every 15 minutes and when you open SET. <b>SET › UPDATES = OFF</b> turns that off.</p></div>
+</div>
+
+<h2 id="more">Zip, checksum, uninstall</h2>
+<details class="more" id="zip"><summary>Portable zip <small>· no install</small></summary><div class="body">
+ <p>Unzip it anywhere and double-click <code>SC-HANDDECK.bat</code> (<code>SC-HANDDECK-DEMO.bat</code> works without the game). It can't update itself from VR: when a new version is out it offers <b>INSTALL x.y.z (SETUP)</b>, which moves you over to the installed HandDeck.</p>
+ <p><a class="btn sm" href="../download/SC-HandDeck.zip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>Portable zip</a></p>
+</div></details>
+<details class="more" id="checksum"><summary>Release notes and checksum</summary><div class="body">
+ <p>The setup is built by GitHub from HandDeck's public source code. <a data-notes href="https://github.com/Shogy-hr/HandDeck/releases/tag/v0.9.18" target="_blank" rel="noopener noreferrer">Release notes for <span data-ver>0.9.18</span></a>. The setup's SHA-256:</p>
+ <p><code data-sha>c7817dde6b95a3d84fb059e4970c54142f99b6a07f9ecd1c5758cc29cf4e8f44</code></p>
+</div></details>
+<details class="more" id="uninstall"><summary>Uninstall</summary><div class="body">
+ <p><b>Uninstall</b> in HandDeck's Start menu folder, or Windows Settings › Apps. Only the log, <code>HandDeck_log.txt</code>, stays in the HandDeck folder, on purpose: you can still send it with a bug report. Delete the folder whenever you like.</p>
+</div></details>
+</main>
+<footer class="foot">
+ <div class="foot-in">
+  <p class="foot-links">HandDeck is free and stays free <span class="sep">·</span> <a href="https://buymeacoffee.com/shogy_hr" target="_blank" rel="noopener noreferrer">Buy me a coffee</a> <span class="sep">·</span> <a href="../feedback/">Feedback &amp; bug report</a> <span class="sep">·</span> <a href="https://github.com/Shogy-hr/HandDeck" target="_blank" rel="noopener noreferrer">Source code (GPL-3.0)</a> <span class="sep">·</span> <a href="../../">ShoGy-HR</a></p>
+  <p class="note" style="margin:0">HandDeck is a free, non-commercial, unofficial fan tool, not made, endorsed or supported by Cloud Imperium Games, RSI or Valve.</p>
+  <p class="cig-note"><img src="../../assets/fankit/made-by-the-community-black.png" alt="Made by the Community" width="44" height="44"><span>This is an unofficial Star Citizen fansite, not affiliated with the Cloud Imperium group of companies. Star Citizen®, Roberts Space Industries® and Cloud Imperium® are registered trademarks of Cloud Imperium Rights LLC. Official site: <a href="https://robertsspaceindustries.com" target="_blank" rel="noopener noreferrer">robertsspaceindustries.com</a></span></p>
+ </div>
+</footer>
+</body>
+</html>
