@@ -1,9 +1,9 @@
 {
  "stable": {
-  "version": "0.9.16",
-  "url": "https://github.com/Shogy-hr/HandDeck/releases/download/v0.9.16/HandDeck-Setup-0.9.16.exe",
-  "sha256": "03c1b6e8a21a212b720f50cdbad6cd24ed688e7600eca85ad47be5669f700d50",
-  "size": 27319993,
-  "notes": "https://github.com/Shogy-hr/HandDeck/releases/tag/v0.9.16"
+  "version": "0.9.17",
+  "url": "https://github.com/Shogy-hr/HandDeck/releases/download/v0.9.17/HandDeck-Setup-0.9.17.exe",
+  "sha256": "6d6ba2754072fda55e2aee3f0498f56ac591a25eccdfaf65d4f9be24531eb6c4",
+  "size": 27651083,
+  "notes": "https://github.com/Shogy-hr/HandDeck/releases/tag/v0.9.17"
  }
 }
