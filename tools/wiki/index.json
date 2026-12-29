@@ -1810,8 +1810,8 @@
 "s": 1798237367
 },
 "BoreMax": {
-"checked": 1798125420,
-"s": 1798125420
+"checked": 1798575012,
+"s": 1798575012
 },
 "Boreal": {
 "checked": 1798410523,
@@ -3409,8 +3409,8 @@
 "s": 1798410523
 },
 "FarSight (8x Telescopic)": {
-"checked": 1798125420,
-"s": 1798125420
+"checked": 1798575012,
+"s": 1798575012
 },
 "Fawad": {
 "checked": 1798152447,
@@ -4158,32 +4158,32 @@
 "url": "https://media.starcitizen.tools/thumb/2/20/Helix_I_-_Terminal_Display_-_3.10.2.png/640px-Helix_I_-_Terminal_Display_-_3.10.2.png.webp?gu1ol"
 },
 "Hellion \"Adder Camo\" Pistol": {
-"checked": 1798125420,
-"s": 1798125420
+"checked": 1798575012,
+"s": 1798575012
 },
 "Hellion \"Copse Camo\" Pistol": {
-"checked": 1798125420,
-"s": 1798125420
+"checked": 1798575012,
+"s": 1798575012
 },
 "Hellion \"Dire Camo\" Pistol": {
-"checked": 1798125420,
-"s": 1798125420
+"checked": 1798575012,
+"s": 1798575012
 },
 "Hellion \"Esquire\" Pistol": {
-"checked": 1798125420,
-"s": 1798125420
+"checked": 1798575012,
+"s": 1798575012
 },
 "Hellion \"Goodnite\" Pistol": {
-"checked": 1798125420,
-"s": 1798125420
+"checked": 1798575012,
+"s": 1798575012
 },
 "Hellion \"Primetime\" Pistol": {
-"checked": 1798125420,
-"s": 1798125420
+"checked": 1798575012,
+"s": 1798575012
 },
 "Hellion \"Urban Camo\" Pistol": {
-"checked": 1798125420,
-"s": 1798125420
+"checked": 1798575012,
+"s": 1798575012
 },
 "Hellion Pistol": {
 "checked": 1797667429,
@@ -4193,8 +4193,8 @@
 "url": "https://media.starcitizen.tools/thumb/1/14/KSAR-Hellion-Pistol.jpg/640px-KSAR-Hellion-Pistol.jpg.webp?c75sm"
 },
 "Hellion Pistol Plasma Round": {
-"checked": 1798125420,
-"s": 1798125420
+"checked": 1798575012,
+"s": 1798575012
 },
 "Hellion Scattergun": {
 "checked": 1794185695,
@@ -5079,8 +5079,8 @@
 "url": "https://media.starcitizen.tools/thumb/2/26/Lumin_magazine_800x400.png/600px-Lumin_magazine_800x400.png.webp?9pgz2"
 },
 "Lux Flashlight": {
-"checked": 1798125420,
-"s": 1798125420
+"checked": 1798575012,
+"s": 1798575012
 },
 "LuxCore": {
 "checked": 1798410523,
@@ -5283,28 +5283,28 @@
 "s": 1798152447
 },
 "Metamaterial Test #173": {
-"checked": 1798125420,
-"s": 1798125420
+"checked": 1798575012,
+"s": 1798575012
 },
 "Metamaterial Test #174": {
-"checked": 1798125420,
-"s": 1798125420
+"checked": 1798575012,
+"s": 1798575012
 },
 "Metamaterial Test #176": {
-"checked": 1798125420,
-"s": 1798125420
+"checked": 1798575012,
+"s": 1798575012
 },
 "Metamaterial Test #188": {
-"checked": 1798125420,
-"s": 1798125420
+"checked": 1798575012,
+"s": 1798575012
 },
 "Metamaterial Test #191": {
-"checked": 1798125420,
-"s": 1798125420
+"checked": 1798575012,
+"s": 1798575012
 },
 "Metamaterial Test #192": {
-"checked": 1798125420,
-"s": 1798125420
+"checked": 1798575012,
+"s": 1798575012
 },
 "Metis": {
 "checked": 1798152447,
@@ -5343,44 +5343,47 @@
 "s": 1798410523
 },
 "Model-K2 \"Adder Camo\" Rifle": {
-"checked": 1798125420,
-"s": 1798125420
+"checked": 1798575012,
+"s": 1798575012
 },
 "Model-K2 \"Copse Camo\" Rifle": {
-"checked": 1798125420,
-"s": 1798125420
+"checked": 1798575012,
+"s": 1798575012
 },
 "Model-K2 \"Dark Gray\" Rifle": {
-"checked": 1798125420,
-"s": 1798125420
+"checked": 1798575012,
+"s": 1798575012
 },
 "Model-K2 \"Dark Matter\" Rifle": {
-"checked": 1798125420,
-"s": 1798125420
+"checked": 1798575012,
+"s": 1798575012
 },
 "Model-K2 \"Dire Camo\" Rifle": {
-"checked": 1798125420,
-"s": 1798125420
+"checked": 1798575012,
+"s": 1798575012
 },
 "Model-K2 \"Metallic Gray\" Rifle": {
-"checked": 1798125420,
-"s": 1798125420
+"checked": 1798575012,
+"s": 1798575012
 },
 "Model-K2 \"Red and Black\" Rifle": {
-"checked": 1798125420,
-"s": 1798125420
+"checked": 1798575012,
+"s": 1798575012
 },
 "Model-K2 \"Urban Camo\" Rifle": {
-"checked": 1798125420,
-"s": 1798125420
+"checked": 1798575012,
+"s": 1798575012
 },
 "Model-K2 Rifle": {
-"checked": 1798125420,
-"s": 1798125420
+"checked": 1798575012,
+"f": "ce461740c9651273",
+"file": "ASD-Model-K2-DMR.jpg",
+"page": "Model-K2 Rifle",
+"url": "https://media.starcitizen.tools/thumb/6/61/ASD-Model-K2-DMR.jpg/640px-ASD-Model-K2-DMR.jpg.webp?rsfov"
 },
 "Model-K2 Rifle Battery (40 cap)": {
-"checked": 1798125420,
-"s": 1798125420
+"checked": 1798575012,
+"s": 1798575012
 },
 "Monde Arms": {
 "checked": 1796153570,
@@ -6701,8 +6704,8 @@
 "url": "https://media.starcitizen.tools/5/5e/Undersuit-RSI-OdysseyII-Alpha.jpg?rbv03"
 },
 "Okunis": {
-"checked": 1798125420,
-"s": 1798125420
+"checked": 1798575012,
+"s": 1798575012
 },
 "Omarof (16x Telescopic)": {
 "checked": 1797667429,
@@ -6754,8 +6757,8 @@
 "url": "https://media.starcitizen.tools/thumb/4/42/Omnisky_Size_4-6_-_Cutout_Left.jpg/640px-Omnisky_Size_4-6_-_Cutout_Left.jpg.webp?bv4ea"
 },
 "OptiMax": {
-"checked": 1798125420,
-"s": 1798125420
+"checked": 1798575012,
+"s": 1798575012
 },
 "Oracle Helmet": {
 "checked": 1794185695,
@@ -7837,8 +7840,8 @@
 "s": 1798125420
 },
 "RD-1 Jaeger (1x Red Dot)": {
-"checked": 1798125420,
-"s": 1798125420
+"checked": 1798575012,
+"s": 1798575012
 },
 "RN-7s": {
 "checked": 1798152447,
@@ -8050,8 +8053,8 @@
 "url": "https://media.starcitizen.tools/thumb/b/b4/Sabine-flight-suit-Calva-helmet-02.jpg/640px-Sabine-flight-suit-Calva-helmet-02.jpg.webp?m942u"
 },
 "Sabir": {
-"checked": 1798125420,
-"s": 1798125420
+"checked": 1798575012,
+"s": 1798575012
 },
 "Salvo Esteban Frag Pistol": {
 "checked": 1796104150,
@@ -8205,32 +8208,35 @@
 "url": "https://media.starcitizen.tools/a/a2/Sion_Compensator_1.png?4c4cw"
 },
 "Sion Compensator2": {
-"checked": 1798125420,
-"s": 1798125420
+"checked": 1798575012,
+"s": 1798575012
 },
 "Sion Compensator3": {
-"checked": 1798125420,
-"s": 1798125420
+"checked": 1798575012,
+"s": 1798575012
 },
 "Siren": {
 "checked": 1798410523,
 "s": 1798410523
 },
 "Skarnov \"Ferrite\" Rifle": {
-"checked": 1798125420,
-"s": 1798125420
+"checked": 1798575012,
+"s": 1798575012
 },
 "Skarnov \"Raider Camo\" Rifle": {
 "checked": 1798516481,
 "s": 1798516481
 },
 "Skarnov \"Relay\" Rifle": {
-"checked": 1798125420,
-"s": 1798125420
+"checked": 1798575012,
+"s": 1798575012
 },
 "Skarnov \"Sparkplug\" Rifle": {
-"checked": 1798125420,
-"s": 1798125420
+"checked": 1798575012,
+"f": "ad9e2423157859a5",
+"file": "Skarnov_sparkplug_topdown_view.png",
+"page": "Skarnov \"Sparkplug\" Rifle",
+"url": "https://media.starcitizen.tools/thumb/1/14/Skarnov_sparkplug_topdown_view.png/640px-Skarnov_sparkplug_topdown_view.png.webp?74pmr"
 },
 "Skarnov Rifle": {
 "checked": 1797667429,
@@ -8335,8 +8341,8 @@
 "s": 1798168953
 },
 "Stalwart": {
-"checked": 1798125420,
-"s": 1798125420
+"checked": 1798575012,
+"s": 1798575012
 },
 "Stampede Module": {
 "checked": 1794185695,
@@ -8390,16 +8396,16 @@
 "url": "https://media.starcitizen.tools/4/48/Stirling_Exploration_Suit_-_infobox.png?grgwu"
 },
 "Stoic Suppressor1": {
-"checked": 1798125420,
-"s": 1798125420
+"checked": 1798575012,
+"s": 1798575012
 },
 "Stoic Suppressor2": {
-"checked": 1798125420,
-"s": 1798125420
+"checked": 1798575012,
+"s": 1798575012
 },
 "Stoic Suppressor3": {
-"checked": 1798125420,
-"s": 1798125420
+"checked": 1798575012,
+"s": 1798575012
 },
 "Strata Arms": {
 "checked": 1794666206,
@@ -9535,8 +9541,8 @@
 "s": 1798410523
 },
 "Veil Flash Hider1": {
-"checked": 1798125420,
-"s": 1798125420
+"checked": 1798575012,
+"s": 1798575012
 },
 "Veil Flash Hider2": {
 "checked": 1797667429,
@@ -9619,36 +9625,36 @@
 "url": "https://media.starcitizen.tools/thumb/5/5f/Venture_US_Alpha_-_SCT_BG.jpg/600px-Venture_US_Alpha_-_SCT_BG.jpg.webp?41us5"
 },
 "Verdict \"Adder Camo\" LMG": {
-"checked": 1798125420,
-"s": 1798125420
+"checked": 1798575012,
+"s": 1798575012
 },
 "Verdict \"Barricade\" LMG": {
-"checked": 1798125420,
-"s": 1798125420
+"checked": 1798575012,
+"s": 1798575012
 },
 "Verdict \"Copse Camo\" LMG": {
-"checked": 1798125420,
-"s": 1798125420
+"checked": 1798575012,
+"s": 1798575012
 },
 "Verdict \"Derivation\" LMG": {
-"checked": 1798125420,
-"s": 1798125420
+"checked": 1798575012,
+"s": 1798575012
 },
 "Verdict \"Dire Camo\" LMG": {
-"checked": 1798125420,
-"s": 1798125420
+"checked": 1798575012,
+"s": 1798575012
 },
 "Verdict \"Memoir\" LMG": {
-"checked": 1798125420,
-"s": 1798125420
+"checked": 1798575012,
+"s": 1798575012
 },
 "Verdict \"Rancor\" LMG": {
-"checked": 1798125420,
-"s": 1798125420
+"checked": 1798575012,
+"s": 1798575012
 },
 "Verdict \"Urban Camo\" LMG": {
-"checked": 1798125420,
-"s": 1798125420
+"checked": 1798575012,
+"s": 1798575012
 },
 "Verdict LMG": {
 "checked": 1797667429,
@@ -9658,8 +9664,8 @@
 "url": "https://media.starcitizen.tools/thumb/c/c2/KSAR-Verdict-LMG.jpg/640px-KSAR-Verdict-LMG.jpg.webp?68cf4"
 },
 "Verdict LMG Battery (75 cap)": {
-"checked": 1798125420,
-"s": 1798125420
+"checked": 1798575012,
+"s": 1798575012
 },
 "Vesta": {
 "checked": 1798152447,
@@ -9724,8 +9730,8 @@
 "url": "https://media.starcitizen.tools/thumb/c/c8/WardenPurgatoryCamo.png/600px-WardenPurgatoryCamo.png.webp?qhis7"
 },
 "Waveshift": {
-"checked": 1798125420,
-"s": 1798125420
+"checked": 1798575012,
+"s": 1798575012
 },
 "Wayfare": {
 "checked": 1798152447,
@@ -9964,7 +9970,7 @@
 "url": "https://media.starcitizen.tools/thumb/b/b2/Dolivine-in-space-3.10.jpg/600px-Dolivine-in-space-3.10.jpg.webp?8mqjz"
 },
 "mat:Elespo": {
-"checked": 1798125420,
+"checked": 1798575012,
 "v": 2
 },
 "mat:Feynmaline": {
@@ -10020,7 +10026,7 @@
 "v": 2
 },
 "mat:Pouchweed": {
-"checked": 1798125420,
+"checked": 1798575012,
 "v": 2
 },
 "mat:Pressurized Ice": {
@@ -10088,7 +10094,7 @@
 "v": 2
 },
 "mat:Valakkar Fang (Apex)": {
-"checked": 1798125420,
+"checked": 1798575012,
 "v": 2
 },
 "mat:WiDoW": {
