@@ -41,7 +41,7 @@ ul.lim li::before{border:0;width:7px;height:7px;border-radius:50%;background:var
    <a href="../customize/">Customize</a>
    <a href="../help/" aria-current="page">Help</a>
   </nav>
-  <a class="btn gold sm get" data-dl href="https://github.com/Shogy-hr/HandDeck/releases/download/v0.9.18/HandDeck-Setup-0.9.18.exe"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg><span>Download<span class="long"> <span data-ver>0.9.18</span></span></span></a>
+  <a class="btn gold sm get" data-dl href="https://github.com/Shogy-hr/HandDeck/releases/download/v1.0.0/HandDeck-Setup-1.0.0.exe"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg><span>Download<span class="long"> <span data-ver>1.0.0</span></span></span></a>
  </div>
 </header>
 <main id="main">
@@ -81,6 +81,15 @@ ul.lim li::before{border:0;width:7px;height:7px;border-radius:50%;background:var
 <details class="more"><summary>The panel is somewhere I can't reach</summary><div class="body">
  <p>Hold <b>RECENTER</b> to bring it in front of you. <b>RESET POSITION</b> (SET, or HandDeck's tab in the SteamVR dashboard) puts it back where it started.</p>
 </div></details>
+<details class="more"><summary>I can't hear HandDeck</summary><div class="body">
+ <p>HandDeck plays on Windows' default output. If you listen to the game on another one: right-click the HandDeck icon next to the clock › <b>Customize HandDeck …</b> › <b>SETTINGS</b> › Voice &amp; sound › <b>SOUND OUTPUT</b>, pick it and press <b>TEST</b>. VOLUME is there too. Some alerts only light up by default (HIT, DOOR OPEN, LANDED …): set them to LIGHT + VOICE on the Alerts page.</p>
+</div></details>
+<details class="more"><summary>No panel over the game (without VR)</summary><div class="body">
+ <p>Set the game's window mode to Borderless or Windowed: nothing can be shown over exclusive Fullscreen. Then press the overlay key (MOUSE 4, or your own: SET › OVERLAY KEY). In flight a mouse click may not reach the panel: use HAT NAVIGATION, a touch screen or your phone.</p>
+</div></details>
+<details class="more"><summary>My phone can't open the panel</summary><div class="body">
+ <p>The phone must be on the same Wi-Fi as the PC, not on mobile data, and Windows must treat that network as Private (Settings › Network &amp; internet › your network). If Windows asks whether Python may use the network, allow it on private networks: HandDeck runs on Python. Type the code the panel shows (SET › SHOW PHONE CODE).</p>
+</div></details>
 <details class="more"><summary>HandDeck seems stuck</summary><div class="body">
  <p>Right-click its icon next to the clock › <b>Restart HandDeck</b>, or <b>Stop HandDeck</b> in the Start menu. HandDeck never needs SteamVR or the game restarted.</p>
 </div></details>
@@ -102,6 +111,7 @@ ul.lim li::before{border:0;width:7px;height:7px;border-radius:50%;background:var
   <li>The game's telemetry: HandDeck talks to the game on your own PC (127.0.0.1).</li>
   <li>Its log and the black box files, unless you send one.</li>
   <li>The Customize window, served to your PC only.</li>
+  <li>HandDeck Mobile (off until you switch it on): the panel only to your home network, to a phone that typed the code.</li>
   <li>For BLUEPRINTS it reads only the “Received Blueprint” lines and the mission you take from the game's log files.</li>
  </ul></div>
  <div class="card"><h3>Goes over the internet</h3><ul>
@@ -117,11 +127,11 @@ ul.lim li::before{border:0;width:7px;height:7px;border-radius:50%;background:var
 
 <h2 id="limits">Limits</h2>
 <ul class="ticks lim">
- <li>HandDeck is in its test phase: things can change between versions.</li>
- <li>Built on the Steam Frame and tested with a Meta Quest through Virtual Desktop. Other headsets that run Star Citizen through SteamVR should work with their controllers.</li>
+ <li>Tested with the Steam Frame and a Meta Quest through Virtual Desktop. Other headsets that run Star Citizen through SteamVR should work with their controllers, but they haven't been tested yet.</li>
+ <li>Without VR, the panel over the game needs Borderless or Windowed mode.</li>
  <li>HandDeck lives in SteamVR: when the game runs past SteamVR, it can't show.</li>
  <li>Hand tracking depends on the headset, the tracker and the light. The panel is drawn on top of the game.</li>
- <li>Needs Windows 10 or 11, SteamVR and Star Citizen 5.0 or newer.</li>
+ <li>Needs Windows 10 or 11 and Star Citizen 5.0 or newer; SteamVR for VR.</li>
 </ul>
 
 <h2 id="credits">Credits and licences</h2>
