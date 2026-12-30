@@ -46,7 +46,7 @@ ol.plain li::marker{color:var(--gold);font-weight:700}
    <a href="../customize/">Customize</a>
    <a href="../help/">Help</a>
   </nav>
-  <a class="btn gold sm get" data-dl href="https://github.com/Shogy-hr/HandDeck/releases/download/v1.0.0/HandDeck-Setup-1.0.0.exe"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg><span>Download<span class="long"> <span data-ver>1.0.0</span></span></span></a>
+  <a class="btn gold sm get" data-dl href="https://github.com/Shogy-hr/HandDeck/releases/download/v1.0.2/HandDeck-Setup-1.0.2.exe"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg><span>Download<span class="long"> <span data-ver>1.0.2</span></span></span></a>
  </div>
 </header>
 <main id="main">
@@ -58,8 +58,8 @@ ol.plain li::marker{color:var(--gold);font-weight:700}
 <h2 id="install">On every headset</h2>
 <ol class="steps">
  <li><h3>Turn on the game's telemetry</h3><p>In Star Citizen: <b>Options › Comms, FOIP, VR &amp; Head Tracking</b>, then <b>Game Telemetry</b> = Yes and <b>Game Telemetry Actions</b> = Yes.</p></li>
- <li><h3>Install HandDeck on your PC</h3><p>Download <code data-exe>HandDeck-Setup-1.0.0.exe</code> and double-click it on your Windows PC. It installs for your Windows user only (no administrator rights), with everything it needs inside.</p>
-  <a class="btn gold" data-dl href="https://github.com/Shogy-hr/HandDeck/releases/download/v1.0.0/HandDeck-Setup-1.0.0.exe"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg><span>Download HandDeck <span data-ver>1.0.0</span> · <span data-size>26 MB</span></span></a>
+ <li><h3>Install HandDeck on your PC</h3><p>Download <code data-exe>HandDeck-Setup-1.0.2.exe</code> and double-click it on your Windows PC. It installs for your Windows user only (no administrator rights), with everything it needs inside.</p>
+  <a class="btn gold" data-dl href="https://github.com/Shogy-hr/HandDeck/releases/download/v1.0.2/HandDeck-Setup-1.0.2.exe"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg><span>Download HandDeck <span data-ver>1.0.2</span> · <span data-size>27 MB</span></span></a>
   <p class="note">The setup isn't code-signed yet, so Windows may say "Windows protected your PC": click <b>More info › Run anyway</b>. You can check the file against its <a class="nw" href="#checksum">SHA-256</a>.</p></li>
  <li><h3>Start SteamVR, then HandDeck</h3><p>Start <b>HandDeck</b> from the Start menu or the <b>SC HandDeck</b> desktop shortcut. It runs without a window; its icon sits next to the clock. Hold <b>RECENTER</b> (the key with the headset, next to SET) and the panel stands in front of you.</p></li>
  <li><h3>Let it start by itself <span class="opt">optional</span></h3><p>Turn on <b>START WITH STEAMVR</b> on the SET page: SteamVR then starts HandDeck by itself, and the panel shows only while Star Citizen is running.</p></li>
@@ -166,7 +166,8 @@ ol.plain li::marker{color:var(--gold);font-weight:700}
    <h3>Over the game</h3>
    <ol class="plain">
     <li>In Star Citizen, set the window mode to <b>Borderless</b> or <b>Windowed</b> (Graphics settings). Nothing can be shown over exclusive Fullscreen.</li>
-    <li>Press <b>MOUSE 4</b> while the game is in front to show or hide the panel (your own key: <b>SET › OVERLAY KEY</b>). It steps aside when you switch to another program. Drag its top bar to move it; the mouse wheel over it makes it bigger or smaller.</li>
+    <li>Press <b>MOUSE 4</b> while the game is in front to show or hide the panel (your own key: <b>SET › OVERLAY KEY</b>). It steps aside when you switch to another program.</li>
+    <li>Hold <b>F</b> in the game: the mouse pointer appears. Click keys on the panel, drag its top bar to move it, and use the mouse wheel over it to make it bigger or smaller. Let go of F and you fly again.</li>
     <li>A click on the panel never takes the focus from the game. In flight a stick's hat can move through the keys: <b>SET › HAT NAVIGATION</b>.</li>
     <li>For a second screen or a touch screen: <b>SET › DESKTOP PANEL › WINDOW</b>.</li>
    </ol>
@@ -202,7 +203,7 @@ ol.plain li::marker{color:var(--gold);font-weight:700}
  <p><a class="btn sm" href="../download/SC-HandDeck.zip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>Portable zip</a></p>
 </div></details>
 <details class="more" id="checksum"><summary>Release notes and checksum</summary><div class="body">
- <p>The setup is built by GitHub from HandDeck's public source code. <a data-notes href="https://github.com/Shogy-hr/HandDeck/releases/tag/v1.0.0" target="_blank" rel="noopener noreferrer">Release notes for <span data-ver>1.0.0</span></a>. The setup's SHA-256:</p>
+ <p>The setup is built by GitHub from HandDeck's public source code. <a data-notes href="https://github.com/Shogy-hr/HandDeck/releases/tag/v1.0.2" target="_blank" rel="noopener noreferrer">Release notes for <span data-ver>1.0.2</span></a>. The setup's SHA-256:</p>
  <p><code data-sha>c7817dde6b95a3d84fb059e4970c54142f99b6a07f9ecd1c5758cc29cf4e8f44</code></p>
 </div></details>
 <details class="more" id="uninstall"><summary>Uninstall</summary><div class="body">
